@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 140" width="460" height="140" role="img" aria-labelledby="titre-logo-clair">
+  <title id="titre-logo-clair">Téloche — Logo complet (pour fond clair)</title>
+  <defs>
+    <linearGradient id="lc-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2C2C2E"/>
+      <stop offset="55%" stop-color="#171719"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="lc-rim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.24)"/>
+      <stop offset="40%" stop-color="rgba(255,255,255,0.05)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0.28)"/>
+    </linearGradient>
+    <linearGradient id="lc-gloss" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.12)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+    </linearGradient>
+    <linearGradient id="lc-wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#0A84FF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblème -->
+  <g transform="translate(12, 12) scale(0.58)">
+    <path d="M 142,16 C 168,16 184,32 184,58 L 184,142 C 184,168 168,184 142,184 L 58,184 C 32,184 16,168 16,142 L 16,58 C 16,32 32,16 58,16 Z" fill="url(#lc-bg)"/>
+    <path d="M 58,17 L 142,17 C 166,17 183,34 183,58 L 183,84 C 140,72 60,72 17,84 L 17,58 C 17,34 34,17 58,17 Z" fill="url(#lc-gloss)"/>
+    <path d="M 142,16 C 168,16 184,32 184,58 L 184,142 C 184,168 168,184 142,184 L 58,184 C 32,184 16,168 16,142 L 16,58 C 16,32 32,16 58,16 Z" fill="none" stroke="url(#lc-rim)" stroke-width="2.5"/>
+    <rect x="38" y="54" width="124" height="84" rx="20" fill="#0B0C10" stroke="rgba(255,255,255,0.16)" stroke-width="2.5"/>
+    <rect x="78" y="146" width="44" height="6" rx="3" fill="rgba(255,255,255,0.28)"/>
+    <path d="M 52,98 C 66,98 70,76 84,76 C 98,76 102,118 116,118 C 130,118 134,90 148,90"
+          fill="none" stroke="url(#lc-wave)" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="144" cy="70" r="4.5" fill="#30D158"/>
+  </g>
+
+  <!-- Mot-symbole -->
+  <text x="148" y="76" fill="#1C1C1E" font-family="Inter, system-ui, sans-serif" font-size="52" font-weight="600" letter-spacing="-1.2">Téloche</text>
+  <text x="150" y="106" fill="#64748B" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="500" letter-spacing="0.4">Lecteur TV</text>
+</svg>
