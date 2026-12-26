@@ -2,9 +2,6 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<!-- Langue de repli quand l’app n’a pas celle de l’appareil. Les clés du code restent en français (Langue.swift). -->
-	<key>CFBundleDevelopmentRegion</key>
-	<string>en</string>
 	<!-- Affiches de films servies en http par les fournisseurs, serveurs inconnus d'avance.
 	     Seules les images passent par URLSession ; le reste du réseau passe par le cœur et VLC. -->
 	<key>NSAppTransportSecurity</key>
