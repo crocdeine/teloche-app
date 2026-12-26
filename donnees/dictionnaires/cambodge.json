@@ -1,0 +1,135 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "KH",
+ "nom": "Cambodge",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Cambodge. Une ligne est cherchée ici quand sa liste porte « KH » ou « CAMBODIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "SEATV.kh",
+   "nom": "SEA TV",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVNews.kh",
+   "nom": "BTV News",
+   "categorie": "Cambodge › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BayonTV.kh",
+   "nom": "Bayon TV",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BAYON"
+   ]
+  },
+  {
+   "id": "TV5Cambodia.kh",
+   "nom": "TV5 Cambodia",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WikiTV.kh",
+   "nom": "Wiki TV",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ApsaraTV.kh",
+   "nom": "Apsara TV",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTN.kh",
+   "nom": "CTN",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MSJTV.kh",
+   "nom": "MSJ TV",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5.kh",
+   "nom": "TV5",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV9.kh",
+   "nom": "TV9",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVK.kh",
+   "nom": "TVK",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FreshNews.kh",
+   "nom": "Fresh News",
+   "categorie": "Cambodge › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel8.kh",
+   "nom": "Channel 8",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelDivya.kh",
+   "nom": "Channel Divya",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTV8.kh",
+   "nom": "CTV8 Khmer",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CTV 8 KH",
+    "KH CTV 8"
+   ]
+  },
+  {
+   "id": "ETV.kh",
+   "nom": "ETV Khmer",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ETV KH",
+    "KH ETV"
+   ]
+  },
+  {
+   "id": "PNN.kh",
+   "nom": "PNN TV",
+   "categorie": "Cambodge › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KH PNN"
+   ]
+  }
+ ]
+}

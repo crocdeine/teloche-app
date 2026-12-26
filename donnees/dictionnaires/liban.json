@@ -1,0 +1,854 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "LB",
+ "nom": "Liban",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Liban, Wikipédia)"
+ ],
+ "explication": "Chaînes libanaises. Une ligne est cherchée ici quand sa liste porte « LB » ou « LBN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "MTVLebanon.lb",
+   "nom": "MTV Lebanon",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MTV Beirut",
+    "One MTV Lebanon",
+    "MTV LEBNON",
+    "MURR TV"
+   ]
+  },
+  {
+   "id": "LBC.lb",
+   "nom": "LBC",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LBCI",
+    "LBC Sat",
+    "LBC 4К",
+    "LBC LEBANON",
+    "LEBANON LBC"
+   ]
+  },
+  {
+   "id": "LBCInternational.lb",
+   "nom": "LBC International",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LBCI International",
+    "LBC INTERNATIONAL 4К",
+    "LEBANON LBC INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "AlJadeed.lb",
+   "nom": "Al Jadeed",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Aljadeed TV",
+    "Al Jadeed TV",
+    "New TV",
+    "AL JADEED 4К",
+    "LEBANON AL JADEED"
+   ]
+  },
+  {
+   "id": "AlManar.lb",
+   "nom": "Al Manar",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LEBANON AL MANAR"
+   ]
+  },
+  {
+   "id": "NBN.lb",
+   "nom": "NBN",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NBN Lebanon",
+    "NBN TV",
+    "NBN 4К",
+    "LEBANON NBN 4K",
+    "NEWS NBN NEWS",
+    "NBN NEWS HEVC"
+   ]
+  },
+  {
+   "id": "OTV.lb",
+   "nom": "OTV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OTV Lebanon",
+    "OTV TV",
+    "LEBANON OTV"
+   ]
+  },
+  {
+   "id": "TeleLiban.lb",
+   "nom": "Télé Liban",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tele Liban",
+    "Teleliban TV",
+    "Teleliban",
+    "TELE LEBANON",
+    "TEL LEBANON",
+    "TELE LEBAN TV",
+    "TELELEBANONTV"
+   ]
+  },
+  {
+   "id": "FutureTV.lb",
+   "nom": "Future TV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LEBANON FUTURE"
+   ]
+  },
+  {
+   "id": "AlMayadeen.lb",
+   "nom": "Al Mayadeen",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL MAYADEEN TV",
+    "LEBANON AL MAYADEEN BK",
+    "AL MAYADEEN INFO"
+   ]
+  },
+  {
+   "id": "NourAlKoddass.lb",
+   "nom": "Nour Al Koddass",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOUR EL KODDASS",
+    "NOUR KODDAS",
+    "NOUR KODDASS",
+    "NOUR EL KODDASS (CHRISTIAN)"
+   ]
+  },
+  {
+   "id": "TahaTV.lb",
+   "nom": "Taha TV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TAHA",
+    "TAHA KIDS"
+   ]
+  },
+  {
+   "id": "CharityTV.lb",
+   "nom": "Charity TV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AT&T CHARITY TV RAW"
+   ]
+  },
+  {
+   "id": "NourAlSharq.lb",
+   "nom": "Nour Al Sharq",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOUR EL SHARQ",
+    "NOUR EL SHARQ (CHRISTIAN)",
+    "NOORSAT ALSHARIK"
+   ]
+  },
+  {
+   "id": "NourMariam.lb",
+   "nom": "Nour Mariam",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nour Mariam TV",
+    "NOUR EL MARIAM",
+    "NOUR EL MARIAM (CHRISTIAN)",
+    "NOORSAT MARIAM"
+   ]
+  },
+  {
+   "id": "LanaTV.lb",
+   "nom": "Lana TV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LANA",
+    "LANA TV FHD SY",
+    "Lana TV Syria",
+    "SY LANA TV",
+    "SY LANA TV +1",
+    "SY LANA TV +2",
+    "Syria Lana TV"
+   ]
+  },
+  {
+   "id": "AlIttihadTV.lb",
+   "nom": "Al Ittihad TV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL ITTIHAD",
+    "AL ITHAD"
+   ]
+  },
+  {
+   "id": "LanaTVPlus.lb",
+   "nom": "Lana TV Plus",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LANA PLUS",
+    "SYRIA LANA PLUS",
+    "SY LANA+"
+   ]
+  },
+  {
+   "id": "NoursatEnglish.lb",
+   "nom": "Noursat English",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AT&T NOURSAT ENGLISH RAW"
+   ]
+  },
+  {
+   "id": "NabaaTV.lb",
+   "nom": "Nabaa TV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL NABAA",
+    "NABA TV"
+   ]
+  },
+  {
+   "id": "HawacomTV.lb",
+   "nom": "Hawacom TV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NourKids.lb",
+   "nom": "Nour Kids",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LBCEurope.lb",
+   "nom": "LBC Europe",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LBC EUROP 4К"
+   ]
+  },
+  {
+   "id": "FalestinonaChannel.lb",
+   "nom": "Falestinona Channel",
+   "categorie": "Liban › Info",
+   "bouquet": "general",
+   "alias": [
+    "Falestinona TV",
+    "PS FALESTINONA TV"
+   ]
+  },
+  {
+   "id": "OneTV.lb",
+   "nom": "One TV",
+   "categorie": "Liban › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ONE",
+    "LEBANON ONE"
+   ]
+  },
+  {
+   "id": "LB2International.lb",
+   "nom": "LB2 International",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LBC INTERNATIONAL 2"
+   ]
+  },
+  {
+   "id": "AlAlam.lb",
+   "nom": "Al Alam",
+   "categorie": "Liban › Info",
+   "bouquet": "general",
+   "alias": [
+    "AL ALAM NEWS CHANNEL"
+   ]
+  },
+  {
+   "id": "LDCLebanon.lb",
+   "nom": "LDC Lebanon",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoursatAlShabab.lb",
+   "nom": "Noursat Al Shabab",
+   "categorie": "Liban › Religion",
+   "bouquet": "general",
+   "alias": [
+    "NOURSAT AL CHABAB",
+    "Noursat Al Shabab [ Alchabab ]",
+    "NOURSAT AL CHABAB (CHRISTIAN)",
+    "NOORSAT ALSHABAB",
+    "NourSat Shabab",
+    "NOUR AL SHABAB"
+   ]
+  },
+  {
+   "id": "OneTVLebanon.lb",
+   "nom": "One TV Lebanon",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "One Lebanon TV"
+   ]
+  },
+  {
+   "id": "LBC2.lb",
+   "nom": "LBC 2",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LEBANON LBC 2"
+   ]
+  },
+  {
+   "id": "LBC3.lb",
+   "nom": "LBC 3",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LebanonTV.lb",
+   "nom": "Lebanon TV",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lebanon TV [ Tele Liban ]"
+   ]
+  },
+  {
+   "id": "MTVLebanonPlus6h.lb",
+   "nom": "MTV Lebanon (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBMTV LEBANON +6H",
+    "MTV LEBANON HD +6"
+   ]
+  },
+  {
+   "id": "LBCInternationalPlus6h.lb",
+   "nom": "LBC International (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBLBC INTERNATIONAL +6H"
+   ]
+  },
+  {
+   "id": "LBCPlus6h.lb",
+   "nom": "LBC (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBLBC +6H",
+    "LBC HD +6"
+   ]
+  },
+  {
+   "id": "LDCLebanonPlus6h.lb",
+   "nom": "LDC Lebanon (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBLDC LEBANON +6H"
+   ]
+  },
+  {
+   "id": "OTVPlus6h.lb",
+   "nom": "OTV (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBOTV LEBANON +6H",
+    "OTV TV +6"
+   ]
+  },
+  {
+   "id": "OneTVLebanonPlus6h.lb",
+   "nom": "One TV Lebanon (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBONE TV LEBANON +6H"
+   ]
+  },
+  {
+   "id": "AlManarPlus6h.lb",
+   "nom": "Al Manar (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBAL MANAR +6H",
+    "AL MANAR +6"
+   ]
+  },
+  {
+   "id": "AlJadeedPlus6h.lb",
+   "nom": "Al Jadeed (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBALJADEED +6H",
+    "AL JADEED +6"
+   ]
+  },
+  {
+   "id": "FuturePlus6h.lb",
+   "nom": "Future (+6 h)",
+   "categorie": "Liban › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "LBFUTURE +6H HD",
+    "Future TV (+6 h)",
+    "FUTURE TV +6"
+   ]
+  },
+  {
+   "id": "LBCIUSA.lb",
+   "nom": "LBCI USA",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArabicaTVLebanon.lb",
+   "nom": "Arabica TV Lebanon",
+   "categorie": "Liban › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ARABICA 4К",
+    "ARABICA TV",
+    "ARABICA",
+    "LEBANON ARABICA MUSIC",
+    "Music ARABICA"
+   ]
+  },
+  {
+   "id": "MTVLebanonUSA.lb",
+   "nom": "MTV Lebanon USA",
+   "categorie": "Liban › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "OTVLebanonUSA.lb",
+   "nom": "OTV Lebanon USA",
+   "categorie": "Liban › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArabWomenTV.lb",
+   "nom": "Arab Women TV",
+   "categorie": "Liban › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NBNTVUSA.lb",
+   "nom": "NBN TV USA",
+   "categorie": "Liban › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TELELEBAN4.lb",
+   "nom": "TELE LEBAN ⁴к",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OTV4.lb",
+   "nom": "OTV ⁴к",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVLEBNON4.lb",
+   "nom": "MTV LEBNON ⁴к",
+   "categorie": "Liban › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "IfilmTV.lb",
+   "nom": "Ifilm TV",
+   "categorie": "Liban › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AghaniTV.lb",
+   "nom": "Aghani TV",
+   "categorie": "Liban › Musique",
+   "bouquet": "general",
+   "alias": [
+    "AGHANI",
+    "AGHANI LEBANON",
+    "AGHANI AGHANI 4К",
+    "TO AGHANI",
+    "LEBANON AGHANI"
+   ]
+  },
+  {
+   "id": "NewVisionLebanon.lb",
+   "nom": "New Vision Lebanon",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoursatKids.lb",
+   "nom": "Noursat Kids",
+   "categorie": "Liban › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ASIAN NOURSAT KIDS"
+   ]
+  },
+  {
+   "id": "LBCAmerica.lb",
+   "nom": "LBC America",
+   "categorie": "Liban › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "AlManarPlus4h.lb",
+   "parent": "AlManar.lb",
+   "nom": "Al Manar (+4 h)",
+   "alias": [
+    "AL MANAR +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlManarPlus2h.lb",
+   "parent": "AlManar.lb",
+   "nom": "Al Manar (+2 h)",
+   "alias": [
+    "AL MANAR +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlManarPlus1h.lb",
+   "parent": "AlManar.lb",
+   "nom": "Al Manar (+1 h)",
+   "alias": [
+    "AL MANAR +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJadeedPlus4h.lb",
+   "parent": "AlJadeed.lb",
+   "nom": "Al Jadeed (+4 h)",
+   "alias": [
+    "AL JADEED TV +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJadeedPlus2h.lb",
+   "parent": "AlJadeed.lb",
+   "nom": "Al Jadeed (+2 h)",
+   "alias": [
+    "AL JADEED TV +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJadeedPlus1h.lb",
+   "parent": "AlJadeed.lb",
+   "nom": "Al Jadeed (+1 h)",
+   "alias": [
+    "AL JADEED TV +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "OTVPlus2h.lb",
+   "parent": "OTV.lb",
+   "nom": "OTV (+2 h)",
+   "alias": [
+    "OTV LEBANON +2 FHD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NBNPlus2h.lb",
+   "parent": "NBN.lb",
+   "nom": "NBN (+2 h)",
+   "alias": [
+    "NBN TV +2 HD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "OTV14h.lb",
+   "parent": "OTV.lb",
+   "nom": "OTV (−14 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "OTV8h.lb",
+   "parent": "OTV.lb",
+   "nom": "OTV (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "OTV4h.lb",
+   "parent": "OTV.lb",
+   "nom": "OTV (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "OTV2h.lb",
+   "parent": "OTV.lb",
+   "nom": "OTV (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVLebanon12h.lb",
+   "parent": "MTVLebanon.lb",
+   "nom": "MTV Lebanon (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVLebanon8h.lb",
+   "parent": "MTVLebanon.lb",
+   "nom": "MTV Lebanon (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVLebanon4h.lb",
+   "parent": "MTVLebanon.lb",
+   "nom": "MTV Lebanon (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVLebanon2h.lb",
+   "parent": "MTVLebanon.lb",
+   "nom": "MTV Lebanon (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LBCInternational12h.lb",
+   "parent": "LBCInternational.lb",
+   "nom": "LBC International (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LBCInternational8h.lb",
+   "parent": "LBCInternational.lb",
+   "nom": "LBC International (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LBCInternational4h.lb",
+   "parent": "LBCInternational.lb",
+   "nom": "LBC International (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJadeed12h.lb",
+   "parent": "AlJadeed.lb",
+   "nom": "Al Jadeed (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJadeed8h.lb",
+   "parent": "AlJadeed.lb",
+   "nom": "Al Jadeed (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJadeed4h.lb",
+   "parent": "AlJadeed.lb",
+   "nom": "Al Jadeed (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJadeed2h.lb",
+   "parent": "AlJadeed.lb",
+   "nom": "Al Jadeed (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LBC12h.lb",
+   "parent": "LBC.lb",
+   "nom": "LBC (−12 h)",
+   "alias": [
+    "LBC SAT |-12H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LBC8h.lb",
+   "parent": "LBC.lb",
+   "nom": "LBC (−8 h)",
+   "alias": [
+    "LBC SAT |-8H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LBC4h.lb",
+   "parent": "LBC.lb",
+   "nom": "LBC (−4 h)",
+   "alias": [
+    "LBC SAT |-4H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LBC2h.lb",
+   "parent": "LBC.lb",
+   "nom": "LBC (−2 h)",
+   "alias": [
+    "LBC SAT |-2H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlManar12h.lb",
+   "parent": "AlManar.lb",
+   "nom": "Al Manar (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlManar8h.lb",
+   "parent": "AlManar.lb",
+   "nom": "Al Manar (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlManar4h.lb",
+   "parent": "AlManar.lb",
+   "nom": "Al Manar (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlManar2h.lb",
+   "parent": "AlManar.lb",
+   "nom": "Al Manar (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "NBNPlus6h.lb",
+   "parent": "NBN.lb",
+   "nom": "NBN (+6 h)",
+   "alias": [
+    "NBN LEBANON HD +6"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LebanonTVPlus6h.lb",
+   "parent": "LebanonTV.lb",
+   "nom": "Lebanon TV (+6 h)",
+   "alias": [
+    "LEBANON TV +6"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LanaTVPlus2h.ar",
+   "parent": "LanaTV.lb",
+   "nom": "Lana TV (+2 h)",
+   "alias": [
+    "LANA TV +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LanaTVPlus1h.ar",
+   "parent": "LanaTV.lb",
+   "nom": "Lana TV (+1 h)",
+   "alias": [
+    "LANA TV +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LanaTV12h.ar",
+   "parent": "LanaTV.lb",
+   "nom": "Lana TV (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LanaTV8h.ar",
+   "parent": "LanaTV.lb",
+   "nom": "Lana TV (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LanaTV4h.ar",
+   "parent": "LanaTV.lb",
+   "nom": "Lana TV (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LanaTV2h.ar",
+   "parent": "LanaTV.lb",
+   "nom": "Lana TV (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  }
+ ]
+}

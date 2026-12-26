@@ -1,0 +1,1427 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "IQ",
+ "nom": "Irak",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Irak, Wikipédia)"
+ ],
+ "explication": "Chaînes irakiennes. Une ligne est cherchée ici quand sa liste porte « IQ » ou « IRAQ ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "AlSumaria.iq",
+   "nom": "Al Sumaria",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Sumaria TV",
+    "Alsumaria"
+   ]
+  },
+  {
+   "id": "AlIraqiya.iq",
+   "nom": "Al Iraqiya",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Iraqia",
+    "Al Iraqia",
+    "IRAQIA TV",
+    "IRAQI HD TV"
+   ]
+  },
+  {
+   "id": "AlSharqiya.iq",
+   "nom": "Al Sharqiya",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Sharqia",
+    "Al Sharqiya TV",
+    "AL SHARQYA TV",
+    "IRAQ AL SHARQUIA UHD"
+   ]
+  },
+  {
+   "id": "UTVIraq.iq",
+   "nom": "UTV Iraq",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KarbalaTV.iq",
+   "nom": "Karbala TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Karbala"
+   ]
+  },
+  {
+   "id": "AlForat.iq",
+   "nom": "Al Forat",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Forat TV"
+   ]
+  },
+  {
+   "id": "AlRabiaa.iq",
+   "nom": "Al Rabiaa",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Rabiaa Iraq",
+    "Rabiaa TV",
+    "AL RABIAA TV",
+    "AL Al RABIAA IRAQ"
+   ]
+  },
+  {
+   "id": "AlHurraIraq.iq",
+   "nom": "Al Hurra Iraq",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL HURA HD",
+    "IRAQ MBN ALHURA"
+   ]
+  },
+  {
+   "id": "AlRasheed.iq",
+   "nom": "Al Rasheed",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Rasheed TV",
+    "Al Rashed",
+    "AL RASHED TV"
+   ]
+  },
+  {
+   "id": "AlMawsleya.iq",
+   "nom": "Al Mawsleya",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Mawslya",
+    "Al Mosuliya",
+    "ALMAWSLEYA TV"
+   ]
+  },
+  {
+   "id": "Afaq.iq",
+   "nom": "Afaq",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Afaq TV"
+   ]
+  },
+  {
+   "id": "AlGhadeer.iq",
+   "nom": "Al Ghadeer",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL GHADEER TV"
+   ]
+  },
+  {
+   "id": "AlAnwar.iq",
+   "nom": "Al Anwar",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL ANWAR TV",
+    "ALNWAR",
+    "IRAQ AL ANWAR 1"
+   ]
+  },
+  {
+   "id": "AlAnwar2.iq",
+   "nom": "Al Anwar 2",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlNujaba.iq",
+   "nom": "Al Nujaba",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Nojaba",
+    "Al Nojaba TV",
+    "AL-NUJABA TV",
+    "Al Nujaba TV",
+    "AL NOJABAA TV"
+   ]
+  },
+  {
+   "id": "AlEtejah.iq",
+   "nom": "Al Etejah",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Ittijah",
+    "Al-Etejah",
+    "AL ETEJAH TV"
+   ]
+  },
+  {
+   "id": "AlIraqiyaNews.iq",
+   "nom": "Al Iraqiya News",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "Iraqia News",
+    "Al Iraqia News",
+    "IRAQIYA NEWS",
+    "IRAQ TV NEWS",
+    "Iraq News"
+   ]
+  },
+  {
+   "id": "AlSharqiyaNews.iq",
+   "nom": "Al Sharqiya News",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "Al Sharqia News",
+    "Al Sharqiya News TV",
+    "Sharqiya News",
+    "AL SHQRQIYA NEWS",
+    "AL SHARQYA NEWS FHD"
+   ]
+  },
+  {
+   "id": "AlIraqiyaSport.iq",
+   "nom": "Al Iraqiya Sport",
+   "categorie": "Irak › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Iraqia Sport",
+    "Al Iraqia Sport",
+    "AL IRAQIA SPORTS",
+    "Iraqiya Sport"
+   ]
+  },
+  {
+   "id": "IraqFuture.iq",
+   "nom": "Iraq Future",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ FUTURE TV",
+    "FUTURE IRAQ"
+   ]
+  },
+  {
+   "id": "AnwarTV2.iq",
+   "nom": "Anwar TV2",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "AL ANWAR TV 2"
+   ]
+  },
+  {
+   "id": "DijlahTV.iq",
+   "nom": "Dijlah TV",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "Dijlah",
+    "DIJLA TV",
+    "ALDIJLAH"
+   ]
+  },
+  {
+   "id": "INews.iq",
+   "nom": "I News",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "INEWS TV",
+    "iNews TV Arabic"
+   ]
+  },
+  {
+   "id": "ImamAliTV.iq",
+   "nom": "Imam Ali TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMAM ALI",
+    "IRAQ IMAM ALI 1 FA TV"
+   ]
+  },
+  {
+   "id": "AlshaaerTV.iq",
+   "nom": "Alshaaer TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ- AL-SHAAER TV"
+   ]
+  },
+  {
+   "id": "AltaleaaTV.iq",
+   "nom": "Altaleaa TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MA AL TALEAA LQ",
+    "IRAQ- TALEAA TV"
+   ]
+  },
+  {
+   "id": "AlFallujahTV.iq",
+   "nom": "Al Fallujah TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL FALLOJAH TV",
+    "AL FALUJAH TV",
+    "Fallujah TV",
+    "IRAQ- AL-FALLOJA"
+   ]
+  },
+  {
+   "id": "AlEshraqTV.iq",
+   "nom": "Al Eshraq TV",
+   "categorie": "Irak › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Iraq24.iq",
+   "nom": "Iraq 24",
+   "categorie": "Irak › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSalamTV.iq",
+   "nom": "Al Salam TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL SALAM",
+    "Iraq Al Salam TV",
+    "Salam TV"
+   ]
+  },
+  {
+   "id": "Alquran.iq",
+   "nom": "Alquran",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KSA ALQURAN"
+   ]
+  },
+  {
+   "id": "DijlahTarab.iq",
+   "nom": "Dijlah Tarab",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dijlah Tarab TV"
+   ]
+  },
+  {
+   "id": "ShihabTV.iq",
+   "nom": "Shihab TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Shihab",
+    "SHEHAB TV",
+    "SHEHAB"
+   ]
+  },
+  {
+   "id": "KarbalaDocumentary.iq",
+   "nom": "Karbala Documentary",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiwanTV.iq",
+   "nom": "Diwan TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Diwan"
+   ]
+  },
+  {
+   "id": "ShamsTV.iq",
+   "nom": "Shams TV",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "AL SHAMIS"
+   ]
+  },
+  {
+   "id": "AlJanoubTV.iq",
+   "nom": "Al Janoub TV",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "ALJANUB TV"
+   ]
+  },
+  {
+   "id": "IraqNow.iq",
+   "nom": "Iraq Now",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Iraq NOW TV"
+   ]
+  },
+  {
+   "id": "DijlahZaman.iq",
+   "nom": "Dijlah Zaman",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dijlah Zaman TV",
+    "DIJLAH ZAMAN (TARAB)",
+    "Dijla Zaman"
+   ]
+  },
+  {
+   "id": "HonaBaghdadTV.iq",
+   "nom": "Hona Baghdad TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HONA BAGHDAD"
+   ]
+  },
+  {
+   "id": "ABNsat.iq",
+   "nom": "ABNsat",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABN SAT TV",
+    "ABN SAT TV (CHRISTIAN)"
+   ]
+  },
+  {
+   "id": "IraqKids.iq",
+   "nom": "Iraq Kids",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabylonTV.iq",
+   "nom": "Babylon TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BABYLON"
+   ]
+  },
+  {
+   "id": "ImamHusseinTV2.iq",
+   "nom": "Imam Hussein TV 2",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Imam Hussein 2",
+    "IMAM HUSSEIN 2 TV",
+    "IMAM HUSSEIN 2 TV |ARABIC"
+   ]
+  },
+  {
+   "id": "DuaTV.iq",
+   "nom": "Dua TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DUAA TV",
+    "DUA CHANNEL",
+    "DUA CHANNEL TV"
+   ]
+  },
+  {
+   "id": "SamarraTV.iq",
+   "nom": "Samarra TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAMARRAE",
+    "Samrra TV"
+   ]
+  },
+  {
+   "id": "AlahadTV.iq",
+   "nom": "Alahad TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL AHAD",
+    "AL AHD",
+    "Al Awhad TV",
+    "Al Awhad",
+    "AL AHD TV",
+    "AL AAHD",
+    "IRAQ- AL AHED",
+    "ALAHAD TV قناة العهد"
+   ]
+  },
+  {
+   "id": "AlawlaTV.iq",
+   "nom": "Alawla TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALAWLA"
+   ]
+  },
+  {
+   "id": "AlebaaTV.iq",
+   "nom": "Alebaa TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlAyyamTV.iq",
+   "nom": "Al Ayyam TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL AYAM TV"
+   ]
+  },
+  {
+   "id": "SalahalddinTV.iq",
+   "nom": "Salahalddin TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Salahdin TV"
+   ]
+  },
+  {
+   "id": "AlAnbar.iq",
+   "nom": "Al Anbar",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL ANBAR TV"
+   ]
+  },
+  {
+   "id": "AlBasira.iq",
+   "nom": "Al Basira",
+   "categorie": "Irak › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlEthjahTV.iq",
+   "nom": "Al Ethjah TV",
+   "categorie": "Irak › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlIraqia2.iq",
+   "nom": "Al Iraqia 2",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlRabiaaSport1.iq",
+   "nom": "Al Rabiaa Sport 1",
+   "categorie": "Irak › Sport",
+   "bouquet": "general",
+   "alias": [
+    "AL RABIAA SPORT",
+    "ALRABIAA TV SPORT",
+    "Alrabiaa sport +1",
+    "AL RABIAA SPORT 1 PLUS",
+    "SP Al Rabiaa Sports 1",
+    "SP Al Rabiaa Sports 1+",
+    "ALRABIAASPORTS1"
+   ]
+  },
+  {
+   "id": "AlRabiaaSport2.iq",
+   "nom": "Al Rabiaa Sport 2",
+   "categorie": "Irak › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Alrabiaa sport +2",
+    "AL RABIAA SPORT 2 PLUS",
+    "SP Al Rabiaa Sports 2",
+    "SP Al Rabiaa Sports 2+",
+    "ALRABIAASPORTS2"
+   ]
+  },
+  {
+   "id": "AlRabiaaMovies.iq",
+   "nom": "Al Rabiaa Movies",
+   "categorie": "Irak › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlRabiaaSeries.iq",
+   "nom": "Al Rabiaa Series",
+   "categorie": "Irak › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlRabiaaQuran.iq",
+   "nom": "Al Rabiaa Quran",
+   "categorie": "Irak › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlRabiaaVariety.iq",
+   "nom": "Al Rabiaa Variety",
+   "categorie": "Irak › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlTurkmeniaTV.iq",
+   "nom": "Al Turkmenia TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TURKUMAN",
+    "IRAQ AL TURKUMAN HD"
+   ]
+  },
+  {
+   "id": "AlWilayahTV.iq",
+   "nom": "Al Wilayah TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsilTV.iq",
+   "nom": "Asil TV",
+   "categorie": "Irak › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HodhodArabic.iq",
+   "nom": "Hodhod Arabic",
+   "categorie": "Irak › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "HODHOD TV"
+   ]
+  },
+  {
+   "id": "iFilmArabic.iq",
+   "nom": "iFilm Arabic",
+   "categorie": "Irak › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "I FILM"
+   ]
+  },
+  {
+   "id": "IraqAlHadath.iq",
+   "nom": "Iraq Al Hadath",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ AL HADATH IRAQ",
+    "AL HADATH IRAQ"
+   ]
+  },
+  {
+   "id": "IraqEducation.iq",
+   "nom": "Iraq Education",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAQI EDUCATION",
+    "IRAQIAEDUCATION"
+   ]
+  },
+  {
+   "id": "IraqiaSyriac.iq",
+   "nom": "Iraqia Syriac",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAQIASYRIA",
+    "IRQ AL IRAQIA SYRIAC"
+   ]
+  },
+  {
+   "id": "AlAqilaTV.iq",
+   "nom": "Al Aqila TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AL AQILA"
+   ]
+  },
+  {
+   "id": "AlKomail.iq",
+   "nom": "Al Komail",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ALKOMAIL TV",
+    "ALKOMAIL CHANNEL",
+    "IRAQ AL-KOMAIL HD"
+   ]
+  },
+  {
+   "id": "AlMawakebTV.iq",
+   "nom": "Al Mawakeb TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Mawakeb TV"
+   ]
+  },
+  {
+   "id": "AlNaeem.iq",
+   "nom": "Al Naeem",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Al Naeem TV"
+   ]
+  },
+  {
+   "id": "AlQamar.iq",
+   "nom": "Al Qamar",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AL QAMAR TV"
+   ]
+  },
+  {
+   "id": "AlRafidain.iq",
+   "nom": "Al Rafidain",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL RAFIDAYN",
+    "AL RAFIDAIN TV",
+    "IRAQ AL RAFIDEN"
+   ]
+  },
+  {
+   "id": "AlAwlaIraq.iq",
+   "nom": "Al Awla Iraq",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALAWLA IRAQ TV"
+   ]
+  },
+  {
+   "id": "AlBaghdadia.iq",
+   "nom": "Al Baghdadia",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALBAGHDADIYA",
+    "Al Baghdadia TV"
+   ]
+  },
+  {
+   "id": "AlMasalah.iq",
+   "nom": "Al Masalah",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL MASALAH TV"
+   ]
+  },
+  {
+   "id": "AlNajafAlAshraf.iq",
+   "nom": "Al Najaf Al Ashraf",
+   "categorie": "Irak › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANB.iq",
+   "nom": "ANB",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANB TV",
+    "IRAQ ANB IRAQ"
+   ]
+  },
+  {
+   "id": "EtihadTV.iq",
+   "nom": "Etihad TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SYRIA - ETIHAD TV",
+    "ETIHAD",
+    "LEBANON AL ETIHAD"
+   ]
+  },
+  {
+   "id": "HawaBaghdad.iq",
+   "nom": "Hawa Baghdad",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImamHusseinTV1.iq",
+   "nom": "Imam Hussein TV 1",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IMAM HUSSEIN 1 TV |PERSIAN"
+   ]
+  },
+  {
+   "id": "MarjaeyatTV.iq",
+   "nom": "Marjaeyat TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SalahaddinTV.iq",
+   "nom": "Salahaddin TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SALAHDEN",
+    "IRAQ SALAHADEN TV SD"
+   ]
+  },
+  {
+   "id": "SawtAlAqila.iq",
+   "nom": "Sawt Al Aqila",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SAOUT AL-AQILA"
+   ]
+  },
+  {
+   "id": "TheSavior.iq",
+   "nom": "The Savior",
+   "categorie": "Irak › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfakTV.iq",
+   "nom": "Afak TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlBaeenah.iq",
+   "nom": "Al Baeenah",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALBAEENAH IRAQ",
+    "AL Baeenah Iraq TV",
+    "AL BAEENAH TV"
+   ]
+  },
+  {
+   "id": "AlJanoubiaIraq.iq",
+   "nom": "Al Janoubia Iraq",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlFarahidiTV.iq",
+   "nom": "Al Farahidi TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL FARAHIDI UNIVERSITY TV"
+   ]
+  },
+  {
+   "id": "AlRemasMusic.iq",
+   "nom": "Al Remas Music",
+   "categorie": "Irak › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlZahraTV.iq",
+   "nom": "Al Zahra TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AL ZAHRA TV (-6h)"
+   ]
+  },
+  {
+   "id": "IraqEduKids.iq",
+   "nom": "Iraq Edu Kids",
+   "categorie": "Irak › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SafeerTV.iq",
+   "nom": "Safeer TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "12Arabia.iq",
+   "nom": "12 Arabia",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "12 ARABIA CHANNEL"
+   ]
+  },
+  {
+   "id": "AlMohtadiTV.iq",
+   "nom": "Al Mohtadi TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Al Mohtadi"
+   ]
+  },
+  {
+   "id": "AlhujjaTV.iq",
+   "nom": "Alhujja TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Huja TV"
+   ]
+  },
+  {
+   "id": "AlRabiaaGeographic.iq",
+   "nom": "Al Rabiaa Geographic",
+   "categorie": "Irak › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "AL RABIAA GEOGRAPHIE",
+    "Alrabiaa Geo"
+   ]
+  },
+  {
+   "id": "FadakTV.iq",
+   "nom": "Fadak TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "IraqiaTurkuman.iq",
+   "nom": "Iraqia Turkuman",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkmeneliTV.iq",
+   "nom": "Turkmeneli TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TURKMENELI"
+   ]
+  },
+  {
+   "id": "WTVWatanTV.iq",
+   "nom": "WTV Watan TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "1IraqTV.iq",
+   "nom": "1 Iraq TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlrabiaaSport3.iq",
+   "nom": "Alrabiaa Sport 3",
+   "categorie": "Irak › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ALRABIAASPORTS3",
+    "SP Al Rabiaa Sports 3"
+   ]
+  },
+  {
+   "id": "UTV.iq",
+   "nom": "UTV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTKURDI.iq",
+   "nom": "TRT KURDI",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShababIraqSport1.iq",
+   "nom": "Shabab Iraq Sport 1",
+   "categorie": "Irak › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMoosawiTV.iq",
+   "nom": "Al Moosawi TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlForatNews.iq",
+   "nom": "Al Forat News",
+   "categorie": "Irak › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALHIWARTVNEWS.iq",
+   "nom": "ALHIWARTVNEWS",
+   "categorie": "Irak › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsiaTV.iq",
+   "nom": "Asia TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChaldeanTV.iq",
+   "nom": "Chaldean TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHALDEAN",
+    "AL KLDANI"
+   ]
+  },
+  {
+   "id": "KaramaNews.iq",
+   "nom": "Karama News",
+   "categorie": "Irak › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "QTVChannel.iq",
+   "nom": "Q TV Channel",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabelTV.iq",
+   "nom": "Babel TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlmasarAloulaTV.iq",
+   "nom": "Almasar Aloula TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL MASSAR AL AOULA",
+    "IRAQ AL MASSAR AL OULA HD",
+    "AL MASAR TV AL OULA",
+    "EGYPT AL MASSAR AL OULA"
+   ]
+  },
+  {
+   "id": "ImamHusseinTV.iq",
+   "nom": "Imam Hussein TV",
+   "categorie": "Irak › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "OMALBANEENTV.iq",
+   "nom": "OM-ALBANEEN TV",
+   "categorie": "Irak › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FursanAliraqTV.iq",
+   "nom": "Fursan Aliraq TV",
+   "categorie": "Irak › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FURSAN AL IRAQ"
+   ]
+  },
+  {
+   "id": "ALWISAMTV.iq",
+   "nom": "AL WISAM TV",
+   "categorie": "Irak › Musique",
+   "bouquet": "general",
+   "alias": [
+    "WISAMTV"
+   ]
+  },
+  {
+   "id": "ALJAWADTV.iq",
+   "nom": "AL JAWAD TV",
+   "categorie": "Irak › Musique",
+   "bouquet": "general",
+   "alias": [
+    "JAWADTV"
+   ]
+  },
+  {
+   "id": "AlkarbalaeiaTV.iq",
+   "nom": "Alkarbalaeia TV",
+   "categorie": "Irak › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MahdiHASAppearedTV.iq",
+   "nom": "Mahdi HAS Appeared TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InewsIraq.iq",
+   "nom": "Inews Iraq",
+   "categorie": "Irak › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "KarbalaTVIraq.iq",
+   "nom": "Karbala TV Iraq",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImamHussein6TV.iq",
+   "nom": "Imam Hussein 6 TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMAM HUSSEIN 6 TV LIVE FHD"
+   ]
+  },
+  {
+   "id": "ImamHussein5TV.iq",
+   "nom": "Imam Hussein 5 TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMAM HUSSEIN 5 TV (TURKCE)"
+   ]
+  },
+  {
+   "id": "ImamHussein4TV.iq",
+   "nom": "Imam Hussein 4 TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMAM HUSSEIN 4 TV (URDU)"
+   ]
+  },
+  {
+   "id": "ImamHussein3TV.iq",
+   "nom": "Imam Hussein 3 TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IMAM HUSSEIN 3 TV (ENGLISH)",
+    "IRAQ IMAM HUSSEIN 3",
+    "IMAMHUSSEIN3"
+   ]
+  },
+  {
+   "id": "AlShababSport1.iq",
+   "nom": "Al Shabab Sport 1",
+   "categorie": "Irak › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshurTV.iq",
+   "nom": "Ashur TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Ashur TV (Iraq)"
+   ]
+  },
+  {
+   "id": "Ch4teenTV.iq",
+   "nom": "Ch4teen TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkmaniaTV.iq",
+   "nom": "Turkmania TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALAhdIraqTV.iq",
+   "nom": "AL Ahd Iraq TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlAhvazTV.iq",
+   "nom": "Al Ahvaz TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IraqTV.iq",
+   "nom": "Iraq TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BaghdadTV.iq",
+   "nom": "Baghdad TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlRemasMusic1.iq",
+   "nom": "Al Remas Music 1",
+   "categorie": "Irak › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MUSIC ALREMAS 1",
+    "AL REMAS"
+   ]
+  },
+  {
+   "id": "AlBasrah365.iq",
+   "nom": "Al Basrah 365",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANBNewsChannel.iq",
+   "nom": "ANB News Channel",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "ANB NEWS",
+    "ANB IRAQ",
+    "ANB Middle Sat"
+   ]
+  },
+  {
+   "id": "1TV.iq",
+   "nom": "1TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ 1 TV"
+   ]
+  },
+  {
+   "id": "AlRabiaaSport4.iq",
+   "nom": "Al Rabiaa Sport 4",
+   "categorie": "Irak › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ALRABIAASPORTS4"
+   ]
+  },
+  {
+   "id": "AlFarqadayn.iq",
+   "nom": "Al Farqadayn",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ- ALFARQADAYN"
+   ]
+  },
+  {
+   "id": "ANBSat.iq",
+   "nom": "ANB Sat",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANB ASSYRIAN",
+    "IRAQ ANB SAT TV"
+   ]
+  },
+  {
+   "id": "ImamHusseinTV4.iq",
+   "nom": "Imam Hussein TV 4",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ IMAM ALHUSSEIN 4"
+   ]
+  },
+  {
+   "id": "ImamHusseinTV5.iq",
+   "nom": "Imam Hussein TV 5",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ IMAM ALHUSSEIN 5"
+   ]
+  },
+  {
+   "id": "ImamRezaTV.iq",
+   "nom": "Imam Reza TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ- IMAM REDA HD"
+   ]
+  },
+  {
+   "id": "IraqiDrama.iq",
+   "nom": "Iraqi Drama",
+   "categorie": "Irak › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ IRAQI DRAMA SD"
+   ]
+  },
+  {
+   "id": "IraqiEducationalTV2.iq",
+   "nom": "Iraqi Educational TV 2",
+   "categorie": "Irak › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "IRAQI EDUCATIONAL TV 2 / IRAQ KIDS"
+   ]
+  },
+  {
+   "id": "AlIraqiyaKurdi.iq",
+   "nom": "Al Iraqiya Kurdi",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAQIA KURDI"
+   ]
+  },
+  {
+   "id": "AlIraqiyaEntertainment.iq",
+   "nom": "Al Iraqiya Entertainment",
+   "categorie": "Irak › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "IRAQIYA ENTERTAINMENT"
+   ]
+  },
+  {
+   "id": "AlJanoobTV.iq",
+   "nom": "Al Janoob TV",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ- JANOOB"
+   ]
+  },
+  {
+   "id": "AlKafeelTV.iq",
+   "nom": "Al Kafeel TV",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ AL KAFEEL"
+   ]
+  },
+  {
+   "id": "MinhajAlNubuwwa.iq",
+   "nom": "Minhaj Al Nubuwwa",
+   "categorie": "Irak › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MENHAG ALNBOWA"
+   ]
+  },
+  {
+   "id": "NinawaAlAn.iq",
+   "nom": "Ninawa Al An",
+   "categorie": "Irak › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ NAYANWA ALAAN"
+   ]
+  },
+  {
+   "id": "NojoomAlRabiaa.iq",
+   "nom": "Nojoom Al Rabiaa",
+   "categorie": "Irak › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NJOOM ALRABIAA"
+   ]
+  },
+  {
+   "id": "AlRabiaaMusic.iq",
+   "nom": "Al Rabiaa Music",
+   "categorie": "Irak › Musique",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ- AL RABIAA MUSICA",
+    "NM ALRABIAA MUSIC"
+   ]
+  },
+  {
+   "id": "VOAIraq.iq",
+   "nom": "VOA Iraq",
+   "categorie": "Irak › Information",
+   "bouquet": "general",
+   "alias": [
+    "IRAQ VOA IRAQ1"
+   ]
+  },
+  {
+   "id": "Musica.iq",
+   "nom": "Musica",
+   "categorie": "Irak › Musique",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "AlSharqiya12h.iq",
+   "parent": "AlSharqiya.iq",
+   "nom": "Al Sharqiya (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSharqiya8h.iq",
+   "parent": "AlSharqiya.iq",
+   "nom": "Al Sharqiya (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSharqiya4h.iq",
+   "parent": "AlSharqiya.iq",
+   "nom": "Al Sharqiya (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSharqiya2h.iq",
+   "parent": "AlSharqiya.iq",
+   "nom": "Al Sharqiya (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  }
+ ]
+}

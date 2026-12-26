@@ -1,0 +1,1911 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "RO",
+ "nom": "Roumanie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Roumanie, Wikipédia)"
+ ],
+ "explication": "Chaînes de Roumanie : TVR, Pro TV, Antena, Digi, Prima. Une ligne est cherchée ici quand le pays de sa liste est la Roumanie (« RO| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "digi",
+   "nom": "Digi"
+  },
+  {
+   "id": "prima-sport",
+   "nom": "Prima Sport"
+  },
+  {
+   "id": "orange-sport",
+   "nom": "Orange Sport"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TVR1.ro",
+   "nom": "TVR 1",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVR1",
+    "TVR 1 TV",
+    "TVR"
+   ]
+  },
+  {
+   "id": "TVR2.ro",
+   "nom": "TVR 2",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVR2"
+   ]
+  },
+  {
+   "id": "TVR3.ro",
+   "nom": "TVR 3",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVR3"
+   ]
+  },
+  {
+   "id": "ProTV.ro",
+   "nom": "Pro TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PRO TV"
+   ]
+  },
+  {
+   "id": "ProTVInternational.ro",
+   "nom": "Pro TV Internațional",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pro TV International"
+   ]
+  },
+  {
+   "id": "Antena1.ro",
+   "nom": "Antena 1",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntenaStars.ro",
+   "nom": "Antena Stars",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalD.ro",
+   "nom": "Kanal D",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaTV.ro",
+   "nom": "Prima TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prima"
+   ]
+  },
+  {
+   "id": "NationalTV.ro",
+   "nom": "National TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HappyChannel.ro",
+   "nom": "Happy Channel",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AcasaGold.ro",
+   "nom": "Acasă Gold",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Acasa Gold",
+    "PRO GOLD"
+   ]
+  },
+  {
+   "id": "FavoritTV.ro",
+   "nom": "Favorit TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "National24Plus.ro",
+   "nom": "Național 24 Plus",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "National 24"
+   ]
+  },
+  {
+   "id": "Digi24.ro",
+   "nom": "Digi24",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Digi 24"
+   ]
+  },
+  {
+   "id": "Antena3CNN.ro",
+   "nom": "Antena 3 CNN",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Antena 3"
+   ]
+  },
+  {
+   "id": "RomaniaTV.ro",
+   "nom": "România TV",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Romania TV",
+    "MANIA TV",
+    "RTV (ROMANIA TV)"
+   ]
+  },
+  {
+   "id": "B1TV.ro",
+   "nom": "B1 TV",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "B1"
+   ]
+  },
+  {
+   "id": "RealitateaPlus.ro",
+   "nom": "Realitatea Plus",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Realitatea",
+    "Realitatea TV",
+    "Realitatea Plus TV"
+   ]
+  },
+  {
+   "id": "DigiSport1.ro",
+   "nom": "Digi Sport 1",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "digi"
+  },
+  {
+   "id": "DigiSport2.ro",
+   "nom": "Digi Sport 2",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "digi"
+  },
+  {
+   "id": "DigiSport3.ro",
+   "nom": "Digi Sport 3",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "digi"
+  },
+  {
+   "id": "DigiSport4.ro",
+   "nom": "Digi Sport 4",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "digi"
+  },
+  {
+   "id": "PrimaSport1.ro",
+   "nom": "Prima Sport 1",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "prima-sport",
+   "alias": [
+    "LOOK PLUS"
+   ]
+  },
+  {
+   "id": "PrimaSport2.ro",
+   "nom": "Prima Sport 2",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "prima-sport",
+   "alias": [
+    "LOOK SPORT"
+   ]
+  },
+  {
+   "id": "PrimaSport3.ro",
+   "nom": "Prima Sport 3",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "prima-sport",
+   "alias": [
+    "LOOK SPORT 3"
+   ]
+  },
+  {
+   "id": "PrimaSport4.ro",
+   "nom": "Prima Sport 4",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "prima-sport",
+   "alias": [
+    "LOOK SPORT 2"
+   ]
+  },
+  {
+   "id": "ProArena.ro",
+   "nom": "Pro Arena",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "PRO X"
+   ]
+  },
+  {
+   "id": "ProCinema.ro",
+   "nom": "Pro Cinema",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PRO TV Cinema"
+   ]
+  },
+  {
+   "id": "FilmNow.ro",
+   "nom": "Film Now",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinemaraton.ro",
+   "nom": "Cinemaraton",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Cinemaration"
+   ]
+  },
+  {
+   "id": "DigiWorld.ro",
+   "nom": "Digi World",
+   "categorie": "Roumanie › Découverte",
+   "bouquet": "digi"
+  },
+  {
+   "id": "DigiLife.ro",
+   "nom": "Digi Life",
+   "categorie": "Roumanie › Découverte",
+   "bouquet": "digi"
+  },
+  {
+   "id": "DigiAnimalWorld.ro",
+   "nom": "Digi Animal World",
+   "categorie": "Roumanie › Découverte",
+   "bouquet": "digi",
+   "alias": [
+    "DIGIA ANIMAL WORLD"
+   ]
+  },
+  {
+   "id": "AgroTV.ro",
+   "nom": "Agro TV",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Agro"
+   ]
+  },
+  {
+   "id": "TravelMix.ro",
+   "nom": "Travel Mix",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Travel Mix TV"
+   ]
+  },
+  {
+   "id": "MagicTV.ro",
+   "nom": "Magic TV",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTV.ro",
+   "nom": "U TV",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "UTV"
+   ]
+  },
+  {
+   "id": "ZuTV.ro",
+   "nom": "Zu TV",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ZU TV"
+   ]
+  },
+  {
+   "id": "KissTV.ro",
+   "nom": "Kiss TV",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrinitasTV.ro",
+   "nom": "Trinitas TV",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Trinitas"
+   ]
+  },
+  {
+   "id": "HBO.ro",
+   "nom": "HBO",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO ROMANIA",
+    "HBO 1"
+   ]
+  },
+  {
+   "id": "HBO2.ro",
+   "nom": "HBO 2",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.ro",
+   "nom": "HBO 3",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.ro",
+   "nom": "Cinemax",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.ro",
+   "nom": "Cinemax 2",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.ro",
+   "nom": "AXN",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "AXN ROMANIA"
+   ]
+  },
+  {
+   "id": "AXNBlack.ro",
+   "nom": "AXN Black",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.ro",
+   "nom": "AXN White",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.ro",
+   "nom": "AXN Spin",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.ro",
+   "nom": "AMC",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.ro",
+   "nom": "Epic Drama",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.ro",
+   "nom": "FilmBox",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.ro",
+   "nom": "FilmBox Premium",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.ro",
+   "nom": "FilmBox Extra",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.ro",
+   "nom": "FilmBox Family",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.ro",
+   "nom": "FilmBox Action",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.ro",
+   "nom": "FilmBox Stars",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars",
+    "FILMBOX STARS INT"
+   ]
+  },
+  {
+   "id": "ViasatHistory.ro",
+   "nom": "Viasat History",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.ro",
+   "nom": "Viasat Explore",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.ro",
+   "nom": "Viasat Nature",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.ro",
+   "nom": "National Geographic",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "NAT GEO GRAPHIC",
+    "National Geo",
+    "NGRO"
+   ]
+  },
+  {
+   "id": "NatGeoWild.ro",
+   "nom": "Nat Geo Wild",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild",
+    "NATIONAL GEO WILD",
+    "NATIONAL WILD"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.ro",
+   "nom": "Discovery Channel",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.ro",
+   "nom": "Discovery Science",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.ro",
+   "nom": "Investigation Discovery",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.ro",
+   "nom": "Animal Planet",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.ro",
+   "nom": "TLC",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.ro",
+   "nom": "History",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel",
+    "HISTORY ROMANIA"
+   ]
+  },
+  {
+   "id": "History2.ro",
+   "nom": "History 2",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.ro",
+   "nom": "BBC Earth",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.ro",
+   "nom": "Travel Channel",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Travel"
+   ]
+  },
+  {
+   "id": "FoodNetwork.ro",
+   "nom": "Food Network",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.ro",
+   "nom": "24Kitchen",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.ro",
+   "nom": "Da Vinci",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.ro",
+   "nom": "Fishing & Hunting",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting",
+    "Fishing &amp; Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.ro",
+   "nom": "Auto Motor Sport",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.ro",
+   "nom": "Golf Channel",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.ro",
+   "nom": "Eurosport 1",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.ro",
+   "nom": "Eurosport 2",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.ro",
+   "nom": "Cartoon Network",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.ro",
+   "nom": "Cartoonito",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.ro",
+   "nom": "Boomerang",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.ro",
+   "nom": "Nickelodeon",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NICKELODEON ROMANIA"
+   ]
+  },
+  {
+   "id": "NickJr.ro",
+   "nom": "Nick Jr.",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "NICK JR ROMANIA"
+   ]
+  },
+  {
+   "id": "Nicktoons.ro",
+   "nom": "Nicktoons",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.ro",
+   "nom": "Disney Channel",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY"
+   ]
+  },
+  {
+   "id": "DisneyJunior.ro",
+   "nom": "Disney Junior",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr",
+    "DISNEY JUNIOR ROMANIA RAW"
+   ]
+  },
+  {
+   "id": "Minimax.ro",
+   "nom": "Minimax",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.ro",
+   "nom": "JimJam",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.ro",
+   "nom": "Baby TV",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.ro",
+   "nom": "MTV",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.ro",
+   "nom": "Comedy Central",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "COMEDY CENTRAL ROMANIA RAW"
+   ]
+  },
+  {
+   "id": "CBSReality.ro",
+   "nom": "CBS Reality",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.ro",
+   "nom": "E! Entertainment",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "E! ENTERTAIMENT"
+   ]
+  },
+  {
+   "id": "TraditionalTV.ro",
+   "nom": "Traditional TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IneditTV.ro",
+   "nom": "Inedit TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRTimisoara.ro",
+   "nom": "TVR Timisoara",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRTarguMures.ro",
+   "nom": "TVR Targu-Mures",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVR Tg Mures"
+   ]
+  },
+  {
+   "id": "TVRIasi.ro",
+   "nom": "TVR Iasi",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRCluj.ro",
+   "nom": "TVR Cluj",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telestar1.ro",
+   "nom": "Telestar1",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinethronix.ro",
+   "nom": "Cinethronix",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HoraTV.ro",
+   "nom": "Hora TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SangeorzTV.ro",
+   "nom": "Sangeorz TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "mditv.ro",
+   "nom": "mditv",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TezaurTV.ro",
+   "nom": "Tezaur TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TEZAUR"
+   ]
+  },
+  {
+   "id": "TVPlusSuceava.ro",
+   "nom": "TVPlus Suceava",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Plus Suceava"
+   ]
+  },
+  {
+   "id": "BucovinaTV.ro",
+   "nom": "Bucovina TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SperantaTV.ro",
+   "nom": "SperantaTV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Speranta"
+   ]
+  },
+  {
+   "id": "CredoTV.ro",
+   "nom": "Credo TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Digi4K.ro",
+   "nom": "Digi 4K",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DIGI 4K UHD [Only For 4K Devices]"
+   ]
+  },
+  {
+   "id": "PrimaWorldTravel.ro",
+   "nom": "Prima World & Travel",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARCADIA WORLD"
+   ]
+  },
+  {
+   "id": "PrimaSport5.ro",
+   "nom": "Prima Sport 5",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "prima-sport"
+  },
+  {
+   "id": "TarafTV.ro",
+   "nom": "Taraf TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TARAF",
+    "TARFA TV"
+   ]
+  },
+  {
+   "id": "EtnoTV.ro",
+   "nom": "Etno TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ETNO"
+   ]
+  },
+  {
+   "id": "NasulTV.ro",
+   "nom": "Nasul TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NASUL"
+   ]
+  },
+  {
+   "id": "MoozDance.ro",
+   "nom": "Mooz Dance",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChannel.ro",
+   "nom": "Music Channel",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000.ro",
+   "nom": "TV1000",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Diva.ro",
+   "nom": "Diva",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DIVA TV",
+    "DIVA UNIVERSAL"
+   ]
+  },
+  {
+   "id": "BollywoodHD.ro",
+   "nom": "Bollywood",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPaprika.ro",
+   "nom": "TV Paprika",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WarnerTV.ro",
+   "nom": "Warner TV",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "TNT"
+   ]
+  },
+  {
+   "id": "Acasa.ro",
+   "nom": "Acasa",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PRO 2",
+    "ACASA TV",
+    "PRO 2 TV",
+    "PRO TV2"
+   ]
+  },
+  {
+   "id": "KanalD2.ro",
+   "nom": "Kanal D2",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL D2"
+   ]
+  },
+  {
+   "id": "AlephNews.ro",
+   "nom": "Aleph News",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "A7TV.ro",
+   "nom": "A7TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "A7"
+   ]
+  },
+  {
+   "id": "TVRInternational.ro",
+   "nom": "TVR International",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAP TV RUMANIA"
+   ]
+  },
+  {
+   "id": "BollywoodClassic.ro",
+   "nom": "Bollywood Classic",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BOLLYWOOD CLASIC"
+   ]
+  },
+  {
+   "id": "BollywoodTV.ro",
+   "nom": "Bollywood TV",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MetropolaTV.ro",
+   "nom": "Metropola TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "METROPOLA"
+   ]
+  },
+  {
+   "id": "ArdealTV.ro",
+   "nom": "Ardeal TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraLaLaTV.ro",
+   "nom": "TraLaLa TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRA LA LA"
+   ]
+  },
+  {
+   "id": "AngelusTV.ro",
+   "nom": "Angelus TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MariaTV.ro",
+   "nom": "Maria TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColumnaTV.ro",
+   "nom": "Columna TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IntermediaTV.ro",
+   "nom": "Intermedia TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INTERMEDIA"
+   ]
+  },
+  {
+   "id": "AlfaOmegaTV.ro",
+   "nom": "Alfa Omega TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALFA & OMEGA",
+    "Alfa &amp; Omega"
+   ]
+  },
+  {
+   "id": "TVRCraiova.ro",
+   "nom": "TVR Craiova",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoozRo.ro",
+   "nom": "Mooz Ro!",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRInfo.ro",
+   "nom": "TVR Info",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRCultural.ro",
+   "nom": "TVR Cultural",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperTV.ro",
+   "nom": "Super TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleMIasi.ro",
+   "nom": "TeleM Iasi",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleMBotosani.ro",
+   "nom": "TeleM Botosani",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PROTVNews.ro",
+   "nom": "PROTV News",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSat.ro",
+   "nom": "TVSat",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShowtime2.ro",
+   "nom": "SkyShowtime 2",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShowtime1.ro",
+   "nom": "SkyShowtime 1",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRSport.ro",
+   "nom": "TVR Sport",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "VoyoSport1.ro",
+   "nom": "Voyo Sport 1",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NostalgiaTV.ro",
+   "nom": "Nostalgia TV",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKino.ro",
+   "nom": "Viasat Kino",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TimelessDiziChannel.ro",
+   "nom": "Timeless Dizi Channel",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TIMELESS DIZI",
+    "Timeless Drama Channel"
+   ]
+  },
+  {
+   "id": "PrimaComedy.ro",
+   "nom": "Prima Comedy",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlephBusiness.ro",
+   "nom": "Aleph Business",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportExtra.ro",
+   "nom": "Sport Extra",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tele7ABCHD.ro",
+   "nom": "Tele7ABC",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntenaMonden.ro",
+   "nom": "Antena Monden",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BollywoodFilm.ro",
+   "nom": "Bollywood Film",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaNews.ro",
+   "nom": "Prima News",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PartyMix.ro",
+   "nom": "Party Mix",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRFolclor.ro",
+   "nom": "TVR Folclor",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsRomania.ro",
+   "nom": "Euronews Romania",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal33.ro",
+   "nom": "Canal33",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TeenNick.ro",
+   "nom": "TeenNick",
+   "categorie": "Roumanie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TEENNICK ROMANIA HD"
+   ]
+  },
+  {
+   "id": "HtMusicChannel.ro",
+   "nom": "H!t Music Channel",
+   "categorie": "Roumanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Hit music"
+   ]
+  },
+  {
+   "id": "Megamax.ro",
+   "nom": "Megamax",
+   "categorie": "Roumanie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "MEGAMAX TV"
+   ]
+  },
+  {
+   "id": "HGTV.ro",
+   "nom": "HGTV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ImpactTVManele.ro",
+   "nom": "Impact TV Manele",
+   "categorie": "Roumanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "IMPACT MANELE"
+   ]
+  },
+  {
+   "id": "ImpactTVDance.ro",
+   "nom": "Impact TV Dance",
+   "categorie": "Roumanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "IMPACT DANCE"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.ro",
+   "nom": "Crime + Investigation",
+   "categorie": "Roumanie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "CRIME INVESTIGATION",
+    "Crime & Investigation Network",
+    "Crime &amp; Investigation"
+   ]
+  },
+  {
+   "id": "OrangeSport4.ro",
+   "nom": "Orange Sport 4",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "orange-sport",
+   "alias": []
+  },
+  {
+   "id": "OrangeSport2.ro",
+   "nom": "Orange Sport 2",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "orange-sport",
+   "alias": []
+  },
+  {
+   "id": "OrangeSport1.ro",
+   "nom": "Orange Sport 1",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "orange-sport",
+   "alias": []
+  },
+  {
+   "id": "OrangeSport3.ro",
+   "nom": "Orange Sport 3",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "orange-sport",
+   "alias": []
+  },
+  {
+   "id": "MTVHits.ro",
+   "nom": "MTV Hits",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.ro",
+   "nom": "MTV Rocks",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.ro",
+   "nom": "MTV Dance",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.ro",
+   "nom": "VH1",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VH"
+   ]
+  },
+  {
+   "id": "VH1Classic.ro",
+   "nom": "VH1 Classic",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTX.ro",
+   "nom": "DTX",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Turbo Xtra"
+   ]
+  },
+  {
+   "id": "DiscoveryShowcase.ro",
+   "nom": "Discovery Showcase",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountChannel.ro",
+   "nom": "Paramount Channel",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoPeople.ro",
+   "nom": "Nat Geo People",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.ro",
+   "nom": "Love Nature",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCFirst.ro",
+   "nom": "BBC First",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.ro",
+   "nom": "Euronews",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.ro",
+   "nom": "France 24",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.ro",
+   "nom": "TV5 Monde",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.ro",
+   "nom": "Fashion TV",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlus.ro",
+   "nom": "FilmBox Plus",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOSignature.ro",
+   "nom": "HBO Signature",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "Travelxp.ro",
+   "nom": "Travelxp",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVEurope.ro",
+   "nom": "MTV Europe",
+   "categorie": "Roumanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "1MusicChannel.ro",
+   "nom": "1 Music Channel",
+   "categorie": "Roumanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Arcadia.ro",
+   "nom": "Arcadia",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BucurestiTV.ro",
+   "nom": "Bucuresti TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiasporaTV.ro",
+   "nom": "Diaspora TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizi.ro",
+   "nom": "Dizi",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DIZI CHANNEL"
+   ]
+  },
+  {
+   "id": "EtnicTV.ro",
+   "nom": "Etnic TV",
+   "categorie": "Roumanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EstTV.ro",
+   "nom": "Est TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoldovaTV.ro",
+   "nom": "Moldova TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "N24.ro",
+   "nom": "N24",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaSport.ro",
+   "nom": "Prima Sport",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "prima-sport"
+  },
+  {
+   "id": "PrimaLove.ro",
+   "nom": "Prima Love",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomaTV.ro",
+   "nom": "Roma TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxBasic.ro",
+   "nom": "FilmBox Basic",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "filmboxbasic Ro"
+   ]
+  },
+  {
+   "id": "CromtelTV.ro",
+   "nom": "Cromtel TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IntermediaSuceava.ro",
+   "nom": "Intermedia Suceava",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MedikaTV.ro",
+   "nom": "Medika TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEDIKA"
+   ]
+  },
+  {
+   "id": "ProfitTV.ro",
+   "nom": "Profit TV",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "PROFIT"
+   ]
+  },
+  {
+   "id": "MireasaFete.ro",
+   "nom": "Mireasa Fete",
+   "categorie": "Roumanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelekomSport1.ro",
+   "nom": "Telekom Sport 1",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "orange-sport"
+  },
+  {
+   "id": "TelekomSport2.ro",
+   "nom": "Telekom Sport 2",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "orange-sport"
+  },
+  {
+   "id": "TelekomSport3.ro",
+   "nom": "Telekom Sport 3",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "orange-sport"
+  },
+  {
+   "id": "TelekomSport4.ro",
+   "nom": "Telekom Sport 4",
+   "categorie": "Roumanie › Sport",
+   "bouquet": "orange-sport"
+  },
+  {
+   "id": "AtomicTV.ro",
+   "nom": "Atomic TV",
+   "categorie": "Roumanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "IasiTVLife.ro",
+   "nom": "IasiTV Life",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaWorld.ro",
+   "nom": "Prima World",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SundanceTV.ro",
+   "nom": "Sundance TV",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sundance"
+   ]
+  },
+  {
+   "id": "TV4.ro",
+   "nom": "TV4",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2.ro",
+   "nom": "TV2",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Prime.ro",
+   "nom": "Prime",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "iConcert.ro",
+   "nom": "iConcert",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvSudEst.ro",
+   "nom": "Tv Sud Est",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraditiiTv.ro",
+   "nom": "Traditii Tv",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaCool.ro",
+   "nom": "Prima Cool",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "cbsrealityBLEU.ro",
+   "nom": "cbs reality BLEU",
+   "categorie": "Roumanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CromtelTvRadauti.ro",
+   "nom": "Cromtel Tv Radauti",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EstradaTv.ro",
+   "nom": "Estrada Tv",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemaratonTVPlus.ro",
+   "nom": "Cinemaraton TV Plus",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickTeen.ro",
+   "nom": "Nick Teen",
+   "categorie": "Roumanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NeptunTV.ro",
+   "nom": "Neptun TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ProTVChiCTMinAu.ro",
+   "nom": "Pro TV ChiČ™inÄu",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antena1Cinema.ro",
+   "nom": "Antena 1 Cinema",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleMoldovaPlus.ro",
+   "nom": "Tele Moldova Plus",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalD2Fibra.ro",
+   "nom": "Kanal D2 Fibra",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antena3CNNFibra.ro",
+   "nom": "Antena 3 CNN Fibra",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodTV.ro",
+   "nom": "Food TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NCN.ro",
+   "nom": "NCN",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TDC.ro",
+   "nom": "TDC",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WBTV.ro",
+   "nom": "WB TV",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "6TV.ro",
+   "nom": "6TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNMania.ro",
+   "nom": "AXN Mania",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BollywoodStars.ro",
+   "nom": "Bollywood Stars",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyEst.ro",
+   "nom": "ComedyEst",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CurierTV.ro",
+   "nom": "Curier TV",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Digi24Craiova.ro",
+   "nom": "Digi 24 Craiova",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxEmotion.ro",
+   "nom": "FilmBox Emotion",
+   "categorie": "Roumanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MediaSud.ro",
+   "nom": "Media Sud",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MireasaBaieti.ro",
+   "nom": "Mireasa Baieti",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MireasaConfesiuni.ro",
+   "nom": "Mireasa Confesiuni",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MOOZHits.ro",
+   "nom": "MOOZ Hits",
+   "categorie": "Roumanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalCluj.ro",
+   "nom": "National Cluj",
+   "categorie": "Roumanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Profi24.ro",
+   "nom": "Profi 24",
+   "categorie": "Roumanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TequilaTV.ro",
+   "nom": "Tequila TV",
+   "categorie": "Roumanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TEQUILA"
+   ]
+  }
+ ],
+ "editions": []
+}

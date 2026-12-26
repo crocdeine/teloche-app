@@ -1,0 +1,2209 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "PK",
+ "nom": "Pakistan",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Pakistan, Wikipédia)"
+ ],
+ "explication": "Chaînes du Pakistan : PTV, Geo, Hum, ARY, info et sport. Une ligne est cherchée ici quand le pays de sa liste est le Pakistan (« PK| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "PTVHome.pk",
+   "nom": "PTV Home",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PTVNational.pk",
+   "nom": "PTV National",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PTVWorld.pk",
+   "nom": "PTV World",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PTV World TV"
+   ]
+  },
+  {
+   "id": "PTVGlobal.pk",
+   "nom": "PTV Global",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PTV GLOBAL EU"
+   ]
+  },
+  {
+   "id": "PTVBolan.pk",
+   "nom": "PTV Bolan",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GeoTV.pk",
+   "nom": "Geo TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Geo Entertainment",
+    "GEO TV EU",
+    "GEO ENTT",
+    "PK UK GEO TV",
+    "Geo Ent",
+    "GEO ENTERT"
+   ]
+  },
+  {
+   "id": "GeoKahani.pk",
+   "nom": "Geo Kahani",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ASIAN GEO KAHANI"
+   ]
+  },
+  {
+   "id": "GeoTez.pk",
+   "nom": "Geo Tez",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Geo Tezz"
+   ]
+  },
+  {
+   "id": "HumTV.pk",
+   "nom": "Hum TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hum",
+    "Hum Europe",
+    "HUM TV EUROPE",
+    "HUM TV EU",
+    "HUM EU",
+    "HUM EUROPA TV",
+    "EU HUM EU TV REC"
+   ]
+  },
+  {
+   "id": "HumSitaray.pk",
+   "nom": "Hum Sitaray",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hum Sitary"
+   ]
+  },
+  {
+   "id": "HumMasala.pk",
+   "nom": "Hum Masala",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hum Masala TV",
+    "HUM MASALA EU"
+   ]
+  },
+  {
+   "id": "HumPashto.pk",
+   "nom": "Hum Pashto",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARYDigital.pk",
+   "nom": "ARY Digital",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARY Digital Asia",
+    "ARY DIGITAL B",
+    "Ary Digital Usa",
+    "ASIAN ARYD",
+    "ARY DIGITAL WORLD"
+   ]
+  },
+  {
+   "id": "ARYZindagi.pk",
+   "nom": "ARY Zindagi",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARY Zinagi",
+    "ARY ZINDGI LIVE"
+   ]
+  },
+  {
+   "id": "ARYFamily.pk",
+   "nom": "ARY Family",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARY FAMILY EU"
+   ]
+  },
+  {
+   "id": "ARYMusik.pk",
+   "nom": "ARY Musik",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARY Musik TV",
+    "ARY MUSIC",
+    "ARY FAMILY MUSIK"
+   ]
+  },
+  {
+   "id": "ARYQtv.pk",
+   "nom": "ARY Qtv",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "QTV"
+   ]
+  },
+  {
+   "id": "APlus.pk",
+   "nom": "A-Plus",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "A Plus",
+    "APlus",
+    "APLUS Europe"
+   ]
+  },
+  {
+   "id": "ExpressEntertainment.pk",
+   "nom": "Express Entertainment",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Express Ent",
+    "EXPRESS ENTERTINMENT",
+    "EXPRESSENTERTERMENT",
+    "EXPRESS ENTERT"
+   ]
+  },
+  {
+   "id": "BolEntertainment.pk",
+   "nom": "Bol Entertainment",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BOL ENTERTIANMENT",
+    "Bol Ent"
+   ]
+  },
+  {
+   "id": "AajEntertainment.pk",
+   "nom": "Aaj Entertainment",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ajj Entertainment",
+    "AJJ ENTER",
+    "Aaj Ent"
+   ]
+  },
+  {
+   "id": "TVOne.pk",
+   "nom": "TV One",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVOne",
+    "TV ONE EU"
+   ]
+  },
+  {
+   "id": "Urdu1.pk",
+   "nom": "Urdu 1",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Urdu1",
+    "URDU 1 EUROPE UK V",
+    "URDU 1HD"
+   ]
+  },
+  {
+   "id": "PlayTV.pk",
+   "nom": "Play TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filmax.pk",
+   "nom": "Filmax",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Filmmax"
+   ]
+  },
+  {
+   "id": "FilmWorld.pk",
+   "nom": "Film World",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Film World TV"
+   ]
+  },
+  {
+   "id": "ApnaChannel.pk",
+   "nom": "Apna Channel",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Apna TV",
+    "APNA HD"
+   ]
+  },
+  {
+   "id": "Kay2.pk",
+   "nom": "Kay2",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kay 2",
+    "Kay2 TV"
+   ]
+  },
+  {
+   "id": "AVTKhyber.pk",
+   "nom": "AVT Khyber",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTNEntertainment.pk",
+   "nom": "KTN Entertainment",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ktn Ent"
+   ]
+  },
+  {
+   "id": "SindhEntertainment.pk",
+   "nom": "Sindh Entertainment",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sindh Ent"
+   ]
+  },
+  {
+   "id": "8XM.pk",
+   "nom": "8XM",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "8XMMUSIC"
+   ]
+  },
+  {
+   "id": "Jalwa.pk",
+   "nom": "Jalwa",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Jalwa Music",
+    "Jalwa TV"
+   ]
+  },
+  {
+   "id": "Kashish.pk",
+   "nom": "Kashish",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kashish TV"
+   ]
+  },
+  {
+   "id": "RohiTV.pk",
+   "nom": "Rohi TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WasebTV.pk",
+   "nom": "Waseb TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WASEEB TV"
+   ]
+  },
+  {
+   "id": "NoorTV.pk",
+   "nom": "Noor TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MadaniTV.pk",
+   "nom": "Madani TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Madani Channel",
+    "MADNI TV",
+    "MADANI CHNL EU"
+   ]
+  },
+  {
+   "id": "PeaceTVUrdu.pk",
+   "nom": "Peace TV Urdu",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PEACE TV URD"
+   ]
+  },
+  {
+   "id": "PeaceTVEnglish.pk",
+   "nom": "Peace TV English",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PEACE TV ENG"
+   ]
+  },
+  {
+   "id": "HadiTV.pk",
+   "nom": "Hadi TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hadi TV 1",
+    "Hadi"
+   ]
+  },
+  {
+   "id": "GeoNews.pk",
+   "nom": "Geo News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARYNews.pk",
+   "nom": "ARY News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DunyaNews.pk",
+   "nom": "Dunya News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "Dunya TV",
+    "DUNYA NEWS EU"
+   ]
+  },
+  {
+   "id": "ExpressNews.pk",
+   "nom": "Express News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "EXPRESS"
+   ]
+  },
+  {
+   "id": "DawnNews.pk",
+   "nom": "Dawn News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Samaa.pk",
+   "nom": "Samaa",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "Samaa News",
+    "Saama News",
+    "SAMAA TV",
+    "SAMAA EU"
+   ]
+  },
+  {
+   "id": "BolNews.pk",
+   "nom": "Bol News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "Bol"
+   ]
+  },
+  {
+   "id": "92News.pk",
+   "nom": "92 News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "92 NEWS EU"
+   ]
+  },
+  {
+   "id": "HumNews.pk",
+   "nom": "Hum News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NeoNews.pk",
+   "nom": "Neo News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "NEO NEWS TV HD"
+   ]
+  },
+  {
+   "id": "PublicNews.pk",
+   "nom": "Public News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "GNN.pk",
+   "nom": "GNN",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "GNN News",
+    "GNNNEW"
+   ]
+  },
+  {
+   "id": "Abbtakk.pk",
+   "nom": "Abbtakk",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "Abbtakk News",
+    "ABB TAK NEWS",
+    "ABB TAK"
+   ]
+  },
+  {
+   "id": "AajNews.pk",
+   "nom": "Aaj News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "AJJ NEWS"
+   ]
+  },
+  {
+   "id": "CapitalTV.pk",
+   "nom": "Capital TV",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "Capital"
+   ]
+  },
+  {
+   "id": "City42.pk",
+   "nom": "City 42",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "City41.pk",
+   "nom": "City 41",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "CITY 41 NEWS"
+   ]
+  },
+  {
+   "id": "LahoreNews.pk",
+   "nom": "Lahore News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhyberNews.pk",
+   "nom": "Khyber News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTNNews.pk",
+   "nom": "KTN News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SindhNews.pk",
+   "nom": "Sindh News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel24.pk",
+   "nom": "Channel 24",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RozeNews.pk",
+   "nom": "Roze News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsOne.pk",
+   "nom": "News One",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "NEWS ONEE"
+   ]
+  },
+  {
+   "id": "PTVNews.pk",
+   "nom": "PTV News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuchNews.pk",
+   "nom": "Such News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KohenoorNews.pk",
+   "nom": "Kohenoor News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "Kohinoor News"
+   ]
+  },
+  {
+   "id": "PTVSports.pk",
+   "nom": "PTV Sports",
+   "categorie": "Pakistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "PTV Sports TV",
+    "P SL PTV SPORTS"
+   ]
+  },
+  {
+   "id": "GeoSuper.pk",
+   "nom": "Geo Super",
+   "categorie": "Pakistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Geo Super TV"
+   ]
+  },
+  {
+   "id": "ASports.pk",
+   "nom": "A Sports",
+   "categorie": "Pakistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "A SPORT",
+    "P SL A SPORTS"
+   ]
+  },
+  {
+   "id": "TenSports.pk",
+   "nom": "Ten Sports",
+   "categorie": "Pakistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TENS Sports",
+    "TEN SPORT PK",
+    "VIP - TEN SPORTS FHD",
+    "WC TEN SPORTS"
+   ]
+  },
+  {
+   "id": "HBO.pk",
+   "nom": "HBO",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.pk",
+   "nom": "HBO 2",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.pk",
+   "nom": "HBO 3",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.pk",
+   "nom": "Cinemax",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.pk",
+   "nom": "Cinemax 2",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.pk",
+   "nom": "AXN",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.pk",
+   "nom": "AXN Black",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.pk",
+   "nom": "AXN White",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.pk",
+   "nom": "AXN Spin",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.pk",
+   "nom": "AMC",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.pk",
+   "nom": "Epic Drama",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.pk",
+   "nom": "FilmBox",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.pk",
+   "nom": "FilmBox Premium",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.pk",
+   "nom": "FilmBox Extra",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.pk",
+   "nom": "FilmBox Family",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.pk",
+   "nom": "FilmBox Action",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.pk",
+   "nom": "FilmBox Stars",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.pk",
+   "nom": "Viasat History",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.pk",
+   "nom": "Viasat Explore",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.pk",
+   "nom": "Viasat Nature",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.pk",
+   "nom": "National Geographic",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.pk",
+   "nom": "Nat Geo Wild",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.pk",
+   "nom": "Discovery Channel",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.pk",
+   "nom": "Discovery Science",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.pk",
+   "nom": "Investigation Discovery",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.pk",
+   "nom": "Animal Planet",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.pk",
+   "nom": "TLC",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.pk",
+   "nom": "History",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.pk",
+   "nom": "History 2",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.pk",
+   "nom": "BBC Earth",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.pk",
+   "nom": "Travel Channel",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.pk",
+   "nom": "Food Network",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.pk",
+   "nom": "24Kitchen",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.pk",
+   "nom": "Da Vinci",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.pk",
+   "nom": "Fishing & Hunting",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.pk",
+   "nom": "Auto Motor Sport",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.pk",
+   "nom": "Golf Channel",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.pk",
+   "nom": "Eurosport 1",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.pk",
+   "nom": "Eurosport 2",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.pk",
+   "nom": "Cartoon Network",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.pk",
+   "nom": "Cartoonito",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.pk",
+   "nom": "Boomerang",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.pk",
+   "nom": "Nickelodeon",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.pk",
+   "nom": "Nick Jr.",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.pk",
+   "nom": "Nicktoons",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.pk",
+   "nom": "Disney Channel",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.pk",
+   "nom": "Disney Junior",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.pk",
+   "nom": "Minimax",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.pk",
+   "nom": "JimJam",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.pk",
+   "nom": "Baby TV",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.pk",
+   "nom": "MTV",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.pk",
+   "nom": "Comedy Central",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.pk",
+   "nom": "CBS Reality",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.pk",
+   "nom": "E! Entertainment",
+   "categorie": "Pakistan › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "GTV.pk",
+   "nom": "GTV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GTV Pakistan"
+   ]
+  },
+  {
+   "id": "GTVNews.pk",
+   "nom": "GTV News",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LTNFamily.pk",
+   "nom": "LTN Family",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoverPakistan.pk",
+   "nom": "Discover Pakistan",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY PAKISTAN"
+   ]
+  },
+  {
+   "id": "RaaviTV.pk",
+   "nom": "Raavi TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Raavi"
+   ]
+  },
+  {
+   "id": "HyderTV.pk",
+   "nom": "Hyder TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HYDER"
+   ]
+  },
+  {
+   "id": "K21.pk",
+   "nom": "K21",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K21 News"
+   ]
+  },
+  {
+   "id": "Channel5.pk",
+   "nom": "Channel 5",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel Five"
+   ]
+  },
+  {
+   "id": "LahoreRang.pk",
+   "nom": "Lahore Rang",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LAHORE RUNG",
+    "LAHROE RANG"
+   ]
+  },
+  {
+   "id": "KanshiTV.pk",
+   "nom": "Kanshi TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANSHI TV EU"
+   ]
+  },
+  {
+   "id": "KohenoorTV.pk",
+   "nom": "Kohenoor TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KOHINOOR TV"
+   ]
+  },
+  {
+   "id": "Metro1.pk",
+   "nom": "Metro 1",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Metro One"
+   ]
+  },
+  {
+   "id": "HadiTV2.pk",
+   "nom": "Hadi TV 2",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HadiTV3.pk",
+   "nom": "Hadi TV 3",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HadiTV5.pk",
+   "nom": "Hadi TV 5",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HadiTV6.pk",
+   "nom": "Hadi TV 6",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HadiTV7.pk",
+   "nom": "Hadi TV 7",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABNNews.pk",
+   "nom": "ABN News",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVEntertainment.pk",
+   "nom": "ATV Entertainment",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV Pakistan"
+   ]
+  },
+  {
+   "id": "AapNews.pk",
+   "nom": "Aap News",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AhlebaitTV.pk",
+   "nom": "Ahlebait TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ahlebait",
+    "AHLEBAIT TV EU",
+    "AHLULBAYT TV EU"
+   ]
+  },
+  {
+   "id": "HidayatTV.pk",
+   "nom": "Hidayat TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HIDAYAT TV EU"
+   ]
+  },
+  {
+   "id": "IslamChannel.pk",
+   "nom": "Islam Channel",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ISLAM CHANNEL EU",
+    "Islam TV EU",
+    "SAF - ISLAM CHANNEL HD",
+    "DSTV ISLAM CHANNEL HD"
+   ]
+  },
+  {
+   "id": "IslamChannelUrdu.pk",
+   "nom": "Islam Channel Urdu",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ISLAM CH URDU EU",
+    "ISLAM CH URDU SD"
+   ]
+  },
+  {
+   "id": "City44.pk",
+   "nom": "City 44",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTN.pk",
+   "nom": "KTN",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KTN TV"
+   ]
+  },
+  {
+   "id": "PaigaamTV.pk",
+   "nom": "Paigaam TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAMuslimTV.pk",
+   "nom": "MTA Muslim TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MTA",
+    "MTA Muslim"
+   ]
+  },
+  {
+   "id": "MSports.pk",
+   "nom": "M Sports",
+   "categorie": "Pakistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FastSports.pk",
+   "nom": "Fast Sports",
+   "categorie": "Pakistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVToday.pk",
+   "nom": "TV Today",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 2 DAY"
+   ]
+  },
+  {
+   "id": "City21.pk",
+   "nom": "City 21",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PNNNews.pk",
+   "nom": "PNN News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "PNN"
+   ]
+  },
+  {
+   "id": "DinNews.pk",
+   "nom": "Din News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TimeNews.pk",
+   "nom": "Time News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "TIMES NEWS"
+   ]
+  },
+  {
+   "id": "7News.pk",
+   "nom": "7 News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "VSHNews.pk",
+   "nom": "VSH News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DhartiTV.pk",
+   "nom": "Dharti TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNews.pk",
+   "nom": "M News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "365News.pk",
+   "nom": "365 News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "24NewsHD.pk",
+   "nom": "24 News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MashriqTV.pk",
+   "nom": "Mashriq TV",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filmazia.pk",
+   "nom": "Filmazia",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FILMAZIA ENTERTAINMENT",
+    "FILMAZIA GLOBAL",
+    "Filmazia Punjabi"
+   ]
+  },
+  {
+   "id": "ArujTV.pk",
+   "nom": "Aruj TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SeeTV.pk",
+   "nom": "See TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FalakTV.pk",
+   "nom": "Falak TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VenusHD.pk",
+   "nom": "Venus",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VENUSTV"
+   ]
+  },
+  {
+   "id": "A1TV.pk",
+   "nom": "A1 TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "A1AJJNEWS"
+   ]
+  },
+  {
+   "id": "PakistanTV.pk",
+   "nom": "Pakistan TV",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "PAKISTAN"
+   ]
+  },
+  {
+   "id": "InPlusPakistan.pk",
+   "nom": "InPlus Pakistan",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AanTV.pk",
+   "nom": "Aan TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AAN HD"
+   ]
+  },
+  {
+   "id": "aurLifeHD.pk",
+   "nom": "aurLife",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SunoNewsHD.pk",
+   "nom": "Suno News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SindhTV.pk",
+   "nom": "Sindh TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MehranTV.pk",
+   "nom": "Mehran TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pashto1.pk",
+   "nom": "Pashto 1",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PASHTOO 1",
+    "HUM PASHTOO 1",
+    "HUM PASHTO 1"
+   ]
+  },
+  {
+   "id": "MasalaTV.pk",
+   "nom": "Masala TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KidsZone.pk",
+   "nom": "Kids Zone",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kids Zone+"
+   ]
+  },
+  {
+   "id": "KingTV.pk",
+   "nom": "King TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreenEntertainment.pk",
+   "nom": "Green Entertainment",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Green Ent"
+   ]
+  },
+  {
+   "id": "SuchTV.pk",
+   "nom": "Such TV",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PraiseTV.pk",
+   "nom": "Praise TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PMITV.pk",
+   "nom": "PMI TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MadaniChannelEnglish.pk",
+   "nom": "Madani Channel English",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MADANI CHNL ENG"
+   ]
+  },
+  {
+   "id": "IsaacTV.pk",
+   "nom": "Isaac TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GraceNetwork.pk",
+   "nom": "Grace Network",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GourmetNewsNetwork.pk",
+   "nom": "Gourmet News Network",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "GawahiTV.pk",
+   "nom": "Gawahi TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOneGlobal.pk",
+   "nom": "TV One Global",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayEntertainment.pk",
+   "nom": "Play Entertainment",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MinhajTV.pk",
+   "nom": "Minhaj TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FazalTV.pk",
+   "nom": "Fazal TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JooMusic.pk",
+   "nom": "JooMusic",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JOOMUISC"
+   ]
+  },
+  {
+   "id": "HumWorld.pk",
+   "nom": "Hum World",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARYZauq.pk",
+   "nom": "ARY Zauq",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "PunjabTV.pk",
+   "nom": "Punjab TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MadaniChannelUrdu.pk",
+   "nom": "Madani Channel Urdu",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MADANI CHNL URDU"
+   ]
+  },
+  {
+   "id": "MadaniChannelBangla.pk",
+   "nom": "Madani Channel Bangla",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MADANI CHNL BANGLA"
+   ]
+  },
+  {
+   "id": "PaighamPashto.pk",
+   "nom": "Paigham Pashto",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "PAIGAM PASHTOO",
+    "Paigham TV Pashto"
+   ]
+  },
+  {
+   "id": "PaighamUrdu.pk",
+   "nom": "Paigham Urdu",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "PAIGAM URDU",
+    "Paigham TV Urdu",
+    "PAIGHAM"
+   ]
+  },
+  {
+   "id": "PeaceTV.pk",
+   "nom": "Peace TV",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "RozeTV.pk",
+   "nom": "Roze TV",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "UK44.pk",
+   "nom": "UK44",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AwazTV.pk",
+   "nom": "Awaz TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AwazEntertainment.pk",
+   "nom": "Awaz Entertainment",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "City42News.pk",
+   "nom": "City 42 News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HelloCanada.pk",
+   "nom": "Hello Canada",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KashishMusic.pk",
+   "nom": "Kashish Music",
+   "categorie": "Pakistan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAAfrica4.pk",
+   "nom": "MTA Africa 4",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAAfrica5.pk",
+   "nom": "MTA Africa 5",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAAmerica.pk",
+   "nom": "MTA America",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAArabia.pk",
+   "nom": "MTA Arabia",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAAsia6.pk",
+   "nom": "MTA Asia 6",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAAsia7.pk",
+   "nom": "MTA Asia 7",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAEurope.pk",
+   "nom": "MTA Europe",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAWorld.pk",
+   "nom": "MTA World",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MunTV.pk",
+   "nom": "Mun TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewVisionTVEU.pk",
+   "nom": "New Vision TV EU",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SABEntertainment.pk",
+   "nom": "SAB Entertainment",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarAsiaNews.pk",
+   "nom": "Star Asia News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SunoTV.pk",
+   "nom": "Suno TV",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Takbeer.pk",
+   "nom": "Takbeer",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "VoiceofSouthAsia.pk",
+   "nom": "Voice of South Asia",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNNews.pk",
+   "nom": "ATN News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ten.pk",
+   "nom": "Ten",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV.pk",
+   "nom": "ATV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RozeTVExcel.pk",
+   "nom": "Roze TV Excel",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "ROZE EXCEL HD"
+   ]
+  },
+  {
+   "id": "11News.pk",
+   "nom": "11 News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMNewsEng.pk",
+   "nom": "DM News Eng",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ROHINews.pk",
+   "nom": "ROHI News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "VenusNews.pk",
+   "nom": "Venus News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "44News.pk",
+   "nom": "44 News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "89News.pk",
+   "nom": "89 News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AwazNews.pk",
+   "nom": "Awaz News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtvEnt.pk",
+   "nom": "Atv Ent",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArshTV.pk",
+   "nom": "Arsh TV",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AliefTV.pk",
+   "nom": "Alief TV",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaudiTV.pk",
+   "nom": "Saudi TV",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AAGTelevision.pk",
+   "nom": "AAG Television",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Aag TV"
+   ]
+  },
+  {
+   "id": "ARYNewsAsia.pk",
+   "nom": "ARY News Asia",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemachiKids.pk",
+   "nom": "Cinemachi Kids",
+   "categorie": "Pakistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CapitalTVWashington.pk",
+   "nom": "Capital TV Washington",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel44.pk",
+   "nom": "Channel 44",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BritishMuslim.pk",
+   "nom": "British Muslim",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "British Muslim TV",
+    "BRITSH MUSLIM EU"
+   ]
+  },
+  {
+   "id": "EawazTV.pk",
+   "nom": "Eawaz TV",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GeoSports.pk",
+   "nom": "Geo Sports",
+   "categorie": "Pakistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVEntertenmen.pk",
+   "nom": "ATV Entertenmen",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel24bangla.pk",
+   "nom": "Channel24 bangla",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimeAsiaTV.pk",
+   "nom": "Prime Asia TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VelayatTV.pk",
+   "nom": "Velayat TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QaimTV.pk",
+   "nom": "Qaim TV",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MetroOneNews.pk",
+   "nom": "Metro One News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExpressNewsEntertainment.pk",
+   "nom": "Express News Entertainment",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PaighamTVPushto.pk",
+   "nom": "Paigham TV Pushto",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HumraazTV.pk",
+   "nom": "Humraaz TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HealthTV.pk",
+   "nom": "Health TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARYNewsZAP.pk",
+   "nom": "ARY News ZAP",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARYNewsWorld.pk",
+   "nom": "ARY News World",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PakusTV.pk",
+   "nom": "Pakus TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DesiTV.pk",
+   "nom": "Desi TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TAGTV.pk",
+   "nom": "TAG TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CapitalNews.pk",
+   "nom": "Capital News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArujEntertainmentTV.pk",
+   "nom": "Aruj Entertainment TV",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DuniyaNewsUK.pk",
+   "nom": "Duniya News UK",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlQuranAlKareem.pk",
+   "nom": "Al Quran Al Kareem",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SAUDI QURAN AL KAREEM"
+   ]
+  },
+  {
+   "id": "IndusNews.pk",
+   "nom": "Indus News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhyberTV.pk",
+   "nom": "Khyber TV",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "24NewsLiveTV.pk",
+   "nom": "24 News Live TV",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BOLNewsUrdu.pk",
+   "nom": "BOL News Urdu",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SEETVPAK.pk",
+   "nom": "SEE TV PAK",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaudiCHSunna.pk",
+   "nom": "Saudi CH Sunna",
+   "categorie": "Pakistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaudiCHQuran.pk",
+   "nom": "Saudi CH Quran",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaudiAlQuranTV.pk",
+   "nom": "Saudi Al Quran TV",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaudiSunnahTV.pk",
+   "nom": "Saudi Sunnah TV",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SAUDI AL SUNNAH AL NABVI"
+   ]
+  },
+  {
+   "id": "MakkahTV.pk",
+   "nom": "Makkah TV",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MAKKAH"
+   ]
+  },
+  {
+   "id": "Zaiqa.pk",
+   "nom": "Zaiqa",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ARY ZAIQA"
+   ]
+  },
+  {
+   "id": "RaaviFilms.pk",
+   "nom": "Raavi Films",
+   "categorie": "Pakistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "92Entertainment.pk",
+   "nom": "92 Entertainment",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AftabTV.pk",
+   "nom": "Aftab TV",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "AFTAB"
+   ]
+  },
+  {
+   "id": "AurNews.pk",
+   "nom": "aur News",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BusinessPlus.pk",
+   "nom": "Business Plus",
+   "categorie": "Pakistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Chaupal.pk",
+   "nom": "Chaupal",
+   "categorie": "Pakistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MissionAsia.pk",
+   "nom": "Mission Asia",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTA2.pk",
+   "nom": "MTA 2",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAAfrica1.pk",
+   "nom": "MTA Africa 1",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTAAfrica2.pk",
+   "nom": "MTA Africa 2",
+   "categorie": "Pakistan › Religion",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

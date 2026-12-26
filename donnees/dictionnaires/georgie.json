@@ -1,0 +1,383 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "GE",
+ "nom": "Géorgie",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Géorgie. Une ligne est cherchée ici quand sa liste porte « GE » ou « GEORGIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "setanta",
+   "nom": "Setanta Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Rustavi2.ge",
+   "nom": "Rustavi 2",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RUSTAVI"
+   ]
+  },
+  {
+   "id": "KavkasiaTV.ge",
+   "nom": "Kavkasia TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KAVKASIA"
+   ]
+  },
+  {
+   "id": "Formula.ge",
+   "nom": "Formula",
+   "categorie": "Géorgie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Formula GE",
+    "TV FORMULA"
+   ]
+  },
+  {
+   "id": "MaraoTV.ge",
+   "nom": "Marao TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MARAO"
+   ]
+  },
+  {
+   "id": "MarneuliTV.ge",
+   "nom": "Marneuli TV",
+   "categorie": "Géorgie › Info",
+   "bouquet": "general",
+   "alias": [
+    "MARNEULI"
+   ]
+  },
+  {
+   "id": "ObieqtiviTV.ge",
+   "nom": "Obieqtivi TV",
+   "categorie": "Géorgie › Info",
+   "bouquet": "general",
+   "alias": [
+    "OBIEKTIVI",
+    "Obiektivi TV GE"
+   ]
+  },
+  {
+   "id": "TVPirveli.ge",
+   "nom": "TV Pirveli",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PIRVELI",
+    "PERVELI"
+   ]
+  },
+  {
+   "id": "GDSTV.ge",
+   "nom": "GDS TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GDS GE",
+    "GE GDS"
+   ]
+  },
+  {
+   "id": "AjaraTV.ge",
+   "nom": "Ajara TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AJARA",
+    "ADJARA",
+    "Adjara TV GE"
+   ]
+  },
+  {
+   "id": "TV25.ge",
+   "nom": "TV 25",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImediTV.ge",
+   "nom": "Imedi TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMEDI",
+    "Imedi GE"
+   ]
+  },
+  {
+   "id": "PalitraNews.ge",
+   "nom": "Palitra News",
+   "categorie": "Géorgie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Palitra News GE"
+   ]
+  },
+  {
+   "id": "MtavariArkhi.ge",
+   "nom": "Mtavari Arkhi",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mtavari Arxi GE"
+   ]
+  },
+  {
+   "id": "Maestro.ge",
+   "nom": "Maestro",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAESTRO TV"
+   ]
+  },
+  {
+   "id": "EuronewsGeorgia.ge",
+   "nom": "Euronews Georgia",
+   "categorie": "Géorgie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ertsulovneba.ge",
+   "nom": "Ertsulovneba",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ertsulovneba GE"
+   ]
+  },
+  {
+   "id": "BMGTV.ge",
+   "nom": "BMG TV",
+   "categorie": "Géorgie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ApsuaTV.ge",
+   "nom": "Apsua TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTrialeti.ge",
+   "nom": "TV Trialeti",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRIALETI"
+   ]
+  },
+  {
+   "id": "ComedyTV.ge",
+   "nom": "Comedy TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Comedy Arxi GE"
+   ]
+  },
+  {
+   "id": "1TV.ge",
+   "nom": "1TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "1TV GEORGIA",
+    "1 HD GE"
+   ]
+  },
+  {
+   "id": "TVGanatleba.ge",
+   "nom": "TV Ganatleba",
+   "categorie": "Géorgie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AbazaTV.ge",
+   "nom": "Abaza TV",
+   "categorie": "Géorgie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "2TV.ge",
+   "nom": "2TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "2TV HD GE",
+    "GE 2 TV"
+   ]
+  },
+  {
+   "id": "EnkiBenki.ge",
+   "nom": "Enki Benki",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Enki Benki GE"
+   ]
+  },
+  {
+   "id": "GirchiTV.ge",
+   "nom": "Girchi TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Girchi TV HD GE"
+   ]
+  },
+  {
+   "id": "GuriaTV.ge",
+   "nom": "Guria TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Guria TV HD GE"
+   ]
+  },
+  {
+   "id": "Odishi.ge",
+   "nom": "Odishi",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Odishi HD GE"
+   ]
+  },
+  {
+   "id": "PosTV.ge",
+   "nom": "PosTV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pos TV HD GE"
+   ]
+  },
+  {
+   "id": "PulsiTV.ge",
+   "nom": "Pulsi TV",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pulsi TV GE"
+   ]
+  },
+  {
+   "id": "RoyalChannel.ge",
+   "nom": "Royal Channel",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Royal Channel HD GE"
+   ]
+  },
+  {
+   "id": "SetantaSports1.ge",
+   "nom": "Setanta Sports 1",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "setanta",
+   "alias": [
+    "Setanta Sports 1 HD GE"
+   ]
+  },
+  {
+   "id": "SetantaSports2.ge",
+   "nom": "Setanta Sports 2",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "setanta",
+   "alias": [
+    "Setanta Sports 2 HD GE"
+   ]
+  },
+  {
+   "id": "SilkHollywoodMovies.ge",
+   "nom": "Silk Hollywood Movies",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Silk Hollywood Movies GE"
+   ]
+  },
+  {
+   "id": "SilkKids.ge",
+   "nom": "Silk Kids",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Silk Kids GE"
+   ]
+  },
+  {
+   "id": "SilkMovieCollection.ge",
+   "nom": "Silk Movie Collection",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Silk Movie Collection GE"
+   ]
+  },
+  {
+   "id": "SilkSport1.ge",
+   "nom": "Silk Sport 1",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Silk Sport 1 HD GE"
+   ]
+  },
+  {
+   "id": "SilkSport2.ge",
+   "nom": "Silk Sport 2",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Silk Sport 2 HD GE"
+   ]
+  },
+  {
+   "id": "SilkSport3.ge",
+   "nom": "Silk Sport 3",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Silk Sport 3 HD GE"
+   ]
+  },
+  {
+   "id": "Starvision.ge",
+   "nom": "Starvision",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Starvision HD GE"
+   ]
+  },
+  {
+   "id": "VoiceOfAbkhazia.ge",
+   "nom": "Voice of Abkhazia",
+   "categorie": "Géorgie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Voice of Abkhazia GE"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "PY",
+ "nom": "Paraguay",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Paraguay. Une ligne est cherchée ici quand sa liste porte « PY » ou « PARAGUAY ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "ParaguayTV.py",
+   "nom": "Paraguay TV",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PARAGUAY",
+    "Claro PARAGUAY TV"
+   ]
+  },
+  {
+   "id": "Unicanal.py",
+   "nom": "Unicanal",
+   "categorie": "Paraguay › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FarraPlay.py",
+   "nom": "Farra Play",
+   "categorie": "Paraguay › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Latele.py",
+   "nom": "Latele",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VenusMedia.py",
+   "nom": "Venus Media",
+   "categorie": "Paraguay › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Claro VENUS MEDIA"
+   ]
+  },
+  {
+   "id": "TVCamara.py",
+   "nom": "TV Camara",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Paravision.py",
+   "nom": "Paravision",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Claro PARAVISION",
+    "PARAVISION #2"
+   ]
+  },
+  {
+   "id": "MiTV.py",
+   "nom": "MiTV",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaTV.py",
+   "nom": "Mega TV",
+   "categorie": "Paraguay › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CosmosTV.py",
+   "nom": "Cosmos TV",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NPY.py",
+   "nom": "NPY",
+   "categorie": "Paraguay › Info",
+   "bouquet": "general",
+   "alias": [
+    "NOTICIAS PARAGUAY"
+   ]
+  },
+  {
+   "id": "Trece.py",
+   "nom": "Trece",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telefuturo.py",
+   "nom": "Telefuturo",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO TELE FUTURO"
+   ]
+  },
+  {
+   "id": "NoticiasPY.py",
+   "nom": "Noticias PY",
+   "categorie": "Paraguay › Info",
+   "bouquet": "general",
+   "alias": [
+    "Noticias PY SD (PY)"
+   ]
+  },
+  {
+   "id": "GENTVPY.py",
+   "nom": "GEN TV PY",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SURTV.py",
+   "nom": "SUR TV",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sur TV SD (PY)"
+   ]
+  },
+  {
+   "id": "ABCTV.py",
+   "nom": "ABC TV",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlimPlimTV.py",
+   "nom": "Plim Plim TV",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARO PLIMPLIM",
+    "CLARO CO PLIM PLIM",
+    "PLIMPLIM"
+   ]
+  },
+  {
+   "id": "CanalNext.py",
+   "nom": "Canal Next",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisionTVCanal8.py",
+   "nom": "Vision TV Canal 8",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RPCCanal13.py",
+   "nom": "RPC Canal 13",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RPC PY",
+    "RPC",
+    "PY RPC",
+    "PY RPC TV"
+   ]
+  },
+  {
+   "id": "SNT.py",
+   "nom": "SNT",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SNT PY",
+    "SNT PY #2"
+   ]
+  },
+  {
+   "id": "C9N.py",
+   "nom": "C9N",
+   "categorie": "Paraguay › Info",
+   "bouquet": "general",
+   "alias": [
+    "CN9",
+    "C9N PY",
+    "LA C9N PY"
+   ]
+  },
+  {
+   "id": "GenTV.py",
+   "nom": "Gen TV",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GEN"
+   ]
+  },
+  {
+   "id": "HeiMusic.py",
+   "nom": "Hei Music",
+   "categorie": "Paraguay › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HEI",
+    "HEI PARAGUAY"
+   ]
+  },
+  {
+   "id": "OasisMultimedios.py",
+   "nom": "Oasis Multimedios",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal8.py",
+   "nom": "Canal 8",
+   "categorie": "Paraguay › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

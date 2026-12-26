@@ -1,0 +1,1656 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "VN",
+ "nom": "Vietnam",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Vietnam, Wikipédia)"
+ ],
+ "explication": "Chaînes du Vietnam : VTV, HTV, chaînes provinciales et diaspora. Une ligne est cherchée ici quand sa liste porte « VN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "vtvcab",
+   "nom": "VTVcab"
+  },
+  {
+   "id": "htvc",
+   "nom": "HTVC"
+  },
+  {
+   "id": "regions",
+   "nom": "Régions"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "VTV1.vn",
+   "nom": "VTV1",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV2.vn",
+   "nom": "VTV2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV3.vn",
+   "nom": "VTV3",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV4.vn",
+   "nom": "VTV4",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV5.vn",
+   "nom": "VTV5",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV6.vn",
+   "nom": "VTV6",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV7.vn",
+   "nom": "VTV7",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV8.vn",
+   "nom": "VTV8",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV9.vn",
+   "nom": "VTV9",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTV1.vn",
+   "nom": "HTV1",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTV2.vn",
+   "nom": "HTV2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTV3.vn",
+   "nom": "HTV3",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTV7.vn",
+   "nom": "HTV7",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTV9.vn",
+   "nom": "HTV9",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTVCGiaDinh.vn",
+   "nom": "HTVC Gia Đình",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "htvc",
+   "alias": [
+    "HTVC Gia Dinh"
+   ]
+  },
+  {
+   "id": "HTVCThuanViet.vn",
+   "nom": "HTVC Thuần Việt",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "htvc",
+   "alias": [
+    "HTVC Thuan Viet",
+    "HTVC THUAN VIET ˢ"
+   ]
+  },
+  {
+   "id": "HTVCDuLich.vn",
+   "nom": "HTVC Du Lịch",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "htvc",
+   "alias": [
+    "HTVC Du Lich",
+    "VT HTVC DU LICH & CUOC SONG"
+   ]
+  },
+  {
+   "id": "HTVCPhuNu.vn",
+   "nom": "HTVC Phụ Nữ",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "htvc",
+   "alias": [
+    "HTVC Phu Nu"
+   ]
+  },
+  {
+   "id": "ANTV.vn",
+   "nom": "ANTV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTC1.vn",
+   "nom": "VTC1",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HaNoiTV1.vn",
+   "nom": "Hà Nội TV 1",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Ha Noi TV 1",
+    "Hanoi 1"
+   ]
+  },
+  {
+   "id": "AnGiang.vn",
+   "nom": "An Giang",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "An Giang TV"
+   ]
+  },
+  {
+   "id": "BacNinh.vn",
+   "nom": "Bắc Ninh",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Bac Ninh",
+    "VIETNAM BTV HD BAC NINH"
+   ]
+  },
+  {
+   "id": "BenTre.vn",
+   "nom": "Bến Tre",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Ben Tre"
+   ]
+  },
+  {
+   "id": "BinhThuan.vn",
+   "nom": "Bình Thuận",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Binh Thuan"
+   ]
+  },
+  {
+   "id": "CanTho.vn",
+   "nom": "Cần Thơ",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Can Tho"
+   ]
+  },
+  {
+   "id": "DaNang1.vn",
+   "nom": "Đà Nẵng 1",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Da Nang 1",
+    "DA NANG TV 1"
+   ]
+  },
+  {
+   "id": "DienBien.vn",
+   "nom": "Điện Biên",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Dien Bien"
+   ]
+  },
+  {
+   "id": "DongNai1.vn",
+   "nom": "Đồng Nai 1",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Dong Nai 1",
+    "VT ĐONG NAI"
+   ]
+  },
+  {
+   "id": "DongNai2.vn",
+   "nom": "Đồng Nai 2",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Dong Nai 2"
+   ]
+  },
+  {
+   "id": "DongThap.vn",
+   "nom": "Đồng Tháp",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Dong Thap",
+    "??NG THÁP"
+   ]
+  },
+  {
+   "id": "GiaLai.vn",
+   "nom": "Gia Lai",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Gia Lai TV",
+    "VIETNAM THGL GIA LAI"
+   ]
+  },
+  {
+   "id": "HaGiang.vn",
+   "nom": "Hà Giang",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Ha Giang"
+   ]
+  },
+  {
+   "id": "HaiDuong.vn",
+   "nom": "Hải Dương",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Hai Duong"
+   ]
+  },
+  {
+   "id": "HaiPhong.vn",
+   "nom": "Hải Phòng",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Hai Phong",
+    "VIETNAM THP HD HAI PHONG"
+   ]
+  },
+  {
+   "id": "HauGiang.vn",
+   "nom": "Hậu Giang",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Hau Giang"
+   ]
+  },
+  {
+   "id": "KienGiang.vn",
+   "nom": "Kiên Giang",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Kien Giang"
+   ]
+  },
+  {
+   "id": "LamDong.vn",
+   "nom": "Lâm Đồng",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Lam Dong",
+    "VIETNAM LTV LAM ĐONG"
+   ]
+  },
+  {
+   "id": "LaoCai.vn",
+   "nom": "Lào Cai",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Lao Cai",
+    "VIETNAM THLC LAO CAI"
+   ]
+  },
+  {
+   "id": "NamDinh.vn",
+   "nom": "Nam Định",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Nam Dinh"
+   ]
+  },
+  {
+   "id": "NinhThuan.vn",
+   "nom": "Ninh Thuận",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Ninh Thuan"
+   ]
+  },
+  {
+   "id": "PhuTho.vn",
+   "nom": "Phú Thọ",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Phu Tho"
+   ]
+  },
+  {
+   "id": "QuangNam.vn",
+   "nom": "Quảng Nam",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Quang Nam",
+    "VIN QRT HD",
+    "QRT"
+   ]
+  },
+  {
+   "id": "QuangNgai.vn",
+   "nom": "Quảng Ngãi",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Quang Ngai"
+   ]
+  },
+  {
+   "id": "QuangNinh1.vn",
+   "nom": "Quảng Ninh 1",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Quang Ninh 1"
+   ]
+  },
+  {
+   "id": "SocTrang.vn",
+   "nom": "Sóc Trăng",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Soc Trang",
+    "VIETNAM STV1 SOC TRANG"
+   ]
+  },
+  {
+   "id": "SonLa.vn",
+   "nom": "Sơn La",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Son La",
+    "VIETNAM STV SON LA"
+   ]
+  },
+  {
+   "id": "TayNinh.vn",
+   "nom": "Tây Ninh",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Tay Ninh",
+    "VIETNAM TTV11 HD TAY NINH"
+   ]
+  },
+  {
+   "id": "ThaiNguyen.vn",
+   "nom": "Thái Nguyên",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Thai Nguyen",
+    "VIETNAM TN1 HD THAI NGUYEN"
+   ]
+  },
+  {
+   "id": "ThanhHoa.vn",
+   "nom": "Thanh Hóa",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Thanh Hoa",
+    "VIETNAM TTV THANH HOA"
+   ]
+  },
+  {
+   "id": "TienGiang.vn",
+   "nom": "Tiền Giang",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Tien Giang",
+    "VIN THTG"
+   ]
+  },
+  {
+   "id": "TraVinh.vn",
+   "nom": "Trà Vinh",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Tra Vinh"
+   ]
+  },
+  {
+   "id": "TuyenQuang.vn",
+   "nom": "Tuyên Quang",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Tuyen Quang"
+   ]
+  },
+  {
+   "id": "VinhLong1.vn",
+   "nom": "Vĩnh Long 1",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Vinh Long 1"
+   ]
+  },
+  {
+   "id": "VinhPhuc.vn",
+   "nom": "Vĩnh Phúc",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Vinh Phuc"
+   ]
+  },
+  {
+   "id": "YenBai.vn",
+   "nom": "Yên Bái",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "Yen Bai"
+   ]
+  },
+  {
+   "id": "SBTN.vn",
+   "nom": "SBTN",
+   "categorie": "Vietnam › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "VietFaceTV.vn",
+   "nom": "VietFace TV",
+   "categorie": "Vietnam › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "VietTVNetwork.vn",
+   "nom": "Viet TV Network",
+   "categorie": "Vietnam › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniquelyThai.vn",
+   "nom": "Uniquely Thai",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeaTV.vn",
+   "nom": "Tea TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HoungFaTV.vn",
+   "nom": "Houng Fa TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "HOUNG FA"
+   ]
+  },
+  {
+   "id": "ThuaThienHueTV.vn",
+   "nom": "Thua Thien Hue TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "THUA THIEN HUE"
+   ]
+  },
+  {
+   "id": "ThaiBinhTV.vn",
+   "nom": "Thai Binh TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "THAI BINH"
+   ]
+  },
+  {
+   "id": "QuangTriTV.vn",
+   "nom": "Quang Tri TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "QUANG TRI"
+   ]
+  },
+  {
+   "id": "QuangBinhTV.vn",
+   "nom": "Quang Binh TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "VT QUANG BINH"
+   ]
+  },
+  {
+   "id": "PhuYenTV.vn",
+   "nom": "Phu Yen TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "PHU YEN",
+    "VIN PTP HD",
+    "PTP"
+   ]
+  },
+  {
+   "id": "NinhBinhTV.vn",
+   "nom": "Ninh Binh TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "NINH BINH"
+   ]
+  },
+  {
+   "id": "NgheAnTV.vn",
+   "nom": "Nghe An TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "NGHE AN"
+   ]
+  },
+  {
+   "id": "LangSonTV.vn",
+   "nom": "Lang Son TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "LANG SON",
+    "LS TV"
+   ]
+  },
+  {
+   "id": "KonTumTV.vn",
+   "nom": "Kon Tum TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "KON TUM"
+   ]
+  },
+  {
+   "id": "KhanhHoaTV.vn",
+   "nom": "Khanh Hoa TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "KHANH HOA"
+   ]
+  },
+  {
+   "id": "HungYenTV.vn",
+   "nom": "Hung Yen TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "HUNG YEN"
+   ]
+  },
+  {
+   "id": "HaTinhTV.vn",
+   "nom": "Ha Tinh TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "HA TINH"
+   ]
+  },
+  {
+   "id": "HanoiTV2.vn",
+   "nom": "HanoiTV2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "VT HA NOI 2"
+   ]
+  },
+  {
+   "id": "HaNamTV.vn",
+   "nom": "Ha Nam TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "HA NAM"
+   ]
+  },
+  {
+   "id": "DakLakTV.vn",
+   "nom": "Dak Lak TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "DAK LAK"
+   ]
+  },
+  {
+   "id": "CaoBangTV.vn",
+   "nom": "Cao Bang TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "CAO BANG"
+   ]
+  },
+  {
+   "id": "BinhDinhTV.vn",
+   "nom": "Binh Dinh TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BINH DINH",
+    "VT BINH ĐINH"
+   ]
+  },
+  {
+   "id": "BaRiaVungTauTV.vn",
+   "nom": "Ba Ria Vung Tau TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BA RIA VUNGTAU",
+    "VIN BRT HD"
+   ]
+  },
+  {
+   "id": "BacLieuTV.vn",
+   "nom": "Bac Lieu TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BAC LIEU"
+   ]
+  },
+  {
+   "id": "BacGiangTV.vn",
+   "nom": "Bac Giang TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BAC GIANG"
+   ]
+  },
+  {
+   "id": "AnNinhTV.vn",
+   "nom": "An Ninh TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "YouTV.vn",
+   "nom": "YouTV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VITV.vn",
+   "nom": "VITV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VietMyTV.vn",
+   "nom": "Viet My TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Viet My",
+    "VIN VIETMY"
+   ]
+  },
+  {
+   "id": "LaoSVTV.vn",
+   "nom": "Lao SV TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhmerTV.vn",
+   "nom": "Khmer TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTVCMovies.vn",
+   "nom": "HTVC Movies",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "htvc",
+   "alias": [
+    "HTVC Phim"
+   ]
+  },
+  {
+   "id": "HBTV.vn",
+   "nom": "HBTV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DhammasaphaTV.vn",
+   "nom": "Dhammasapha TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaNangTV2.vn",
+   "nom": "Da Nang TV2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "DA NANG 2"
+   ]
+  },
+  {
+   "id": "VNews.vn",
+   "nom": "V News",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "THONGTANXA",
+    "VT THONG TANXA VN HD"
+   ]
+  },
+  {
+   "id": "LaiChauTV.vn",
+   "nom": "Lai Chau TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "LAI CHÂU"
+   ]
+  },
+  {
+   "id": "HiTV.vn",
+   "nom": "HiTV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BacKanTV.vn",
+   "nom": "Bac Kan TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BẮC KẠN",
+    "B?C K?N"
+   ]
+  },
+  {
+   "id": "AnVienTV.vn",
+   "nom": "An Vien TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "AN VIÊN"
+   ]
+  },
+  {
+   "id": "VTC8.vn",
+   "nom": "VTC8",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VTC6.vn",
+   "nom": "VTC6",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VTC5.vn",
+   "nom": "VTC5",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VTC4.vn",
+   "nom": "VTC4",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VTC2.vn",
+   "nom": "VTC2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VOVTV.vn",
+   "nom": "VOV TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VinhLongTV3.vn",
+   "nom": "Vinh Long TV 3",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "VINH LONG 3"
+   ]
+  },
+  {
+   "id": "VinhLongTV2.vn",
+   "nom": "Vinh Long TV 2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "VINH LONG 2"
+   ]
+  },
+  {
+   "id": "NhanDanTV.vn",
+   "nom": "Nhan Dan TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "NHAN DAN",
+    "VIN TRUYEN HINH NHAN . HD",
+    "TRUYEN HINH NHAN ."
+   ]
+  },
+  {
+   "id": "VTC7.vn",
+   "nom": "VTC7",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "QuocHoiTV.vn",
+   "nom": "Quoc Hoi TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "QUOC HOI",
+    "VT KENH_QUOC_HOI"
+   ]
+  },
+  {
+   "id": "QuangNinhTV3.vn",
+   "nom": "Quang Ninh TV 3",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "QUANG NINH 3"
+   ]
+  },
+  {
+   "id": "BinhPhuocTV2.vn",
+   "nom": "Binh Phuoc TV 2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "BinhPhuocTV1.vn",
+   "nom": "Binh Phuoc TV 1",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BINH PHUOC 1",
+    "BÌNH PH??C",
+    "VT BINH PHUOC",
+    "BÌNH PHƯỚC"
+   ]
+  },
+  {
+   "id": "BinhDuongTV2.vn",
+   "nom": "Binh Duong TV 2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BINH DUONG 2"
+   ]
+  },
+  {
+   "id": "BinhDuongTV1.vn",
+   "nom": "Binh Duong TV 1",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BINH DUONG 1"
+   ]
+  },
+  {
+   "id": "VTC3.vn",
+   "nom": "VTC3",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VTC9.vn",
+   "nom": "VTC9",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Boomerang.vn",
+   "nom": "Boomerang",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.vn",
+   "nom": "Animal Planet",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.vn",
+   "nom": "Discovery Channel",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "HGTV.vn",
+   "nom": "HGTV",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountChannel.vn",
+   "nom": "Paramount Channel",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Paramount Network",
+    "Paramount"
+   ]
+  },
+  {
+   "id": "NationalGeographic.vn",
+   "nom": "National Geographic",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNews.vn",
+   "nom": "BBC News",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCEarth.vn",
+   "nom": "BBC Earth",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCLifestyle.vn",
+   "nom": "BBC Lifestyle",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.vn",
+   "nom": "France 24",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DW.vn",
+   "nom": "DW",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VT DW HD"
+   ]
+  },
+  {
+   "id": "TV5Monde.vn",
+   "nom": "TV5 Monde",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KIX.vn",
+   "nom": "KIX",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hits.vn",
+   "nom": "Hits",
+   "categorie": "Vietnam › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelV.vn",
+   "nom": "Channel V",
+   "categorie": "Vietnam › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DongThap1.vn",
+   "nom": "Đồng Tháp 1",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "DONG THAP 1",
+    "VIETNAM THĐT1 ĐONG THAP"
+   ]
+  },
+  {
+   "id": "HoaBinhTV.vn",
+   "nom": "Hòa Bình TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "HOA BINH"
+   ]
+  },
+  {
+   "id": "HonVietTV.vn",
+   "nom": "Hồn Việt TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "HONVIE TV"
+   ]
+  },
+  {
+   "id": "HTVCPlus.vn",
+   "nom": "HTVC+",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "htvc"
+  },
+  {
+   "id": "OhMuangLaoTV.vn",
+   "nom": "Oh Muang Lao TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Phim24h.vn",
+   "nom": "Phim 24h",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PHIM 24H (2)",
+    "VT PHIM 24H 2"
+   ]
+  },
+  {
+   "id": "PlanetEarth.vn",
+   "nom": "Planet Earth",
+   "categorie": "Vietnam › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "QuocPhong.vn",
+   "nom": "Quốc Phòng",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "QPVN"
+   ]
+  },
+  {
+   "id": "SChannel.vn",
+   "nom": "S Channel",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SCTV6.vn",
+   "nom": "SCTV6",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SCTV6 -Fim 360"
+   ]
+  },
+  {
+   "id": "TVViet.vn",
+   "nom": "TV Viet",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VGNTV.vn",
+   "nom": "VGN TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "(TO) VGNTV"
+   ]
+  },
+  {
+   "id": "VienThaoTV.vn",
+   "nom": "Viên Thao TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTV4.vn",
+   "nom": "HTV4",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelLiving.vn",
+   "nom": "Travel Living",
+   "categorie": "Vietnam › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Yeah1Family.vn",
+   "nom": "Yeah1 Family",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "YEAH1 FAMILY VTC 4",
+    "VT VTVCAB 17 - YEAH1 FAMILY"
+   ]
+  },
+  {
+   "id": "VTVcab12StyleTV.vn",
+   "nom": "VTVcab 12 StyleTV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "VTVcab19Film.vn",
+   "nom": "VTVcab 19 Film",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "vtvcab",
+   "alias": [
+    "VTVcab 19 - Kênh Film TV"
+   ]
+  },
+  {
+   "id": "VTVcab2PhimViet.vn",
+   "nom": "VTVcab 2 Phim Việt",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "VTVcab20VFamily.vn",
+   "nom": "VTVcab 20 V Family",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "VTVcab22LifeTV.vn",
+   "nom": "VTVcab 22 Life TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "VTVcab4Vanhoa.vn",
+   "nom": "VTVcab 4 Văn hóa",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "VTVcab8Bibi.vn",
+   "nom": "VTVcab 8 Bibi",
+   "categorie": "Vietnam › Jeunesse",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "VTVcab9InfoTV.vn",
+   "nom": "VTVcab 9 InfoTV",
+   "categorie": "Vietnam › Info",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "VTVcab10OnCine.vn",
+   "nom": "VTVcab 10 On Cine",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "VTVcab13VTVHyundai.vn",
+   "nom": "VTVcab 13 VTV Hyundai",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "vtvcab"
+  },
+  {
+   "id": "HTVTheThao.vn",
+   "nom": "HTV Thể Thao",
+   "categorie": "Vietnam › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIN THE THAO"
+   ]
+  },
+  {
+   "id": "HTVCCaNhac.vn",
+   "nom": "HTVC Ca Nhạc",
+   "categorie": "Vietnam › Musique",
+   "bouquet": "htvc",
+   "alias": [
+    "HTVCCANHC"
+   ]
+  },
+  {
+   "id": "HTVCPhimTruyen.vn",
+   "nom": "HTVC Phim Truyện",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "htvc",
+   "alias": [
+    "HTVCPHIMTRUYN"
+   ]
+  },
+  {
+   "id": "Hue.vn",
+   "nom": "Huế",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VinhLong4.vn",
+   "nom": "Vĩnh Long 4",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "VNHLONG4"
+   ]
+  },
+  {
+   "id": "DaNang.vn",
+   "nom": "Đà Nẵng",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "?À N?NG"
+   ]
+  },
+  {
+   "id": "DacNong.vn",
+   "nom": "Đắc Nông",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DakLak.vn",
+   "nom": "Đắk Lắk",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LongAn.vn",
+   "nom": "Long An",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "VIN LA 34 VIET",
+    "VIN LA34 HD",
+    "LA34"
+   ]
+  },
+  {
+   "id": "VTC10.vn",
+   "nom": "VTC10",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTC11.vn",
+   "nom": "VTC11",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTC14.vn",
+   "nom": "VTC14",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTC16.vn",
+   "nom": "VTC16",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV.vn",
+   "nom": "ATV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTC7TodayTV.vn",
+   "nom": "VTC7 - Today TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "VTVTC7TODAYTV"
+   ]
+  },
+  {
+   "id": "HtvcHmongTVNetwork.vn",
+   "nom": "Htvc Hmong TV Network",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "htvc"
+  },
+  {
+   "id": "VGNTV2.vn",
+   "nom": "VGN TV 2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VietNewsSaigon.vn",
+   "nom": "VietNews Saigon",
+   "categorie": "Vietnam › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarWorld.vn",
+   "nom": "Star World",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "STAR WORLD (BEAM EAST)",
+    "VIN STAR WORLD BEAM EAST"
+   ]
+  },
+  {
+   "id": "Pntv.vn",
+   "nom": "Pntv",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoThaiUSTV.vn",
+   "nom": "Lao-Thai US TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoHeritageFoundationTV.vn",
+   "nom": "Lao Heritage Foundation TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HmongUSATV.vn",
+   "nom": "HmongUSA TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HmongTVNetwork.vn",
+   "nom": "Hmong TV Network",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANTVCineM.vn",
+   "nom": "ANTV Cine M",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Woman.vn",
+   "nom": "Woman",
+   "categorie": "Vietnam › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Thtv.vn",
+   "nom": "Thtv",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "THTV HD (TRÀ VINH)"
+   ]
+  },
+  {
+   "id": "DNRTV2.vn",
+   "nom": "ĐNRTV2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "ĐNRTV2 HD (ĐỒNG NAI)"
+   ]
+  },
+  {
+   "id": "DN1RTV.vn",
+   "nom": "DN1 RTV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvietNetwork.vn",
+   "nom": "Tviet Network",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VIETV.vn",
+   "nom": "VIE TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "YSTV.vn",
+   "nom": "Y STV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SupremeMasterTV.vn",
+   "nom": "Supreme Master TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SigonTV.vn",
+   "nom": "Sigon TV",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxsportAsia.vn",
+   "nom": "Foxsport Asia",
+   "categorie": "Vietnam › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FOXSPORT ASIA (SLING TV)"
+   ]
+  },
+  {
+   "id": "VTC6Vtvcab11.vn",
+   "nom": "VTC 6 Vtvcab 11",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "QTV1.vn",
+   "nom": "QTV 1",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "VIETNAM QTV1 QUANG NINH"
+   ]
+  },
+  {
+   "id": "MOV.vn",
+   "nom": "MOV",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MOV TV",
+    "VIET MOV"
+   ]
+  },
+  {
+   "id": "BTV2.vn",
+   "nom": "BTV2",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TruyenHinhCaliToday.vn",
+   "nom": "Truyen Hinh Cali Today",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DakNong.vn",
+   "nom": "Đắk Nông",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "??C NÔNG"
+   ]
+  },
+  {
+   "id": "BTV10.vn",
+   "nom": "BTV10",
+   "categorie": "Vietnam › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BTV 10 (NCM)",
+    "VT BTV 10 NCM"
+   ]
+  },
+  {
+   "id": "BTV4IMovie.vn",
+   "nom": "BTV4 iMovie",
+   "categorie": "Vietnam › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VT BTV 4 IMOVIE HD",
+    "VIN IMOVIE"
+   ]
+  },
+  {
+   "id": "BTV6VietTeen.vn",
+   "nom": "BTV6 Viet Teen",
+   "categorie": "Vietnam › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "VT BTV 6 VIET TEEN"
+   ]
+  },
+  {
+   "id": "FBNC.vn",
+   "nom": "FBNC",
+   "categorie": "Vietnam › Info",
+   "bouquet": "general",
+   "alias": [
+    "VIN FBNC",
+    "VT FBNC HD"
+   ]
+  },
+  {
+   "id": "LaoNetTV.vn",
+   "nom": "Lao Net TV",
+   "categorie": "Vietnam › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "VIN LAO NET TV HD"
+   ]
+  },
+  {
+   "id": "CTVCaMau.vn",
+   "nom": "CTV Cà Mau",
+   "categorie": "Vietnam › Provinces",
+   "bouquet": "regions",
+   "alias": [
+    "CAMAU",
+    "VT CA MAU"
+   ]
+  },
+  {
+   "id": "Vietnews.vn",
+   "nom": "Vietnews",
+   "categorie": "Vietnam › Info",
+   "bouquet": "general",
+   "alias": [
+    "VIN VIETNEWS"
+   ]
+  },
+  {
+   "id": "VTVcab1VieGiaiTri.vn",
+   "nom": "VTVcab 1 Vie Giải Trí",
+   "categorie": "Vietnam › Divertissement",
+   "bouquet": "vtvcab",
+   "alias": [
+    "VT VTVCAB 1 - VIE GIAI TRI SD"
+   ]
+  },
+  {
+   "id": "Yeah1TV.vn",
+   "nom": "Yeah1 TV",
+   "categorie": "Vietnam › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VT VTVCAB 17 - YEAH1 TV"
+   ]
+  }
+ ],
+ "editions": []
+}

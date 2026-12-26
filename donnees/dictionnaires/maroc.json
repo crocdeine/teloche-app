@@ -1,0 +1,947 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "MA",
+ "nom": "Maroc",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Maroc, Wikipédia)"
+ ],
+ "explication": "Chaînes marocaines. Une ligne est cherchée ici quand sa liste porte « MA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "AlAoula.ma",
+   "nom": "Al Aoula",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Oula",
+    "Al Aoula Inter",
+    "Al Oula Inter",
+    "TNT Al Oula",
+    "TNT Al Aoula",
+    "TNT AL OULA INTER",
+    "TNT AL Aoula INTER",
+    "Al Aoula Tnt",
+    "AL AOULA INT",
+    "Al Aoula L",
+    "ALOULA MAROC",
+    "AL AOULA MAROC HD"
+   ]
+  },
+  {
+   "id": "LaayouneTV.ma",
+   "nom": "Laâyoune TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Laayoune TV",
+    "Al Aoula Laayoune",
+    "Al Oula Laayoune",
+    "Al Aoula Laayoune TV",
+    "Laâyoune",
+    "LAAYOUN TV",
+    "AL AOULA LAAYOUN",
+    "AL AOULA LAYOUNE",
+    "VIP LAAYOUNE TV"
+   ]
+  },
+  {
+   "id": "2M.ma",
+   "nom": "2M",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "2M Maroc",
+    "2M Maroc National",
+    "TNT 2M Maroc",
+    "TNT 2M",
+    "2M NATIONAL",
+    "2M NATIOANL",
+    "MA - 2M TV HEVC"
+   ]
+  },
+  {
+   "id": "AlMaghribia.ma",
+   "nom": "Al Maghribia",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TNT Al Maghribia",
+    "Al Maghribia TNT",
+    "AL MAGHRABIA",
+    "MAGHRIBIA",
+    "MA AL MAGHARIBIA - NEWS MAROC FHD",
+    "MA AL MAGHARIBIA - TV5 MAROC HD",
+    "MA MAGHRIBIA ALIKHBARIA",
+    "MA AL MAGHRIBIA ALIKHBARIA 4K"
+   ]
+  },
+  {
+   "id": "Assadissa.ma",
+   "nom": "Assadissa",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TNT Assadissa",
+    "Assadissa Tnt",
+    "ASSADISSA MOROC",
+    "ASSADISSA MAROC"
+   ]
+  },
+  {
+   "id": "Tamazight.ma",
+   "nom": "Tamazight",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tamazight TV",
+    "TNT Tamazight",
+    "TV TAMAZIGHT",
+    "Tamazight HD (SP)",
+    "RTM8 TAMAZIGHE",
+    "TV8 MAROC TAMAZIGHT",
+    "VIP RTM8 TAMAZIGHE"
+   ]
+  },
+  {
+   "id": "Medi1TV.ma",
+   "nom": "Medi 1 TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Medi1 TV",
+    "Medi1 TV Maghreb",
+    "TNT Medi 1 TV",
+    "Medi1TV",
+    "MEDI 1 MAGHREB",
+    "Medi 1 Maghreb TV",
+    "TNT MEDI 1",
+    "MEDI 1"
+   ]
+  },
+  {
+   "id": "M24.ma",
+   "nom": "M24",
+   "categorie": "Maroc › Information",
+   "bouquet": "general",
+   "alias": [
+    "M24 Maroc",
+    "M24 TV",
+    "NEWS M24 Morocco"
+   ]
+  },
+  {
+   "id": "Arryadia.ma",
+   "nom": "Arryadia",
+   "categorie": "Maroc › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Arriadia",
+    "Arryadia TNT",
+    "Arriadia TNT",
+    "TNT Arryadia",
+    "Arryadia Live",
+    "TNT ARRIADIA",
+    "ARRYADIA TNT LQ *LOCAL*",
+    "MA ARRIADIA MAROC FHD",
+    "MA- ARRIADIA HD TNT LOW",
+    "MA- ARRIADIA HD LOW"
+   ]
+  },
+  {
+   "id": "ChadaTV.ma",
+   "nom": "Chada TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Chada Tv HD (SP)"
+   ]
+  },
+  {
+   "id": "Medi1TVAfrique.ma",
+   "nom": "Medi1TV Afrique",
+   "categorie": "Maroc › Information",
+   "bouquet": "general",
+   "alias": [
+    "VIP MEDI 1 TV AFRIQUE"
+   ]
+  },
+  {
+   "id": "2MMonde.ma",
+   "nom": "2M Monde",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "2M MONDE (SP)",
+    "VIP 2M TV"
+   ]
+  },
+  {
+   "id": "Athaqafia.ma",
+   "nom": "Athaqafia",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL THAQAFIA",
+    "MA ARRABIAA ATHAQAFIA HD",
+    "Arrabiaa",
+    "TNT Arrabiaa",
+    "TNT ARRABIA",
+    "ARRABIA",
+    "Arrabiaa HD (SP)"
+   ]
+  },
+  {
+   "id": "AlOnsTV.ma",
+   "nom": "Al Ons TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL ONS",
+    "AL ONS TV (SP)"
+   ]
+  },
+  {
+   "id": "Medi1TVArabic.ma",
+   "nom": "Medi1TV Arabic",
+   "categorie": "Maroc › Information",
+   "bouquet": "general",
+   "alias": [
+    "MEDI1 TV ARABIC ᴴᴰ  (SP)"
+   ]
+  },
+  {
+   "id": "TeleMaroc.ma",
+   "nom": "Tele Maroc",
+   "categorie": "Maroc › Information",
+   "bouquet": "general",
+   "alias": [
+    "Tele Moroc",
+    "Tele Maroc HD (SP)"
+   ]
+  },
+  {
+   "id": "ArryadiaHD3.ma",
+   "nom": "Arryadia HD3",
+   "categorie": "Maroc › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ARRYADIA HD 3",
+    "ARRIADIA 3",
+    "ARRIYADIA HD3",
+    "ARRYADIA 3 TV"
+   ]
+  },
+  {
+   "id": "ArryadiaHD2.ma",
+   "nom": "Arryadia HD2",
+   "categorie": "Maroc › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ARRYADIA HD 2",
+    "ARRIYADIA HD2",
+    "Arriadia HD 2"
+   ]
+  },
+  {
+   "id": "ArryadiaHD1.ma",
+   "nom": "Arryadia HD1",
+   "categorie": "Maroc › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ARRYADIA HD 1",
+    "ARRIYADIA HD1",
+    "Arriadia HD 1"
+   ]
+  },
+  {
+   "id": "MaMedi1Plus6h.ma",
+   "nom": "Ma| Medi 1 (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MA| MEDI 1 TV +6H"
+   ]
+  },
+  {
+   "id": "MaTamazightPlus6h.ma",
+   "nom": "Ma| Tamazight (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaAssadissaPlus6h.ma",
+   "nom": "Ma| Assadissa (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaAlMaghribiaPlus6h.ma",
+   "nom": "Ma| Al Maghribia (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaArrabiaaPlus6h.ma",
+   "nom": "Ma| Arrabiaa (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaArriadiaPlus6h.ma",
+   "nom": "Ma| Arriadia (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaArryadiaPlus6h.ma",
+   "nom": "Ma| Arryadia (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ma2MMarocPlus6h.ma",
+   "nom": "Ma| 2M Maroc (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaAlOulaInterPlus6h.ma",
+   "nom": "Ma| Al Oula Inter (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaAlOulaPlus6h.ma",
+   "nom": "Ma| Al Oula (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "M24Plus6h.ma",
+   "nom": "M24 (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MAM24 +6H",
+    "M24 MAROC +6H"
+   ]
+  },
+  {
+   "id": "ChadaFmPlus6h.ma",
+   "nom": "Chada Fm (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MACHADA FM TV +6H",
+    "Chada FM TV (+6 h)"
+   ]
+  },
+  {
+   "id": "TeleMarocPlus6h.ma",
+   "nom": "Tele Maroc (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MATELE MAROC +6H"
+   ]
+  },
+  {
+   "id": "LaayounePlus6h.ma",
+   "nom": "Laayoune (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MALAAYOUNE HD +6H"
+   ]
+  },
+  {
+   "id": "AlMaghrabiaPlus6h.ma",
+   "nom": "Al Maghrabia (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MAAL MAGHRABIA HD +6H"
+   ]
+  },
+  {
+   "id": "AlAoulaPlus6h.ma",
+   "nom": "Al Aoula (+6 h)",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MAAL AOULA FHD +6H",
+    "Al Aoula Inter 4K +6H"
+   ]
+  },
+  {
+   "id": "AtlasMusic.ma",
+   "nom": "Atlas Music",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChleuhMusic.ma",
+   "nom": "Chleuh Music",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general",
+   "alias": [
+    "CHLEU7 MUSIC"
+   ]
+  },
+  {
+   "id": "ForjaTV.ma",
+   "nom": "Forja TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JbalaMusic.ma",
+   "nom": "Jbala Music",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhalijiMusic.ma",
+   "nom": "Khaliji Music",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Medi1Afrique.ma",
+   "nom": "Medi1 Afrique",
+   "categorie": "Maroc › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SharkiMusic.ma",
+   "nom": "Sharki Music",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopmaxMovies.ma",
+   "nom": "Topmax Movies",
+   "categorie": "Maroc › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BikeChannel.ma",
+   "nom": "Bike Channel",
+   "categorie": "Maroc › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TamazightTVMaroc.ma",
+   "nom": "Tamazight TV Maroc",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TAMAZIGHT MOROC",
+    "TAMAZIGHT MAROC"
+   ]
+  },
+  {
+   "id": "ArryadiaOlympics.ma",
+   "nom": "Arryadia Olympics",
+   "categorie": "Maroc › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ARRYADIA OLYMPICS HD (SP)"
+   ]
+  },
+  {
+   "id": "TV5.ma",
+   "nom": "TV5",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MA TV 5 MONDE"
+   ]
+  },
+  {
+   "id": "CanalAtlas.ma",
+   "nom": "Canal Atlas",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal Atlas TV",
+    "Canal Atlas TV (SP)"
+   ]
+  },
+  {
+   "id": "AlAoulaMarocTNT.ma",
+   "nom": "Al Aoula Maroc TNT",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "2MTNT.ma",
+   "nom": "2M TNT",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "2M Tnt (SP)"
+   ]
+  },
+  {
+   "id": "Medi1ArabicTV.ma",
+   "nom": "Medi 1 Arabic TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MA MEDI1 ARABIC HD"
+   ]
+  },
+  {
+   "id": "TNTAlAoulaLayoune.ma",
+   "nom": "TNT Al Aoula Layoune",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TNT Al Aoula Laayoune"
+   ]
+  },
+  {
+   "id": "AflamTV7.ma",
+   "nom": "Aflam TV 7",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Aflam 7",
+    "AFLAM TV 7 MAROC",
+    "AFLAM 7 LOCAL"
+   ]
+  },
+  {
+   "id": "MEDI1TVMaroc.ma",
+   "nom": "MEDI1 TV Maroc",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AssadissaTVMaroc.ma",
+   "nom": "Assadissa TV Maroc",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AthaqafiaTVMaroc.ma",
+   "nom": "Athaqafia TV Maroc",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArryadiaTVMaroc.ma",
+   "nom": "Arryadia TV Maroc",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlAoulaTVMaroc.ma",
+   "nom": "Al Aoula TV Maroc",
+   "categorie": "Maroc › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsMaroc.ma",
+   "nom": "News Maroc",
+   "categorie": "Maroc › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "PopMasrahiyatTelemaroc.ma",
+   "nom": "Pop Masrahiyat Telemaroc",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTAflam7.ma",
+   "nom": "TNT Aflam 7",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Medi1TVArab.ma",
+   "nom": "Medi 1 TV Arab",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTAlOulaLayoune.ma",
+   "nom": "TNT Al Oula Layoune",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "2MTNT4.ma",
+   "nom": "2M TNT -4",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KabbourTV.ma",
+   "nom": "Kabbour TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kabbour TV (SP)"
+   ]
+  },
+  {
+   "id": "HdidanTv.ma",
+   "nom": "Hdidan Tv",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hdidan Tv (SP)"
+   ]
+  },
+  {
+   "id": "ELJEMTv.ma",
+   "nom": "EL JEM Tv",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EL JEM Tv (SP)"
+   ]
+  },
+  {
+   "id": "ChoumichaTV.ma",
+   "nom": "Choumicha TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Choumicha TV  (SP)"
+   ]
+  },
+  {
+   "id": "AmouddouTV.ma",
+   "nom": "Amouddou TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Amouddou TV (SP)"
+   ]
+  },
+  {
+   "id": "TamazightTnt.ma",
+   "nom": "Tamazight Tnt",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tamazight Tnt (SP)"
+   ]
+  },
+  {
+   "id": "MBC5Maghreb.ma",
+   "nom": "MBC 5 Maghreb",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MBC 5 Maghreb (SP)"
+   ]
+  },
+  {
+   "id": "MCG24TV.ma",
+   "nom": "MCG24TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShawariqTV.ma",
+   "nom": "ShawariqTV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArriadiaLiveTNT.ma",
+   "nom": "Arriadia Live TNT",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Assabia7TV.ma",
+   "nom": "Assabia 7 TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTAssabia.ma",
+   "nom": "TNT Assabia",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "2MMarocTNT.ma",
+   "nom": "2M Maroc TNT",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTAthaqafia.ma",
+   "nom": "TNT Athaqafia",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Arrabiaa TNT"
+   ]
+  },
+  {
+   "id": "SBTTVDifusora.ma",
+   "nom": "SBT TV Difusora",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Assabia.ma",
+   "nom": "Assabia",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ASSABIA TV",
+    "AL ASSABIA"
+   ]
+  },
+  {
+   "id": "AssabiaAflam.ma",
+   "nom": "Assabia Aflam",
+   "categorie": "Maroc › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ASSABIAA AFLAM"
+   ]
+  },
+  {
+   "id": "ElHikma.ma",
+   "nom": "El Hikma",
+   "categorie": "Maroc › Religion",
+   "bouquet": "general",
+   "alias": [
+    "EL HIKMA TV"
+   ]
+  },
+  {
+   "id": "MBC5Maroc.ma",
+   "nom": "MBC 5 Maroc",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SNRTTV.ma",
+   "nom": "SNRT TV",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP SNRT TV"
+   ]
+  },
+  {
+   "id": "AlMagharibia2.ma",
+   "nom": "Al Magharibia 2",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlAoulaInternational.ma",
+   "nom": "Al Aoula International",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTM",
+    "ZAP AL AOULA INTERNACIONAL"
+   ]
+  },
+  {
+   "id": "AlAoulaTNT12H.ma",
+   "nom": "Al Aoula TNT -12H",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MA ALOULA TNT -12H"
+   ]
+  },
+  {
+   "id": "AlAoulaTNT2H.ma",
+   "nom": "Al Aoula TNT -2H",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MA ALOULA TNT -2H"
+   ]
+  },
+  {
+   "id": "AlAoulaTNT4H.ma",
+   "nom": "Al Aoula TNT -4H",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MA ALOULA TNT -4H"
+   ]
+  },
+  {
+   "id": "AlAoulaTNT8H.ma",
+   "nom": "Al Aoula TNT -8H",
+   "categorie": "Maroc › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MA ALOULA TNT -8H"
+   ]
+  },
+  {
+   "id": "AlAoulaMiddleEast.ma",
+   "nom": "Al Aoula Middle East",
+   "categorie": "Maroc › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MA AL AOULA MIDDLE EAST FHD"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "Arryadia12h.ma",
+   "parent": "Arryadia.ma",
+   "nom": "Arryadia (−12 h)",
+   "alias": [
+    "ARRIADIA |-12H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Arryadia8h.ma",
+   "parent": "Arryadia.ma",
+   "nom": "Arryadia (−8 h)",
+   "alias": [
+    "ARRIADIA |-8H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Arryadia4h.ma",
+   "parent": "Arryadia.ma",
+   "nom": "Arryadia (−4 h)",
+   "alias": [
+    "ARRIADIA |-4H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Arryadia2h.ma",
+   "parent": "Arryadia.ma",
+   "nom": "Arryadia (−2 h)",
+   "alias": [
+    "ARRIADIA |-2H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Medi1TV12h.ma",
+   "parent": "Medi1TV.ma",
+   "nom": "Medi 1 TV (−12 h)",
+   "alias": [
+    "MEDI1 |-12H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Medi1TV8h.ma",
+   "parent": "Medi1TV.ma",
+   "nom": "Medi 1 TV (−8 h)",
+   "alias": [
+    "MEDI1 |-8H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Medi1TV4h.ma",
+   "parent": "Medi1TV.ma",
+   "nom": "Medi 1 TV (−4 h)",
+   "alias": [
+    "MEDI1 |-4H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Medi1TV2h.ma",
+   "parent": "Medi1TV.ma",
+   "nom": "Medi 1 TV (−2 h)",
+   "alias": [
+    "MEDI1 |-2H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "2MTNT12h.ma",
+   "parent": "2MTNT.ma",
+   "nom": "2M TNT (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "2MTNT8h.ma",
+   "parent": "2MTNT.ma",
+   "nom": "2M TNT (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "2MTNT4h.ma",
+   "parent": "2MTNT.ma",
+   "nom": "2M TNT (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "2MTNT2h.ma",
+   "parent": "2MTNT.ma",
+   "nom": "2M TNT (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "ArrabiaaPlus6h.ma",
+   "parent": "Athaqafia.ma",
+   "nom": "Arrabiaa (+6 h)",
+   "alias": [
+    "ARRABIA FHD +6"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMaghribia12h.ar",
+   "parent": "AlMaghribia.ma",
+   "nom": "Al Maghribia (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMaghribia8h.ar",
+   "parent": "AlMaghribia.ma",
+   "nom": "Al Maghribia (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMaghribia4h.ar",
+   "parent": "AlMaghribia.ma",
+   "nom": "Al Maghribia (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMaghribia2h.ar",
+   "parent": "AlMaghribia.ma",
+   "nom": "Al Maghribia (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  }
+ ]
+}

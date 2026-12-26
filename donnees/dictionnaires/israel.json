@@ -1,0 +1,3115 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "IL",
+ "nom": "Israël",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Israël, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Israël : Kan, Keshet, Reshet, chaînes des bouquets Hot et Yes, sport. Une ligne est cherchée ici quand le pays de sa liste est Israël (« IL| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "yes",
+   "nom": "yes"
+  },
+  {
+   "id": "hot",
+   "nom": "HOT"
+  },
+  {
+   "id": "sport5",
+   "nom": "Sport 5"
+  },
+  {
+   "id": "charlton",
+   "nom": "Sport 1 à 4"
+  },
+  {
+   "id": "one",
+   "nom": "ONE"
+  },
+  {
+   "id": "freetv",
+   "nom": "FreeTV"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Kan11.il",
+   "nom": "Kan 11",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kan",
+    "Channel 11",
+    "Kan 11 Israel",
+    "YES CHANNEL 11 KAN",
+    "SCREEN TV 11 HD",
+    "YES 11 HD",
+    "11",
+    "11 Kan",
+    "KAN 11 BOX ᴴᴰ (WORLD CUP 2026)"
+   ]
+  },
+  {
+   "id": "Keshet12.il",
+   "nom": "Keshet 12",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 12",
+    "Keshet",
+    "Mako",
+    "HOT Keshet 12",
+    "YES CHANNEL 12 KESHET",
+    "SCREEN TV 12 HD",
+    "YES 12 HD",
+    "12KESHET",
+    "TV YES 12 KESHET"
+   ]
+  },
+  {
+   "id": "Reshet13.il",
+   "nom": "Reshet 13",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 13",
+    "Arutz 13",
+    "HOT Reshet 13",
+    "YES CHANNEL 13 RESHET",
+    "SCREEN TV 13 HD",
+    "YES 13 HD",
+    "13",
+    "TV YES 13 RESHET"
+   ]
+  },
+  {
+   "id": "Channel14.il",
+   "nom": "Channel 14",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Now 14",
+    "Arutz 14",
+    "YES CHANNEL 14",
+    "SCREEN TV 14 HD",
+    "YES 14 HD",
+    "14",
+    "CELLCOM TV NOW"
+   ]
+  },
+  {
+   "id": "Channel9.il",
+   "nom": "Channel 9",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Israel Plus",
+    "YES CHANNEL 9",
+    "HOT Channel 9",
+    "YES 9 HD",
+    "9"
+   ]
+  },
+  {
+   "id": "Channel24.il",
+   "nom": "Channel 24",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Music 24",
+    "YES MUSIC 24",
+    "YES CHANNEL 24",
+    "SCREEN TV 24 HD",
+    "PARTNER TV 24 HD",
+    "YES 24 HD",
+    "24"
+   ]
+  },
+  {
+   "id": "i24NEWS.il",
+   "nom": "i24NEWS",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "i24",
+    "i24 News",
+    "i24NEWS TV",
+    "YES I24 NEWS",
+    "I24 News French",
+    "I24 NEWS FRANCE"
+   ]
+  },
+  {
+   "id": "KnessetChannel.il",
+   "nom": "Knesset Channel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 99",
+    "YES KNESET",
+    "YES KNSEET",
+    "KNSSET",
+    "Knesset",
+    "TV YES KNEEST 33",
+    "YES KNEEST 33"
+   ]
+  },
+  {
+   "id": "Hop.il",
+   "nom": "Hop!",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hop",
+    "Hot Hop"
+   ]
+  },
+  {
+   "id": "Hidabroot.il",
+   "nom": "Hidabroot",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hidabroot Channel",
+    "HADBROIT",
+    "CHANNAL 97"
+   ]
+  },
+  {
+   "id": "Hot3.il",
+   "nom": "Hot 3",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotCinema1.il",
+   "nom": "Hot Cinema 1",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotCinema2.il",
+   "nom": "Hot Cinema 2",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotCinema3.il",
+   "nom": "Hot Cinema 3",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotCinema4.il",
+   "nom": "Hot Cinema 4",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotHBO.il",
+   "nom": "Hot HBO",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotZone.il",
+   "nom": "Hot Zone",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot",
+   "alias": [
+    "Zone"
+   ]
+  },
+  {
+   "id": "HotReality.il",
+   "nom": "Hot Reality",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotComedyCentral.il",
+   "nom": "Hot Comedy Central",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotBollywood.il",
+   "nom": "Hot Bollywood",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot",
+   "alias": [
+    "HOT BOLYWOOD"
+   ]
+  },
+  {
+   "id": "HotKids.il",
+   "nom": "Hot Kids",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot",
+   "alias": [
+    "HOT KIDZ"
+   ]
+  },
+  {
+   "id": "HotTurkishDrama1.il",
+   "nom": "Hot Turkish Drama 1",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotTurkishDrama2.il",
+   "nom": "Hot Turkish Drama 2",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot",
+   "alias": [
+    "TURKISH DRAMA 2"
+   ]
+  },
+  {
+   "id": "HotTurkishDrama3.il",
+   "nom": "Hot Turkish Drama 3",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot",
+   "alias": [
+    "TURKISH DRAMA 3",
+    "URKISH DRAMA 3"
+   ]
+  },
+  {
+   "id": "HotVivaPremium.il",
+   "nom": "Hot Viva Premium",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotEntertainment.il",
+   "nom": "Hot Entertainment",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot",
+   "alias": [
+    "HOT Israel Entertaiment"
+   ]
+  },
+  {
+   "id": "HotDIY.il",
+   "nom": "Hot DIY",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot"
+  },
+  {
+   "id": "Viva.il",
+   "nom": "Viva",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot",
+   "alias": [
+    "Viva+",
+    "Viva Plus",
+    "yes Viva PLUS",
+    "HOT Viva Plus",
+    "YES VIVA FHD"
+   ]
+  },
+  {
+   "id": "Yamtihoni.il",
+   "nom": "Yamtihoni",
+   "categorie": "Israël › Hot",
+   "bouquet": "hot",
+   "alias": [
+    "Hot Yamtihoni+",
+    "Yam Tihoni",
+    "HOT YAM TICHONI +",
+    "YES YAM TIHONI FHD",
+    "HE YAM TICHONI +"
+   ]
+  },
+  {
+   "id": "YesMoviesAction.il",
+   "nom": "Yes Movies Action",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesMoviesComedy.il",
+   "nom": "Yes Movies Comedy",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesMoviesDrama.il",
+   "nom": "Yes Movies Drama",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesMoviesKids.il",
+   "nom": "Yes Movies Kids",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesDrama.il",
+   "nom": "Yes Drama",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes",
+   "alias": [
+    "YES TV  DRAMA"
+   ]
+  },
+  {
+   "id": "YesAction.il",
+   "nom": "Yes Action",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes",
+   "alias": [
+    "YES TV ACTION"
+   ]
+  },
+  {
+   "id": "YesComedy.il",
+   "nom": "Yes Comedy",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes",
+   "alias": [
+    "YES TV COMEDY"
+   ]
+  },
+  {
+   "id": "YesOne.il",
+   "nom": "Yes One",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes",
+   "alias": [
+    "TV YES ONE 1",
+    "YES ONE 1"
+   ]
+  },
+  {
+   "id": "YesOne2.il",
+   "nom": "Yes One 2",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes",
+   "alias": [
+    "One 2"
+   ]
+  },
+  {
+   "id": "YesDocu.il",
+   "nom": "Yes Docu",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes",
+   "alias": [
+    "YES DOCU 4H"
+   ]
+  },
+  {
+   "id": "YesHistory.il",
+   "nom": "Yes History",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesDiscovery.il",
+   "nom": "Yes Discovery",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesTVFamily.il",
+   "nom": "Yes TV Family",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "Sport1.il",
+   "nom": "Sport 1",
+   "categorie": "Israël › Sport",
+   "bouquet": "charlton",
+   "alias": [
+    "Sport1 Israel",
+    "HOT Sport 1"
+   ]
+  },
+  {
+   "id": "Sport2.il",
+   "nom": "Sport 2",
+   "categorie": "Israël › Sport",
+   "bouquet": "charlton",
+   "alias": [
+    "HOT Sport 2"
+   ]
+  },
+  {
+   "id": "Sport3.il",
+   "nom": "Sport 3",
+   "categorie": "Israël › Sport",
+   "bouquet": "charlton",
+   "alias": [
+    "HOT Sport 3"
+   ]
+  },
+  {
+   "id": "Sport4.il",
+   "nom": "Sport 4",
+   "categorie": "Israël › Sport",
+   "bouquet": "charlton",
+   "alias": [
+    "HOT Sport 4"
+   ]
+  },
+  {
+   "id": "Sport5.il",
+   "nom": "Sport 5",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5",
+   "alias": [
+    "Sport5",
+    "HOT SPORT 5",
+    "5"
+   ]
+  },
+  {
+   "id": "Sport5Plus.il",
+   "nom": "Sport 5+",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5",
+   "alias": [
+    "Sport 5 Plus",
+    "YES SPORT 5 PLUS",
+    "HOT SPORT 5 PLUS",
+    "YES SPORT 5 PLUS LIVE"
+   ]
+  },
+  {
+   "id": "Sport5Gold.il",
+   "nom": "Sport 5 Gold",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5",
+   "alias": [
+    "YES SPORT 5 GOLD",
+    "HOT SPORT 5 GOLD"
+   ]
+  },
+  {
+   "id": "Sport5Live.il",
+   "nom": "Sport 5 Live",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5",
+   "alias": [
+    "YES SPORT 5 LIVE",
+    "SPORT LIVE 5",
+    "HOT SPORT 5 LIVE",
+    "Sport 5+ Live"
+   ]
+  },
+  {
+   "id": "One.il",
+   "nom": "One",
+   "categorie": "Israël › Sport",
+   "bouquet": "one",
+   "alias": [
+    "One 1"
+   ]
+  },
+  {
+   "id": "YesSport1.il",
+   "nom": "Yes Sport 1",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes",
+   "alias": [
+    "YES SPORT 1 TO GO"
+   ]
+  },
+  {
+   "id": "YesSport2.il",
+   "nom": "Yes Sport 2",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes",
+   "alias": [
+    "YES SPORT 2 TO GO"
+   ]
+  },
+  {
+   "id": "YesSport3.il",
+   "nom": "Yes Sport 3",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesSport4.il",
+   "nom": "Yes Sport 4",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesSport5.il",
+   "nom": "Yes Sport 5",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes",
+   "alias": [
+    "YES 5 SPORT"
+   ]
+  },
+  {
+   "id": "Junior.il",
+   "nom": "Junior",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Yes Junior",
+    "HOT Junior",
+    "JOUNIR",
+    "JUNIOR FREE"
+   ]
+  },
+  {
+   "id": "Luli.il",
+   "nom": "Luli",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoodLife.il",
+   "nom": "Good Life",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Yes Good Life",
+    "Yes GoodLife"
+   ]
+  },
+  {
+   "id": "HomePlus.il",
+   "nom": "Home Plus",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "YES HOME PLUS",
+    "Home +",
+    "YES-HOME +"
+   ]
+  },
+  {
+   "id": "FoodChannel.il",
+   "nom": "Food Channel",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Yes Food Channel",
+    "USA - ASIAN FOOD CHANNEL HD"
+   ]
+  },
+  {
+   "id": "EgoTotal.il",
+   "nom": "Ego Total",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "YES EGO TOTAL",
+    "Yego Total"
+   ]
+  },
+  {
+   "id": "Zoom.il",
+   "nom": "Zoom",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Zoom TV"
+   ]
+  },
+  {
+   "id": "HalaTV.il",
+   "nom": "Hala TV",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "YES HALA TV",
+    "YES-HALA"
+   ]
+  },
+  {
+   "id": "HBO.il",
+   "nom": "HBO",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.il",
+   "nom": "HBO 2",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.il",
+   "nom": "HBO 3",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.il",
+   "nom": "Cinemax",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.il",
+   "nom": "Cinemax 2",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.il",
+   "nom": "AXN",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.il",
+   "nom": "AXN Black",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.il",
+   "nom": "AXN White",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.il",
+   "nom": "AXN Spin",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.il",
+   "nom": "AMC",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.il",
+   "nom": "Epic Drama",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.il",
+   "nom": "FilmBox",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.il",
+   "nom": "FilmBox Premium",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.il",
+   "nom": "FilmBox Extra",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.il",
+   "nom": "FilmBox Family",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.il",
+   "nom": "FilmBox Action",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.il",
+   "nom": "FilmBox Stars",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.il",
+   "nom": "Viasat History",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.il",
+   "nom": "Viasat Explore",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.il",
+   "nom": "Viasat Nature",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.il",
+   "nom": "National Geographic",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "YES NATIONAL GEOGRAPHIC",
+    "YES N.GEOGRAPHIC",
+    "CELLCOM TV NATIONAL GEOGRAPHIC"
+   ]
+  },
+  {
+   "id": "NatGeoWild.il",
+   "nom": "Nat Geo Wild",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild",
+    "National Geo Wild",
+    "YES NAT GEO WILD",
+    "YES NG WILD",
+    "HOT Nat Geo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.il",
+   "nom": "Discovery Channel",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "HOT Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.il",
+   "nom": "Discovery Science",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.il",
+   "nom": "Investigation Discovery",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.il",
+   "nom": "Animal Planet",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "YES ANIMAL PLANET"
+   ]
+  },
+  {
+   "id": "TLC.il",
+   "nom": "TLC",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "YES-TLC"
+   ]
+  },
+  {
+   "id": "History.il",
+   "nom": "History",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.il",
+   "nom": "History 2",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.il",
+   "nom": "BBC Earth",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.il",
+   "nom": "Travel Channel",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TRAVEL CH",
+    "YES Travel CH"
+   ]
+  },
+  {
+   "id": "FoodNetwork.il",
+   "nom": "Food Network",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.il",
+   "nom": "24Kitchen",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.il",
+   "nom": "Da Vinci",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.il",
+   "nom": "Fishing & Hunting",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.il",
+   "nom": "Auto Motor Sport",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.il",
+   "nom": "Golf Channel",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.il",
+   "nom": "Eurosport 1",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport",
+    "YES-EUROSPORT 1"
+   ]
+  },
+  {
+   "id": "Eurosport2.il",
+   "nom": "Eurosport 2",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "YES-EUROSPORT 2"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.il",
+   "nom": "Cartoon Network",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.il",
+   "nom": "Cartoonito",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.il",
+   "nom": "Boomerang",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.il",
+   "nom": "Nickelodeon",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "HOT Nickelodeon"
+   ]
+  },
+  {
+   "id": "NickJr.il",
+   "nom": "Nick Jr.",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "YES NICK JR",
+    "YES NICK JUNIOR"
+   ]
+  },
+  {
+   "id": "Nicktoons.il",
+   "nom": "Nicktoons",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.il",
+   "nom": "Disney Channel",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "YES-DISNEY CHANNEL",
+    "DISNEY",
+    "DISENY"
+   ]
+  },
+  {
+   "id": "DisneyJunior.il",
+   "nom": "Disney Junior",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr",
+    "YES DISNEY JUNIOR",
+    "YES DISNEY-J",
+    "DISNEY JR RUS",
+    "DISNEY JR HEB",
+    "YES DISNEY",
+    "DISENY JOUNIR"
+   ]
+  },
+  {
+   "id": "Minimax.il",
+   "nom": "Minimax",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.il",
+   "nom": "JimJam",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.il",
+   "nom": "Baby TV",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV",
+    "Baby",
+    "YES BABY TV",
+    "YES-BABY"
+   ]
+  },
+  {
+   "id": "MTV.il",
+   "nom": "MTV",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.il",
+   "nom": "Comedy Central",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.il",
+   "nom": "CBS Reality",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "YES CBS REALITY"
+   ]
+  },
+  {
+   "id": "EEntertainment.il",
+   "nom": "E! Entertainment",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "Entertainment"
+   ]
+  },
+  {
+   "id": "HotYamTichoni.il",
+   "nom": "Hot Yam Tichoni",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot",
+   "alias": [
+    "Yam Tichoni"
+   ]
+  },
+  {
+   "id": "HotFoodChannel.il",
+   "nom": "Hot Food Channel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot",
+   "alias": [
+    "Hot Food"
+   ]
+  },
+  {
+   "id": "Hot8.il",
+   "nom": "Hot 8",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot",
+   "alias": [
+    "Hot Channel 8",
+    "Channel 8"
+   ]
+  },
+  {
+   "id": "HopChildhood.il",
+   "nom": "Hop! Childhood",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hop Childhood",
+    "Hop! Yaldut",
+    "YES HOP CHILDHOOD"
+   ]
+  },
+  {
+   "id": "YesSportOne.il",
+   "nom": "Yes Sport One",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesMakan.il",
+   "nom": "Yes Makan",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes",
+   "alias": [
+    "Makan",
+    "MAKAN ᴴᴰ (WORLD CUP 2026)"
+   ]
+  },
+  {
+   "id": "YesHop.il",
+   "nom": "Yes Hop",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesIsraeliCinema.il",
+   "nom": "Yes Israeli Cinema",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes",
+   "alias": [
+    "YES ISREALI CINEMA",
+    "YES ISRAEL CINEMA ◉"
+   ]
+  },
+  {
+   "id": "YesE.il",
+   "nom": "Yes E!",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesNickelodeon.il",
+   "nom": "Yes Nickelodeon",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "Channel66.il",
+   "nom": "Channel 66",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES CHANNEL66",
+    "YES 66 HD"
+   ]
+  },
+  {
+   "id": "Channel23.il",
+   "nom": "Channel 23",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHANNELS 23",
+    "PARTNER TV CH 23"
+   ]
+  },
+  {
+   "id": "NofeshTV.il",
+   "nom": "Nofesh TV",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hot Nofesh",
+    "Hot Nofesh TV"
+   ]
+  },
+  {
+   "id": "Logi.il",
+   "nom": "Logi",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES LOGI"
+   ]
+  },
+  {
+   "id": "RealityChannel.il",
+   "nom": "Reality Channel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "REALITY CHANNELL"
+   ]
+  },
+  {
+   "id": "HOTDrama.il",
+   "nom": "HOT Drama",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot"
+  },
+  {
+   "id": "BigBrotherIsrael.il",
+   "nom": "Big Brother Israel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HealthChannel.il",
+   "nom": "Health Channel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES HEALTH CHANNEL"
+   ]
+  },
+  {
+   "id": "HOTReal.il",
+   "nom": "HOT Real",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot"
+  },
+  {
+   "id": "YamTichoni25.il",
+   "nom": "Yam Tichoni 25",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot"
+  },
+  {
+   "id": "5Live.il",
+   "nom": "5Live",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5"
+  },
+  {
+   "id": "IsraelParsTV.il",
+   "nom": "Israel Pars TV",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ISRAEL PARS"
+   ]
+  },
+  {
+   "id": "YnetLive.il",
+   "nom": "Ynet Live",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HOTSenior.il",
+   "nom": "HOT Senior",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot"
+  },
+  {
+   "id": "FOMO.il",
+   "nom": "FOMO",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicIL.il",
+   "nom": "Music IL",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES MUSIC IL"
+   ]
+  },
+  {
+   "id": "FreeTVLifestyle.il",
+   "nom": "FreeTV Lifestyle",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE LIFESTYLE"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesRomantic.il",
+   "nom": "FreeTV Movies Romantic",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES ROMANTIC"
+   ]
+  },
+  {
+   "id": "FreeTVComedy.il",
+   "nom": "FreeTV Comedy",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE COMEDY"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesIsraeli.il",
+   "nom": "FreeTV Movies Israeli",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES ISRAELI"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesHorror.il",
+   "nom": "FreeTV Movies Horror",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES HORROR"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesDrama.il",
+   "nom": "FreeTV Movies Drama",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES DRAMA"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesAction.il",
+   "nom": "FreeTV Movies Action",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES ACTION"
+   ]
+  },
+  {
+   "id": "Yoyo.il",
+   "nom": "Yoyo",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Yalduti.il",
+   "nom": "Yalduti",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES YALDUTI",
+    "YALDUT"
+   ]
+  },
+  {
+   "id": "Sport6.il",
+   "nom": "Sport 6",
+   "categorie": "Israël › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "5Gold.il",
+   "nom": "5Gold",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5"
+  },
+  {
+   "id": "5Plus.il",
+   "nom": "5Plus",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5"
+  },
+  {
+   "id": "OneEdge.il",
+   "nom": "One Edge",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES ONE EDGE"
+   ]
+  },
+  {
+   "id": "OneDoco.il",
+   "nom": "One Doco",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES ONE DOCO",
+    "ONE DOCU"
+   ]
+  },
+  {
+   "id": "Bollywood.il",
+   "nom": "Bollywood",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bollyshow.il",
+   "nom": "Bollyshow",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HOT BOLLYSHOW"
+   ]
+  },
+  {
+   "id": "YesIsraeli.il",
+   "nom": "Yes Israeli",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes",
+   "alias": [
+    "YES ISRAEL"
+   ]
+  },
+  {
+   "id": "TeenNick.il",
+   "nom": "TeenNick",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "YES TEEN NICK HD"
+   ]
+  },
+  {
+   "id": "VivaVintage.il",
+   "nom": "Viva Vintage",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HOT VIVA VINTAGE"
+   ]
+  },
+  {
+   "id": "TurkishDramas3.il",
+   "nom": "Turkish Dramas 3",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "YES TURKISH DRAMA-3"
+   ]
+  },
+  {
+   "id": "TurkishDramas2.il",
+   "nom": "Turkish Dramas 2",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "YES TURKISH DRAMA 2"
+   ]
+  },
+  {
+   "id": "VivaIstanbul.il",
+   "nom": "Viva Istanbul",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HOT VIVA ISTANBUL",
+    "YES VIVA ISTANBUL",
+    "VIVA IST"
+   ]
+  },
+  {
+   "id": "VivaTelenovelas.il",
+   "nom": "Viva Telenovelas",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "HOT VIVA TELENOVELAS",
+    "VIVA TELE"
+   ]
+  },
+  {
+   "id": "YamTichoni2.il",
+   "nom": "Yam Tichoni 2",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot",
+   "alias": [
+    "HOT YAM TICHONI 2"
+   ]
+  },
+  {
+   "id": "MTVHits.il",
+   "nom": "MTV Hits",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV00s.il",
+   "nom": "MTV 00s",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV80s.il",
+   "nom": "MTV 80s",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.il",
+   "nom": "VH1",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.il",
+   "nom": "VH1 Classic",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtremeSports.il",
+   "nom": "Extreme Sports",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.il",
+   "nom": "Fashion TV",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FASHION",
+    "Fashion Isreal"
+   ]
+  },
+  {
+   "id": "Lifetime.il",
+   "nom": "Lifetime",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel21.il",
+   "nom": "Channel 21",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HotLuli.il",
+   "nom": "Hot Luli",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "hot",
+   "alias": [
+    "HOT LULLI",
+    "HOT LULUI",
+    "Lului",
+    "LULUI TV"
+   ]
+  },
+  {
+   "id": "HotMovies3.il",
+   "nom": "Hot Movies 3",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "IsraelCinema.il",
+   "nom": "Israel Cinema",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ISRAEL CINAME"
+   ]
+  },
+  {
+   "id": "KanEducational.il",
+   "nom": "Kan Educational",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KAN EDU",
+    "KAN 23"
+   ]
+  },
+  {
+   "id": "MTVMusic.il",
+   "nom": "MTV Music",
+   "categorie": "Israël › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Shopping.il",
+   "nom": "Shopping",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Shopping IL"
+   ]
+  },
+  {
+   "id": "Sport5Stars.il",
+   "nom": "Sport 5 Stars",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5",
+   "alias": [
+    "YES SPORT 5 STAR",
+    "Sport 5+ Stars",
+    "YES SPORT 5 STARS",
+    "5Stars",
+    "YES 5 STARS ◉"
+   ]
+  },
+  {
+   "id": "TurkishDrama.il",
+   "nom": "Turkish Drama",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkishDramaPlus.il",
+   "nom": "Turkish Drama+",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TURKISH DRAMA PLUS"
+   ]
+  },
+  {
+   "id": "CBS.il",
+   "nom": "CBS",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES CBS"
+   ]
+  },
+  {
+   "id": "Channel20.il",
+   "nom": "Channel 20",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES CH 20"
+   ]
+  },
+  {
+   "id": "Makan33.il",
+   "nom": "Makan 33",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES CHANNEL 33 MAKAN",
+    "YES- CH 33 Makan TV",
+    "CHANNEL 33"
+   ]
+  },
+  {
+   "id": "Hinuchit23.il",
+   "nom": "Hinuchit 23",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES- CH 23 HENICKETA"
+   ]
+  },
+  {
+   "id": "Wiz.il",
+   "nom": "Wiz",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Yes Wiz"
+   ]
+  },
+  {
+   "id": "HOTBidur.il",
+   "nom": "HOT Bidur",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "hot",
+   "alias": [
+    "HE Bidur Israeli Entertaiment",
+    "HE HOT BIDUR ISRAELI"
+   ]
+  },
+  {
+   "id": "HOTCinemaFamily.il",
+   "nom": "HOT Cinema Family",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTDesign.il",
+   "nom": "HOT Design",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTHumor.il",
+   "nom": "HOT Humor",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTIndianSeries1.il",
+   "nom": "HOT Indian Series 1",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTIndianSeries2.il",
+   "nom": "HOT Indian Series 2",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTIsraelCinema.il",
+   "nom": "HOT Israel Cinema",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTSpanishDrama1.il",
+   "nom": "HOT Spanish Drama 1",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTSpanishDrama2.il",
+   "nom": "HOT Spanish Drama 2",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTStyle.il",
+   "nom": "HOT Style",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "hot",
+   "alias": [
+    "HE HOT-Style-tv-iL"
+   ]
+  },
+  {
+   "id": "HOTVamos.il",
+   "nom": "HOT Vamos",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTYaldut.il",
+   "nom": "HOT Yaldut",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "hot",
+   "alias": [
+    "HOT Yaldut Israelit"
+   ]
+  },
+  {
+   "id": "HOTZoom.il",
+   "nom": "HOT Zoom",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "hot"
+  },
+  {
+   "id": "IsraelZeroOne1.il",
+   "nom": "Israel Zero One 1",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IsraelZeroOne2.il",
+   "nom": "Israel Zero One 2",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kabbalah.il",
+   "nom": "Kabbalah",
+   "categorie": "Israël › Religion",
+   "bouquet": "general",
+   "alias": [
+    "KABALA",
+    "KABALAH",
+    "KABBALAH TV"
+   ]
+  },
+  {
+   "id": "Kan33.il",
+   "nom": "Kan 33",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES KAN 33 (MAKAN TV)"
+   ]
+  },
+  {
+   "id": "YesActionWorld1.il",
+   "nom": "Yes Action World 1",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesActionWorld2.il",
+   "nom": "Yes Action World 2",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesReality.il",
+   "nom": "Yes Reality",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesMadWorld.il",
+   "nom": "Yes Mad World",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YesZoom.il",
+   "nom": "Yes Zoom",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "yes"
+  },
+  {
+   "id": "Action.il",
+   "nom": "Action",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheIsraeliNetwork.il",
+   "nom": "The Israeli Network",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TOTHEISRAELINETWORK"
+   ]
+  },
+  {
+   "id": "HOTHealthChannel.il",
+   "nom": "HOT Health Channel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HOTTravelChannel.il",
+   "nom": "HOT Travel Channel",
+   "categorie": "Israël › Découverte",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotONE2Sport.il",
+   "nom": "Hot ONE2 Sport",
+   "categorie": "Israël › Sport",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotOneSport.il",
+   "nom": "Hot One Sport",
+   "categorie": "Israël › Sport",
+   "bouquet": "hot"
+  },
+  {
+   "id": "Metv.il",
+   "nom": "Metv",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Plus.il",
+   "nom": "Plus",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "A PLUS"
+   ]
+  },
+  {
+   "id": "Gold.il",
+   "nom": "Gold",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel1.il",
+   "nom": "Channel 1",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES 1 UHD"
+   ]
+  },
+  {
+   "id": "YESMTVMusic.il",
+   "nom": "YES MTV Music",
+   "categorie": "Israël › Musique",
+   "bouquet": "yes"
+  },
+  {
+   "id": "HotTeenNick.il",
+   "nom": "Hot Teen Nick",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "hot"
+  },
+  {
+   "id": "Channel97.il",
+   "nom": "Channel 97",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel2News.il",
+   "nom": "Channel 2 News",
+   "categorie": "Israël › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxWGEMD3.il",
+   "nom": "Fox WGEM-D3",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCKHQAD2.il",
+   "nom": "ABC KHQA-D2",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCWEEKD2.il",
+   "nom": "ABC WEEK-D2",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YESCH66.il",
+   "nom": "YES CH 66",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESSport5Sport.il",
+   "nom": "YES Sport 5 Sport",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMAKANCH33.il",
+   "nom": "YES-MAKAN CH 33",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESCHANNELS11.il",
+   "nom": "YES-CHANNELS 11",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESCHANNELS12.il",
+   "nom": "YES-CHANNELS 12",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "FoxSport.il",
+   "nom": "Fox Sport",
+   "categorie": "Israël › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheHumorChannel.il",
+   "nom": "The Humor Channel",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIYChannel.il",
+   "nom": "DIY Channel",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "IsraelShoppingChannel.il",
+   "nom": "Israel Shopping Channel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxBusiness.il",
+   "nom": "Fox Business",
+   "categorie": "Israël › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hero.il",
+   "nom": "Hero !",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YESZEETV.il",
+   "nom": "YES ZEE TV",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMetv.il",
+   "nom": "YES Metv",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESHidabrootChannel.il",
+   "nom": "YES Hidabroot Channel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESChannel21.il",
+   "nom": "YES Channel 21",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESNATGEO.il",
+   "nom": "YES NAT GEO",
+   "categorie": "Israël › Découverte",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESChannel13.il",
+   "nom": "YES Channel 13",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "ScreenTVKids.il",
+   "nom": "Screen TV Kids",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ScreenTVMusic.il",
+   "nom": "Screen TV Music",
+   "categorie": "Israël › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ScreenTVKneset.il",
+   "nom": "Screen TV Kneset",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ScreenTVI24News.il",
+   "nom": "Screen TV I24 News",
+   "categorie": "Israël › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FreeTVJiji.il",
+   "nom": "Free TV Jiji",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE JIJI"
+   ]
+  },
+  {
+   "id": "FreeTVNinjaPopup.il",
+   "nom": "Free TV Ninja Popup",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVYalduti.il",
+   "nom": "Free TV Yalduti",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVJOUNIRJ.il",
+   "nom": "Free TV JOUNIR-J",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE JOUNIR-J"
+   ]
+  },
+  {
+   "id": "FreeTVFomo.il",
+   "nom": "Free TV Fomo",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVAPlus.il",
+   "nom": "Free TV A Plus",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "PARTNER TV A+"
+   ]
+  },
+  {
+   "id": "FreeTVLogi.il",
+   "nom": "Free TV Logi",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVPele.il",
+   "nom": "Free TV Pele",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE PELE"
+   ]
+  },
+  {
+   "id": "FreeTVYoyo.il",
+   "nom": "Free TV Yoyo",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVNextStar.il",
+   "nom": "Free TV Next Star",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "Free Next Star"
+   ]
+  },
+  {
+   "id": "FreeTVDocu.il",
+   "nom": "Free TV Docu",
+   "categorie": "Israël › Découverte",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVDocuPlus.il",
+   "nom": "Free TV Docu +",
+   "categorie": "Israël › Découverte",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE DOCU +"
+   ]
+  },
+  {
+   "id": "FreeTVOneDocu.il",
+   "nom": "Free TV One Docu",
+   "categorie": "Israël › Découverte",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVOneEdge.il",
+   "nom": "Free TV One Edge",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVErezNehederet.il",
+   "nom": "Free TV Erez Nehederet",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVHatunami.il",
+   "nom": "Free TV Hatunami",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE HATUNAMI",
+    "TV HATUNAMI POPUP"
+   ]
+  },
+  {
+   "id": "FreeTVCooking.il",
+   "nom": "Free TV Cooking",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE COOKING"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesSavri.il",
+   "nom": "Free TV Movies Savri",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES SAVRI"
+   ]
+  },
+  {
+   "id": "FREETVFAMiLYISRAELI.il",
+   "nom": "FREE TV FAMiLY ISRAELI",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVDrama.il",
+   "nom": "Free TV Drama",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "FreeTVTVSeries.il",
+   "nom": "Free TV TV Series",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "freetv",
+   "alias": [
+    "Free TV Series"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesComdey.il",
+   "nom": "Free TV Movies Comdey",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES COMDEY"
+   ]
+  },
+  {
+   "id": "FreeTVLoveIsland.il",
+   "nom": "Free TV Love Island",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv"
+  },
+  {
+   "id": "France24ENG.il",
+   "nom": "France 24 ENG",
+   "categorie": "Israël › Info",
+   "bouquet": "general",
+   "alias": [
+    "TV FRANCE 24 ENG RAW",
+    "TV YES FRANCE 24"
+   ]
+  },
+  {
+   "id": "I24NewsEnglish.il",
+   "nom": "I 24 News English",
+   "categorie": "Israël › Info",
+   "bouquet": "general",
+   "alias": [
+    "I24 EN",
+    "(M) i24 News Anglais"
+   ]
+  },
+  {
+   "id": "KidsChannel.il",
+   "nom": "Kids Channel",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Kids IL",
+    "KIDS"
+   ]
+  },
+  {
+   "id": "Starz.il",
+   "nom": "Starz",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vamos.il",
+   "nom": "Vamos",
+   "categorie": "Israël › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HotChannel14.il",
+   "nom": "Hot Channel 14",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotChannel10.il",
+   "nom": "Hot Channel 10",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotSport5Stares.il",
+   "nom": "Hot Sport 5 Stares",
+   "categorie": "Israël › Sport",
+   "bouquet": "hot"
+  },
+  {
+   "id": "HotOne1Sport.il",
+   "nom": "Hot One 1 Sport",
+   "categorie": "Israël › Sport",
+   "bouquet": "hot"
+  },
+  {
+   "id": "YESFoxNews.il",
+   "nom": "YES Fox News",
+   "categorie": "Israël › Info",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESCNN.il",
+   "nom": "YES CNN",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes",
+   "alias": [
+    "PARTNER TV CNN"
+   ]
+  },
+  {
+   "id": "YESTelecafe.il",
+   "nom": "YES Telecafe",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESSkyNews.il",
+   "nom": "YES Sky News",
+   "categorie": "Israël › Info",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESRTRPlaneta.il",
+   "nom": "YES RTR Planeta",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESTVE.il",
+   "nom": "YES TVE",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESPROTV.il",
+   "nom": "YES PRO TV",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMediaset.il",
+   "nom": "YES Mediaset",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMTVMIX.il",
+   "nom": "YES MTV MIX",
+   "categorie": "Israël › Musique",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMTV00S.il",
+   "nom": "YES MTV 00S",
+   "categorie": "Israël › Musique",
+   "bouquet": "yes"
+  },
+  {
+   "id": "MeirTV.il",
+   "nom": "Meir TV",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEIR TV ISRAEL"
+   ]
+  },
+  {
+   "id": "YESStarChannal.il",
+   "nom": "YES Star Channal",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESNTVMIR.il",
+   "nom": "YES NTV MIR",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESArte.il",
+   "nom": "YES Arte",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESChannel10.il",
+   "nom": "YES Channel 10",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESSport6.il",
+   "nom": "YES Sport 6",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "HotCinema5.il",
+   "nom": "Hot Cinema 5",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "YESStarsChannel.il",
+   "nom": "YES Stars Channel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "ScreenTVYESMovies.il",
+   "nom": "Screen TV YES Movies",
+   "categorie": "Israël › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "YESMTVClub.il",
+   "nom": "YES MTV Club",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMTV80s.il",
+   "nom": "YES MTV 80s",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMTV.il",
+   "nom": "YES MTV",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMTVLive.il",
+   "nom": "YES MTV Live",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESMTVHits.il",
+   "nom": "YES MTV Hits",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "YESPlusCinema.il",
+   "nom": "YES + Cinema",
+   "categorie": "Israël › Sport",
+   "bouquet": "yes"
+  },
+  {
+   "id": "HotCinema2HFD.il",
+   "nom": "Hot Cinema 2 HFD",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "YESTravelChannell.il",
+   "nom": "YES Travel Channell",
+   "categorie": "Israël › Découverte",
+   "bouquet": "yes"
+  },
+  {
+   "id": "HealthCH.il",
+   "nom": "Health CH.",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HEALTH",
+    "Health+"
+   ]
+  },
+  {
+   "id": "YvinTV.il",
+   "nom": "Yvin TV",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YVIN"
+   ]
+  },
+  {
+   "id": "YLD.il",
+   "nom": "YLD",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YLD TV"
+   ]
+  },
+  {
+   "id": "YLDSongs.il",
+   "nom": "YLD Songs",
+   "categorie": "Israël › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "WildTVIsrael.il",
+   "nom": "Wild TV Israel",
+   "categorie": "Israël › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "WILD"
+   ]
+  },
+  {
+   "id": "StarIsrael.il",
+   "nom": "Star Israel",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "STAR"
+   ]
+  },
+  {
+   "id": "LogoKids.il",
+   "nom": "Logo Kids",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "LOGO"
+   ]
+  },
+  {
+   "id": "Kinomarafon.il",
+   "nom": "Kinomarafon",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "KИНОМАРАФОН",
+    "KNHOMAPAOH"
+   ]
+  },
+  {
+   "id": "Foody.il",
+   "nom": "Foody",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FODDY"
+   ]
+  },
+  {
+   "id": "FamilyIL.il",
+   "nom": "Family IL",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FAMILY"
+   ]
+  },
+  {
+   "id": "DocuIL.il",
+   "nom": "Docu IL",
+   "categorie": "Israël › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "DOCU"
+   ]
+  },
+  {
+   "id": "ComedyIL.il",
+   "nom": "Comedy IL",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "COMDEY",
+    "COMEDY"
+   ]
+  },
+  {
+   "id": "ZoomToon.il",
+   "nom": "Zoom Toon",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "YES ZOOM TOON"
+   ]
+  },
+  {
+   "id": "WallaPlus.il",
+   "nom": "Walla+",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelPlus.il",
+   "nom": "Travel+",
+   "categorie": "Israël › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodPlus.il",
+   "nom": "Food+",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyClassic.il",
+   "nom": "Comedy Classic",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "COMDEY CLASSIC"
+   ]
+  },
+  {
+   "id": "ChildishSongs.il",
+   "nom": "Childish Songs",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Childish.il",
+   "nom": "Childish",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CHILDISH TV"
+   ]
+  },
+  {
+   "id": "APlusKids.il",
+   "nom": "A+ Kids",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "A PLUS KIDS"
+   ]
+  },
+  {
+   "id": "PopUpPlus.il",
+   "nom": "Pop Up+",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "POP UP"
+   ]
+  },
+  {
+   "id": "Sport5Max.il",
+   "nom": "Sport 5 Max",
+   "categorie": "Israël › Sport",
+   "bouquet": "sport5",
+   "alias": [
+    "YES SPORT 5 MAX HD"
+   ]
+  },
+  {
+   "id": "PartnerEntertainment.il",
+   "nom": "Partner Entertainment",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mezoo.il",
+   "nom": "Mezoo",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MezooLive.il",
+   "nom": "Mezoo Live",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Together.il",
+   "nom": "Together",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Diamonds.il",
+   "nom": "Diamonds",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "+ DIAMONDS"
+   ]
+  },
+  {
+   "id": "Love.il",
+   "nom": "Love",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "+ LOVE"
+   ]
+  },
+  {
+   "id": "Channel98.il",
+   "nom": "Channel 98",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHANNAL 98",
+    "YES 98 HD"
+   ]
+  },
+  {
+   "id": "Channel10.il",
+   "nom": "Channel 10",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YES 10 HD"
+   ]
+  },
+  {
+   "id": "IsraeliEducationalTV.il",
+   "nom": "Israeli Educational TV",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KAN EDUCATION",
+    "EDU 23",
+    "CHANNEL 23 IL",
+    "23 IL"
+   ]
+  },
+  {
+   "id": "ChannelOneRussia.il",
+   "nom": "Channel One Russia",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHANNEL 1 RUSSIA"
+   ]
+  },
+  {
+   "id": "SuperLeagueIsrael1.il",
+   "nom": "Super League Israel 1",
+   "categorie": "Israël › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SUPER LEAGUE ISREAL 1"
+   ]
+  },
+  {
+   "id": "SuperLeagueIsrael2.il",
+   "nom": "Super League Israel 2",
+   "categorie": "Israël › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SUPER LEAGUE ISREAL 2"
+   ]
+  },
+  {
+   "id": "DramaIL.il",
+   "nom": "Drama IL",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DRAMA"
+   ]
+  },
+  {
+   "id": "MoviesIL.il",
+   "nom": "Movies IL",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MOVIES"
+   ]
+  },
+  {
+   "id": "SeriesIL.il",
+   "nom": "Series IL",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SERIES"
+   ]
+  },
+  {
+   "id": "Mikan.il",
+   "nom": "Mikan",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MIKAN TV"
+   ]
+  },
+  {
+   "id": "YamTichoniMovies1.il",
+   "nom": "Yam Tichoni Movies 1",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "YamTichoniMovies2.il",
+   "nom": "Yam Tichoni Movies 2",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "hot"
+  },
+  {
+   "id": "Beautyz.il",
+   "nom": "Beautyz",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boss.il",
+   "nom": "Boss",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mind.il",
+   "nom": "Mind",
+   "categorie": "Israël › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "MIND TV"
+   ]
+  },
+  {
+   "id": "BemaIsraelit.il",
+   "nom": "Bema Israelit",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BEMA YISRALIT"
+   ]
+  },
+  {
+   "id": "DramaYomit.il",
+   "nom": "Drama Yomit",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheMan.il",
+   "nom": "The Man",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "JijiKids.il",
+   "nom": "Jiji Kids",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NinjaPopup.il",
+   "nom": "Ninja Popup",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "HopPele.il",
+   "nom": "Hop Pele",
+   "categorie": "Israël › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsutaDoc.il",
+   "nom": "Asuta Doc",
+   "categorie": "Israël › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ErezNehederet.il",
+   "nom": "Erez Nehederet",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "EREZ NEHEDERET TV"
+   ]
+  },
+  {
+   "id": "Savri.il",
+   "nom": "Savri",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SAVRI TV"
+   ]
+  },
+  {
+   "id": "ImaginLifestyle.il",
+   "nom": "Imagin Lifestyle",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImaginDrama.il",
+   "nom": "Imagin Drama",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImaginDoco.il",
+   "nom": "Imagin Doco",
+   "categorie": "Israël › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImaginCooking.il",
+   "nom": "Imagin Cooking",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImaginComedy.il",
+   "nom": "Imagin Comedy",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "IsraeliMovies.il",
+   "nom": "Israeli Movies",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FeelGood.il",
+   "nom": "Feel Good",
+   "categorie": "Israël › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "I24NewsHebrew.il",
+   "nom": "I24 News Hebrew",
+   "categorie": "Israël › Info",
+   "bouquet": "general",
+   "alias": [
+    "I24 HEBREW"
+   ]
+  },
+  {
+   "id": "TurkishDrama1.il",
+   "nom": "Turkish Drama 1",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrueCrime.il",
+   "nom": "True Crime",
+   "categorie": "Israël › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "One2Sport.il",
+   "nom": "One 2 Sport",
+   "categorie": "Israël › Sport",
+   "bouquet": "one"
+  },
+  {
+   "id": "One1Sport.il",
+   "nom": "One 1 Sport",
+   "categorie": "Israël › Sport",
+   "bouquet": "one"
+  },
+  {
+   "id": "BBCEntertainment.il",
+   "nom": "BBC Entertainment",
+   "categorie": "Israël › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BBC entertainement"
+   ]
+  },
+  {
+   "id": "CellcomHumor2.il",
+   "nom": "Cellcom Humor 2",
+   "categorie": "Israël › Jeunesse et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FreeTVMovies10Stars.il",
+   "nom": "FreeTV Movies 10 Stars",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES 10 STARS"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesFamily.il",
+   "nom": "FreeTV Movies Family",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES FAMILY",
+    "TV FREE MOVIES FAMILY"
+   ]
+  },
+  {
+   "id": "FreeTVMoviesFeelGood.il",
+   "nom": "FreeTV Movies Feel Good",
+   "categorie": "Israël › Cinéma et séries",
+   "bouquet": "freetv",
+   "alias": [
+    "FREE MOVIES FEEL GOOD"
+   ]
+  },
+  {
+   "id": "FreeTVGlobal.il",
+   "nom": "FreeTV Global",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "freetv",
+   "alias": [
+    "TV FREE GLOBAL"
+   ]
+  },
+  {
+   "id": "OurIsrael.il",
+   "nom": "Our Israel",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV YES 23 OUR ISRAEL"
+   ]
+  },
+  {
+   "id": "YesCinema.il",
+   "nom": "Yes Cinema",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes",
+   "alias": [
+    "TV YES CINEMA"
+   ]
+  },
+  {
+   "id": "Yes3.il",
+   "nom": "Yes 3",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "Yes4.il",
+   "nom": "Yes 4",
+   "categorie": "Israël › Yes",
+   "bouquet": "yes"
+  },
+  {
+   "id": "HistoryRus.il",
+   "nom": "History Rus",
+   "categorie": "Israël › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "HE History Rus"
+   ]
+  },
+  {
+   "id": "ZeroOne1.il",
+   "nom": "Zero One 1",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HE ZERO ONE 1"
+   ]
+  },
+  {
+   "id": "ZeroOne2.il",
+   "nom": "Zero One 2",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HE ZERO ONE 2"
+   ]
+  },
+  {
+   "id": "Jiji.il",
+   "nom": "Jiji",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP JIJI"
+   ]
+  },
+  {
+   "id": "Pele.il",
+   "nom": "Pele",
+   "categorie": "Israël › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP PELE"
+   ]
+  }
+ ],
+ "editions": []
+}

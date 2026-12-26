@@ -1,0 +1,3302 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "KU",
+ "nom": "Kurdistan",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Kurdistan, Wikipédia)"
+ ],
+ "explication": "Chaînes kurdes (Kurdistan irakien, Turquie, Syrie, diaspora). Une ligne est cherchée ici quand sa liste porte « KU », « KURD » ou « KRD ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "KurdistanTV.ku",
+   "nom": "Kurdistan TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kurdistan"
+   ]
+  },
+  {
+   "id": "Kurdistan24.ku",
+   "nom": "Kurdistan 24",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K24",
+    "DSTV KURDISTAN 24 TV HD"
+   ]
+  },
+  {
+   "id": "Rudaw.ku",
+   "nom": "Rudaw",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rudaw TV",
+    "Rudwa",
+    "RUDAW KURDISTAN"
+   ]
+  },
+  {
+   "id": "Kurdsat.ku",
+   "nom": "Kurdsat",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kurdsat TV",
+    "SAT┃ SHAMS HD",
+    "KurdsatHD+"
+   ]
+  },
+  {
+   "id": "KurdsatNews.ku",
+   "nom": "Kurdsat News",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRT.ku",
+   "nom": "NRT",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NRT TV",
+    "NRT 1",
+    "NRT 1 TV"
+   ]
+  },
+  {
+   "id": "NRT3Kids.ku",
+   "nom": "NRT 3 Kids",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NRT3 Kids"
+   ]
+  },
+  {
+   "id": "NRT4.ku",
+   "nom": "NRT 4",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NRT4",
+    "NRT 4 AYNI",
+    "NRT 4HD+"
+   ]
+  },
+  {
+   "id": "NRTSport.ku",
+   "nom": "NRT Sport",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NRT SPORTS"
+   ]
+  },
+  {
+   "id": "SpedaTV.ku",
+   "nom": "Speda TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Speda"
+   ]
+  },
+  {
+   "id": "WaarTV.ku",
+   "nom": "Waar TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Waar"
+   ]
+  },
+  {
+   "id": "Zagros.ku",
+   "nom": "Zagros",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zagros TV",
+    "ZAGROS HD PLUS"
+   ]
+  },
+  {
+   "id": "DuhokTV.ku",
+   "nom": "Duhok TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Duhok"
+   ]
+  },
+  {
+   "id": "KirkukTV.ku",
+   "nom": "Kirkuk TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kirkuk"
+   ]
+  },
+  {
+   "id": "Zaxo.ku",
+   "nom": "Zaxo",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zaxo TV"
+   ]
+  },
+  {
+   "id": "PayamTV.ku",
+   "nom": "Payam TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Payam"
+   ]
+  },
+  {
+   "id": "GaliKurdistanTV.ku",
+   "nom": "Gali Kurdistan TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Gali Kurdistan",
+    "Geli Kurdistan TV"
+   ]
+  },
+  {
+   "id": "Rasan.ku",
+   "nom": "Rasan",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rasan TV"
+   ]
+  },
+  {
+   "id": "Ranya.ku",
+   "nom": "Ranya",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ranya TV"
+   ]
+  },
+  {
+   "id": "Newline.ku",
+   "nom": "Newline",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Newline TV"
+   ]
+  },
+  {
+   "id": "NewlineSport.ku",
+   "nom": "Newline Sport",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SterkTV.ku",
+   "nom": "Sterk TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sterk",
+    "STERK KURD 4K"
+   ]
+  },
+  {
+   "id": "RonahiTV.ku",
+   "nom": "Ronahi TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ronahi"
+   ]
+  },
+  {
+   "id": "MedyaHaber.ku",
+   "nom": "Medya Haber",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Medya Haber TV"
+   ]
+  },
+  {
+   "id": "JinTV.ku",
+   "nom": "Jin TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Jin"
+   ]
+  },
+  {
+   "id": "CiraTV.ku",
+   "nom": "Cira TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD CIRA RAW"
+   ]
+  },
+  {
+   "id": "TRTKurdi.ku",
+   "nom": "TRT Kurdî",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT Kurdi",
+    "TRT KURDI HD PLUS"
+   ]
+  },
+  {
+   "id": "KurdChannel.ku",
+   "nom": "Kurd Channel",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KURD TV",
+    "KURD"
+   ]
+  },
+  {
+   "id": "ZarokTV.ku",
+   "nom": "Zarok TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zarok"
+   ]
+  },
+  {
+   "id": "EuroKurd.ku",
+   "nom": "Euro Kurd",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Euro Kurd TV"
+   ]
+  },
+  {
+   "id": "AryenTV.ku",
+   "nom": "Aryen TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ARYEN RAW"
+   ]
+  },
+  {
+   "id": "ZedTV.ku",
+   "nom": "Zed TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zed"
+   ]
+  },
+  {
+   "id": "Znar.ku",
+   "nom": "Znar",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Znar TV"
+   ]
+  },
+  {
+   "id": "Khak.ku",
+   "nom": "Khak",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Khak TV"
+   ]
+  },
+  {
+   "id": "SaharKurdi.ku",
+   "nom": "Sahar Kurdi",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sahar Kurdish",
+    "Sahar Kurdi TV",
+    "SAHAR KURDISH KRD"
+   ]
+  },
+  {
+   "id": "Sima.ku",
+   "nom": "Sima",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sima TV"
+   ]
+  },
+  {
+   "id": "AvaTV.ku",
+   "nom": "Ava TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVA",
+    "AVA ᵁᴴᴰ KURDISTAN"
+   ]
+  },
+  {
+   "id": "BMC.ku",
+   "nom": "BMC",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BMC TV"
+   ]
+  },
+  {
+   "id": "UTV.ku",
+   "nom": "U TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UTV Duhok"
+   ]
+  },
+  {
+   "id": "DasinyaSport.ku",
+   "nom": "Dasinya Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DuhokSports.ku",
+   "nom": "Duhok Sports",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Duhok Sport"
+   ]
+  },
+  {
+   "id": "AsteraSport.ku",
+   "nom": "Astera Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LDSport.ku",
+   "nom": "LD Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "LD SPORT CHEAK"
+   ]
+  },
+  {
+   "id": "Reng.ku",
+   "nom": "Reng",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Reng TV"
+   ]
+  },
+  {
+   "id": "RengDocument.ku",
+   "nom": "Reng Document",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Reng Documentary"
+   ]
+  },
+  {
+   "id": "NigaKids.ku",
+   "nom": "Niga Kids",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NigaMovies.ku",
+   "nom": "Niga Movies",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NigaFamily.ku",
+   "nom": "Niga Family",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DasinyaKids.ku",
+   "nom": "Dasinya Kids",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsteraFamily.ku",
+   "nom": "Astera Family",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsteraShow.ku",
+   "nom": "Astera Show",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsteraMovies.ku",
+   "nom": "Astera Movies",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "ASTERA MOVIE"
+   ]
+  },
+  {
+   "id": "AsteraDocumentary.ku",
+   "nom": "Astera Documentary",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsteraBaby.ku",
+   "nom": "Astera Baby",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMNMovies.ku",
+   "nom": "MMN Movies",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMNKids.ku",
+   "nom": "MMN Kids",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMNQuran.ku",
+   "nom": "MMN Quran",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdmaxShow.ku",
+   "nom": "Kurdmax Show",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Kurdmax Show Sorani",
+    "KURDMAX SHOW (SOR)",
+    "KurdMax Show ᴴᴰ ku Sorani"
+   ]
+  },
+  {
+   "id": "AmozhgaryTV.ku",
+   "nom": "Amozhgary TV",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Amozhgary",
+    "A.Amozhgary"
+   ]
+  },
+  {
+   "id": "MinaraTV.ku",
+   "nom": "Minara TV",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Minara"
+   ]
+  },
+  {
+   "id": "KurdMax.ku",
+   "nom": "KurdMax",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kurdmax TV",
+    "Kurdmax Sorani",
+    "Kurdmax Kurmanji",
+    "Kurdmax Kurmaji",
+    "KURDMAX SOR",
+    "KURDMAX KUR"
+   ]
+  },
+  {
+   "id": "KurdMaxMusic.ku",
+   "nom": "KurdMax Music",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdMaxPepule.ku",
+   "nom": "KurdMax Pepûle",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Kurdmax Pepula"
+   ]
+  },
+  {
+   "id": "NRT2.ku",
+   "nom": "NRT 2",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "NRT2 Sorani",
+    "NRT 2 FAMILY",
+    "NRT 2 ᴴᴰ ku Sorani",
+    "NRT 2HD+"
+   ]
+  },
+  {
+   "id": "AfarinTV.ku",
+   "nom": "Afarin TV",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Afarin",
+    "Afarin Kids",
+    "Afarin Kids TV"
+   ]
+  },
+  {
+   "id": "AfarinBaxcha.ku",
+   "nom": "Afarin Baxcha",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Afarin Baxcha TV"
+   ]
+  },
+  {
+   "id": "Channel8.ku",
+   "nom": "Channel 8 Kurd",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 8 Kur",
+    "CHANNEL 8",
+    "Channel 8 Kurdish"
+   ]
+  },
+  {
+   "id": "IraqiaKurdish.ku",
+   "nom": "Iraqia Kurdish",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Iraqia Kurd",
+    "Iraqiya Kurdish",
+    "Iraqia Kurdi",
+    "IMN Kurdish",
+    "Iraqia Kurdish TV"
+   ]
+  },
+  {
+   "id": "KNN.ku",
+   "nom": "KNN",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KNN TV"
+   ]
+  },
+  {
+   "id": "MedMuzikTV.ku",
+   "nom": "Med Muzik TV",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Med Music TV",
+    "Med Muzik",
+    "Med Music"
+   ]
+  },
+  {
+   "id": "4Kurd.ku",
+   "nom": "4Kurd",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "4 Kurd TV"
+   ]
+  },
+  {
+   "id": "RojavaTV.ku",
+   "nom": "Rojava TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rojava",
+    "SYR ROJAYA"
+   ]
+  },
+  {
+   "id": "JamawarTV.ku",
+   "nom": "Jamawar TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Jamawar"
+   ]
+  },
+  {
+   "id": "AsmanTV.ku",
+   "nom": "Asman TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Asman"
+   ]
+  },
+  {
+   "id": "Newline2.ku",
+   "nom": "Newline 2",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsoSportTV.ku",
+   "nom": "Aso Sport TV",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Aso Sport",
+    "K-Aso Sport"
+   ]
+  },
+  {
+   "id": "LawanTV.ku",
+   "nom": "Lawan TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lawan"
+   ]
+  },
+  {
+   "id": "DahenTV.ku",
+   "nom": "Dahen TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QalatTV.ku",
+   "nom": "Qalat TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Qalat"
+   ]
+  },
+  {
+   "id": "Cihan.ku",
+   "nom": "Cihan",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cihan TV"
+   ]
+  },
+  {
+   "id": "NewlineBollywood.ku",
+   "nom": "Newline Bollywood",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "K-Newline Bollywood"
+   ]
+  },
+  {
+   "id": "NetTV.ku",
+   "nom": "Net TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KUNET"
+   ]
+  },
+  {
+   "id": "DelalTV.ku",
+   "nom": "Delal TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KURD DVB-T DELAL HD"
+   ]
+  },
+  {
+   "id": "SilemaniTV.ku",
+   "nom": "Silemani TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Slemani"
+   ]
+  },
+  {
+   "id": "Bangawaz.ku",
+   "nom": "Bangawaz",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bangwaz TV",
+    "Bangawaz TV",
+    "Bangwaz",
+    "BANGWAS"
+   ]
+  },
+  {
+   "id": "JojoMama.ku",
+   "nom": "Jojo Mama",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "EzdanTV.ku",
+   "nom": "Ezdan TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ezdan"
+   ]
+  },
+  {
+   "id": "Srusht.ku",
+   "nom": "Srusht",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NirojTV.ku",
+   "nom": "Niroj TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Niroj"
+   ]
+  },
+  {
+   "id": "RengKids.ku",
+   "nom": "Reng Kids",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdistanSport.ku",
+   "nom": "Kurdistan Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "KURDISTAN SPORTS"
+   ]
+  },
+  {
+   "id": "Parwarda.ku",
+   "nom": "Parwarda",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "Parwardai",
+    "Parwardayi TV",
+    "PARWARDAI HAWLER"
+   ]
+  },
+  {
+   "id": "AzadiTV.ku",
+   "nom": "Azadi TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Azadi"
+   ]
+  },
+  {
+   "id": "U2Channel.ku",
+   "nom": "U2 Channel",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "U2 TV"
+   ]
+  },
+  {
+   "id": "Esta.ku",
+   "nom": "Esta",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SozQuran.ku",
+   "nom": "Soz Quran",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general",
+   "alias": [
+    "SOZ TV Quran",
+    "SOZ QURAN TV"
+   ]
+  },
+  {
+   "id": "IMKTV.ku",
+   "nom": "IMK TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMK"
+   ]
+  },
+  {
+   "id": "AvarTV.ku",
+   "nom": "Avar TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Avar"
+   ]
+  },
+  {
+   "id": "BabylonTV.ku",
+   "nom": "Babylon TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Babylon"
+   ]
+  },
+  {
+   "id": "EmanTV.ku",
+   "nom": "Eman TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K Eman",
+    "EMAN ISLAMIC"
+   ]
+  },
+  {
+   "id": "KomalaTV.ku",
+   "nom": "Komala TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Komala Media Network",
+    "KOMALA TV / SHORA TV",
+    "KOMALA",
+    "Komall",
+    "Komal TV"
+   ]
+  },
+  {
+   "id": "NubarTV.ku",
+   "nom": "Nubar TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nubar"
+   ]
+  },
+  {
+   "id": "NubarPlus.ku",
+   "nom": "Nubar Plus",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NUBER PLUS"
+   ]
+  },
+  {
+   "id": "SpedaDrama.ku",
+   "nom": "Speda Drama",
+   "categorie": "Kurdistan › Thématiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "WelatTV.ku",
+   "nom": "Welat TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Welat"
+   ]
+  },
+  {
+   "id": "AnimalBox.ku",
+   "nom": "Animal Box",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AroDrama.ku",
+   "nom": "Aro Drama",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AroKids.ku",
+   "nom": "Aro Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AroFamily.ku",
+   "nom": "Aro Family",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVKurd.ku",
+   "nom": "ATV Kurd",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArtiTV.ku",
+   "nom": "Arti TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AvaEntertainment.ku",
+   "nom": "Ava Entertainment",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVA Entertaiment",
+    "AVA ENTERTAINMENT TV"
+   ]
+  },
+  {
+   "id": "AvaMedia.ku",
+   "nom": "Ava Media",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AvaSport.ku",
+   "nom": "Ava Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AzhinTV.ku",
+   "nom": "Azhin TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Azhin"
+   ]
+  },
+  {
+   "id": "Baboly.ku",
+   "nom": "Baboly",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BABOLLY"
+   ]
+  },
+  {
+   "id": "BangxwazenBadinan.ku",
+   "nom": "Bangxwazen Badinan",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BANGXWAZEN BADINAN TV"
+   ]
+  },
+  {
+   "id": "Barin.ku",
+   "nom": "Barin",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Barin TV"
+   ]
+  },
+  {
+   "id": "BarinFamily.ku",
+   "nom": "Barin Family",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BarinMovies.ku",
+   "nom": "Barin Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BarinQuran.ku",
+   "nom": "Barin Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "BaskTV.ku",
+   "nom": "Bask TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BASK",
+    "BASK+ HD"
+   ]
+  },
+  {
+   "id": "Befrin.ku",
+   "nom": "Befrin",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BEFRIN TV",
+    "BEFRIN (ONLY LIVE)"
+   ]
+  },
+  {
+   "id": "Bnar.ku",
+   "nom": "Bnar",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DasinyaMusic.ku",
+   "nom": "Dasinya Music",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DasinyaTV.ku",
+   "nom": "Dasinya TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dasinya"
+   ]
+  },
+  {
+   "id": "DerinTV.ku",
+   "nom": "Derin TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DERIN"
+   ]
+  },
+  {
+   "id": "DerwazeTV.ku",
+   "nom": "Derwaze TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DERWAZE",
+    "DERWAZA"
+   ]
+  },
+  {
+   "id": "DerwazeMusic.ku",
+   "nom": "Derwaze Music",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "DERWAZA MUSIC"
+   ]
+  },
+  {
+   "id": "DeverTV.ku",
+   "nom": "Dever TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dever"
+   ]
+  },
+  {
+   "id": "Gewher.ku",
+   "nom": "Gewher",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Halabja.ku",
+   "nom": "Halabja",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HALABJA TV"
+   ]
+  },
+  {
+   "id": "HelhelokTV.ku",
+   "nom": "Helhelok TV",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "HELHELOK"
+   ]
+  },
+  {
+   "id": "Hormzyar.ku",
+   "nom": "Hormzyar",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "K24Documentary.ku",
+   "nom": "K24 Documentary",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "K4UMusic.ku",
+   "nom": "K4U Music",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kidco.ku",
+   "nom": "Kidco",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KRDCartoon2.ku",
+   "nom": "KRD Cartoon 2",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KRDWildLife.ku",
+   "nom": "KRD Wild Life",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdMovies.ku",
+   "nom": "Kurd Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K-KURD MOVIES"
+   ]
+  },
+  {
+   "id": "KurdMovies2.ku",
+   "nom": "Kurd Movies 2",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction2.ku",
+   "nom": "KurdCinema Action 2",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "KURDCINEMA ACTION HD2"
+   ]
+  },
+  {
+   "id": "KurdCinemaAction3.ku",
+   "nom": "KurdCinema Action 3",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "KURDCINEMA ACTION HD3"
+   ]
+  },
+  {
+   "id": "KurdShow.ku",
+   "nom": "KurdShow",
+   "categorie": "Kurdistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalaporTV.ku",
+   "nom": "Kalapor TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KALAPUR TV"
+   ]
+  },
+  {
+   "id": "Kani.ku",
+   "nom": "Kani",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kani TV"
+   ]
+  },
+  {
+   "id": "LiveDream.ku",
+   "nom": "LiveDream",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MihrabTV.ku",
+   "nom": "Mihrab TV",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MINHRAB",
+    "Mihrab"
+   ]
+  },
+  {
+   "id": "MixKurdy.ku",
+   "nom": "Mix Kurdy",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMNAction.ku",
+   "nom": "MMN Action",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MMN Action TV",
+    "MNN ACTION"
+   ]
+  },
+  {
+   "id": "MMNClassicalMusic.ku",
+   "nom": "MMN Classical Music",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MMN CLASSIC MUSICAL"
+   ]
+  },
+  {
+   "id": "MMNClip.ku",
+   "nom": "MMN Clip",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MMN Clip TV"
+   ]
+  },
+  {
+   "id": "MMNDocumentary.ku",
+   "nom": "MMN Documentary",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMNDrama.ku",
+   "nom": "MMN Drama",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DVB-T MMN DRAMA F HD"
+   ]
+  },
+  {
+   "id": "MMNShow.ku",
+   "nom": "MMN Show",
+   "categorie": "Kurdistan › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MMN SHOW TV"
+   ]
+  },
+  {
+   "id": "MMNSport.ku",
+   "nom": "MMN Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NeuTV.ku",
+   "nom": "Neu TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewMaxBox.ku",
+   "nom": "New Max Box",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewlineMovies.ku",
+   "nom": "Newline Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K-Newline Movies"
+   ]
+  },
+  {
+   "id": "NewMaxComedy.ku",
+   "nom": "NewMax Comedy",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewMaxKids.ku",
+   "nom": "NewMax Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewlineKids.ku",
+   "nom": "Newline Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "K-Newline Kids"
+   ]
+  },
+  {
+   "id": "NishtimanyMN.ku",
+   "nom": "Nishtimany MN",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NISHTIMAN MN",
+    "Nishtimani Mn",
+    "NISHTIMANI MN TV"
+   ]
+  },
+  {
+   "id": "Noor.ku",
+   "nom": "Noor",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NubarSport.ku",
+   "nom": "Nubar Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NujenTV.ku",
+   "nom": "Nujen TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nohadra.ku",
+   "nom": "Nohadra",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pshdar.ku",
+   "nom": "Pshdar",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QallamAyini.ku",
+   "nom": "Qallam Ayini",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rawshan.ku",
+   "nom": "Rawshan",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rojgar.ku",
+   "nom": "Rojgar",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RojhelatTV.ku",
+   "nom": "Rojhelat TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ROJHELAT"
+   ]
+  },
+  {
+   "id": "Rozh.ku",
+   "nom": "Rozh",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ROZH TV"
+   ]
+  },
+  {
+   "id": "SadaTV.ku",
+   "nom": "Sada TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SADA"
+   ]
+  },
+  {
+   "id": "SaharTV.ku",
+   "nom": "Sahar TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAHAR HD"
+   ]
+  },
+  {
+   "id": "SeeSport3.ku",
+   "nom": "See Sport 3",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Shaista.ku",
+   "nom": "Shaista",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SharTV.ku",
+   "nom": "Shar TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SimaDocumentary.ku",
+   "nom": "Sima Documentary",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SoranEntertainment.ku",
+   "nom": "Soran Entertainment",
+   "categorie": "Kurdistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tasawf.ku",
+   "nom": "Tasawf",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TASAWAF"
+   ]
+  },
+  {
+   "id": "VanTV.ku",
+   "nom": "Van TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VAN 1"
+   ]
+  },
+  {
+   "id": "WaselaQuran.ku",
+   "nom": "Wasela Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZarokSorani.ku",
+   "nom": "Zarok Sorani",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "SORANI"
+   ]
+  },
+  {
+   "id": "ZaxoSport.ku",
+   "nom": "Zaxo Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ZAXO SPORT TV"
+   ]
+  },
+  {
+   "id": "ZedPlus.ku",
+   "nom": "Zed Plus",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zhyar.ku",
+   "nom": "Zhyar",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZHYAR TV"
+   ]
+  },
+  {
+   "id": "4Sport.ku",
+   "nom": "4Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshtiFamily.ku",
+   "nom": "Ashti Family",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DangaZalalTV.ku",
+   "nom": "Danga Zalal TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DANGE ZALAL TV"
+   ]
+  },
+  {
+   "id": "DangiIslam.ku",
+   "nom": "Dangi Islam",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GaryanMediaTV.ku",
+   "nom": "Garyan Media TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DVB-T GARYAN MEDIA F HD"
+   ]
+  },
+  {
+   "id": "GKTV.ku",
+   "nom": "GK TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GK"
+   ]
+  },
+  {
+   "id": "IMKQuran.ku",
+   "nom": "IMK Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kalapur.ku",
+   "nom": "Kalapur",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KirkukQuranTV.ku",
+   "nom": "Kirkuk Quran TV",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Komal.ku",
+   "nom": "Komal",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KomalRanya.ku",
+   "nom": "Komal Ranya",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KRDCinema3.ku",
+   "nom": "KRD Cinema 3",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KRDWWE.ku",
+   "nom": "KRD WWE",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdMovies1.ku",
+   "nom": "Kurd Movies 1",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction1.ku",
+   "nom": "KurdCinema Action 1",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction4.ku",
+   "nom": "KurdCinema Action 4",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction5.ku",
+   "nom": "KurdCinema Action 5",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction6.ku",
+   "nom": "KurdCinema Action 6",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction7.ku",
+   "nom": "KurdCinema Action 7",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction8.ku",
+   "nom": "KurdCinema Action 8",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction9.ku",
+   "nom": "KurdCinema Action 9",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAction10.ku",
+   "nom": "KurdCinema Action 10",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAnimation1.ku",
+   "nom": "KurdCinema Animation 1",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAnimation2.ku",
+   "nom": "KurdCinema Animation 2",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAnimation3.ku",
+   "nom": "KurdCinema Animation 3",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAnimation4.ku",
+   "nom": "KurdCinema Animation 4",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAnimation5.ku",
+   "nom": "KurdCinema Animation 5",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAnimation6.ku",
+   "nom": "KurdCinema Animation 6",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAnimation7.ku",
+   "nom": "KurdCinema Animation 7",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaAnimation8.ku",
+   "nom": "KurdCinema Animation 8",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaBiography1.ku",
+   "nom": "KurdCinema Biography 1",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaBiography2.ku",
+   "nom": "KurdCinema Biography 2",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaBiography3.ku",
+   "nom": "KurdCinema Biography 3",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaBiography4.ku",
+   "nom": "KurdCinema Biography 4",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaBiography5.ku",
+   "nom": "KurdCinema Biography 5",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaBiography6.ku",
+   "nom": "KurdCinema Biography 6",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaBiography7.ku",
+   "nom": "KurdCinema Biography 7",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaBiography8.ku",
+   "nom": "KurdCinema Biography 8",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy1.ku",
+   "nom": "KurdCinema Comedy 1",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy2.ku",
+   "nom": "KurdCinema Comedy 2",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy3.ku",
+   "nom": "KurdCinema Comedy 3",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy4.ku",
+   "nom": "KurdCinema Comedy 4",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy5.ku",
+   "nom": "KurdCinema Comedy 5",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy6.ku",
+   "nom": "KurdCinema Comedy 6",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy7.ku",
+   "nom": "KurdCinema Comedy 7",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy8.ku",
+   "nom": "KurdCinema Comedy 8",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy9.ku",
+   "nom": "KurdCinema Comedy 9",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaComedy10.ku",
+   "nom": "KurdCinema Comedy 10",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdCinemaSport1.ku",
+   "nom": "KurdCinema Sport 1",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LalavGroupTV.ku",
+   "nom": "Lalav Group TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mihrad.ku",
+   "nom": "Mihrad",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MinbijTV.ku",
+   "nom": "Minbij TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SYR MINBIJ"
+   ]
+  },
+  {
+   "id": "NaqshiMedia.ku",
+   "nom": "Naqshi Media",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewmaxMusicTV.ku",
+   "nom": "Newmax Music TV",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NEWMAXMUSIC"
+   ]
+  },
+  {
+   "id": "NUCETV.ku",
+   "nom": "NÛÇE TV",
+   "categorie": "Kurdistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParwardaDuhok.ku",
+   "nom": "Parwarda Duhok",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PARWARDAI DUHOK",
+    "DUHOK PARWADA",
+    "DUHOK PARWADA TV"
+   ]
+  },
+  {
+   "id": "Pelistank.ku",
+   "nom": "Pelistank",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Peshang.ku",
+   "nom": "Peshang",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PirozTV.ku",
+   "nom": "Piroz TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PIROOZ TV",
+    "PIROZ"
+   ]
+  },
+  {
+   "id": "QalamTV.ku",
+   "nom": "Qalam TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "QALLAM TV"
+   ]
+  },
+  {
+   "id": "RanyaCity.ku",
+   "nom": "Ranya City",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ravand.ku",
+   "nom": "Ravand",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SeeSport1.ku",
+   "nom": "See Sport 1",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SeeSport2.ku",
+   "nom": "See Sport 2",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SEE SPOERS 2"
+   ]
+  },
+  {
+   "id": "ShaFilm.ku",
+   "nom": "Sha Film",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FAMILY SHAFILM HD"
+   ]
+  },
+  {
+   "id": "ShakrokKids.ku",
+   "nom": "Shakrok Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShakrokTV.ku",
+   "nom": "Shakrok TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K Shakrok"
+   ]
+  },
+  {
+   "id": "ShaystaTV.ku",
+   "nom": "Shaysta TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SimaKids.ku",
+   "nom": "Sima Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SimaMovies.ku",
+   "nom": "Sima Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SimaSport.ku",
+   "nom": "Sima Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SPIQuran.ku",
+   "nom": "SPI Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "WallaTV.ku",
+   "nom": "Walla TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YldzENTV.ku",
+   "nom": "Yıldız EN TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zagros24.ku",
+   "nom": "Zagros 24",
+   "categorie": "Kurdistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZayalaTV.ku",
+   "nom": "Zayala TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZinaKurdishTV.ku",
+   "nom": "Zina Kurdish TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZINA KURDISH HD"
+   ]
+  },
+  {
+   "id": "ZinaMovies.ku",
+   "nom": "Zina Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ZINA TV MOVIE'S"
+   ]
+  },
+  {
+   "id": "ZinaWildTV.ku",
+   "nom": "Zina Wild TV",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Xabir.ku",
+   "nom": "Xabir",
+   "categorie": "Kurdistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SozTV.ku",
+   "nom": "Soz TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SOZ"
+   ]
+  },
+  {
+   "id": "BaranTV.ku",
+   "nom": "Baran TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalHayat.ku",
+   "nom": "Kanal Hayat",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KorekTV.ku",
+   "nom": "Korek TV",
+   "categorie": "Kurdistan › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Korek"
+   ]
+  },
+  {
+   "id": "KurdMaxKurmanci.ku",
+   "nom": "KurdMax Kurmanci",
+   "categorie": "Kurdistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TishkTV.ku",
+   "nom": "Tishk TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AkiliTV.ku",
+   "nom": "Akili TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshtiTV.ku",
+   "nom": "Ashti TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ASHTI"
+   ]
+  },
+  {
+   "id": "AvaSports.ku",
+   "nom": "Ava Sports",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AroSport.ku",
+   "nom": "Aro Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsteraCulture.ku",
+   "nom": "Astera Culture",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BahaTV.ku",
+   "nom": "Baha TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BAHA"
+   ]
+  },
+  {
+   "id": "BahaEntertainment.ku",
+   "nom": "Baha Entertainment",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BinarTV.ku",
+   "nom": "Binar TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Binar",
+    "BINER",
+    "BINER TV"
+   ]
+  },
+  {
+   "id": "BnarMovies.ku",
+   "nom": "Bnar Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DelalSport.ku",
+   "nom": "Delal Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DimanTV.ku",
+   "nom": "Diman TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DIMAN",
+    "DIMEN"
+   ]
+  },
+  {
+   "id": "DunyaTV.ku",
+   "nom": "Dunya TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DUNYA",
+    "GOLD DUNYA RAW"
+   ]
+  },
+  {
+   "id": "EvinTV.ku",
+   "nom": "Evin TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FamilyRaparin.ku",
+   "nom": "Family Raparin",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FarmodaTV.ku",
+   "nom": "Farmoda TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Farmoda",
+    "FARMUDA"
+   ]
+  },
+  {
+   "id": "GaryanTV.ku",
+   "nom": "Garyan TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KURD DVB-T GARYAN HD"
+   ]
+  },
+  {
+   "id": "InfinityTV.ku",
+   "nom": "Infinity TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iINFINITY TV"
+   ]
+  },
+  {
+   "id": "JudyTV.ku",
+   "nom": "Judy TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JUDY"
+   ]
+  },
+  {
+   "id": "K24Doc.ku",
+   "nom": "K24 Doc",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdChannels.ku",
+   "nom": "Kurd Channels",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kurd7.ku",
+   "nom": "Kurd7",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdanaTV.ku",
+   "nom": "Kurdana TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kurdana"
+   ]
+  },
+  {
+   "id": "KurdmaxShowKurmanji.ku",
+   "nom": "Kurdmax Show Kurmanji",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KURDMAX SHOW KURMANCI"
+   ]
+  },
+  {
+   "id": "LalishTV.ku",
+   "nom": "Lalish TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lalish"
+   ]
+  },
+  {
+   "id": "LDAnime.ku",
+   "nom": "LD Anime",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "LDAzhin.ku",
+   "nom": "LD Azhin",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LDKurdCinema.ku",
+   "nom": "LD KurdCinema",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "LDLife.ku",
+   "nom": "LD Life",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LDNujin.ku",
+   "nom": "LD Nujin",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LDPshdar.ku",
+   "nom": "LD Pshdar",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifeTV.ku",
+   "nom": "Life TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LIFE"
+   ]
+  },
+  {
+   "id": "MMNNews.ku",
+   "nom": "MMN News",
+   "categorie": "Kurdistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewLine1.ku",
+   "nom": "NewLine 1",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NuTV.ku",
+   "nom": "Nu TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneTV.ku",
+   "nom": "One TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ONE"
+   ]
+  },
+  {
+   "id": "OneKids.ku",
+   "nom": "One Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "OnePlus.ku",
+   "nom": "One Plus",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ONE PLUS TV"
+   ]
+  },
+  {
+   "id": "OneWorld.ku",
+   "nom": "One World",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParwardayiDuhok.ku",
+   "nom": "Parwardayi Duhok",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeshmargaTV.ku",
+   "nom": "Peshmarga TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PESHMARGA",
+    "PESHMERGE",
+    "PESMERGE",
+    "PESHMARGAONLYLIVE"
+   ]
+  },
+  {
+   "id": "QalamAyni.ku",
+   "nom": "Qalam Ayni",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "QALAM AYINI"
+   ]
+  },
+  {
+   "id": "QalamGeographic.ku",
+   "nom": "Qalam Geographic",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Qalam geoghraphic"
+   ]
+  },
+  {
+   "id": "QalamKids.ku",
+   "nom": "Qalam Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "QALLAM KIDS TV HD"
+   ]
+  },
+  {
+   "id": "QellatTV.ku",
+   "nom": "Qellat TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "QELLAT"
+   ]
+  },
+  {
+   "id": "RamTV.ku",
+   "nom": "Ram TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RamanTV.ku",
+   "nom": "Raman TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RAMAN"
+   ]
+  },
+  {
+   "id": "RengFamily.ku",
+   "nom": "Reng Family",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RengMusic.ku",
+   "nom": "Reng Music",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RengSport.ku",
+   "nom": "Reng Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShnaTV.ku",
+   "nom": "Shna TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHNA"
+   ]
+  },
+  {
+   "id": "SPITV.ku",
+   "nom": "SPI TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Spi"
+   ]
+  },
+  {
+   "id": "TurkmeneliTV.ku",
+   "nom": "Turkmeneli TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Van2.ku",
+   "nom": "Van 2",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Van3.ku",
+   "nom": "Van 3",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZedPlus2.ku",
+   "nom": "Zed+",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTV.ku",
+   "nom": "KTV",
+   "categorie": "Kurdistan › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.ku",
+   "nom": "FOX",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV.ku",
+   "nom": "ATV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zoom.ku",
+   "nom": "Zoom",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zoom TV"
+   ]
+  },
+  {
+   "id": "MTVMusic.ku",
+   "nom": "MTV Music",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bollywood.ku",
+   "nom": "Bollywood",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdsatNewsHDPlus.ku",
+   "nom": "Kurdsat NewsHD+",
+   "categorie": "Kurdistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShashaSport.ku",
+   "nom": "Shasha Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "K4UTV.ku",
+   "nom": "K4U TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmedTV.ku",
+   "nom": "Amed TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AryanTV.ku",
+   "nom": "Aryan TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WaarTVPlus.ku",
+   "nom": "Waar TV Plus",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdsatNewsPlus.ku",
+   "nom": "Kurdsat News Plus",
+   "categorie": "Kurdistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KuwaitAlArabi.ku",
+   "nom": "Kuwait Al Arabi",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NextTV.ku",
+   "nom": "Next TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "k- Next TV"
+   ]
+  },
+  {
+   "id": "ForeverCinema3.ku",
+   "nom": "Forever Cinema 3",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K-Forever Cinema 3"
+   ]
+  },
+  {
+   "id": "ForeverCinema2.ku",
+   "nom": "Forever Cinema 2",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K-Forever Cinema 2"
+   ]
+  },
+  {
+   "id": "ForeverCinema1.ku",
+   "nom": "Forever Cinema 1",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K-Forever Cinema 1"
+   ]
+  },
+  {
+   "id": "MTVFamily.ku",
+   "nom": "MTV Family",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FirstKidsTV.ku",
+   "nom": "First Kids TV",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "FIRST KIDS HD"
+   ]
+  },
+  {
+   "id": "AlyaumTV.ku",
+   "nom": "Alyaum TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVAladalah.ku",
+   "nom": "ATV Aladalah",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KuwaitSports2.ku",
+   "nom": "Kuwait Sports 2",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Kuwait Sport 2",
+    "Kuwait TV Sport 2"
+   ]
+  },
+  {
+   "id": "AsteraSport2.ku",
+   "nom": "Astera Sport 2",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOXTV.ku",
+   "nom": "FOX TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EsraTV.ku",
+   "nom": "Esra TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ESRA HD"
+   ]
+  },
+  {
+   "id": "NergzTV.ku",
+   "nom": "Nergz TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GewherSport.ku",
+   "nom": "Gewher Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRT1News.ku",
+   "nom": "NRT 1 News",
+   "categorie": "Kurdistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "JudiTV.ku",
+   "nom": "Judi TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K Judi"
+   ]
+  },
+  {
+   "id": "TebaTV.ku",
+   "nom": "Teba TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalMotor.ku",
+   "nom": "Canal Motor",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Super.ku",
+   "nom": "Super",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalhurTV.ku",
+   "nom": "Kalhur TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTVPlus.ku",
+   "nom": "KTV Plus",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KUWAIT TV PLUS",
+    "KWT KUWAIT PLUS UHD"
+   ]
+  },
+  {
+   "id": "ErbilTV.ku",
+   "nom": "Erbil TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HavrangTV.ku",
+   "nom": "Havrang TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WallaChamchamalTV.ku",
+   "nom": "Walla Chamchamal TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SPISports.ku",
+   "nom": "SPI Sports",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SANTV.ku",
+   "nom": "SAN TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QallamIslamTV.ku",
+   "nom": "Qallam Islam TV",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "QallamGEOTV.ku",
+   "nom": "Qallam GEO TV",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NEXTBADINANTV.ku",
+   "nom": "NEXT.BADINAN TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal21.ku",
+   "nom": "Kanal 21",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALATV.ku",
+   "nom": "ALA TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4PLUSPlusTV.ku",
+   "nom": "4 PLUS+ TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KurdiHediTV.ku",
+   "nom": "Kurdi Hedi TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "First.ku",
+   "nom": "First",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LOCAL FIRST"
+   ]
+  },
+  {
+   "id": "Never.ku",
+   "nom": "Never",
+   "categorie": "Kurdistan › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NEVER TV"
+   ]
+  },
+  {
+   "id": "MTVSport.ku",
+   "nom": "MTV Sport",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MTV SPORTS"
+   ]
+  },
+  {
+   "id": "MTVKids.ku",
+   "nom": "MTV Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AllaTV.ku",
+   "nom": "Alla TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALLA",
+    "ALA"
+   ]
+  },
+  {
+   "id": "UTV2.ku",
+   "nom": "UTV 2",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Esra2.ku",
+   "nom": "Esra 2",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewMovies.ku",
+   "nom": "New Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ForeverDocumentary.ku",
+   "nom": "Forever Documentary",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ForeverCartoon1.ku",
+   "nom": "Forever Cartoon 1",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "4Anime.ku",
+   "nom": "4 Anime",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Qaqa.ku",
+   "nom": "Qaqa",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "QAQA TV"
+   ]
+  },
+  {
+   "id": "GEMKurd.ku",
+   "nom": "GEM Kurd",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KMCTV.ku",
+   "nom": "KMC TV",
+   "categorie": "Kurdistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "GOLD KMC RAW"
+   ]
+  },
+  {
+   "id": "A2.ku",
+   "nom": "A2",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K A2"
+   ]
+  },
+  {
+   "id": "Amozhgary2.ku",
+   "nom": "Amozhgary 2",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "VIP - AMOZHGARY 2"
+   ]
+  },
+  {
+   "id": "AroSport2.ku",
+   "nom": "Aro Sport 2",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AroSport3.ku",
+   "nom": "Aro Sport 3",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshtiQuran.ku",
+   "nom": "Ashti Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV2.ku",
+   "nom": "ATV 2",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AvaSport2.ku",
+   "nom": "Ava Sport 2",
+   "categorie": "Kurdistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BadinanTV.ku",
+   "nom": "Badinan TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BADINAN"
+   ]
+  },
+  {
+   "id": "BarinDoc.ku",
+   "nom": "Barin Doc",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BiabanFamily.ku",
+   "nom": "Biaban Family",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DangiQuran.ku",
+   "nom": "Dangi Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "DuhokMovies.ku",
+   "nom": "Duhok Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HawramanFamily.ku",
+   "nom": "Hawraman Family",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FAMILY HAWRAMAN HD"
+   ]
+  },
+  {
+   "id": "KoyaTV.ku",
+   "nom": "Koya TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FAMILY KOYA HD",
+    "K Koya"
+   ]
+  },
+  {
+   "id": "GKSlemani.ku",
+   "nom": "GK Slemani",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GKPlus.ku",
+   "nom": "GK+",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IstarQuran.ku",
+   "nom": "Istar Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "DVB-T ISTAR QURAN F HD"
+   ]
+  },
+  {
+   "id": "JMedia.ku",
+   "nom": "JMedia",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ForeverBadiniMovies.ku",
+   "nom": "Forever Badini Movies",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K Forever Badini Movies"
+   ]
+  },
+  {
+   "id": "ForeverBadiniSeries.ku",
+   "nom": "Forever Badini Series",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K Forever Badini Series"
+   ]
+  },
+  {
+   "id": "HunarTV.ku",
+   "nom": "Hunar TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K Hunar"
+   ]
+  },
+  {
+   "id": "KurdCinema.ku",
+   "nom": "KurdCinema",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K Kurdcinema"
+   ]
+  },
+  {
+   "id": "LDFamily.ku",
+   "nom": "LD Family",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K LD Family",
+    "KRD LD FAMILY HD"
+   ]
+  },
+  {
+   "id": "NewMaxBoxOffice.ku",
+   "nom": "NewMax Box Office",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K NewMax Box Office"
+   ]
+  },
+  {
+   "id": "NirojKids.ku",
+   "nom": "Niroj Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "K Niroj Kids"
+   ]
+  },
+  {
+   "id": "U2.ku",
+   "nom": "U2",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K U2"
+   ]
+  },
+  {
+   "id": "ForeverFishing.ku",
+   "nom": "Forever Fishing",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "K-Forever Fishing"
+   ]
+  },
+  {
+   "id": "ForeverKurdistanNature.ku",
+   "nom": "Forever Kurdistan Nature",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "K-Forever Kurdistan Nature"
+   ]
+  },
+  {
+   "id": "NewlineDrama.ku",
+   "nom": "Newline Drama",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K-Newline Drama"
+   ]
+  },
+  {
+   "id": "KerkukQuran.ku",
+   "nom": "Kerkuk Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "KomalRaparin.ku",
+   "nom": "Komal Raparin",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LDYaran.ku",
+   "nom": "LD Yaran",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMNFarsi.ku",
+   "nom": "MMN Farsi",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MMN FARSE"
+   ]
+  },
+  {
+   "id": "NewFamily.ku",
+   "nom": "New Family",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParwardaiSlemani.ku",
+   "nom": "Parwardai Slemani",
+   "categorie": "Kurdistan › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "DVB-T PARWARDAYI SLEMAN F HD"
+   ]
+  },
+  {
+   "id": "QallatTV.ku",
+   "nom": "Qallat TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "QALLAT"
+   ]
+  },
+  {
+   "id": "RedTV.ku",
+   "nom": "Red TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DVB-T RED TV F HD"
+   ]
+  },
+  {
+   "id": "RevendTV.ku",
+   "nom": "Revend TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "REVEND"
+   ]
+  },
+  {
+   "id": "RouhTV.ku",
+   "nom": "Rouh TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ROUH"
+   ]
+  },
+  {
+   "id": "SharQuran.ku",
+   "nom": "Shar Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SheladizeTV.ku",
+   "nom": "Sheladize TV",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHELADIZE HD"
+   ]
+  },
+  {
+   "id": "ShnaQuran.ku",
+   "nom": "Shna Quran",
+   "categorie": "Kurdistan › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperKids.ku",
+   "nom": "Super Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "SUPPER KIDS"
+   ]
+  },
+  {
+   "id": "Zever.ku",
+   "nom": "Zever",
+   "categorie": "Kurdistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZhinFilm.ku",
+   "nom": "Zhin Film",
+   "categorie": "Kurdistan › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DVB-T ZHIN FILM F HD"
+   ]
+  },
+  {
+   "id": "ZnarKids.ku",
+   "nom": "Znar Kids",
+   "categorie": "Kurdistan › Jeunesse",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

@@ -1,0 +1,2868 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "BR",
+ "nom": "Brésil",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes brésiliennes (Grupo Globo, Anatel, Wikipédia)"
+ ],
+ "explication": "Chaînes du Brésil : Globo, SBT, Record, Band, Globosat, Telecine, câble. Les éditions locales de Globo ne sont pas encore ici. Une ligne est cherchée ici quand le pays de sa liste est le Brésil (« BR| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "premiere",
+   "nom": "Premiere"
+  },
+  {
+   "id": "telecine",
+   "nom": "Telecine"
+  },
+  {
+   "id": "sportv",
+   "nom": "SporTV"
+  },
+  {
+   "id": "conmebol",
+   "nom": "Conmebol TV"
+  },
+  {
+   "id": "nosso-futebol",
+   "nom": "Nosso Futebol"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO Max"
+  },
+  {
+   "id": "disney-plus",
+   "nom": "Disney+"
+  },
+  {
+   "id": "paramount-plus",
+   "nom": "Paramount+"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "dazn",
+   "nom": "DAZN"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "regions",
+   "nom": "Régions"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Globo.br",
+   "nom": "Globo",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Globo",
+    "Rede Globo",
+    "GLOBOSAT"
+   ]
+  },
+  {
+   "id": "SBT.br",
+   "nom": "SBT",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SBT BRASIL"
+   ]
+  },
+  {
+   "id": "Record.br",
+   "nom": "Record",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RecordTV",
+    "Record TV"
+   ]
+  },
+  {
+   "id": "Band.br",
+   "nom": "Band",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bandeirantes"
+   ]
+  },
+  {
+   "id": "RedeTV.br",
+   "nom": "RedeTV!",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RedeTV",
+    "Rede TV"
+   ]
+  },
+  {
+   "id": "TVBrasil.br",
+   "nom": "TV Brasil",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCultura.br",
+   "nom": "TV Cultura",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cultura"
+   ]
+  },
+  {
+   "id": "TVGazeta.br",
+   "nom": "TV Gazeta",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedeVida.br",
+   "nom": "Rede Vida",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "REDE VIDA HD (2)"
+   ]
+  },
+  {
+   "id": "CancaoNova.br",
+   "nom": "Canção Nova",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cancao Nova",
+    "CANC",
+    "BRCANC",
+    "CANCAO NOVA AO VIVO"
+   ]
+  },
+  {
+   "id": "TVAparecida.br",
+   "nom": "TV Aparecida",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovoTempo.br",
+   "nom": "Novo Tempo",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedeFamilia.br",
+   "nom": "Rede Família",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rede Familia"
+   ]
+  },
+  {
+   "id": "GloboNews.br",
+   "nom": "GloboNews",
+   "categorie": "Brésil › Info",
+   "bouquet": "general",
+   "alias": [
+    "Globo News",
+    "TV GLOBO NEWS"
+   ]
+  },
+  {
+   "id": "RecordNews.br",
+   "nom": "Record News",
+   "categorie": "Brésil › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BandNews.br",
+   "nom": "BandNews",
+   "categorie": "Brésil › Info",
+   "bouquet": "general",
+   "alias": [
+    "Band News"
+   ]
+  },
+  {
+   "id": "CNNBrasil.br",
+   "nom": "CNN Brasil",
+   "categorie": "Brésil › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SporTV.br",
+   "nom": "SporTV",
+   "categorie": "Brésil › Sport",
+   "bouquet": "sportv",
+   "alias": [
+    "SportTV UHD BR",
+    "SPORTV 1"
+   ]
+  },
+  {
+   "id": "SporTV2.br",
+   "nom": "SporTV 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "sportv",
+   "alias": [
+    "SportTV 2 BR",
+    "SPORTIV 2"
+   ]
+  },
+  {
+   "id": "SporTV3.br",
+   "nom": "SporTV 3",
+   "categorie": "Brésil › Sport",
+   "bouquet": "sportv",
+   "alias": [
+    "SportTV 3 BR",
+    "SPORT TV 3"
+   ]
+  },
+  {
+   "id": "ESPN.br",
+   "nom": "ESPN",
+   "categorie": "Brésil › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN Brasil"
+   ]
+  },
+  {
+   "id": "ESPN2.br",
+   "nom": "ESPN 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN2"
+   ]
+  },
+  {
+   "id": "ESPNExtra.br",
+   "nom": "ESPN Extra",
+   "categorie": "Brésil › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN Extra BR"
+   ]
+  },
+  {
+   "id": "BandSports.br",
+   "nom": "Band Sports",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general",
+   "alias": [
+    "BandSports",
+    "Band Sports BR",
+    "BAND SPORT"
+   ]
+  },
+  {
+   "id": "Combate.br",
+   "nom": "Combate",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general",
+   "alias": [
+    "COMBATE  - CANAL DE TELEVISIÓN"
+   ]
+  },
+  {
+   "id": "Premiere.br",
+   "nom": "Premiere",
+   "categorie": "Brésil › Sport",
+   "bouquet": "premiere",
+   "alias": [
+    "Premiere Clubes",
+    "Premiere 1",
+    "PREMIER CLUBES",
+    "Premiere Clubes HD BR"
+   ]
+  },
+  {
+   "id": "Premiere2.br",
+   "nom": "Premiere 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "premiere",
+   "alias": [
+    "PREMIERE CLUBES 2"
+   ]
+  },
+  {
+   "id": "Premiere3.br",
+   "nom": "Premiere 3",
+   "categorie": "Brésil › Sport",
+   "bouquet": "premiere"
+  },
+  {
+   "id": "Premiere4.br",
+   "nom": "Premiere 4",
+   "categorie": "Brésil › Sport",
+   "bouquet": "premiere"
+  },
+  {
+   "id": "Premiere5.br",
+   "nom": "Premiere 5",
+   "categorie": "Brésil › Sport",
+   "bouquet": "premiere"
+  },
+  {
+   "id": "Premiere6.br",
+   "nom": "Premiere 6",
+   "categorie": "Brésil › Sport",
+   "bouquet": "premiere"
+  },
+  {
+   "id": "Premiere7.br",
+   "nom": "Premiere 7",
+   "categorie": "Brésil › Sport",
+   "bouquet": "premiere"
+  },
+  {
+   "id": "TelecinePremium.br",
+   "nom": "Telecine Premium",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "telecine"
+  },
+  {
+   "id": "TelecineAction.br",
+   "nom": "Telecine Action",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "telecine",
+   "alias": [
+    "DTVTELECINEACTION"
+   ]
+  },
+  {
+   "id": "TelecineTouch.br",
+   "nom": "Telecine Touch",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "telecine"
+  },
+  {
+   "id": "TelecinePipoca.br",
+   "nom": "Telecine Pipoca",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "telecine"
+  },
+  {
+   "id": "TelecineFun.br",
+   "nom": "Telecine Fun",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "telecine"
+  },
+  {
+   "id": "TelecineCult.br",
+   "nom": "Telecine Cult",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "telecine",
+   "alias": [
+    "DTVTELECINECULT"
+   ]
+  },
+  {
+   "id": "HBO.br",
+   "nom": "HBO",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.br",
+   "nom": "HBO 2",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBOPlus.br",
+   "nom": "HBO Plus",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO+"
+   ]
+  },
+  {
+   "id": "HBOFamily.br",
+   "nom": "HBO Family",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOSignature.br",
+   "nom": "HBO Signature",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMundi.br",
+   "nom": "HBO Mundi",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOPop.br",
+   "nom": "HBO Pop",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOXtreme.br",
+   "nom": "HBO Xtreme",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "Cinemax.br",
+   "nom": "Cinemax",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "Megapix.br",
+   "nom": "Megapix",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StudioUniversal.br",
+   "nom": "Studio Universal",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DTVSTUDIOUNIVERSAL"
+   ]
+  },
+  {
+   "id": "UniversalTV.br",
+   "nom": "Universal TV",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Universal Channel",
+    "Universal",
+    "DTVUNIVERSAL"
+   ]
+  },
+  {
+   "id": "WarnerChannel.br",
+   "nom": "Warner Channel",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Warner"
+   ]
+  },
+  {
+   "id": "TNT.br",
+   "nom": "TNT",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTSeries.br",
+   "nom": "TNT Series",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Space.br",
+   "nom": "Space",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.br",
+   "nom": "TCM",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.br",
+   "nom": "AMC",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sony.br",
+   "nom": "Sony",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Canal Sony",
+    "Sony Channel",
+    "DTVSONYCHANNEL"
+   ]
+  },
+  {
+   "id": "AXN.br",
+   "nom": "AXN",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FX.br",
+   "nom": "FX",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FX (P)"
+   ]
+  },
+  {
+   "id": "Syfy.br",
+   "nom": "Syfy",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Paramount.br",
+   "nom": "Paramount",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Paramount Channel"
+   ]
+  },
+  {
+   "id": "CanalBrasil.br",
+   "nom": "Canal Brasil",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AandE.br",
+   "nom": "A&E",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AE"
+   ]
+  },
+  {
+   "id": "Lifetime.br",
+   "nom": "Lifetime",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gloob.br",
+   "nom": "Gloob",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "GLOOBHD"
+   ]
+  },
+  {
+   "id": "DiscoveryKids.br",
+   "nom": "Discovery Kids",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.br",
+   "nom": "Cartoon Network",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.br",
+   "nom": "Cartoonito",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tooncast.br",
+   "nom": "Tooncast",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.br",
+   "nom": "Boomerang",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.br",
+   "nom": "Nickelodeon",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick"
+   ]
+  },
+  {
+   "id": "NickJr.br",
+   "nom": "Nick Jr.",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr"
+   ]
+  },
+  {
+   "id": "DisneyChannel.br",
+   "nom": "Disney Channel",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.br",
+   "nom": "Disney Junior",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zoomoo.br",
+   "nom": "Zoomoo",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "LATIN ZOOMOO A",
+    "ZOOMOO KIDS"
+   ]
+  },
+  {
+   "id": "BabyTV.br",
+   "nom": "Baby TV",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV",
+    "Baby"
+   ]
+  },
+  {
+   "id": "GNT.br",
+   "nom": "GNT",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Multishow.br",
+   "nom": "Multishow",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Multi Show"
+   ]
+  },
+  {
+   "id": "Viva.br",
+   "nom": "Viva",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Canal Viva"
+   ]
+  },
+  {
+   "id": "Bis.br",
+   "nom": "Bis",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BIS"
+   ]
+  },
+  {
+   "id": "Off.br",
+   "nom": "Off",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Canal Off"
+   ]
+  },
+  {
+   "id": "Woohoo.br",
+   "nom": "Woohoo",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Curta.br",
+   "nom": "Curta!",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Curta"
+   ]
+  },
+  {
+   "id": "Arte1.br",
+   "nom": "Arte 1",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Arte1"
+   ]
+  },
+  {
+   "id": "ComedyCentral.br",
+   "nom": "Comedy Central",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.br",
+   "nom": "Food Network",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.br",
+   "nom": "TLC",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.br",
+   "nom": "HGTV",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.br",
+   "nom": "E! Entertainment",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "DiscoveryHomeandHealth.br",
+   "nom": "Discovery Home & Health",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Discovery H&H",
+    "Discovery HH"
+   ]
+  },
+  {
+   "id": "DiscoveryTheater.br",
+   "nom": "Discovery Theater",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.br",
+   "nom": "Discovery World",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryTurbo.br",
+   "nom": "Discovery Turbo",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.br",
+   "nom": "Investigation Discovery",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Discovery ID",
+    "ID",
+    "INVESTIGAÇÃO DISCOVERY",
+    "ID INVESTIGACAO DISCOVERY HD"
+   ]
+  },
+  {
+   "id": "FishTV.br",
+   "nom": "Fish TV",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.br",
+   "nom": "Discovery Channel",
+   "categorie": "Brésil › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.br",
+   "nom": "Discovery Science",
+   "categorie": "Brésil › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.br",
+   "nom": "Animal Planet",
+   "categorie": "Brésil › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.br",
+   "nom": "National Geographic",
+   "categorie": "Brésil › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo"
+   ]
+  },
+  {
+   "id": "History.br",
+   "nom": "History",
+   "categorie": "Brésil › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "History2.br",
+   "nom": "History 2",
+   "categorie": "Brésil › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "Futura.br",
+   "nom": "Futura",
+   "categorie": "Brésil › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO3.br",
+   "nom": "HBO 3",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax2.br",
+   "nom": "Cinemax 2",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXNBlack.br",
+   "nom": "AXN Black",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.br",
+   "nom": "AXN White",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.br",
+   "nom": "AXN Spin",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.br",
+   "nom": "Epic Drama",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.br",
+   "nom": "FilmBox",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.br",
+   "nom": "FilmBox Premium",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.br",
+   "nom": "FilmBox Extra",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.br",
+   "nom": "FilmBox Family",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.br",
+   "nom": "FilmBox Action",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.br",
+   "nom": "FilmBox Stars",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.br",
+   "nom": "Viasat History",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.br",
+   "nom": "Viasat Explore",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.br",
+   "nom": "Viasat Nature",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoWild.br",
+   "nom": "Nat Geo Wild",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "BBCEarth.br",
+   "nom": "BBC Earth",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.br",
+   "nom": "Travel Channel",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.br",
+   "nom": "24Kitchen",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.br",
+   "nom": "Da Vinci",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.br",
+   "nom": "Fishing & Hunting",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.br",
+   "nom": "Auto Motor Sport",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.br",
+   "nom": "Golf Channel",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.br",
+   "nom": "Eurosport 1",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.br",
+   "nom": "Eurosport 2",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Nicktoons.br",
+   "nom": "Nicktoons",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.br",
+   "nom": "Minimax",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.br",
+   "nom": "JimJam",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "MTV.br",
+   "nom": "MTV",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.br",
+   "nom": "CBS Reality",
+   "categorie": "Brésil › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannel.br",
+   "nom": "Star Channel",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmandArts.br",
+   "nom": "Film & Arts",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Film and Arts"
+   ]
+  },
+  {
+   "id": "Max.br",
+   "nom": "Max",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO Max"
+   ]
+  },
+  {
+   "id": "MaxUp.br",
+   "nom": "Max Up",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "DiscoveryCivilization.br",
+   "nom": "Discovery Civilization",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1MegaHits.br",
+   "nom": "VH1 Mega Hits",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBS.br",
+   "nom": "TBS",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESPN3.br",
+   "nom": "ESPN 3",
+   "categorie": "Brésil › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPN4.br",
+   "nom": "ESPN 4",
+   "categorie": "Brésil › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPN6.br",
+   "nom": "ESPN 6",
+   "categorie": "Brésil › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "Premiere8.br",
+   "nom": "Premiere 8",
+   "categorie": "Brésil › Sport",
+   "bouquet": "premiere"
+  },
+  {
+   "id": "FoxSports.br",
+   "nom": "Fox Sports",
+   "categorie": "Brésil › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports Brasil"
+   ]
+  },
+  {
+   "id": "FoxSports2.br",
+   "nom": "Fox Sports 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "JovemPanNews.br",
+   "nom": "Jovem Pan News",
+   "categorie": "Brésil › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "RaTimBum.br",
+   "nom": "Rá-Tim-Bum",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Ra Tim Bum",
+    "TV RA TIM BUM"
+   ]
+  },
+  {
+   "id": "Gloobinho.br",
+   "nom": "Gloobinho",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceBrasil.br",
+   "nom": "Trace Brasil",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NSports.br",
+   "nom": "N Sports",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TerraViva.br",
+   "nom": "Terra Viva",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDestak.br",
+   "nom": "TV Destak",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPaiEterno.br",
+   "nom": "TV Pai Eterno",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RITTV.br",
+   "nom": "RIT TV",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTerceiroAnjo.br",
+   "nom": "TV Terceiro Anjo",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMetropole.br",
+   "nom": "TV Metropole",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDigitalBirigui.br",
+   "nom": "TV Digital Birigui",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTEMSorocaba.br",
+   "nom": "TV TEM Sorocaba",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDiario.br",
+   "nom": "TV Diario",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNBrasil.br",
+   "nom": "TVN Brasil",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedeMaoAmiga.br",
+   "nom": "Rede Mao Amiga",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedeGospel.br",
+   "nom": "Rede Gospel",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV REDE GOSPEL"
+   ]
+  },
+  {
+   "id": "TVAnhangueraGoiania.br",
+   "nom": "TV Anhanguera Goiania",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ANHANGUERA GOIANIA"
+   ]
+  },
+  {
+   "id": "CazeTV.br",
+   "nom": "CazeTV",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaEraTV.br",
+   "nom": "Nova Era TV",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FonteTV.br",
+   "nom": "Fonte TV",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "geTV.br",
+   "nom": "ge TV",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GE FAST"
+   ]
+  },
+  {
+   "id": "CBNSP.br",
+   "nom": "CBN SP",
+   "categorie": "Brésil › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVEBahia.br",
+   "nom": "TVE Bahia",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Xsports.br",
+   "nom": "Xsports",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BandBahia.br",
+   "nom": "Band Bahia",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ModoViagem.br",
+   "nom": "Modo Viagem",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBTPara.br",
+   "nom": "SBT Para",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboplayNovelas.br",
+   "nom": "Globoplay Novelas",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RecordTVBrasilia.br",
+   "nom": "RecordTV Brasilia",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "regions"
+  },
+  {
+   "id": "JPNews.br",
+   "nom": "JP News",
+   "categorie": "Brésil › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "RBSTVCaxiasdoSul.br",
+   "nom": "RBS TV Caxias do Sul",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "regions",
+   "alias": [
+    "GLOBO RBS TV CAXIAS DO SUL"
+   ]
+  },
+  {
+   "id": "RedeSuper.br",
+   "nom": "Rede Super",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AllSports.br",
+   "nom": "All Sports",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.br",
+   "nom": "FashionTV",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "RecordTVGoias.br",
+   "nom": "RecordTV Goias",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "regions",
+   "alias": [
+    "RECORD GOIÁS"
+   ]
+  },
+  {
+   "id": "RecordTVCabralia.br",
+   "nom": "RecordTV Cabralia",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "regions",
+   "alias": [
+    "RECORD CABRÁLIA BA"
+   ]
+  },
+  {
+   "id": "RecordTVBelem.br",
+   "nom": "RecordTV Belem",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "regions",
+   "alias": [
+    "RECORD BELÉM"
+   ]
+  },
+  {
+   "id": "TVTEMSaoJosedoRioPreto.br",
+   "nom": "TV TEM Sao Jose do Rio Preto",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "GLOBO TV TEM SAO JOSE DO RIO PRETO"
+   ]
+  },
+  {
+   "id": "RecordTVManaus.br",
+   "nom": "RecordTV Manaus",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "regions",
+   "alias": [
+    "RECORD MANAUS"
+   ]
+  },
+  {
+   "id": "CanaldoBoi.br",
+   "nom": "Canal do Boi",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ConmebolTV1.br",
+   "nom": "Conmebol TV 1",
+   "categorie": "Brésil › Sport",
+   "bouquet": "conmebol",
+   "alias": [
+    "CONMEBOL 1"
+   ]
+  },
+  {
+   "id": "ConmebolTV2.br",
+   "nom": "Conmebol TV 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "conmebol"
+  },
+  {
+   "id": "ConmebolTV3.br",
+   "nom": "Conmebol TV 3",
+   "categorie": "Brésil › Sport",
+   "bouquet": "conmebol"
+  },
+  {
+   "id": "GloboInterTVAltoLitoral.br",
+   "nom": "Globo Inter TV Alto Litoral",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboNatal.br",
+   "nom": "Globo Natal",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "GLOBO RIO GRANDE DO NORTE",
+    "GLOBO RIO GRANDE DO NORTE (P)"
+   ]
+  },
+  {
+   "id": "GloboRBSTVPelotas.br",
+   "nom": "Globo RBS TV Pelotas",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "RBS TV Pelotas"
+   ]
+  },
+  {
+   "id": "GloboNSCBlumenau.br",
+   "nom": "Globo NSC Blumenau",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo NSC TV Blumenau"
+   ]
+  },
+  {
+   "id": "GloboNSCJoinville.br",
+   "nom": "Globo NSC Joinville",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo NSC TV Joinville"
+   ]
+  },
+  {
+   "id": "NossoFutebol1.br",
+   "nom": "Nosso Futebol 1",
+   "categorie": "Brésil › Sport",
+   "bouquet": "nosso-futebol",
+   "alias": []
+  },
+  {
+   "id": "NossoFutebol2.br",
+   "nom": "Nosso Futebol 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "nosso-futebol",
+   "alias": []
+  },
+  {
+   "id": "NossoFutebol3.br",
+   "nom": "Nosso Futebol 3",
+   "categorie": "Brésil › Sport",
+   "bouquet": "nosso-futebol",
+   "alias": []
+  },
+  {
+   "id": "NossoFutebol4.br",
+   "nom": "Nosso Futebol 4",
+   "categorie": "Brésil › Sport",
+   "bouquet": "nosso-futebol",
+   "alias": []
+  },
+  {
+   "id": "ParamountPlus1.br",
+   "nom": "Paramount+ 1",
+   "categorie": "Brésil › Sport",
+   "bouquet": "paramount-plus",
+   "alias": []
+  },
+  {
+   "id": "ParamountPlus2.br",
+   "nom": "Paramount+ 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "paramount-plus",
+   "alias": []
+  },
+  {
+   "id": "ParamountPlus3.br",
+   "nom": "Paramount+ 3",
+   "categorie": "Brésil › Sport",
+   "bouquet": "paramount-plus",
+   "alias": []
+  },
+  {
+   "id": "RecordAmazonas.br",
+   "nom": "Record Amazonas",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RecordMG.br",
+   "nom": "Record MG",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RecordNordeste.br",
+   "nom": "Record Nordeste",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RecordTVCidadeCeara.br",
+   "nom": "Record TV Cidade Ceará",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SBTGoias.br",
+   "nom": "SBT Goiás",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVTribunaSantos.br",
+   "nom": "TV Tribuna Santos",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalRural.br",
+   "nom": "Canal Rural",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DPAFast.br",
+   "nom": "D.P.A. Fast",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicBoxBrazil.br",
+   "nom": "Music Box Brazil",
+   "categorie": "Brésil › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimeBoxBrazil.br",
+   "nom": "Prime Box Brazil",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prime Box Brasil",
+    "PRIME BOX"
+   ]
+  },
+  {
+   "id": "ReceitasFast.br",
+   "nom": "Receitas Fast",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Shoptime.br",
+   "nom": "Shoptime",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvCidade.br",
+   "nom": "Tv Cidade",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BandNordeste.br",
+   "nom": "Band Nordeste",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboRPCCuritiba.br",
+   "nom": "Globo RPC Curitiba",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVDiario.br",
+   "nom": "Globo TV Diário",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVGazetaVitoria.br",
+   "nom": "Globo TV Gazeta Vitória",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "GLOBO TV GAZETE VITORIA"
+   ]
+  },
+  {
+   "id": "GloboTVLiberalBelem.br",
+   "nom": "Globo TV Liberal Belém",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboPortugal.br",
+   "nom": "Globo Portugal",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Globo TV Portugal"
+   ]
+  },
+  {
+   "id": "IURDTV.br",
+   "nom": "IURD TV",
+   "categorie": "Brésil › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NSCTV.br",
+   "nom": "NSC TV",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NSC"
+   ]
+  },
+  {
+   "id": "Polishop.br",
+   "nom": "Polishop",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Polishop TV"
+   ]
+  },
+  {
+   "id": "RecordBeloHorizonte.br",
+   "nom": "Record Belo Horizonte",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RecordGO.br",
+   "nom": "Record GO",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RecordNatal.br",
+   "nom": "Record Natal",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RecordPara.br",
+   "nom": "Record Pará",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SBTInternacional.br",
+   "nom": "SBT Internacional",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SBTINTERNACIONALNA",
+    "LATIN SBT AMERICA INTERNACIONAL S",
+    "LATIN SBT INTERNACIONAL AMERICA PORTUGUES S"
+   ]
+  },
+  {
+   "id": "SBTPI.br",
+   "nom": "SBT PI",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TravelBoxBrazil.br",
+   "nom": "Travel Box Brazil",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Travel Box Brasil",
+    "TRAVEL BOX"
+   ]
+  },
+  {
+   "id": "TVCamara.br",
+   "nom": "TV Câmara",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinePipoca.br",
+   "nom": "Cine Pipoca",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyPlusESPN1.br",
+   "nom": "Disney+ ESPN 1",
+   "categorie": "Brésil › Sport",
+   "bouquet": "disney-plus",
+   "alias": [
+    "DISNEY+ ESPN"
+   ]
+  },
+  {
+   "id": "DisneyPlusESPN2.br",
+   "nom": "Disney+ ESPN 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "disney-plus"
+  },
+  {
+   "id": "DisneyPlusESPN3.br",
+   "nom": "Disney+ ESPN 3",
+   "categorie": "Brésil › Sport",
+   "bouquet": "disney-plus"
+  },
+  {
+   "id": "DisneyPlusESPN4.br",
+   "nom": "Disney+ ESPN 4",
+   "categorie": "Brésil › Sport",
+   "bouquet": "disney-plus"
+  },
+  {
+   "id": "DisneyPlusESPN5.br",
+   "nom": "Disney+ ESPN 5",
+   "categorie": "Brésil › Sport",
+   "bouquet": "disney-plus"
+  },
+  {
+   "id": "DisneyPlusESPN6.br",
+   "nom": "Disney+ ESPN 6",
+   "categorie": "Brésil › Sport",
+   "bouquet": "disney-plus"
+  },
+  {
+   "id": "LoveNature.br",
+   "nom": "Love Nature",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOXLIFE.br",
+   "nom": "FOX LIFE",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.br",
+   "nom": "FOX",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.br",
+   "nom": "Disney XD",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FailArmy.br",
+   "nom": "FailArmy",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZN3.br",
+   "nom": "DAZN 3",
+   "categorie": "Brésil › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN2.br",
+   "nom": "DAZN 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN4.br",
+   "nom": "DAZN 4",
+   "categorie": "Brésil › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN1.br",
+   "nom": "DAZN 1",
+   "categorie": "Brésil › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 720P"
+   ]
+  },
+  {
+   "id": "GloboPlay.br",
+   "nom": "Globo Play",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "USA GLOBOPLAY FHD",
+    "LATIN GLOBOPLAY PORTUGUES",
+    "LATIN GLOBOPLAY PORTUGUES S"
+   ]
+  },
+  {
+   "id": "GloboRPCPontaGrossa.br",
+   "nom": "Globo RPC Ponta Grossa",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "RPC TV Ponta Grossa",
+    "RPC PONTA GROSSA"
+   ]
+  },
+  {
+   "id": "GloboRedeLaica.br",
+   "nom": "Globo Rede Laica",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboRBSTVPOA.br",
+   "nom": "Globo RBS TV POA",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboNSCTVChapeco.br",
+   "nom": "Globo NSC TV Chapeco",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo NSC Chapeco"
+   ]
+  },
+  {
+   "id": "GloboNSCCentroDeste.br",
+   "nom": "Globo NSC Centro Deste",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboInterTVCabugi.br",
+   "nom": "Globo Inter TV Cabugi",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo Inter Cabugi",
+    "Globo INTER TV Cabugi RN",
+    "Globo INTER TV Cabugi RN HD (P)",
+    "InterTV Cabugi"
+   ]
+  },
+  {
+   "id": "GloboInterPT.br",
+   "nom": "Globo Inter PT",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboLaica.br",
+   "nom": "Globo Laica",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboLaicaManaus.br",
+   "nom": "Globo Laica Manaus",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "EspnInternacional.br",
+   "nom": "Espn Internacional",
+   "categorie": "Brésil › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "IDDiscovery.br",
+   "nom": "ID Discovery",
+   "categorie": "Brésil › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Catve.br",
+   "nom": "Catve",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboBauru.br",
+   "nom": "Globo Bauru",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "NATGEOKids.br",
+   "nom": "NAT GEO Kids",
+   "categorie": "Brésil › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ConmebolTV4.br",
+   "nom": "Conmebol TV 4",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "conmebol"
+  },
+  {
+   "id": "TVVerdesMaresFortaleza.br",
+   "nom": "TV Verdes Mares Fortaleza",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVVanguardaDOSCampos.br",
+   "nom": "TV Vanguarda DOS Campos",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCineTop.br",
+   "nom": "TVCine Top",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCineEmotion.br",
+   "nom": "TVCine Emotion",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCineEdition.br",
+   "nom": "TVCine Edition",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCineAction.br",
+   "nom": "TVCine Action",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBTTVJornalPernambuco.br",
+   "nom": "SBT TV Jornal Pernambuco",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SBTTVAratuBahia.br",
+   "nom": "SBT TV Aratu Bahia",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RecordTVVitoria.br",
+   "nom": "Record TV Vitoria",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Record TV Vitoria (P)",
+    "Record ES TV Vitoria",
+    "RECORD ESP. SANTO"
+   ]
+  },
+  {
+   "id": "GloboTVNacional.br",
+   "nom": "Globo TV Nacional",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboTVMorena.br",
+   "nom": "Globo TV Morena",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVItapetininga.br",
+   "nom": "Globo TV Itapetininga",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVCaruaru.br",
+   "nom": "Globo TV Caruaru",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo TV Caruaru (Asa Branca)"
+   ]
+  },
+  {
+   "id": "GloboTVCaboBranco.br",
+   "nom": "Globo TV Cabo Branco",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboPetrolina.br",
+   "nom": "Globo Petrolina",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboInterTVSerraMar.br",
+   "nom": "Globo InterTV Serra Mar",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboEPTVAraraquara.br",
+   "nom": "Globo EPTV Araraquara",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVFronteiraPaulista.br",
+   "nom": "Globo TV Fronteira Paulista",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo TV Fronteira Paulista HD (P)"
+   ]
+  },
+  {
+   "id": "GloboAmazonica.br",
+   "nom": "Globo Amazonica",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVMiranteBalsas.br",
+   "nom": "Globo TV Mirante Balsas",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboAcreRIOBranco.br",
+   "nom": "Globo Acre RIO Branco",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo Rede Amazônica Rio Branco HD (P)"
+   ]
+  },
+  {
+   "id": "STARPlusEspn.br",
+   "nom": "STAR+ Espn",
+   "categorie": "Brésil › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "BolaTV.br",
+   "nom": "Bola TV",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general",
+   "alias": [
+    "A BOLA TV"
+   ]
+  },
+  {
+   "id": "Sporttv1.br",
+   "nom": "Sporttv 1",
+   "categorie": "Brésil › Sport",
+   "bouquet": "sportv"
+  },
+  {
+   "id": "GloboRBSPassoFundo.br",
+   "nom": "Globo RBS Passo Fundo",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboAlagoas.br",
+   "nom": "Globo Alagoas",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "IDInvestigaDiscovery.br",
+   "nom": "ID Investiga Discovery",
+   "categorie": "Brésil › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLiberalBelem.br",
+   "nom": "TV Liberal Belem",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboTVMorenaMS.br",
+   "nom": "Globo TV Morena MS",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "FuracaoTV.br",
+   "nom": "Furacao TV",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGloboCE.br",
+   "nom": "TV Globo CE",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RbstvPOA.br",
+   "nom": "Rbstv POA",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RBSTVCruzAlta.br",
+   "nom": "RBS TV Cruz Alta",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboNSCFloripa.br",
+   "nom": "Globo NSC Floripa",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboInterTVLitoral.br",
+   "nom": "Globo Inter TV Litoral",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVGazetaSUL.br",
+   "nom": "Globo TV Gazeta SUL",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVSFrancisco.br",
+   "nom": "Globo TV S Francisco",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "InterTVDOSVales.br",
+   "nom": "Inter TV DOS Vales",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboRedeAmazonicaRondonia.br",
+   "nom": "Globo Rede Amazonica Rondonia",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo Rede Amazônica Porto Velho HD (P)"
+   ]
+  },
+  {
+   "id": "GloboRPCParanavai.br",
+   "nom": "Globo RPC Paranavai",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboNSCCriciuma.br",
+   "nom": "Globo NSC Criciuma",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo NSC TV Criciumac"
+   ]
+  },
+  {
+   "id": "GloboBH.br",
+   "nom": "Globo BH",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboRedeAmazonicaManaus.br",
+   "nom": "Globo Rede Amazonica Manaus",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RBSTV.br",
+   "nom": "RBS TV",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SBTTVDifusora.br",
+   "nom": "SBT TV Difusora",
+   "categorie": "Brésil › Info",
+   "bouquet": "regions",
+   "alias": [
+    "SBTTVDIFUSORAMA"
+   ]
+  },
+  {
+   "id": "GloboTVVerdesMaresFortaleza.br",
+   "nom": "Globo TV Verdes Mares Fortaleza",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboTVVanguardaSJdosCampos.br",
+   "nom": "Globo TV Vanguarda S.J dos Campos",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "GLOBO TV VANGUARDA S. JOSE DOS CAMPOS"
+   ]
+  },
+  {
+   "id": "GloboEPTVSaoCarlos.br",
+   "nom": "Globo EPTV Sao Carlos",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboEPTVRibeirao.br",
+   "nom": "Globo EPTV Ribeirao",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "GLOBO EPTV RIBEIR",
+    "GLOBO EPTV RIBEIRAO PERTO",
+    "GLOBO EPTV RIBEIRAƑO PRETO",
+    "GLOBO RIBEIR"
+   ]
+  },
+  {
+   "id": "DisneyPlusXsportsBrasil.br",
+   "nom": "Disney+ Xsports Brasil",
+   "categorie": "Brésil › Sport",
+   "bouquet": "disney-plus"
+  },
+  {
+   "id": "MaisGlobosat.br",
+   "nom": "Mais Globosat",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MalhacaoFast.br",
+   "nom": "Malhacao Fast",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboTVIntegracaoAraxa.br",
+   "nom": "Globo TV Integracao Araxa",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "TV GLOBO INTEGRACAO ARAXA HD"
+   ]
+  },
+  {
+   "id": "SBTTVCidadeVerde.br",
+   "nom": "SBT TV Cidade Verde",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "SBT TV CIDADE VERDE P",
+    "SBT CIDADE VERDE HD",
+    "SBT TV CIDADE VERDE PIAUI (P)"
+   ]
+  },
+  {
+   "id": "GloboTVTemRioPreto.br",
+   "nom": "Globo TV Tem Rio Preto",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "GLOBO TV TEM RIO PRET"
+   ]
+  },
+  {
+   "id": "CopaCatarinense2.br",
+   "nom": "Copa Catarinense 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BandInternacional.br",
+   "nom": "Band Internacional",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN BAND INTERNACIONAL PORTUGUES S"
+   ]
+  },
+  {
+   "id": "AgroMais.br",
+   "nom": "AgroMais",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AGRO+"
+   ]
+  },
+  {
+   "id": "BandMinas.br",
+   "nom": "Band Minas",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "BAND MG"
+   ]
+  },
+  {
+   "id": "BandParana.br",
+   "nom": "Band Paraná",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "BandRio.br",
+   "nom": "Band Rio",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "BAND RJ"
+   ]
+  },
+  {
+   "id": "FoxPremium1.br",
+   "nom": "Fox Premium 1",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FOX PREMIUM"
+   ]
+  },
+  {
+   "id": "FoxPremium2.br",
+   "nom": "Fox Premium 2",
+   "categorie": "Brésil › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboEPTVSulDeMinas.br",
+   "nom": "Globo EPTV Sul de Minas",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboInterTVGrandeMinas.br",
+   "nom": "Globo Inter TV Grande Minas",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboRBSTVSantaMaria.br",
+   "nom": "Globo RBS TV Santa Maria",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GloboRedeAmazonicaBoaVista.br",
+   "nom": "Globo Rede Amazônica Boa Vista",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "Globo Rede Amazônica Boa Vista HD (P)"
+   ]
+  },
+  {
+   "id": "GloboRPCFozDoIguacu.br",
+   "nom": "Globo RPC Foz do Iguaçu",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "RPC FOZ DO IGUA"
+   ]
+  },
+  {
+   "id": "NSports2.br",
+   "nom": "NSports 2",
+   "categorie": "Brésil › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBTAlterosa.br",
+   "nom": "SBT Alterosa",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "SBT ALTEROSA MG"
+   ]
+  },
+  {
+   "id": "SBTBrasilia.br",
+   "nom": "SBT Brasília",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SBTCentral.br",
+   "nom": "SBT Central",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SBTPlusNovelas.br",
+   "nom": "SBT+ Novelas",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBTPlusSaudade.br",
+   "nom": "SBT+ Saudade",
+   "categorie": "Brésil › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGalega.br",
+   "nom": "TV Galega",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboTVIntegracaoJuizDeFora.br",
+   "nom": "Globo TV Integração Juiz de Fora",
+   "categorie": "Brésil › Généralistes",
+   "bouquet": "regions",
+   "alias": [
+    "TV GLOBO INTEGRA JUIZ DE FORA"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "Globo.br@SP",
+   "parent": "Globo.br",
+   "nom": "Globo SP",
+   "bouquet": "general",
+   "alias": [
+    "Globo São Paulo",
+    "Globo Sao Paulo",
+    "Globo TV SP"
+   ]
+  },
+  {
+   "id": "Globo.br@RJ",
+   "parent": "Globo.br",
+   "nom": "Globo RJ",
+   "bouquet": "general",
+   "alias": [
+    "Globo Rio",
+    "Globo Rio de Janeiro",
+    "Globo TV RJ"
+   ]
+  },
+  {
+   "id": "Globo.br@Nordeste",
+   "parent": "Globo.br",
+   "nom": "Globo Nordeste",
+   "bouquet": "general",
+   "alias": [
+    "Globo Recife",
+    "Globo TV Nordeste"
+   ]
+  },
+  {
+   "id": "Globo.br@Minas",
+   "parent": "Globo.br",
+   "nom": "Globo Minas",
+   "bouquet": "general",
+   "alias": [
+    "Globo Belo Horizonte",
+    "Globo TV Minas"
+   ]
+  },
+  {
+   "id": "Globo.br@Brasilia",
+   "parent": "Globo.br",
+   "nom": "Globo Brasília",
+   "bouquet": "general",
+   "alias": [
+    "Globo Brasilia",
+    "Globo Brasila",
+    "Globo DF",
+    "Globo TV Brasília"
+   ]
+  },
+  {
+   "id": "Globo.br@VerdesMares",
+   "parent": "Globo.br",
+   "nom": "Globo Verdes Mares",
+   "bouquet": "general",
+   "alias": [
+    "Globo TV Verdes Mares",
+    "Globo Fortaleza",
+    "Globo TV Verdes Mares"
+   ]
+  },
+  {
+   "id": "Globo.br@EPTVCampinas",
+   "parent": "Globo.br",
+   "nom": "Globo EPTV Campinas",
+   "bouquet": "general",
+   "alias": [
+    "Globo Campinas",
+    "Globo TV EPTV Campinas"
+   ]
+  },
+  {
+   "id": "Globo.br@EPTVRibeiraoPreto",
+   "parent": "Globo.br",
+   "nom": "Globo EPTV Ribeirão Preto",
+   "bouquet": "general",
+   "alias": [
+    "Globo EPTV Ribeirao Preto",
+    "Globo EPTV Ribeiro Preto",
+    "Globo TV EPTV Ribeirão Preto"
+   ]
+  },
+  {
+   "id": "Globo.br@TVTEMBauru",
+   "parent": "Globo.br",
+   "nom": "Globo TV TEM Bauru",
+   "bouquet": "general",
+   "alias": [
+    "Globo TEM Bauru",
+    "Globo TV TV TEM Bauru"
+   ]
+  },
+  {
+   "id": "Globo.br@TVTEMSorocaba",
+   "parent": "Globo.br",
+   "nom": "Globo TV TEM Sorocaba",
+   "bouquet": "general",
+   "alias": [
+    "Globo TEM Sorocaba",
+    "Globo TV TV TEM Sorocaba"
+   ]
+  },
+  {
+   "id": "Globo.br@TVSergipe",
+   "parent": "Globo.br",
+   "nom": "Globo TV Sergipe",
+   "bouquet": "general",
+   "alias": [
+    "Globo Sergipe",
+    "Globo TV TV Sergipe"
+   ]
+  },
+  {
+   "id": "Globo.br@TVTribunaSantos",
+   "parent": "Globo.br",
+   "nom": "Globo TV Tribuna Santos",
+   "bouquet": "general",
+   "alias": [
+    "Globo Tribuna Santos",
+    "Globo TV Tribuna",
+    "Globo TV TV Tribuna Santos",
+    "TV GLOBO TRIBUNA SANTOS SD"
+   ]
+  },
+  {
+   "id": "Globo.br@RPC",
+   "parent": "Globo.br",
+   "nom": "Globo RPC",
+   "bouquet": "general",
+   "alias": [
+    "Globo RPC TV",
+    "Globo Curitiba",
+    "Globo TV RPC"
+   ]
+  },
+  {
+   "id": "Globo.br@RPCMaringa",
+   "parent": "Globo.br",
+   "nom": "Globo RPC Maringá",
+   "bouquet": "general",
+   "alias": [
+    "Globo RPC Maringa",
+    "Globo TV RPC Maringá"
+   ]
+  },
+  {
+   "id": "Globo.br@TVAnhanguera",
+   "parent": "Globo.br",
+   "nom": "Globo TV Anhanguera",
+   "bouquet": "general",
+   "alias": [
+    "Globo Anhanguera Goiânia",
+    "Globo Anhanguera Goiania",
+    "Globo Anhanguera",
+    "Globo TV TV Anhanguera"
+   ]
+  },
+  {
+   "id": "Globo.br@TVMirante",
+   "parent": "Globo.br",
+   "nom": "Globo TV Mirante",
+   "bouquet": "general",
+   "alias": [
+    "Globo Mirante",
+    "Globo TV TV Mirante"
+   ]
+  },
+  {
+   "id": "Globo.br@RBSPortoAlegre",
+   "parent": "Globo.br",
+   "nom": "Globo RBS Porto Alegre",
+   "bouquet": "general",
+   "alias": [
+    "Globo RBS TV",
+    "Globo RBS Porto Algre",
+    "Globo RBS",
+    "Globo TV RBS Porto Alegre",
+    "LOBO RBS PORTO ALGRE"
+   ]
+  },
+  {
+   "id": "Globo.br@NSCFlorianopolis",
+   "parent": "Globo.br",
+   "nom": "Globo NSC Florianópolis",
+   "bouquet": "general",
+   "alias": [
+    "Globo NSC Florianopolis",
+    "Globo NSC",
+    "Globo TV NSC Florianópolis",
+    "GLOBO NSC FLORIANIPOLIS"
+   ]
+  },
+  {
+   "id": "Globo.br@TVBahia",
+   "parent": "Globo.br",
+   "nom": "Globo TV Bahia",
+   "bouquet": "general",
+   "alias": [
+    "Globo Bahia",
+    "Globo TV TV Bahia"
+   ]
+  },
+  {
+   "id": "Globo.br@TVCabugi",
+   "parent": "Globo.br",
+   "nom": "Globo TV Cabugi",
+   "bouquet": "general",
+   "alias": [
+    "Globo Cabugi",
+    "Globo TV TV Cabugi"
+   ]
+  },
+  {
+   "id": "Globo.br@TVLiberal",
+   "parent": "Globo.br",
+   "nom": "Globo TV Liberal",
+   "bouquet": "general",
+   "alias": [
+    "Globo Belém",
+    "Globo Belem",
+    "Globo TV Belem",
+    "Globo TV TV Liberal"
+   ]
+  },
+  {
+   "id": "Globo.br@Cuiaba",
+   "parent": "Globo.br",
+   "nom": "Globo Cuiabá",
+   "bouquet": "general",
+   "alias": [
+    "Globo Cuiaba",
+    "Globo TV Centro América",
+    "Globo TV Cuiabá",
+    "GLOBO CENTRO AMERICA UHD"
+   ]
+  },
+  {
+   "id": "Globo.br@Amazonas",
+   "parent": "Globo.br",
+   "nom": "Globo Amazonas",
+   "bouquet": "general",
+   "alias": [
+    "Globo Rede Amazônica",
+    "Globo Rede Amazonica",
+    "Globo TV Amazonas"
+   ]
+  },
+  {
+   "id": "Globo.br@TVVanguarda",
+   "parent": "Globo.br",
+   "nom": "Globo TV Vanguarda",
+   "bouquet": "general",
+   "alias": [
+    "Globo Vanguarda",
+    "Globo Vanguarda S.J",
+    "Globo Vanguarda São José",
+    "Globo TV TV Vanguarda"
+   ]
+  },
+  {
+   "id": "Globo.br@Internacional",
+   "parent": "Globo.br",
+   "nom": "Globo Internacional",
+   "bouquet": "general",
+   "alias": [
+    "Globo Globo Internacional",
+    "Globo TV Globo Internacional",
+    "Globo TV Internacional",
+    "USA TV GLOBO INTERNACIONAL HD",
+    "LATIN TV GLOBO INTERNACIONAL PORTUGUES S",
+    "TV GLOBO INTERNACIONAL BR FHD (S)"
+   ]
+  },
+  {
+   "id": "Record.br@SP",
+   "parent": "Record.br",
+   "nom": "Record SP",
+   "bouquet": "general"
+  },
+  {
+   "id": "Record.br@RJ",
+   "parent": "Record.br",
+   "nom": "Record RJ",
+   "bouquet": "general"
+  },
+  {
+   "id": "Record.br@Campinas",
+   "parent": "Record.br",
+   "nom": "Record Campinas",
+   "bouquet": "general",
+   "alias": [
+    "RECORD TV CAMPINAS HD"
+   ]
+  },
+  {
+   "id": "Record.br@Bahia",
+   "parent": "Record.br",
+   "nom": "Record Bahia",
+   "bouquet": "general",
+   "alias": [
+    "RECORD TV BAHIA HD"
+   ]
+  },
+  {
+   "id": "Record.br@Brasilia",
+   "parent": "Record.br",
+   "nom": "Record Brasília",
+   "bouquet": "general",
+   "alias": [
+    "Record Brasilia"
+   ]
+  },
+  {
+   "id": "Record.br@Minas",
+   "parent": "Record.br",
+   "nom": "Record Minas",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBT.br@SP",
+   "parent": "SBT.br",
+   "nom": "SBT SP",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBT.br@RJ",
+   "parent": "SBT.br",
+   "nom": "SBT RJ",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBT.br@Nordeste",
+   "parent": "SBT.br",
+   "nom": "SBT Nordeste",
+   "bouquet": "general"
+  },
+  {
+   "id": "Band.br@SP",
+   "parent": "Band.br",
+   "nom": "Band SP",
+   "bouquet": "general"
+  },
+  {
+   "id": "Band.br@Campinas",
+   "parent": "Band.br",
+   "nom": "Band Campinas",
+   "bouquet": "general"
+  }
+ ]
+}

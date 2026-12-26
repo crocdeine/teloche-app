@@ -1,0 +1,2226 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "ID",
+ "nom": "Indonésie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Indonésie, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Indonésie : nationales et câble asiatique. Une ligne est cherchée ici quand sa liste porte « ID| » ; « ID » seul reste Investigation Discovery.",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "vision-plus",
+   "nom": "Vision+"
+  },
+  {
+   "id": "champions-tv",
+   "nom": "Champions TV"
+  },
+  {
+   "id": "sportstars",
+   "nom": "Sportstars"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "spotv",
+   "nom": "SPOTV"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TVRI.id",
+   "nom": "TVRI",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RCTI.id",
+   "nom": "RCTI",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SCTV.id",
+   "nom": "SCTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Indosiar.id",
+   "nom": "Indosiar",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANTV.id",
+   "nom": "ANTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNCTV.id",
+   "nom": "MNC TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GTV.id",
+   "nom": "GTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TransTV.id",
+   "nom": "Trans TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "TransTV"
+   ]
+  },
+  {
+   "id": "Trans7.id",
+   "nom": "Trans7",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Trans 7",
+    "TRANS 7 ID"
+   ]
+  },
+  {
+   "id": "TVOne.id",
+   "nom": "TV One",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "tvOne"
+   ]
+  },
+  {
+   "id": "MetroTV.id",
+   "nom": "Metro TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KompasTV.id",
+   "nom": "Kompas TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "KompasTV",
+    "Kompas TV 432p"
+   ]
+  },
+  {
+   "id": "iNews.id",
+   "nom": "iNews",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "iNews TV"
+   ]
+  },
+  {
+   "id": "NetTV.id",
+   "nom": "Net TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "NET"
+   ]
+  },
+  {
+   "id": "RTV.id",
+   "nom": "RTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Rajawali TV"
+   ]
+  },
+  {
+   "id": "BeritaSatu.id",
+   "nom": "Berita Satu",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "BeritaSatu",
+    "BERITA SATU TV"
+   ]
+  },
+  {
+   "id": "CNNIndonesia.id",
+   "nom": "CNN Indonesia",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "CNNID",
+    "ID CNN INDONESIA"
+   ]
+  },
+  {
+   "id": "CNBCIndonesia.id",
+   "nom": "CNBC Indonesia",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "ID CNBC INDONESIA"
+   ]
+  },
+  {
+   "id": "MNCNews.id",
+   "nom": "MNC News",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV9Nusantara.id",
+   "nom": "TV9 Nusantara",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "TV 9 Nusantara"
+   ]
+  },
+  {
+   "id": "DAAITV.id",
+   "nom": "DAAI TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JakTV.id",
+   "nom": "JakTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Jak TV"
+   ]
+  },
+  {
+   "id": "BandungTV.id",
+   "nom": "Bandung TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JTV.id",
+   "nom": "JTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeBioskop.id",
+   "nom": "Zee Bioskop",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general"
+  },
+  {
+   "id": "BioskopIndonesia.id",
+   "nom": "Bioskop Indonesia",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general"
+  },
+  {
+   "id": "DuniaLain.id",
+   "nom": "Dunia Lain",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general",
+   "alias": [
+    "Dunia Lain TV"
+   ]
+  },
+  {
+   "id": "IDX.id",
+   "nom": "IDX",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general",
+   "alias": [
+    "IDX Channel"
+   ]
+  },
+  {
+   "id": "VisionPrime.id",
+   "nom": "Vision Prime",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general"
+  },
+  {
+   "id": "Galaxy.id",
+   "nom": "Galaxy",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general"
+  },
+  {
+   "id": "GalaxyPremium.id",
+   "nom": "Galaxy Premium",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general"
+  },
+  {
+   "id": "CelestialMovies.id",
+   "nom": "Celestial Movies",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general",
+   "alias": [
+    "Celestial Movie TV 720p"
+   ]
+  },
+  {
+   "id": "TVN.id",
+   "nom": "TVN",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNMovies.id",
+   "nom": "TVN Movies",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hits.id",
+   "nom": "Hits",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general"
+  },
+  {
+   "id": "HitsMovies.id",
+   "nom": "Hits Movies",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "general",
+   "alias": [
+    "HIts Movie TV 720p"
+   ]
+  },
+  {
+   "id": "SPOTV.id",
+   "nom": "SPOTV",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "spotv",
+   "alias": [
+    "SPOTV TV",
+    "(V+) SpoTV 1"
+   ]
+  },
+  {
+   "id": "SPOTV2.id",
+   "nom": "SPOTV 2",
+   "categorie": "Indonésie › Câble",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "HBO.id",
+   "nom": "HBO",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.id",
+   "nom": "HBO 2",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.id",
+   "nom": "HBO 3",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.id",
+   "nom": "Cinemax",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.id",
+   "nom": "Cinemax 2",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.id",
+   "nom": "AXN",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.id",
+   "nom": "AXN Black",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.id",
+   "nom": "AXN White",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.id",
+   "nom": "AXN Spin",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.id",
+   "nom": "AMC",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.id",
+   "nom": "Epic Drama",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.id",
+   "nom": "FilmBox",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.id",
+   "nom": "FilmBox Premium",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.id",
+   "nom": "FilmBox Extra",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.id",
+   "nom": "FilmBox Family",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.id",
+   "nom": "FilmBox Action",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.id",
+   "nom": "FilmBox Stars",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.id",
+   "nom": "Viasat History",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.id",
+   "nom": "Viasat Explore",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.id",
+   "nom": "Viasat Nature",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.id",
+   "nom": "National Geographic",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.id",
+   "nom": "Nat Geo Wild",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.id",
+   "nom": "Discovery Channel",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.id",
+   "nom": "Discovery Science",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.id",
+   "nom": "Investigation Discovery",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.id",
+   "nom": "Animal Planet",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.id",
+   "nom": "TLC",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.id",
+   "nom": "History",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.id",
+   "nom": "History 2",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.id",
+   "nom": "BBC Earth",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.id",
+   "nom": "Travel Channel",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Travel"
+   ]
+  },
+  {
+   "id": "FoodNetwork.id",
+   "nom": "Food Network",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.id",
+   "nom": "24Kitchen",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.id",
+   "nom": "Da Vinci",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids",
+    "Da Vinci Learning TV"
+   ]
+  },
+  {
+   "id": "FishingandHunting.id",
+   "nom": "Fishing & Hunting",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.id",
+   "nom": "Auto Motor Sport",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.id",
+   "nom": "Golf Channel",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.id",
+   "nom": "Eurosport 1",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.id",
+   "nom": "Eurosport 2",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.id",
+   "nom": "Cartoon Network",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.id",
+   "nom": "Cartoonito",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.id",
+   "nom": "Boomerang",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.id",
+   "nom": "Nickelodeon",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Nick",
+    "NICK"
+   ]
+  },
+  {
+   "id": "NickJr.id",
+   "nom": "Nick Jr.",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "Nick Junior TV",
+    "Nick Junior TV 540p"
+   ]
+  },
+  {
+   "id": "Nicktoons.id",
+   "nom": "Nicktoons",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.id",
+   "nom": "Disney Channel",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.id",
+   "nom": "Disney Junior",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.id",
+   "nom": "Minimax",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.id",
+   "nom": "JimJam",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.id",
+   "nom": "Baby TV",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.id",
+   "nom": "MTV",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.id",
+   "nom": "Comedy Central",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.id",
+   "nom": "CBS Reality",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.id",
+   "nom": "E! Entertainment",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "Entertainment",
+    "(V+) Entertainment"
+   ]
+  },
+  {
+   "id": "Cinemaworld.id",
+   "nom": "Cinemaworld",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Animax.id",
+   "nom": "Animax",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Animax TV"
+   ]
+  },
+  {
+   "id": "FightSports.id",
+   "nom": "Fight Sports",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Fight Sport TV 720p"
+   ]
+  },
+  {
+   "id": "Lifetime.id",
+   "nom": "Lifetime",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lifetime TV"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.id",
+   "nom": "Crime + Investigation",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation",
+    "Crime Investigation TV",
+    "CRIME INVESTIGATION+"
+   ]
+  },
+  {
+   "id": "SoccerChannel.id",
+   "nom": "Soccer Channel",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BaliTV.id",
+   "nom": "Bali TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BaliTV"
+   ]
+  },
+  {
+   "id": "HBOSignature.id",
+   "nom": "HBO Signature",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOHits.id",
+   "nom": "HBO Hits",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOFamily.id",
+   "nom": "HBO Family",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "Moji.id",
+   "nom": "Moji",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IMC.id",
+   "nom": "IMC",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INDONESIA MOVIE CHANNEL",
+    "IMC (Indonesia Movie Channel)",
+    "(V+) IMC (Indonesia Movie Channel)",
+    "Indonesia Movie Channel (IMC)"
+   ]
+  },
+  {
+   "id": "Horee.id",
+   "nom": "Horee!",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Horee",
+    "Horee! TV"
+   ]
+  },
+  {
+   "id": "TawafTV.id",
+   "nom": "Tawaf TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MuslimTV.id",
+   "nom": "Muslim TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNCSports.id",
+   "nom": "MNC Sports",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KIX.id",
+   "nom": "KIX",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyOne.id",
+   "nom": "Sony One",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsianFoodChannel.id",
+   "nom": "Asian Food Channel",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AFC"
+   ]
+  },
+  {
+   "id": "NatGeoPeople.id",
+   "nom": "Nat Geo People",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlQuranAlKareem.id",
+   "nom": "Al Quran Al Kareem",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Quran Al Kareem TV",
+    "AL QURAN AL KAREM",
+    "AlQuran Kareem"
+   ]
+  },
+  {
+   "id": "UGTV.id",
+   "nom": "UGTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKU.id",
+   "nom": "TVKU",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "TVKU TV",
+    "TVKU TV ID",
+    "ID TVKU"
+   ]
+  },
+  {
+   "id": "RodjaTV.id",
+   "nom": "Rodja TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Prambors.id",
+   "nom": "Prambors",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTATV.id",
+   "nom": "MTA TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MQTV.id",
+   "nom": "MQTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HumaBetangTV.id",
+   "nom": "Huma Betang TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Flik.id",
+   "nom": "Flik",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Flik TV"
+   ]
+  },
+  {
+   "id": "DuniaAnak.id",
+   "nom": "Dunia Anak",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Life.id",
+   "nom": "Life",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Besmart.id",
+   "nom": "Besmart",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CitraDangdut.id",
+   "nom": "Citra Dangdut",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CitraDrama.id",
+   "nom": "Citra Drama",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Citra Drama TV 720p"
+   ]
+  },
+  {
+   "id": "MentariTV.id",
+   "nom": "Mentari TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Mentari"
+   ]
+  },
+  {
+   "id": "Sportstars2.id",
+   "nom": "Sportstars 2",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "sportstars"
+  },
+  {
+   "id": "Reformed21.id",
+   "nom": "Reformed 21",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyCinema.id",
+   "nom": "My Cinema",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "UChannel.id",
+   "nom": "U Channel",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "U-CHANNEL TV"
+   ]
+  },
+  {
+   "id": "SinPoTV.id",
+   "nom": "Sin Po TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NusantaraTV.id",
+   "nom": "Nusantara TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MDTV.id",
+   "nom": "MDTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagnaChannel.id",
+   "nom": "Magna Channel",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "MAGNA TV"
+   ]
+  },
+  {
+   "id": "JawaPosTV.id",
+   "nom": "Jawa Pos TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HipHipHoree.id",
+   "nom": "Hip Hip Horee!",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GarudaTV.id",
+   "nom": "Garuda TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElshintaTV.id",
+   "nom": "Elshinta TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AjwaTV.id",
+   "nom": "Ajwa TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMu.id",
+   "nom": "TV Mu",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "(V+) TV MU",
+    "TV MUHAMMADIYAH"
+   ]
+  },
+  {
+   "id": "Sportstars.id",
+   "nom": "Sportstars",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "sportstars",
+   "alias": [
+    "SPORTSTARS 1"
+   ]
+  },
+  {
+   "id": "SindoNewsTV.id",
+   "nom": "Sindo News TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "SindoNews"
+   ]
+  },
+  {
+   "id": "HanacarakaTV.id",
+   "nom": "Hanacaraka TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMITV.id",
+   "nom": "DMI TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CelebritiesTV.id",
+   "nom": "Celebrities TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndonesianaTV.id",
+   "nom": "Indonesiana.TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRISport.id",
+   "nom": "TVRI Sport",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FatwaTV.id",
+   "nom": "Fatwa TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRIWorld.id",
+   "nom": "TVRI World",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PSJTV.id",
+   "nom": "PSJ TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AKTV.id",
+   "nom": "AKTV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BantenTV.id",
+   "nom": "Banten TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BungoTV.id",
+   "nom": "Bungo TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKesehatan.id",
+   "nom": "TV Kesehatan",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DhohoTV.id",
+   "nom": "Dhoho TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaktiTV.id",
+   "nom": "Sakti TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "IzzahTV.id",
+   "nom": "Izzah TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SemarangTV.id",
+   "nom": "Semarang TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRParlemen.id",
+   "nom": "TVR Parlemen",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "WesalTV.id",
+   "nom": "Wesal TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LingkarTV.id",
+   "nom": "Lingkar TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifestyleFashion.id",
+   "nom": "Lifestyle & Fashion",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "IndiKids.id",
+   "nom": "IndiKids",
+   "categorie": "Indonésie › Jeunesse",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "OKTV.id",
+   "nom": "OK TV",
+   "categorie": "Indonésie › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "KidsTV.id",
+   "nom": "Kids TV",
+   "categorie": "Indonésie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Kids Channel",
+    "MY KIDS"
+   ]
+  },
+  {
+   "id": "MTVLive.id",
+   "nom": "MTV Live",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV90s.id",
+   "nom": "MTV 90s",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.id",
+   "nom": "Discovery World",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.id",
+   "nom": "HGTV",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsianFoodNetwork.id",
+   "nom": "Asian Food Network",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.id",
+   "nom": "Disney XD",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DreamWorks.id",
+   "nom": "DreamWorks",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.id",
+   "nom": "Love Nature",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergTV.id",
+   "nom": "Bloomberg TV",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Bloomberg"
+   ]
+  },
+  {
+   "id": "CNN.id",
+   "nom": "CNN",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID CNN"
+   ]
+  },
+  {
+   "id": "CNBC.id",
+   "nom": "CNBC",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCLifestyle.id",
+   "nom": "BBC Lifestyle",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.id",
+   "nom": "Euronews",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.id",
+   "nom": "France 24",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID FRANCE24"
+   ]
+  },
+  {
+   "id": "DW.id",
+   "nom": "DW",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.id",
+   "nom": "TV5 Monde",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Thrill.id",
+   "nom": "Thrill",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "THRIIL"
+   ]
+  },
+  {
+   "id": "Aniplus.id",
+   "nom": "Aniplus",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Aniplus TV"
+   ]
+  },
+  {
+   "id": "MoonbugKids.id",
+   "nom": "Moonbug Kids",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Moonbug"
+   ]
+  },
+  {
+   "id": "WarnerTV.id",
+   "nom": "Warner TV",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EWTN.id",
+   "nom": "EWTN",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID EWTN"
+   ]
+  },
+  {
+   "id": "FoxLife.id",
+   "nom": "Fox Life",
+   "categorie": "Indonésie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINSports1.id",
+   "nom": "beIN Sports 1",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "(V+) beIN SPORTS",
+    "(VD) Bein 1",
+    "BEIN SPORTS",
+    "BEIN 1 VD"
+   ]
+  },
+  {
+   "id": "beINSports2.id",
+   "nom": "beIN Sports 2",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "(VD) Bein 2",
+    "BEIN 2 VD"
+   ]
+  },
+  {
+   "id": "beINSports3.id",
+   "nom": "beIN Sports 3",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "(VD) Bein 3",
+    "BEIN 3 VD"
+   ]
+  },
+  {
+   "id": "beINSports4.id",
+   "nom": "beIN Sports 4",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports5.id",
+   "nom": "beIN Sports 5",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "AnhuiTV.id",
+   "nom": "Anhui TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Anhui",
+    "ANHUI V+"
+   ]
+  },
+  {
+   "id": "BuddyStar.id",
+   "nom": "Buddy Star",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Buddy Star"
+   ]
+  },
+  {
+   "id": "CBeebies.id",
+   "nom": "CBeebies",
+   "categorie": "Indonésie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Cbeebies",
+    "CBIEEBIES"
+   ]
+  },
+  {
+   "id": "Cineedge.id",
+   "nom": "Cineedge",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Cineedge"
+   ]
+  },
+  {
+   "id": "DramaWorld.id",
+   "nom": "Drama World",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Drama World"
+   ]
+  },
+  {
+   "id": "FoodTravel.id",
+   "nom": "Food Travel",
+   "categorie": "Indonésie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Food Travel"
+   ]
+  },
+  {
+   "id": "GTVWorld.id",
+   "nom": "GTV World",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) GTV World"
+   ]
+  },
+  {
+   "id": "JiangsuTV.id",
+   "nom": "Jiangsu TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Jiangsu TV",
+    "ZH JIANGSU"
+   ]
+  },
+  {
+   "id": "MNCTVWorld.id",
+   "nom": "MNCTV World",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) MNCTV World"
+   ]
+  },
+  {
+   "id": "MusicTV.id",
+   "nom": "Music TV",
+   "categorie": "Indonésie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Music TV",
+    "Music Channel"
+   ]
+  },
+  {
+   "id": "One.id",
+   "nom": "One",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) One"
+   ]
+  },
+  {
+   "id": "VisionPlusOriginals.id",
+   "nom": "Vision+ Originals",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "vision-plus",
+   "alias": [
+    "(V+) Originals",
+    "ORIGINALS V+"
+   ]
+  },
+  {
+   "id": "OutdoorChannel.id",
+   "nom": "Outdoor Channel",
+   "categorie": "Indonésie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Outdoor Channel"
+   ]
+  },
+  {
+   "id": "RCTIWorld.id",
+   "nom": "RCTI World",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) RCTI World"
+   ]
+  },
+  {
+   "id": "RT.id",
+   "nom": "RT",
+   "categorie": "Indonésie › Info",
+   "bouquet": "general",
+   "alias": [
+    "(V+) RT"
+   ]
+  },
+  {
+   "id": "ShanghaiDragonTV.id",
+   "nom": "Shanghai Dragon TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Shanghai Dragon",
+    "SHANGHAI DRAGON V+"
+   ]
+  },
+  {
+   "id": "StudioUniversal.id",
+   "nom": "Studio Universal",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Studio Universal"
+   ]
+  },
+  {
+   "id": "Superrix.id",
+   "nom": "Superrix",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Superrix"
+   ]
+  },
+  {
+   "id": "TV9.id",
+   "nom": "TV9",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) TV 9"
+   ]
+  },
+  {
+   "id": "Uniques.id",
+   "nom": "Uniques",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Uniques"
+   ]
+  },
+  {
+   "id": "VisionPlusLive1.id",
+   "nom": "Vision+ Live 1",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "vision-plus",
+   "alias": [
+    "(V+) V+ LIVE"
+   ]
+  },
+  {
+   "id": "VisionPlusLive2.id",
+   "nom": "Vision+ Live 2",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "vision-plus",
+   "alias": [
+    "(V+) V+ LIVE 2"
+   ]
+  },
+  {
+   "id": "VisionPlusLive3.id",
+   "nom": "Vision+ Live 3",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "vision-plus",
+   "alias": [
+    "(V+) V+ LIVE 3"
+   ]
+  },
+  {
+   "id": "VisionPlusLive4.id",
+   "nom": "Vision+ Live 4",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "vision-plus",
+   "alias": [
+    "(V+) V+ LIVE 4"
+   ]
+  },
+  {
+   "id": "VisionPlusSports.id",
+   "nom": "Vision+ Sports",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "vision-plus",
+   "alias": [
+    "(V+) V+ Sports",
+    "V+ SPORTS V+"
+   ]
+  },
+  {
+   "id": "XingKongTV.id",
+   "nom": "Xing Kong TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Xing kong TV"
+   ]
+  },
+  {
+   "id": "ZooMoo.id",
+   "nom": "ZooMoo",
+   "categorie": "Indonésie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "(V+) Zoo Moo",
+    "(VD) Zoomoo"
+   ]
+  },
+  {
+   "id": "BTV.id",
+   "nom": "BTV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(VD) BTV"
+   ]
+  },
+  {
+   "id": "ChampionsTV1.id",
+   "nom": "Champions TV 1",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "champions-tv",
+   "alias": [
+    "(VD) CTV 1",
+    "CTV 1 VD"
+   ]
+  },
+  {
+   "id": "ChampionsTV2.id",
+   "nom": "Champions TV 2",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "champions-tv",
+   "alias": [
+    "(VD) CTV 2",
+    "CTV 2 VD"
+   ]
+  },
+  {
+   "id": "ChampionsTV3.id",
+   "nom": "Champions TV 3",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "champions-tv",
+   "alias": [
+    "(VD) CTV 3",
+    "CTV 3 VD"
+   ]
+  },
+  {
+   "id": "ChampionsTV5.id",
+   "nom": "Champions TV 5",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "champions-tv",
+   "alias": [
+    "(VD) CTV 5",
+    "CTV 5 VD"
+   ]
+  },
+  {
+   "id": "ChampionsTV6.id",
+   "nom": "Champions TV 6",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "champions-tv",
+   "alias": [
+    "(VD) CTV 6",
+    "CTV 6 VD"
+   ]
+  },
+  {
+   "id": "DaystarTV.id",
+   "nom": "Daystar TV",
+   "categorie": "Indonésie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "(VD) Daystar TV"
+   ]
+  },
+  {
+   "id": "GGSTV.id",
+   "nom": "GGS TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(VD) GGS TV"
+   ]
+  },
+  {
+   "id": "Musica.id",
+   "nom": "Musica",
+   "categorie": "Indonésie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "(VD) MUSICA"
+   ]
+  },
+  {
+   "id": "MakkahTV.id",
+   "nom": "Makkah TV",
+   "categorie": "Indonésie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "(VD) Makkah TV"
+   ]
+  },
+  {
+   "id": "PremierLeagueTV.id",
+   "nom": "Premier League TV",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "(VD) Premier League TV"
+   ]
+  },
+  {
+   "id": "ChannelV.id",
+   "nom": "Channel V",
+   "categorie": "Indonésie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FMN.id",
+   "nom": "FMN",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxMoviesAction.id",
+   "nom": "Fox Movies Action",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxMoviesPremium.id",
+   "nom": "Fox Movies Premium",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxFamilyMovies.id",
+   "nom": "Fox Family Movies",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Infotainment.id",
+   "nom": "Infotainment",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MiaoMi.id",
+   "nom": "Miao Mi",
+   "categorie": "Indonésie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNCEntertainment.id",
+   "nom": "MNC Entertainment",
+   "categorie": "Indonésie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNCShopSmart.id",
+   "nom": "MNC Shop Smart",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNCShopTrendy.id",
+   "nom": "MNC Shop Trendy",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RisalahTV.id",
+   "nom": "Risalah TV",
+   "categorie": "Indonésie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "RISALAL TV"
+   ]
+  },
+  {
+   "id": "SCM.id",
+   "nom": "SCM",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5MondeAsie.id",
+   "nom": "TV5 Monde Asie",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV5 MONDE ASIA"
+   ]
+  },
+  {
+   "id": "AhsanTV.id",
+   "nom": "Ahsan TV",
+   "categorie": "Indonésie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "CitraTV.id",
+   "nom": "Citra TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InsanTV.id",
+   "nom": "Insan TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InspiraTV.id",
+   "nom": "Inspira TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PadangTV.id",
+   "nom": "Padang TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmithsonianChannel.id",
+   "nom": "Smithsonian Channel",
+   "categorie": "Indonésie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSports2.id",
+   "nom": "Fox Sports 2",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FoxSports3.id",
+   "nom": "Fox Sports 3",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FOX.id",
+   "nom": "FOX",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTV.id",
+   "nom": "NTV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOXCRIME.id",
+   "nom": "FOX CRIME",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadarCirebonTV.id",
+   "nom": "Radar Cirebon TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRILampungID.id",
+   "nom": "TVRI Lampung ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvkuID.id",
+   "nom": "Tvku ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TransTVID.id",
+   "nom": "Trans TV ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SalamTVID.id",
+   "nom": "Salam TV ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaktiTVID.id",
+   "nom": "Sakti TV ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PadangTVID.id",
+   "nom": "Padang TV ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KompasTVID.id",
+   "nom": "Kompas TV ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InsanTVID.id",
+   "nom": "Insan TV ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigdayaTVID.id",
+   "nom": "Digdaya TV ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BeritaSatuTVID.id",
+   "nom": "Berita Satu TV ID",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MOJIOChannel.id",
+   "nom": "MOJIO Channel",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DWTV.id",
+   "nom": "DW TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvriNasionalPemersatubangsa.id",
+   "nom": "Tvri Nasional Pemersatubangsa",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyCinemaFamily.id",
+   "nom": "My Cinema Family",
+   "categorie": "Indonésie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MetroTV2.id",
+   "nom": "Metro TV2",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodTravelOktvnow.id",
+   "nom": "Food Travel Oktvnow",
+   "categorie": "Indonésie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvoneInvestigationDiscovery.id",
+   "nom": "Tvone Investigation Discovery",
+   "categorie": "Indonésie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SalamTV.id",
+   "nom": "Salam TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTA3InvestigationDiscovery.id",
+   "nom": "MTA 3 Investigation Discovery",
+   "categorie": "Indonésie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MGSTV.id",
+   "nom": "MGS TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MGS"
+   ]
+  },
+  {
+   "id": "MetroTVInvestigationDiscovery.id",
+   "nom": "Metro TV Investigation Discovery",
+   "categorie": "Indonésie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigdayaTV.id",
+   "nom": "Digdaya TV",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntvInvestigationDiscovery.id",
+   "nom": "Antv Investigation Discovery",
+   "categorie": "Indonésie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Idtv.id",
+   "nom": "Idtv",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "&TV"
+   ]
+  },
+  {
+   "id": "BBCNewsAsia.id",
+   "nom": "BBC News Asia",
+   "categorie": "Indonésie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radio51TV.id",
+   "nom": "Radio 51 TV",
+   "categorie": "Indonésie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Medstv.id",
+   "nom": "Medstv",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCM.id",
+   "nom": "CCM",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTA7Asia.id",
+   "nom": "MTA 7 Asia",
+   "categorie": "Indonésie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "VPlusLive5.id",
+   "nom": "V+ Live 5",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "vision-plus"
+  },
+  {
+   "id": "RPlusLive.id",
+   "nom": "R+ Live",
+   "categorie": "Indonésie › Sport",
+   "bouquet": "vision-plus"
+  },
+  {
+   "id": "SEAToday.id",
+   "nom": "SEA Today",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SEA TODAY TV"
+   ]
+  },
+  {
+   "id": "Ficom.id",
+   "nom": "Ficom",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Foodie.id",
+   "nom": "Foodie",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Foodie ID"
+   ]
+  },
+  {
+   "id": "Jagantara.id",
+   "nom": "Jagantara",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SCMLegend.id",
+   "nom": "SCM Legend",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetOne.id",
+   "nom": "Set One",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BeritaSatuWorld.id",
+   "nom": "Berita Satu World",
+   "categorie": "Indonésie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ID BERITA SATU WORLD"
+   ]
+  }
+ ],
+ "editions": []
+}

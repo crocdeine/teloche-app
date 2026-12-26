@@ -1,0 +1,1974 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "LAT",
+ "nom": "Amérique latine",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Amérique latine, Wikipédia)"
+ ],
+ "explication": "Chaînes du câble panlatino-américain (cinéma, séries, sport). Une ligne est cherchée ici quand sa liste porte « LAT », « LATIN », « LATINO » ou « LAM ». Les chaînes nationales (mexicaines, hispaniques des États-Unis) n'y sont pas : elles restent non associées plutôt que mal rangées.",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "tnt-sports",
+   "nom": "TNT Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "directv",
+   "nom": "DirecTV Sports"
+  },
+  {
+   "id": "claro",
+   "nom": "Claro Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Golden.lat",
+   "nom": "Golden",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Golden Premier"
+   ]
+  },
+  {
+   "id": "GoldenEdge.lat",
+   "nom": "Golden Edge",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoldenPlus.lat",
+   "nom": "Golden Plus",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemaDinamita.lat",
+   "nom": "Cinema Dinamita",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DePeliculaPlus.lat",
+   "nom": "DePelícula Plus",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinecanal.lat",
+   "nom": "Cinecanal",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Space.lat",
+   "nom": "Space",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StudioUniversal.lat",
+   "nom": "Studio Universal",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Universal Studio"
+   ]
+  },
+  {
+   "id": "UniversalChannel.lat",
+   "nom": "Universal Channel",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniversalPremiere.lat",
+   "nom": "Universal Premiere",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Universal Premier"
+   ]
+  },
+  {
+   "id": "WarnerChannel.lat",
+   "nom": "Warner Channel",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Warner"
+   ]
+  },
+  {
+   "id": "TNT.lat",
+   "nom": "TNT",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTSeries.lat",
+   "nom": "TNT Series",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sony.lat",
+   "nom": "Sony",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sony Channel",
+    "CLARO CO SONY HD COLOMBIA"
+   ]
+  },
+  {
+   "id": "ParamountChannel.lat",
+   "nom": "Paramount Channel",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Paramount",
+    "CINE SD PARAMOUNT CHANNEL"
+   ]
+  },
+  {
+   "id": "FoxAction.lat",
+   "nom": "Fox Action",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxFamily.lat",
+   "nom": "Fox Family",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Star Fun"
+   ]
+  },
+  {
+   "id": "FoxComedy.lat",
+   "nom": "Fox Comedy",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxClassics.lat",
+   "nom": "Fox Classics",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Star Classics",
+    "FOX CLASSIC",
+    "STAR CLASSIC"
+   ]
+  },
+  {
+   "id": "MaxUp.lat",
+   "nom": "Max Up",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClaroCinema.lat",
+   "nom": "Claro Cinema",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DistritoComedia.lat",
+   "nom": "Distrito Comedia",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MEXICO L DISTRITO COMEDIA"
+   ]
+  },
+  {
+   "id": "Pasiones.lat",
+   "nom": "Pasiones",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PASIONES TV HD"
+   ]
+  },
+  {
+   "id": "Telenovelas.lat",
+   "nom": "Telenovelas",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HolaTV.lat",
+   "nom": "Hola TV",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MasChic.lat",
+   "nom": "MasChic",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Mas Chic"
+   ]
+  },
+  {
+   "id": "ElGourmet.lat",
+   "nom": "El Gourmet",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Gourmet",
+    "CLARO CO EL GOURMET CHANNEL"
+   ]
+  },
+  {
+   "id": "DiscoveryTheater.lat",
+   "nom": "Discovery Theater",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryTurbo.lat",
+   "nom": "Discovery Turbo",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DISC TURBO HD"
+   ]
+  },
+  {
+   "id": "DiscoveryWorld.lat",
+   "nom": "Discovery World",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoldenLatin.lat",
+   "nom": "Golden Latin",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESPN.lat",
+   "nom": "ESPN",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN HD COLOMBIA",
+    "70WESPN1STARONE",
+    "ESPN 1 SD (PY)"
+   ]
+  },
+  {
+   "id": "ESPN2.lat",
+   "nom": "ESPN 2",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 2.",
+    "ESPN 2 CHILE",
+    "CLARO-ESPN2"
+   ]
+  },
+  {
+   "id": "ESPN3.lat",
+   "nom": "ESPN 3",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "CLARO-ESPN3",
+    "ESPN3 ANDINA"
+   ]
+  },
+  {
+   "id": "ESPNU.lat",
+   "nom": "ESPN U",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "FoxSports.lat",
+   "nom": "Fox Sports",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sport",
+    "Fox Sports 1",
+    "FOX SP ANDINA"
+   ]
+  },
+  {
+   "id": "FoxSports2.lat",
+   "nom": "Fox Sports 2",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sport 2",
+    "VIP FOX SPORTS 2 HD",
+    "FOX SPORTS 2 LATAM"
+   ]
+  },
+  {
+   "id": "FoxSports3.lat",
+   "nom": "Fox Sports 3",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "FOX SPORT 3",
+    "VIP FOX SPORTS 3 HD",
+    "FOX SPORTS 3 LATAM"
+   ]
+  },
+  {
+   "id": "TNTSports.lat",
+   "nom": "TNT Sports",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT SPORTS [BRASIL]"
+   ]
+  },
+  {
+   "id": "ClaroSports.lat",
+   "nom": "Claro Sports",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "claro",
+   "alias": [
+    "Claro Sport",
+    "SPORTS LATAM",
+    "CLARO SPORTS LAT D",
+    "CLARO SPORTS LATINOAMERICA"
+   ]
+  },
+  {
+   "id": "ClaroSports2.lat",
+   "nom": "Claro Sports 2",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "claro",
+   "alias": [
+    "Claro Sport 2"
+   ]
+  },
+  {
+   "id": "DirecTVSports.lat",
+   "nom": "DirecTV Sports",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Direct TV Sports 1",
+    "DirecTV Sports 1",
+    "DirectTV Sport",
+    "DIRECT TV SPORTS",
+    "URYDIRECTVSPORTS",
+    "DirectTV Sport 1",
+    "Directv Sports (Peru) Liga 1",
+    "DIRECTV SPORTS + PERU"
+   ]
+  },
+  {
+   "id": "DirecTVSports2.lat",
+   "nom": "DirecTV Sports 2",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Direct TV Sports 2",
+    "DirectTV Sport 2"
+   ]
+  },
+  {
+   "id": "GolTV.lat",
+   "nom": "GolTV",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Gol TV"
+   ]
+  },
+  {
+   "id": "HBO.lat",
+   "nom": "HBO",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO ESTE",
+    "HBO HD SUB"
+   ]
+  },
+  {
+   "id": "HBO2.lat",
+   "nom": "HBO 2",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.lat",
+   "nom": "HBO 3",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.lat",
+   "nom": "Cinemax",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1",
+    "CINE SD CINEMAX"
+   ]
+  },
+  {
+   "id": "Cinemax2.lat",
+   "nom": "Cinemax 2",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.lat",
+   "nom": "AXN",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ESPANA AXN"
+   ]
+  },
+  {
+   "id": "AXNBlack.lat",
+   "nom": "AXN Black",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.lat",
+   "nom": "AXN White",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.lat",
+   "nom": "AXN Spin",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.lat",
+   "nom": "AMC",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.lat",
+   "nom": "Epic Drama",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.lat",
+   "nom": "FilmBox",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.lat",
+   "nom": "FilmBox Premium",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.lat",
+   "nom": "FilmBox Extra",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.lat",
+   "nom": "FilmBox Family",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.lat",
+   "nom": "FilmBox Action",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.lat",
+   "nom": "FilmBox Stars",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.lat",
+   "nom": "Viasat History",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.lat",
+   "nom": "Viasat Explore",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.lat",
+   "nom": "Viasat Nature",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.lat",
+   "nom": "National Geographic",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "NATIONAL GEOGRAPHIC SUR HD"
+   ]
+  },
+  {
+   "id": "NatGeoWild.lat",
+   "nom": "Nat Geo Wild",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.lat",
+   "nom": "Discovery Channel",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.lat",
+   "nom": "Discovery Science",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.lat",
+   "nom": "Investigation Discovery",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "ID",
+    "Discovery Investigation",
+    "GTD ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.lat",
+   "nom": "Animal Planet",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.lat",
+   "nom": "TLC",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TRAVELANDLIVING"
+   ]
+  },
+  {
+   "id": "History.lat",
+   "nom": "History",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.lat",
+   "nom": "History 2",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2",
+    "70WH2STARONE"
+   ]
+  },
+  {
+   "id": "BBCEarth.lat",
+   "nom": "BBC Earth",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.lat",
+   "nom": "Travel Channel",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.lat",
+   "nom": "Food Network",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.lat",
+   "nom": "24Kitchen",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.lat",
+   "nom": "Da Vinci",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.lat",
+   "nom": "Fishing & Hunting",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.lat",
+   "nom": "Auto Motor Sport",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.lat",
+   "nom": "Golf Channel",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.lat",
+   "nom": "Eurosport 1",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.lat",
+   "nom": "Eurosport 2",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.lat",
+   "nom": "Cartoon Network",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.lat",
+   "nom": "Cartoonito",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.lat",
+   "nom": "Boomerang",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.lat",
+   "nom": "Nickelodeon",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick"
+   ]
+  },
+  {
+   "id": "NickJr.lat",
+   "nom": "Nick Jr.",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.lat",
+   "nom": "Nicktoons",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.lat",
+   "nom": "Disney Channel",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ESPANA DISNEY CHANEL",
+    "DISNEY CHANNEL SUR",
+    "URUGUAY DISNEY CHANNEL SUR",
+    "URY DISNEY CHANNEL SUR"
+   ]
+  },
+  {
+   "id": "DisneyJunior.lat",
+   "nom": "Disney Junior",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr",
+    "ESPANA DISNEY JR"
+   ]
+  },
+  {
+   "id": "Minimax.lat",
+   "nom": "Minimax",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.lat",
+   "nom": "JimJam",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.lat",
+   "nom": "Baby TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV",
+    "BABYTV ESPANOL",
+    "BABYTV SPANISH",
+    "BabyTV 480p"
+   ]
+  },
+  {
+   "id": "MTV.lat",
+   "nom": "MTV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.lat",
+   "nom": "Comedy Central",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.lat",
+   "nom": "CBS Reality",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.lat",
+   "nom": "E! Entertainment",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "ESPN4.lat",
+   "nom": "ESPN 4 (Latinoamérica)",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 4 Sur",
+    "ESPN 4",
+    "ESPN 4 (BRASIL)",
+    "ESPN 4 EXTRA"
+   ]
+  },
+  {
+   "id": "ESPN5.lat",
+   "nom": "ESPN 5 (Latinoamérica)",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 5",
+    "70WESPN5STARONE"
+   ]
+  },
+  {
+   "id": "ESPN6.lat",
+   "nom": "ESPN 6 (Latinoamérica)",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 6",
+    "70WESPN6STARONE"
+   ]
+  },
+  {
+   "id": "ESPN7.lat",
+   "nom": "ESPN 7 (Latinoamérica)",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 7"
+   ]
+  },
+  {
+   "id": "DSportsPlus.lat",
+   "nom": "DSports+",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "directv",
+   "alias": [
+    "DirecTV Sports Plus",
+    "DIRECT TV SPORTS PLUS",
+    "DIRECTV SPORTS+",
+    "DIRECTV SPORTS+ EN"
+   ]
+  },
+  {
+   "id": "DHE.lat",
+   "nom": "DHE",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTV.lat",
+   "nom": "HTV",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemundoInternacional.lat",
+   "nom": "Telemundo Internacional",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Telemundo International",
+    "Telemundo Internatcional"
+   ]
+  },
+  {
+   "id": "AdrenalinaSportsNetwork.lat",
+   "nom": "Adrenalina Sports Network",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarCinema.lat",
+   "nom": "Star Cinema",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Fox Cinema"
+   ]
+  },
+  {
+   "id": "StarSeries.lat",
+   "nom": "Star Series",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Fox Premium Series"
+   ]
+  },
+  {
+   "id": "StarHits.lat",
+   "nom": "Star Hits",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Fox Movies"
+   ]
+  },
+  {
+   "id": "Glitz.lat",
+   "nom": "Glitz",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SundanceTV.lat",
+   "nom": "Sundance TV (Latinoamérica)",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.lat",
+   "nom": "Disney XD (Latinoamérica)",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryCivilization.lat",
+   "nom": "Discovery Civilization (Latinoamérica)",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurochannel.lat",
+   "nom": "Eurochannel (Latinoamérica)",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV80s.lat",
+   "nom": "MTV 80s (Latinoamérica)",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MorbidoTV.lat",
+   "nom": "Mórbido TV",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Agrotendencia.lat",
+   "nom": "Agrotendencia TV",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Agrotendencia"
+   ]
+  },
+  {
+   "id": "LatinAngels.lat",
+   "nom": "Latin Angels TV",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Latin Angels"
+   ]
+  },
+  {
+   "id": "TeenNick.lat",
+   "nom": "TeenNick",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVHits.lat",
+   "nom": "MTV Hits",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MTV HIT"
+   ]
+  },
+  {
+   "id": "VH1Classic.lat",
+   "nom": "VH1 Classic",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Syfy.lat",
+   "nom": "Syfy",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "SYFI"
+   ]
+  },
+  {
+   "id": "TraceLatina.lat",
+   "nom": "Trace Latina",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtremeSports.lat",
+   "nom": "Extreme Sports",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Extreme Sports Channel"
+   ]
+  },
+  {
+   "id": "HBOSignature.lat",
+   "nom": "HBO Signature",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO SIGNATURES"
+   ]
+  },
+  {
+   "id": "HBOFamily.lat",
+   "nom": "HBO Family",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "CLARO CO HBO FAMILY CHANNEL"
+   ]
+  },
+  {
+   "id": "Lifetime.lat",
+   "nom": "Lifetime",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "26TV.lat",
+   "nom": "26 TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuenaTV.lat",
+   "nom": "Buena TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "PUERTO RICO - BUENA TV"
+   ]
+  },
+  {
+   "id": "ColosalTV.lat",
+   "nom": "Colosal TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtremaTV.lat",
+   "nom": "Extrema TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaX.lat",
+   "nom": "La X",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NextTV.lat",
+   "nom": "Next TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoticiasPY.lat",
+   "nom": "Noticias PY",
+   "categorie": "Amérique latine › Info",
+   "bouquet": "general",
+   "alias": [
+    "M NOTICIAS"
+   ]
+  },
+  {
+   "id": "Opa.lat",
+   "nom": "¡Opa!",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarAction.lat",
+   "nom": "Star Action",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarComedy.lat",
+   "nom": "Star Comedy",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleAruba.lat",
+   "nom": "Tele Aruba",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOnce11.lat",
+   "nom": "TeleOnce 11",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TELEONCE 11 (WLII)",
+    "PUERTO RICO - TELEONCE 11 WLII"
+   ]
+  },
+  {
+   "id": "TelemundoEast.lat",
+   "nom": "Telemundo East",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemundoWest.lat",
+   "nom": "Telemundo West",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "UnivisionWest.lat",
+   "nom": "Univision West",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "UnimasHawaii.lat",
+   "nom": "Unimás Hawaii",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "UNIMAS HAWAI"
+   ]
+  },
+  {
+   "id": "TVJSportsNetwork.lat",
+   "nom": "TVJ Sports Network",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TVJ SPORTS"
+   ]
+  },
+  {
+   "id": "VePlus.lat",
+   "nom": "Ve Plus",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Ve Plus TV"
+   ]
+  },
+  {
+   "id": "ViXDeportes.lat",
+   "nom": "ViX Deportes",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIX + DEPORTES"
+   ]
+  },
+  {
+   "id": "MegaVisionCanal19.lat",
+   "nom": "Mega Visión Canal 19",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KMT.lat",
+   "nom": "KMT",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MQ KMT HD"
+   ]
+  },
+  {
+   "id": "Canal5TVCozumel.lat",
+   "nom": "Canal 5 TV Cozumel",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EsperanzaTV.lat",
+   "nom": "Esperanza TV",
+   "categorie": "Amérique latine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaTeleTuya.lat",
+   "nom": "La Tele Tuya",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PuntoTV.lat",
+   "nom": "Punto TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemilenio.lat",
+   "nom": "Telemilenio",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvCentro272.lat",
+   "nom": "Tv Centro 27.2",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLatina.lat",
+   "nom": "TV Latina",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TyCSports3.lat",
+   "nom": "TyC Sports 3",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryKids.lat",
+   "nom": "Discovery Kids",
+   "categorie": "Amérique latine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.lat",
+   "nom": "TCM",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.lat",
+   "nom": "FOX",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MAX.lat",
+   "nom": "MAX",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOPlus.lat",
+   "nom": "HBO Plus",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "DiscoveryHomeAndHealth.lat",
+   "nom": "Discovery Home & Health",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "H & H",
+    "CLARO EC DISCOVERY HOME AND HEALTH CHANNEL",
+    "DISCOVERY HOME AND HEALTH CHANNEL"
+   ]
+  },
+  {
+   "id": "DisneyXD2.lat",
+   "nom": "Disney XD",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tooncast.lat",
+   "nom": "Tooncast",
+   "categorie": "Amérique latine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "GarageTV.lat",
+   "nom": "Garage TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "EL GARAGE"
+   ]
+  },
+  {
+   "id": "FoxLife.lat",
+   "nom": "Fox Life",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSports1.lat",
+   "nom": "Setanta Sports 1",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaTV.lat",
+   "nom": "Mega TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusSport.lat",
+   "nom": "Canal+ Sport",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarMovies.lat",
+   "nom": "Star Movies",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOPop.lat",
+   "nom": "HBO Pop",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMundi.lat",
+   "nom": "HBO Mundi",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "LaTelePeru.lat",
+   "nom": "La Tele (Perú)",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "LA TELE"
+   ]
+  },
+  {
+   "id": "Nick2.lat",
+   "nom": "Nick 2",
+   "categorie": "Amérique latine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MultimediosCanal8.lat",
+   "nom": "Multimedios Canal 8",
+   "categorie": "Amérique latine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "FutvGritaloCR.lat",
+   "nom": "Futv Gritalo CR",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FUTVGRITALO"
+   ]
+  },
+  {
+   "id": "CLAROFOXSports3.lat",
+   "nom": "CLARO-FOX Sports 3",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "CLAROFOXSports3MX.lat",
+   "nom": "CLARO-FOX Sports 3 MX",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "AmericaTVMiami.lat",
+   "nom": "America TV Miami",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShowtimeWest.lat",
+   "nom": "Showtime West",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShowtimeEast.lat",
+   "nom": "Showtime East",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSeries.lat",
+   "nom": "Fox Series",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoKids.lat",
+   "nom": "Nat Geo Kids",
+   "categorie": "Amérique latine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmericaTV.lat",
+   "nom": "America TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sportdigital.lat",
+   "nom": "Sportdigital",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telered.lat",
+   "nom": "Telered",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal14TvSur.lat",
+   "nom": "Canal 14 Tv Sur",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnexionTV.lat",
+   "nom": "Anexion TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtremaTVMusic.lat",
+   "nom": "Extrema TV Music",
+   "categorie": "Amérique latine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarPlusESPNBR.lat",
+   "nom": "Star+ ESPN BR",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "SportTV1BR.lat",
+   "nom": "SportTV 1 BR",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESPNBrasilBR.lat",
+   "nom": "ESPN Brasil BR",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ABolaTVBR.lat",
+   "nom": "A Bola TV BR",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DirectvSports2CO.lat",
+   "nom": "Directv Sports 2 CO",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CapitalTvPER.lat",
+   "nom": "Capital Tv PER",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalUnoCO.lat",
+   "nom": "Canal Uno CO",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalNHDPER.lat",
+   "nom": "Canal N ᴴᴰ PER",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtvPlusPER.lat",
+   "nom": "Atv Plus PER",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntvVE.lat",
+   "nom": "Antv VE",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCKVHPD2.lat",
+   "nom": "ABC KVHP-D2",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaTeleParaguay.lat",
+   "nom": "La Tele Paraguay",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hgptv.lat",
+   "nom": "Hgptv",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemundo24.lat",
+   "nom": "Telemundo 24",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TELEMUNDO 24 [CHICO-REDDING]"
+   ]
+  },
+  {
+   "id": "TNTSport.lat",
+   "nom": "TNT Sport",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "tnt-sports"
+  },
+  {
+   "id": "DTVSports2.lat",
+   "nom": "DTV Sports 2",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "directv"
+  },
+  {
+   "id": "DTVSports1.lat",
+   "nom": "DTV Sports 1",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "directv"
+  },
+  {
+   "id": "DTVSportsPlus.lat",
+   "nom": "DTV Sports Plus",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "directv"
+  },
+  {
+   "id": "TVCDeportes.lat",
+   "nom": "TVC Deportes",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanamericanSportsNetwork.lat",
+   "nom": "Panamerican Sports Network",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GOLPeru.lat",
+   "nom": "GOL Peru",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BallySportsCarolina.lat",
+   "nom": "Bally Sports Carolina",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Arryadia.lat",
+   "nom": "Arryadia",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovistarLaliga.lat",
+   "nom": "Movistar Laliga",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovistarDeportesPeru.lat",
+   "nom": "Movistar Deportes - Perú",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeruLCanalExitosa.lat",
+   "nom": "Peru L Canal Exitosa",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeruLAmericaTV.lat",
+   "nom": "Peru L America TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MexicoLTVForo.lat",
+   "nom": "Mexico L TV Foro",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MexicoLTelehitPlus.lat",
+   "nom": "Mexico L Telehit Plus",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MexicoLCanalOnce.lat",
+   "nom": "Mexico L Canal Once",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MexicoLCanal5.lat",
+   "nom": "Mexico L Canal 5",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Megavision.lat",
+   "nom": "Megavision",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MEGAVISION (RD)"
+   ]
+  },
+  {
+   "id": "GENTVPY.lat",
+   "nom": "GEN TV PY",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTPBOL.lat",
+   "nom": "RTP BOL",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTBBoliviaTV.lat",
+   "nom": "RTB Bolivia TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeKanalDDrama.lat",
+   "nom": "Runtime Kanal D Drama",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeMXMilenioTelevision.lat",
+   "nom": "Runtime MX Milenio Televisión",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedTelevision.lat",
+   "nom": "Red Television",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANTTVSUR.lat",
+   "nom": "ANT TV SUR",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarCinemaLOW.lat",
+   "nom": "Star Cinema LOW",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalQuanticaTV.lat",
+   "nom": "Canal Quantica TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EspnSUR.lat",
+   "nom": "Espn SUR",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "espn"
+  },
+  {
+   "id": "UninandesTVEcuador.lat",
+   "nom": "Uninandes TV Ecuador",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DWNoticiasMX.lat",
+   "nom": "DW Noticias MX",
+   "categorie": "Amérique latine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyChannelSUR.lat",
+   "nom": "Sony Channel SUR",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HomeAndGardenHgtv.lat",
+   "nom": "Home & Garden Hgtv",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY HGTV"
+   ]
+  },
+  {
+   "id": "RCCTVSUR.lat",
+   "nom": "RCC TV SUR",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "RCC TV SUR (PY)"
+   ]
+  },
+  {
+   "id": "StarMovie.lat",
+   "nom": "Star Movie",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleuniversoTV.lat",
+   "nom": "Teleuniverso TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CDCEBNTelevision.lat",
+   "nom": "CDC EBN Television",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOSIslaTV.lat",
+   "nom": "NOS Isla TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArubaTV.lat",
+   "nom": "Aruba TV",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ConcertChannel.lat",
+   "nom": "Concert Channel",
+   "categorie": "Amérique latine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "CONCERT CHANNEL STARONE",
+    "CLARO CO CONCERT CHANNEL",
+    "CLARO EC CONCERT CHANNEL"
+   ]
+  },
+  {
+   "id": "FoxPremiumFamily.lat",
+   "nom": "Fox Premium Family",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kidoo.lat",
+   "nom": "Kidoo",
+   "categorie": "Amérique latine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeCineEspanol.lat",
+   "nom": "Runtime Cine Español",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeClic.lat",
+   "nom": "Runtime Clic",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RUNTIME CLIC FAST"
+   ]
+  },
+  {
+   "id": "RuntimeEspanol.lat",
+   "nom": "Runtime Español",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "LATIN RUNTIME ESPANOL",
+    "RUNTIME ESPAÑOL CINE Y SERIES"
+   ]
+  },
+  {
+   "id": "RuntimeLatinoCine.lat",
+   "nom": "Runtime Latino Cine",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeComedia.lat",
+   "nom": "Runtime Comedia",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RUNTIME LATINO COMEDIA"
+   ]
+  },
+  {
+   "id": "RuntimeFamilia.lat",
+   "nom": "Runtime Familia",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RUNTIME LATINO FAMILIA"
+   ]
+  },
+  {
+   "id": "RuntimeWPT.lat",
+   "nom": "Runtime WPT",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Multicinema.lat",
+   "nom": "Multicinema",
+   "categorie": "Amérique latine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "70WMULTICINEMASTARONE"
+   ]
+  },
+  {
+   "id": "PXTV.lat",
+   "nom": "PXTV",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "70WPXTVSTARONE"
+   ]
+  },
+  {
+   "id": "Semillitas.lat",
+   "nom": "Semillitas",
+   "categorie": "Amérique latine › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "70WSEMILLITASSTARONE"
+   ]
+  },
+  {
+   "id": "TUDNExtra12.lat",
+   "nom": "TUDN Extra 12",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TUDN Xtra 12"
+   ]
+  },
+  {
+   "id": "UnivisionInternacional.lat",
+   "nom": "Univision Internacional",
+   "categorie": "Amérique latine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Univision Internatcional"
+   ]
+  },
+  {
+   "id": "IntiNetwork.lat",
+   "nom": "Inti Network",
+   "categorie": "Amérique latine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "INTI",
+    "CLARO CO INTI HD"
+   ]
+  },
+  {
+   "id": "Edye.lat",
+   "nom": "Edye",
+   "categorie": "Amérique latine › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CO EDYE"
+   ]
+  },
+  {
+   "id": "ClaroSports3.lat",
+   "nom": "Claro Sports 3",
+   "categorie": "Amérique latine › Sport",
+   "bouquet": "claro"
+  }
+ ],
+ "editions": []
+}

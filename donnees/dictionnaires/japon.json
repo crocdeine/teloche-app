@@ -1,0 +1,484 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "JP",
+ "nom": "Japon",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Japon. Une ligne est cherchée ici quand sa liste porte « JP » ou « JAPAN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "wowow",
+   "nom": "WOWOW"
+  },
+  {
+   "id": "jsports",
+   "nom": "J Sports"
+  },
+  {
+   "id": "star-channel",
+   "nom": "Star Channel"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "NHKWorldJapan.jp",
+   "nom": "NHK World-Japan",
+   "categorie": "Japon › Info",
+   "bouquet": "general",
+   "alias": [
+    "ID NHK World Japan",
+    "NHK WORLD",
+    "AT&T NHK WORLD-JAPAN RAW",
+    "JAPAN NHK WORLD",
+    "NHK WORLD JAPAN Documentary",
+    "NHK World News",
+    "CLARO CO NHK",
+    "NHK World TV",
+    "(V+) NHK"
+   ]
+  },
+  {
+   "id": "Weathernews.jp",
+   "nom": "Weathernews",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JapanetChannelDX.jp",
+   "nom": "Japanet Channel DX",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GunmaTV.jp",
+   "nom": "Gunma TV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShopChannel.jp",
+   "nom": "Shop Channel",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ショップチャンネル"
+   ]
+  },
+  {
+   "id": "CGNTVJapan.jp",
+   "nom": "CGNTV Japan",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TokyoMX2.jp",
+   "nom": "Tokyo MX2",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TokyoMX1.jp",
+   "nom": "Tokyo MX1",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TOKYO MX1 (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "TVAsahi.jp",
+   "nom": "TV Asahi",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV ASAHI (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "NipponTV.jp",
+   "nom": "Nippon TV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JP (TO) Nippon TV"
+   ]
+  },
+  {
+   "id": "NHKGeneralTV.jp",
+   "nom": "NHK General TV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NHK G",
+    "NHK G (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "TVJapan.jp",
+   "nom": "TV Japan",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JAPAN",
+    "JP NGN3 JAPAN SP"
+   ]
+  },
+  {
+   "id": "TVTokyo.jp",
+   "nom": "TV Tokyo",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "S TV TOKYO JP"
+   ]
+  },
+  {
+   "id": "NTVNEWS24.jp",
+   "nom": "NTV NEWS24",
+   "categorie": "Japon › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Animax.jp",
+   "nom": "Animax",
+   "categorie": "Japon › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "ANIMAX (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "WOWOWLive.jp",
+   "nom": "WOWOW Live",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "wowow",
+   "alias": [
+    "WOWOW LIVE (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "WOWOWPrime.jp",
+   "nom": "WOWOW Prime",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "wowow",
+   "alias": [
+    "WOWOW PRIME (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "NHKEducationalTV.jp",
+   "nom": "NHK Educational TV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NHK E",
+    "NHK E (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "NHKBS.jp",
+   "nom": "NHK BS",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NHK BS (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "TokyoMX.jp",
+   "nom": "Tokyo MX",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BSTVTokyo.jp",
+   "nom": "BS TV Tokyo",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BS TV TOKYO (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "FujiTV.jp",
+   "nom": "Fuji TV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FUJI TV (PRIMEHOME)",
+    "Fuji Television",
+    "FUJI TELEVISION [JP]"
+   ]
+  },
+  {
+   "id": "BSTBS.jp",
+   "nom": "BS-TBS",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BS TBS (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "StarChannel3.jp",
+   "nom": "Star Channel 3",
+   "categorie": "Japon › Cinéma et séries",
+   "bouquet": "star-channel",
+   "alias": []
+  },
+  {
+   "id": "StarChannel2.jp",
+   "nom": "Star Channel 2",
+   "categorie": "Japon › Cinéma et séries",
+   "bouquet": "star-channel",
+   "alias": []
+  },
+  {
+   "id": "NHK.jp",
+   "nom": "NHK",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JP AF UG NHK",
+    "NHKZTV"
+   ]
+  },
+  {
+   "id": "QVCJapan.jp",
+   "nom": "QVC Japan",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TokyoNow.jp",
+   "nom": "Tokyo Now",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QVC.jp",
+   "nom": "QVC",
+   "categorie": "Japon › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KretChannel.jp",
+   "nom": "Kret Channel",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WowowCinema.jp",
+   "nom": "Wowow Cinema",
+   "categorie": "Japon › Cinéma et séries",
+   "bouquet": "wowow",
+   "alias": [
+    "WOWOW CINEMA (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "TVOsaka.jp",
+   "nom": "TV Osaka",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV OSAKA (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "SKYA.jp",
+   "nom": "SKY A",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SKY A (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "GreenChannel.jp",
+   "nom": "Green Channel",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GREEN CHANNEL (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "BSNTV.jp",
+   "nom": "BS NTV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BS NTV (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "BS10StarChannel.jp",
+   "nom": "BS 10 Star Channel",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "star-channel",
+   "alias": [
+    "BS 10 STAR CHANNEL (PRIMEHOME)"
+   ]
+  },
+  {
+   "id": "JOAXDTV.jp",
+   "nom": "JOAX-DTV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOCXDTV.jp",
+   "nom": "JOCX-DTV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOTXDTV.jp",
+   "nom": "JOTX-DTV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JORXDTV.jp",
+   "nom": "JORX-DTV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOEXDTV.jp",
+   "nom": "JOEX-DTV",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannel1.jp",
+   "nom": "Star Channel 1",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "star-channel",
+   "alias": [
+    "STAR CHANNEL 1 [JP]"
+   ]
+  },
+  {
+   "id": "WowowCinemaMovies.jp",
+   "nom": "Wowow Cinema Movies",
+   "categorie": "Japon › Cinéma et séries",
+   "bouquet": "wowow",
+   "alias": [
+    "WOWOW CINEMA MOVIES [JP]"
+   ]
+  },
+  {
+   "id": "MTVJapan.jp",
+   "nom": "MTV Japan",
+   "categorie": "Japon › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MTV Japan [JP]"
+   ]
+  },
+  {
+   "id": "TBSTelevision.jp",
+   "nom": "TBS Television",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TBS TELEVISION [JP]"
+   ]
+  },
+  {
+   "id": "JSports1.jp",
+   "nom": "J Sports 1",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "jsports",
+   "alias": [
+    "JP J SPORTS 1 SPORTS",
+    "J SPORTS 1 SPORTS JP"
+   ]
+  },
+  {
+   "id": "JSports2.jp",
+   "nom": "J Sports 2",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "jsports",
+   "alias": [
+    "JP J SPORTS 2 SPORTS",
+    "J SPORTS 2 SPORTS JP"
+   ]
+  },
+  {
+   "id": "JSports3.jp",
+   "nom": "J Sports 3",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "jsports",
+   "alias": [
+    "JP J SPORTS 3 SPORTS",
+    "J SPORTS 3 SPORTS JP"
+   ]
+  },
+  {
+   "id": "JSports4.jp",
+   "nom": "J Sports 4",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "jsports",
+   "alias": [
+    "JP J SPORTS 4 SPORTS",
+    "J SPORTS 4 SPORTS JP"
+   ]
+  },
+  {
+   "id": "JapanShopping1.jp",
+   "nom": "Japan Shopping 1",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JP 日本购物 1"
+   ]
+  },
+  {
+   "id": "JapanShopping2.jp",
+   "nom": "Japan Shopping 2",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JP 日本购物 2"
+   ]
+  },
+  {
+   "id": "JapanShopping3.jp",
+   "nom": "Japan Shopping 3",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JP 日本购物 3"
+   ]
+  },
+  {
+   "id": "JapanShopping4.jp",
+   "nom": "Japan Shopping 4",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JP 日本购物 4"
+   ]
+  },
+  {
+   "id": "NHKWorldPremium.jp",
+   "nom": "NHK World Premium",
+   "categorie": "Japon › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL NHK Premium",
+    "JP ID NHK WORLD PREMIUM"
+   ]
+  }
+ ]
+}

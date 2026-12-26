@@ -1,0 +1,2056 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "HR",
+ "nom": "Croatie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Croatie, Wikipédia)"
+ ],
+ "explication": "Chaînes de Croatie : HRT, RTL, Nova, chaînes régionales, Arena Sport. Une ligne est cherchée ici quand le pays de sa liste est la Croatie (« HR| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "max-sport",
+   "nom": "Max Sport"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "arena-sport",
+   "nom": "Arena Sport"
+  },
+  {
+   "id": "sport-klub",
+   "nom": "Sport Klub"
+  },
+  {
+   "id": "regions",
+   "nom": "Régions"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "HRT1.hr",
+   "nom": "HRT 1",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HRT1",
+    "HRT 1 HR",
+    "HTV 1",
+    "(TO) HRT",
+    "HR1"
+   ]
+  },
+  {
+   "id": "HRT2.hr",
+   "nom": "HRT 2",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HRT2",
+    "HTV 2",
+    "HR2"
+   ]
+  },
+  {
+   "id": "HRT3.hr",
+   "nom": "HRT 3",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HRT3",
+    "HTV 3",
+    "HR3"
+   ]
+  },
+  {
+   "id": "HRT4.hr",
+   "nom": "HRT 4",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HRT4"
+   ]
+  },
+  {
+   "id": "HRT5.hr",
+   "nom": "HRT 5",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HRT5",
+    "HRT 5 Int."
+   ]
+  },
+  {
+   "id": "HRTInternational.hr",
+   "nom": "HRT International",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HRT Int"
+   ]
+  },
+  {
+   "id": "RTL.hr",
+   "nom": "RTL",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL Televizija",
+    "RTL 1 VIP RAW",
+    "RTL 1"
+   ]
+  },
+  {
+   "id": "RTL2.hr",
+   "nom": "RTL 2",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL2"
+   ]
+  },
+  {
+   "id": "NovaTV.hr",
+   "nom": "Nova TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nova",
+    "TV Nova"
+   ]
+  },
+  {
+   "id": "DomaTV.hr",
+   "nom": "Doma TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Doma",
+    "TVDOMA"
+   ]
+  },
+  {
+   "id": "N1.hr",
+   "nom": "N1",
+   "categorie": "Croatie › Info",
+   "bouquet": "general",
+   "alias": [
+    "N1 Hrvatska",
+    "N1 HR",
+    "N1TV",
+    "N1 VATSKA"
+   ]
+  },
+  {
+   "id": "ArenaSport1.hr",
+   "nom": "Arena Sport 1",
+   "categorie": "Croatie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 1 HR"
+   ]
+  },
+  {
+   "id": "ArenaSport2.hr",
+   "nom": "Arena Sport 2",
+   "categorie": "Croatie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 2 HR"
+   ]
+  },
+  {
+   "id": "ArenaSport3.hr",
+   "nom": "Arena Sport 3",
+   "categorie": "Croatie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 3 HR"
+   ]
+  },
+  {
+   "id": "ArenaSport4.hr",
+   "nom": "Arena Sport 4",
+   "categorie": "Croatie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 4 HR"
+   ]
+  },
+  {
+   "id": "ArenaSport5.hr",
+   "nom": "Arena Sport 5",
+   "categorie": "Croatie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 5 HR"
+   ]
+  },
+  {
+   "id": "ArenaSport6.hr",
+   "nom": "Arena Sport 6",
+   "categorie": "Croatie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 6 HR"
+   ]
+  },
+  {
+   "id": "Sportklub1.hr",
+   "nom": "Sportklub 1",
+   "categorie": "Croatie › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 1",
+    "SPORT KLUB 1 HR"
+   ]
+  },
+  {
+   "id": "Sportklub2.hr",
+   "nom": "Sportklub 2",
+   "categorie": "Croatie › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 2",
+    "SPORT KLUB 2 HR"
+   ]
+  },
+  {
+   "id": "Sportklub3.hr",
+   "nom": "Sportklub 3",
+   "categorie": "Croatie › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 3",
+    "SPORT KLUB 3 HR"
+   ]
+  },
+  {
+   "id": "MaxSport1.hr",
+   "nom": "Max Sport 1",
+   "categorie": "Croatie › Sport",
+   "bouquet": "max-sport",
+   "alias": [
+    "Max Sport 1 HR"
+   ]
+  },
+  {
+   "id": "MaxSport2.hr",
+   "nom": "Max Sport 2",
+   "categorie": "Croatie › Sport",
+   "bouquet": "max-sport",
+   "alias": [
+    "Max Sport 2 HR"
+   ]
+  },
+  {
+   "id": "SportskaTV.hr",
+   "nom": "Sportska TV",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sportska",
+    "SPORTSKA TV HR",
+    "Sportska Televizija"
+   ]
+  },
+  {
+   "id": "RTLCrime.hr",
+   "nom": "RTL Crime",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMSKI RTL CRIME"
+   ]
+  },
+  {
+   "id": "RTLPassion.hr",
+   "nom": "RTL Passion",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMSKI RTL PASSION"
+   ]
+  },
+  {
+   "id": "RTLLiving.hr",
+   "nom": "RTL Living",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLKockica.hr",
+   "nom": "RTL Kockica",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaCinema.hr",
+   "nom": "Nova Cinema",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaFamily.hr",
+   "nom": "Nova Family",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Nova Family HR"
+   ]
+  },
+  {
+   "id": "NovaWorld.hr",
+   "nom": "Nova World",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaudatoTV.hr",
+   "nom": "Laudato TV",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "LUDATO TV",
+    "DOCU Laudato TV Zagreb"
+   ]
+  },
+  {
+   "id": "OsjeckaTV.hr",
+   "nom": "Osječka TV",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Osjecka TV",
+    "Osječka"
+   ]
+  },
+  {
+   "id": "SlavonskaTV.hr",
+   "nom": "Slavonska TV",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "VinkovackaTV.hr",
+   "nom": "Vinkovačka TV",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Vinkovacka TV"
+   ]
+  },
+  {
+   "id": "KanalRi.hr",
+   "nom": "Kanal Ri",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Z1.hr",
+   "nom": "Z1",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Z1 TV",
+    "MUSICZ1"
+   ]
+  },
+  {
+   "id": "JadranTV.hr",
+   "nom": "Jadran TV",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV JADRAN"
+   ]
+  },
+  {
+   "id": "TVBanovina.hr",
+   "nom": "TV Banovina",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "BANOVINA TV"
+   ]
+  },
+  {
+   "id": "LibertasTV.hr",
+   "nom": "Libertas TV",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "HajdukTV.hr",
+   "nom": "Hajduk TV",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "CMC.hr",
+   "nom": "CMC",
+   "categorie": "Croatie › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "CMC TV",
+    "Cmc Music"
+   ]
+  },
+  {
+   "id": "HBO.hr",
+   "nom": "HBO",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1"
+   ]
+  },
+  {
+   "id": "HBO2.hr",
+   "nom": "HBO 2",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.hr",
+   "nom": "HBO 3",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.hr",
+   "nom": "Cinemax",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.hr",
+   "nom": "Cinemax 2",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.hr",
+   "nom": "AXN",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.hr",
+   "nom": "AXN Black",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.hr",
+   "nom": "AXN White",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.hr",
+   "nom": "AXN Spin",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.hr",
+   "nom": "AMC",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.hr",
+   "nom": "Epic Drama",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.hr",
+   "nom": "FilmBox",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.hr",
+   "nom": "FilmBox Premium",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.hr",
+   "nom": "FilmBox Extra",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.hr",
+   "nom": "FilmBox Family",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.hr",
+   "nom": "FilmBox Action",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.hr",
+   "nom": "FilmBox Stars",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.hr",
+   "nom": "Viasat History",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.hr",
+   "nom": "Viasat Explore",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.hr",
+   "nom": "Viasat Nature",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.hr",
+   "nom": "National Geographic",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.hr",
+   "nom": "Nat Geo Wild",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.hr",
+   "nom": "Discovery Channel",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.hr",
+   "nom": "Discovery Science",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.hr",
+   "nom": "Investigation Discovery",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.hr",
+   "nom": "Animal Planet",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.hr",
+   "nom": "TLC",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.hr",
+   "nom": "History",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.hr",
+   "nom": "History 2",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.hr",
+   "nom": "BBC Earth",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.hr",
+   "nom": "Travel Channel",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.hr",
+   "nom": "Food Network",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.hr",
+   "nom": "24Kitchen",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.hr",
+   "nom": "Da Vinci",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.hr",
+   "nom": "Fishing & Hunting",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.hr",
+   "nom": "Auto Motor Sport",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.hr",
+   "nom": "Golf Channel",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.hr",
+   "nom": "Eurosport 1",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.hr",
+   "nom": "Eurosport 2",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.hr",
+   "nom": "Cartoon Network",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.hr",
+   "nom": "Cartoonito",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.hr",
+   "nom": "Boomerang",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.hr",
+   "nom": "Nickelodeon",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nickelodeon HR"
+   ]
+  },
+  {
+   "id": "NickJr.hr",
+   "nom": "Nick Jr.",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "Nick JR HR"
+   ]
+  },
+  {
+   "id": "Nicktoons.hr",
+   "nom": "Nicktoons",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.hr",
+   "nom": "Disney Channel",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.hr",
+   "nom": "Disney Junior",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.hr",
+   "nom": "Minimax",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.hr",
+   "nom": "JimJam",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.hr",
+   "nom": "Baby TV",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.hr",
+   "nom": "MTV",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.hr",
+   "nom": "Comedy Central",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.hr",
+   "nom": "CBS Reality",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.hr",
+   "nom": "E! Entertainment",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "RTLAdria.hr",
+   "nom": "RTL Adria",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL Adria TV"
+   ]
+  },
+  {
+   "id": "ZdravaTV.hr",
+   "nom": "Zdrava TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTVVarazdin.hr",
+   "nom": "VTV Varaždin",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VTV Varazdin",
+    "VTV",
+    "VTV VARAZIN"
+   ]
+  },
+  {
+   "id": "JugotonTV.hr",
+   "nom": "Jugoton TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Jugoton",
+    "JUGOTON TC"
+   ]
+  },
+  {
+   "id": "AuroraTV.hr",
+   "nom": "Aurora TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNovaPula.hr",
+   "nom": "TV Nova Pula",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nova Pula"
+   ]
+  },
+  {
+   "id": "SBTV.hr",
+   "nom": "SBTV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SBTV Slavonsko Brodska TV"
+   ]
+  },
+  {
+   "id": "TrendTV.hr",
+   "nom": "Trend TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Trend"
+   ]
+  },
+  {
+   "id": "OTV.hr",
+   "nom": "OTV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Otvorena Televizija",
+    "OTV TV"
+   ]
+  },
+  {
+   "id": "ExtraTV.hr",
+   "nom": "Extra TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DokuTV.hr",
+   "nom": "Doku TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTV2.hr",
+   "nom": "CineStar TV 2",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cine Star TV 2"
+   ]
+  },
+  {
+   "id": "ArenaSport7.hr",
+   "nom": "Arena Sport 7",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 7 HR"
+   ]
+  },
+  {
+   "id": "ArenaSport8.hr",
+   "nom": "Arena Sport 8",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 8 HR"
+   ]
+  },
+  {
+   "id": "ArenaSport9.hr",
+   "nom": "Arena Sport 9",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 9 HR"
+   ]
+  },
+  {
+   "id": "ArenaSport10.hr",
+   "nom": "Arena Sport 10",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 10 HR"
+   ]
+  },
+  {
+   "id": "Sportklub4.hr",
+   "nom": "Sportklub 4",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 4",
+    "SPORT KLUB 4 HR"
+   ]
+  },
+  {
+   "id": "Sportklub5.hr",
+   "nom": "Sportklub 5",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 5",
+    "SPORT KLUB 5 HR"
+   ]
+  },
+  {
+   "id": "Sportklub6.hr",
+   "nom": "Sportklub 6",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 6",
+    "SPORT KLUB 6 HR"
+   ]
+  },
+  {
+   "id": "Sportklub7.hr",
+   "nom": "Sportklub 7",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 7"
+   ]
+  },
+  {
+   "id": "Sportklub8.hr",
+   "nom": "Sportklub 8",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 8"
+   ]
+  },
+  {
+   "id": "Sportklub9.hr",
+   "nom": "Sportklub 9",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 9",
+    "SPORT KLUB 9 HR"
+   ]
+  },
+  {
+   "id": "Sportklub10.hr",
+   "nom": "Sportklub 10",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 10",
+    "SPORT KLUB 10 HR"
+   ]
+  },
+  {
+   "id": "Narodni.hr",
+   "nom": "Narodni",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NARODNI TV"
+   ]
+  },
+  {
+   "id": "KreatorTV.hr",
+   "nom": "Kreator TV",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "KREATOR",
+    "KREATOR TV (GP1)"
+   ]
+  },
+  {
+   "id": "FoxLife.hr",
+   "nom": "Fox Life",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiadoraTV.hr",
+   "nom": "Diadora TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PickboxTV.hr",
+   "nom": "Pickbox TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PICK BOX"
+   ]
+  },
+  {
+   "id": "CineStarTVComedy.hr",
+   "nom": "CineStar TV Comedy",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR COMEDY"
+   ]
+  },
+  {
+   "id": "CineStarTVAction.hr",
+   "nom": "CineStar TV Action",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTV1.hr",
+   "nom": "CineStar TV 1",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR 1"
+   ]
+  },
+  {
+   "id": "MrezaTV.hr",
+   "nom": "Mreza TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVZapad.hr",
+   "nom": "TV Zapad",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEVIZIJA ZAPAD"
+   ]
+  },
+  {
+   "id": "PlavaVinkovacka.hr",
+   "nom": "Plava Vinkovacka",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PLAVA VINKOVACKA TV",
+    "PLAVA VINKOVA"
+   ]
+  },
+  {
+   "id": "PoljoprivrednaTV.hr",
+   "nom": "Poljoprivredna TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlapeiTambureTV.hr",
+   "nom": "Klape i Tambure TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KLAPE I TAMBURE"
+   ]
+  },
+  {
+   "id": "ShiftTV.hr",
+   "nom": "Shift TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Klasik.hr",
+   "nom": "Klasik",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Klasik TV"
+   ]
+  },
+  {
+   "id": "ICTBusiness.hr",
+   "nom": "ICT Business",
+   "categorie": "Croatie › Info",
+   "bouquet": "general",
+   "alias": [
+    "ICTBUSINESS TV"
+   ]
+  },
+  {
+   "id": "TelevizijaDalmacija.hr",
+   "nom": "Televizija Dalmacija",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaborskaTV.hr",
+   "nom": "Saborska TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTVPremiere2.hr",
+   "nom": "CineStar TV Premiere 2",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTVTelevizija.hr",
+   "nom": "VTV Televizija",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DUTV.hr",
+   "nom": "DUTV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTVFantasy.hr",
+   "nom": "CineStar TV Fantasy",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLCroatiaWorld.hr",
+   "nom": "RTL Croatia World",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BravoTV.hr",
+   "nom": "Bravo! TV",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NickMusic.hr",
+   "nom": "Nick Music",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVHits.hr",
+   "nom": "MTV Hits",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.hr",
+   "nom": "MTV Rocks",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MTV Rock"
+   ]
+  },
+  {
+   "id": "VH1.hr",
+   "nom": "VH1",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.hr",
+   "nom": "VH1 Classic",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.hr",
+   "nom": "Crime + Investigation",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation",
+    "Crime and Investigation"
+   ]
+  },
+  {
+   "id": "HorseAndCountry.hr",
+   "nom": "Horse & Country",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Horse and Country",
+    "Horse & Country TV"
+   ]
+  },
+  {
+   "id": "BBCFirst.hr",
+   "nom": "BBC First",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Syfy.hr",
+   "nom": "Syfy",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Sci Fi"
+   ]
+  },
+  {
+   "id": "FashionTV.hr",
+   "nom": "Fashion TV",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000.hr",
+   "nom": "TV 1000",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarCrime.hr",
+   "nom": "Star Crime",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Crime"
+   ]
+  },
+  {
+   "id": "StarMovies.hr",
+   "nom": "Star Movies",
+   "categorie": "Croatie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Movies"
+   ]
+  },
+  {
+   "id": "FightWorld.hr",
+   "nom": "Fight World",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmKlub.hr",
+   "nom": "Film Klub",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HITTV.hr",
+   "nom": "HIT TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JabukaTV.hr",
+   "nom": "Jabuka TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OTVJABUKATV"
+   ]
+  },
+  {
+   "id": "MasaiMedvjed.hr",
+   "nom": "Maša i Medvjed",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MrezaSplit.hr",
+   "nom": "Mreža Split",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MREZA ST",
+    "Mreža TV Split"
+   ]
+  },
+  {
+   "id": "MrezaZagreb.hr",
+   "nom": "Mreža Zagreb",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MREZA ZG",
+    "Mreža TV Zagreb",
+    "Mreza TV ZG"
+   ]
+  },
+  {
+   "id": "MTVMusic.hr",
+   "nom": "MTV Music",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "OrlandoKids.hr",
+   "nom": "Orlando Kids",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportsRacing.hr",
+   "nom": "Sky Sports Racing",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportKlub12.hr",
+   "nom": "Sport Klub 12",
+   "categorie": "Croatie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "SportKlubFight.hr",
+   "nom": "Sport Klub Fight",
+   "categorie": "Croatie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "SportKlubGolf.hr",
+   "nom": "Sport Klub Golf",
+   "categorie": "Croatie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "TVDalmacija.hr",
+   "nom": "TV Dalmacija",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV DALMCIJA",
+    "DALMACIJA"
+   ]
+  },
+  {
+   "id": "ZelinaTV.hr",
+   "nom": "Zelina TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Zelina"
+   ]
+  },
+  {
+   "id": "SportKlub11.hr",
+   "nom": "Sport Klub 11",
+   "categorie": "Croatie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "CroTV.hr",
+   "nom": "Cro TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoodTime.hr",
+   "nom": "GoodTime",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GP1.hr",
+   "nom": "GP1",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GP1 TV",
+    "GRANDPRIX1"
+   ]
+  },
+  {
+   "id": "MariaVisionMeugorje.hr",
+   "nom": "Maria Vision Međugorje",
+   "categorie": "Croatie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Marija TV Medjugorje",
+    "MARIA VISION MEDUGORJE",
+    "MARIA VISION ME?UGORJE"
+   ]
+  },
+  {
+   "id": "MAXtvPromo.hr",
+   "nom": "MAXtv Promo",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nonstop.hr",
+   "nom": "Nonstop",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NonStop Music"
+   ]
+  },
+  {
+   "id": "NovaPlusCinema2.hr",
+   "nom": "Nova Plus Cinema 2",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaPlusFamily.hr",
+   "nom": "Nova Plus Family",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLPlayPremium.hr",
+   "nom": "RTL Play Premium",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVBanovina.hr",
+   "nom": "RTV Banovina",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkolskaTV.hr",
+   "nom": "Školska TV",
+   "categorie": "Croatie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "STVSlavonija.hr",
+   "nom": "STV Slavonija",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTKidsTV.hr",
+   "nom": "TNT Kids TV",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrendKarlovac.hr",
+   "nom": "Trend Karlovac",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TREND AND KARLOVAC",
+    "Trend TV Karlovac",
+    "REND AND KARLOVAC",
+    "TV TREND KARLOVAC"
+   ]
+  },
+  {
+   "id": "TVDubrovnik.hr",
+   "nom": "TV Dubrovnik",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZonaSport.hr",
+   "nom": "Zona Sport",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "KitchenTV.hr",
+   "nom": "Kitchen TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Classica.hr",
+   "nom": "Classica",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VOX.hr",
+   "nom": "VOX",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNakupi.hr",
+   "nom": "TV Nakupi",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport1.hr",
+   "nom": "Sport 1",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Muzzik.hr",
+   "nom": "Muzzik",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FTV.hr",
+   "nom": "FTV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizi.hr",
+   "nom": "Dizi",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergAdria.hr",
+   "nom": "Bloomberg Adria",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "N1BH.hr",
+   "nom": "N1 BH",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetSport1.hr",
+   "nom": "Planet Sport 1",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HITTelevizija.hr",
+   "nom": "HIT Televizija",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightChannel.hr",
+   "nom": "Fight Channel",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarActionAndThriller.hr",
+   "nom": "CineStar Action & Thriller",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR TV ACTION & THRILLER VIP RAW",
+    "CINESTARTVACTIONTHRILLER"
+   ]
+  },
+  {
+   "id": "DIZIChannelTdc.hr",
+   "nom": "DIZI Channel Tdc",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PoljoprivrednaTVPozega.hr",
+   "nom": "Poljoprivredna TV Pozega",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrigorskaTV.hr",
+   "nom": "Prigorska TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Djazz.hr",
+   "nom": "Djazz",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinestarTVFamily.hr",
+   "nom": "Cinestar TV Family",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZZTV.hr",
+   "nom": "ZZ TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VividTV.hr",
+   "nom": "Vivid TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatTrueCrime.hr",
+   "nom": "Viasat True Crime",
+   "categorie": "Croatie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Viasat True Crime HD DOC"
+   ]
+  },
+  {
+   "id": "ViasatKino.hr",
+   "nom": "Viasat Kino",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSabor.hr",
+   "nom": "TV Sabor",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLnjemacki.hr",
+   "nom": "RTL njemački",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL2njemacki.hr",
+   "nom": "RTL 2 njemački",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RAIScuola.hr",
+   "nom": "RAI Scuola",
+   "categorie": "Croatie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PopStar.hr",
+   "nom": "Pop Star",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJrhrvatski.hr",
+   "nom": "Nick Jr. hrvatski",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJrengleski.hr",
+   "nom": "Nick Jr. engleski",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeonhrvatski.hr",
+   "nom": "Nickelodeon hrvatski",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeonengleski.hr",
+   "nom": "Nickelodeon engleski",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "HustlerTV.hr",
+   "nom": "Hustler TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CroatianMusicChannel.hr",
+   "nom": "Croatian Music Channel",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinestarComedyAndFamily.hr",
+   "nom": "Cinestar Comedy & Family",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR TV COMEDY & FAMILY VIP RAW",
+    "CINESTARTVCOMEDYFAMILY"
+   ]
+  },
+  {
+   "id": "BrazzersTV.hr",
+   "nom": "Brazzers TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdriaMusicTelevision.hr",
+   "nom": "Adria Music Television",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLPlus.hr",
+   "nom": "RTL Plus",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RTL+ Plus HD HR"
+   ]
+  },
+  {
+   "id": "Sportklub.hr",
+   "nom": "Sportklub",
+   "categorie": "Croatie › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "SL SPORT KLUB FHD",
+    "SPORTKLUB FHD (SR)"
+   ]
+  },
+  {
+   "id": "PlavaTV.hr",
+   "nom": "Plava TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YUMiniTV.hr",
+   "nom": "YU Mini TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaryTVMedjugorje.hr",
+   "nom": "Mary TV Medjugorje",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MARIJA TV MEDJUGORJEHD"
+   ]
+  },
+  {
+   "id": "DokuTVAdria.hr",
+   "nom": "Doku TV Adria",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WilliamHillTV3.hr",
+   "nom": "William Hill TV 3",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "WilliamHillTV2.hr",
+   "nom": "William Hill TV 2",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "WilliamHillTV1.hr",
+   "nom": "William Hill TV 1",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LadbrokesTV3.hr",
+   "nom": "Ladbrokes TV 3",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LadbrokesTV2.hr",
+   "nom": "Ladbrokes TV 2",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LadbrokesTV1.hr",
+   "nom": "Ladbrokes TV 1",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorseRaces.hr",
+   "nom": "Horse Races",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyThoroughbred.hr",
+   "nom": "Sky Thoroughbred",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportLive.hr",
+   "nom": "Sport Live",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SibenikTV.hr",
+   "nom": "Sibenik TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ERCEuropeanRacingChannel.hr",
+   "nom": "ERC European Racing Channel",
+   "categorie": "Croatie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "OtvoreniFitness.hr",
+   "nom": "Otvoreni Fitness",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OtvoreniRadio.hr",
+   "nom": "Otvoreni Radio",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "STV.hr",
+   "nom": "S TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "S TV HD RS"
+   ]
+  },
+  {
+   "id": "DivaBalkans.hr",
+   "nom": "Diva Balkans",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DIVA"
+   ]
+  },
+  {
+   "id": "TheKids.hr",
+   "nom": "The Kids",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "KIDS"
+   ]
+  },
+  {
+   "id": "NovaPlus.hr",
+   "nom": "Nova Plus",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMCBalkan.hr",
+   "nom": "AMC Balkan",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hitmjeseca.hr",
+   "nom": "Hit mjeseca",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Flashback.hr",
+   "nom": "Flashback",
+   "categorie": "Croatie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlueHustler.hr",
+   "nom": "Blue Hustler",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EroXXX.hr",
+   "nom": "EroXXX",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EROX"
+   ]
+  },
+  {
+   "id": "GameHub.hr",
+   "nom": "GameHub",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HRTDocumentary.hr",
+   "nom": "HRT Documentary",
+   "categorie": "Croatie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "IDXtra.hr",
+   "nom": "ID Xtra",
+   "categorie": "Croatie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "INVESTIGATION DISCOVERY XTRA",
+    "DISCOVERY ID XTRA",
+    "SL INVESTIGATION DISCOVERY XTRA",
+    "Discovery IDX DOC"
+   ]
+  },
+  {
+   "id": "MuzzikMix.hr",
+   "nom": "Muzzik Mix",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrivateTV.hr",
+   "nom": "Private TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CG PRIVATE TV RAW"
+   ]
+  },
+  {
+   "id": "RestartTV.hr",
+   "nom": "Restart TV",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RESTART"
+   ]
+  },
+  {
+   "id": "TikTak.hr",
+   "nom": "Tik Tak",
+   "categorie": "Croatie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "VividRed.hr",
+   "nom": "Vivid Red",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VividTouch.hr",
+   "nom": "Vivid Touch",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WorldWideMuzzik.hr",
+   "nom": "World Wide Muzzik",
+   "categorie": "Croatie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "WWM WORLD WIDE MUZZIK"
+   ]
+  },
+  {
+   "id": "M1Family.hr",
+   "nom": "M1 Family",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "M1 Family HD HR"
+   ]
+  },
+  {
+   "id": "NovaTVPula.hr",
+   "nom": "Nova TV Pula",
+   "categorie": "Croatie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nova TV Pula HR"
+   ]
+  }
+ ],
+ "editions": []
+}

@@ -1,0 +1,1515 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "PH",
+ "nom": "Philippines",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Philippines, Wikipédia)"
+ ],
+ "explication": "Chaînes des Philippines et de la diaspora philippine (TFC, GMA Pinoy TV…). Une ligne est cherchée ici quand sa liste porte « PH ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "tap",
+   "nom": "TAP"
+  },
+  {
+   "id": "one-sports",
+   "nom": "One Sports"
+  },
+  {
+   "id": "cinemo",
+   "nom": "Cinemo"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "premier-sports",
+   "nom": "Premier Sports"
+  },
+  {
+   "id": "spotv",
+   "nom": "SPOTV"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TFC.ph",
+   "nom": "TFC",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "The Filipino Channel",
+    "TFC Asia",
+    "TFC Australia",
+    "TFC Canada",
+    "TFC HD (X)",
+    "Filipino Channel"
+   ]
+  },
+  {
+   "id": "KapamilyaChannel.ph",
+   "nom": "Kapamilya Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KAPAMILY CHANNEL",
+    "KAPAMILYA"
+   ]
+  },
+  {
+   "id": "GMAPinoyTV.ph",
+   "nom": "GMA Pinoy TV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GMA Pinoy",
+    "GMA PINOY TV (NORTH AMERICA) (D)",
+    "GMA PINOY TV (NORTH AMERICA)"
+   ]
+  },
+  {
+   "id": "GMALifeTV.ph",
+   "nom": "GMA Life TV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GMA Life",
+    "GMA Life TV (X)",
+    "SG SH GMA LIFE TV"
+   ]
+  },
+  {
+   "id": "GMANewsTV.ph",
+   "nom": "GMA News TV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GMA News"
+   ]
+  },
+  {
+   "id": "TV5.ph",
+   "nom": "TV5",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "One.ph",
+   "nom": "One",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "One PH"
+   ]
+  },
+  {
+   "id": "PTV4.ph",
+   "nom": "PTV 4",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PTV4"
+   ]
+  },
+  {
+   "id": "IBC13.ph",
+   "nom": "IBC 13",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "A2Z.ph",
+   "nom": "A2Z",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JeepneyTV.ph",
+   "nom": "Jeepney TV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KnowledgeChannel.ph",
+   "nom": "Knowledge Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DepEd.ph",
+   "nom": "DepEd",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DepEd TV"
+   ]
+  },
+  {
+   "id": "BukoChannel.ph",
+   "nom": "Buko Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SariSari.ph",
+   "nom": "Sari Sari",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANC.ph",
+   "nom": "ANC",
+   "categorie": "Philippines › Info",
+   "bouquet": "general",
+   "alias": [
+    "ABS CBN NEWS CHANNEL",
+    "OSN ANC HD"
+   ]
+  },
+  {
+   "id": "OneNews.ph",
+   "nom": "One News",
+   "categorie": "Philippines › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneSports.ph",
+   "nom": "One Sports",
+   "categorie": "Philippines › Sport",
+   "bouquet": "one-sports",
+   "alias": [
+    "ONESPORTC",
+    "ONE SPORT"
+   ]
+  },
+  {
+   "id": "OneSportsPlus.ph",
+   "nom": "One Sports Plus",
+   "categorie": "Philippines › Sport",
+   "bouquet": "one-sports",
+   "alias": [
+    "ONE SPORTS+",
+    "ONE SPORTS PLUS (HYPER ᴴᴰ)",
+    "ONE SPORT+"
+   ]
+  },
+  {
+   "id": "PBARush.ph",
+   "nom": "PBA Rush",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general",
+   "alias": [
+    "RUSH PBA",
+    "RUSH PBA (FHD) (C)",
+    "PBA RUSH PHILIPPINES"
+   ]
+  },
+  {
+   "id": "PremierSports.ph",
+   "nom": "Premier Sports",
+   "categorie": "Philippines › Sport",
+   "bouquet": "premier-sports"
+  },
+  {
+   "id": "TapSports.ph",
+   "nom": "Tap Sports",
+   "categorie": "Philippines › Sport",
+   "bouquet": "tap",
+   "alias": [
+    "TAP SPORT"
+   ]
+  },
+  {
+   "id": "UAAPVarsityChannel.ph",
+   "nom": "UAAP Varsity Channel",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general",
+   "alias": [
+    "UAAP Varsity Ch",
+    "UAAP Varsity CH (C)"
+   ]
+  },
+  {
+   "id": "CinemaOne.ph",
+   "nom": "Cinema One",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinemo.ph",
+   "nom": "Cinemo",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "cinemo"
+  },
+  {
+   "id": "CinemoEMEA.ph",
+   "nom": "Cinemo EMEA",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "cinemo"
+  },
+  {
+   "id": "PinoyBoxOffice.ph",
+   "nom": "Pinoy Box Office",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "PBO"
+   ]
+  },
+  {
+   "id": "VivaCinema.ph",
+   "nom": "Viva Cinema",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "TapMovies.ph",
+   "nom": "Tap Movies",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "tap"
+  },
+  {
+   "id": "TapActionFlix.ph",
+   "nom": "Tap Action Flix",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "tap"
+  },
+  {
+   "id": "TapTV.ph",
+   "nom": "Tap TV",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "tap"
+  },
+  {
+   "id": "Hits.ph",
+   "nom": "Hits",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "HitsMovies.ph",
+   "nom": "Hits Movies",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "RockEntertainment.ph",
+   "nom": "Rock Entertainment",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ROCK ENTERTAIMENT"
+   ]
+  },
+  {
+   "id": "Myx.ph",
+   "nom": "Myx",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "MYX Channel",
+    "MYX MUSIC"
+   ]
+  },
+  {
+   "id": "HBO.ph",
+   "nom": "HBO",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.ph",
+   "nom": "HBO 2",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.ph",
+   "nom": "HBO 3",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.ph",
+   "nom": "Cinemax",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.ph",
+   "nom": "Cinemax 2",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.ph",
+   "nom": "AXN",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.ph",
+   "nom": "AXN Black",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.ph",
+   "nom": "AXN White",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.ph",
+   "nom": "AXN Spin",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.ph",
+   "nom": "AMC",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.ph",
+   "nom": "Epic Drama",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.ph",
+   "nom": "FilmBox",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.ph",
+   "nom": "FilmBox Premium",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.ph",
+   "nom": "FilmBox Extra",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.ph",
+   "nom": "FilmBox Family",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.ph",
+   "nom": "FilmBox Action",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.ph",
+   "nom": "FilmBox Stars",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.ph",
+   "nom": "Viasat History",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.ph",
+   "nom": "Viasat Explore",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.ph",
+   "nom": "Viasat Nature",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.ph",
+   "nom": "National Geographic",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.ph",
+   "nom": "Nat Geo Wild",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.ph",
+   "nom": "Discovery Channel",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.ph",
+   "nom": "Discovery Science",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.ph",
+   "nom": "Investigation Discovery",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.ph",
+   "nom": "Animal Planet",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.ph",
+   "nom": "TLC",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.ph",
+   "nom": "History",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.ph",
+   "nom": "History 2",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.ph",
+   "nom": "BBC Earth",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.ph",
+   "nom": "Travel Channel",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Travel"
+   ]
+  },
+  {
+   "id": "FoodNetwork.ph",
+   "nom": "Food Network",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.ph",
+   "nom": "24Kitchen",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.ph",
+   "nom": "Da Vinci",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.ph",
+   "nom": "Fishing & Hunting",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.ph",
+   "nom": "Auto Motor Sport",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.ph",
+   "nom": "Golf Channel",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.ph",
+   "nom": "Eurosport 1",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.ph",
+   "nom": "Eurosport 2",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.ph",
+   "nom": "Cartoon Network",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CARTOON NET",
+    "CARTOON NET HD (C)"
+   ]
+  },
+  {
+   "id": "Cartoonito.ph",
+   "nom": "Cartoonito",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.ph",
+   "nom": "Boomerang",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.ph",
+   "nom": "Nickelodeon",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick"
+   ]
+  },
+  {
+   "id": "NickJr.ph",
+   "nom": "Nick Jr.",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.ph",
+   "nom": "Nicktoons",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.ph",
+   "nom": "Disney Channel",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.ph",
+   "nom": "Disney Junior",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.ph",
+   "nom": "Minimax",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.ph",
+   "nom": "JimJam",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.ph",
+   "nom": "Baby TV",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.ph",
+   "nom": "MTV",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.ph",
+   "nom": "Comedy Central",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.ph",
+   "nom": "CBS Reality",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.ph",
+   "nom": "E! Entertainment",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "Lifetime.ph",
+   "nom": "Lifetime",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WarnerTV.ph",
+   "nom": "Warner TV",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "WARNER"
+   ]
+  },
+  {
+   "id": "GreatCommissionTV.ph",
+   "nom": "Great Commission TV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GREAT COMMISSION TV (GCTV)"
+   ]
+  },
+  {
+   "id": "SMNI.ph",
+   "nom": "SMNI",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UNTV.ph",
+   "nom": "UNTV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NBATVPhilippines.ph",
+   "nom": "NBA TV Philippines",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general",
+   "alias": [
+    "NBA TV PHILIPNES"
+   ]
+  },
+  {
+   "id": "CinemaOneGlobal.ph",
+   "nom": "Cinema One Global",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "BilyonaryoNewsChannel.ph",
+   "nom": "Bilyonaryo News Channel",
+   "categorie": "Philippines › Info",
+   "bouquet": "general",
+   "alias": [
+    "Bilyonaryo Channel",
+    "BILYONARYO"
+   ]
+  },
+  {
+   "id": "CCTN47.ph",
+   "nom": "CCTN 47",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TAPEdge.ph",
+   "nom": "TAP Edge",
+   "categorie": "Philippines › Sport",
+   "bouquet": "tap",
+   "alias": [
+    "TAP EDGE CHANNEL"
+   ]
+  },
+  {
+   "id": "DZRHNewsTV.ph",
+   "nom": "DZRH News TV",
+   "categorie": "Philippines › Info",
+   "bouquet": "general",
+   "alias": [
+    "DZRH NEWS",
+    "DZRH"
+   ]
+  },
+  {
+   "id": "LightTV.ph",
+   "nom": "Light TV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LIGHT"
+   ]
+  },
+  {
+   "id": "RPTV.ph",
+   "nom": "RPTV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANCGlobal.ph",
+   "nom": "ANC Global",
+   "categorie": "Philippines › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremierSports2.ph",
+   "nom": "Premier Sports 2",
+   "categorie": "Philippines › Sport",
+   "bouquet": "premier-sports"
+  },
+  {
+   "id": "TVMaria.ph",
+   "nom": "TV Maria",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Net25.ph",
+   "nom": "Net 25",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AllTV.ph",
+   "nom": "All TV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "INCTV.ph",
+   "nom": "INC TV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SolarSports.ph",
+   "nom": "Solar Sports",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremierFootball.ph",
+   "nom": "Premier Football",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MetroChannel.ph",
+   "nom": "Metro Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LivingAsiaChannel.ph",
+   "nom": "Living Asia Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SolarFlix.ph",
+   "nom": "SolarFlix",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MindanowNetwork.ph",
+   "nom": "Mindanow Network",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KapatidTV5.ph",
+   "nom": "Kapatid TV 5",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OSN KAPATID 5 HD"
+   ]
+  },
+  {
+   "id": "TeleNovelaChannel.ph",
+   "nom": "TeleNovela Channel",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "TELENOVELA"
+   ]
+  },
+  {
+   "id": "TeleRadyoSerbisyo.ph",
+   "nom": "TeleRadyo Serbisyo",
+   "categorie": "Philippines › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "BuKo.ph",
+   "nom": "BuKo",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "LifestyleNetwork.ph",
+   "nom": "Lifestyle Network",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "CNNPhilippines.ph",
+   "nom": "CNN Philippines",
+   "categorie": "Philippines › Info",
+   "bouquet": "general",
+   "alias": [
+    "CNN Philipines (C)",
+    "CNN Philipines",
+    "CNNilippines"
+   ]
+  },
+  {
+   "id": "WilTV.ph",
+   "nom": "WilTV",
+   "categorie": "Philippines › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "CrimePlusInvestigation.ph",
+   "nom": "Crime + Investigation",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation"
+   ]
+  },
+  {
+   "id": "HGTV.ph",
+   "nom": "HGTV",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsianFoodNetwork.ph",
+   "nom": "Asian Food Network",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Asian Food",
+    "USA - ASIAN FOOD CHANNEL HD"
+   ]
+  },
+  {
+   "id": "ParamountChannel.ph",
+   "nom": "Paramount Channel",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Paramount"
+   ]
+  },
+  {
+   "id": "DreamWorks.ph",
+   "nom": "DreamWorks",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DREAMWORKS (TAGALIZED)"
+   ]
+  },
+  {
+   "id": "BloombergTV.ph",
+   "nom": "Bloomberg TV",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Bloomberg"
+   ]
+  },
+  {
+   "id": "AlJazeera.ph",
+   "nom": "Al Jazeera",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNN.ph",
+   "nom": "CNN",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNews.ph",
+   "nom": "BBC News",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.ph",
+   "nom": "France 24",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.ph",
+   "nom": "CCTV-4",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.ph",
+   "nom": "TV5 Monde",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KIX.ph",
+   "nom": "KIX",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Thrill.ph",
+   "nom": "Thrill",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "thill"
+   ]
+  },
+  {
+   "id": "Animax.ph",
+   "nom": "Animax",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aniplus.ph",
+   "nom": "Aniplus",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Aniplus Channel",
+    "Aniplus Channel (C)"
+   ]
+  },
+  {
+   "id": "MoonbugKids.ph",
+   "nom": "Moonbug Kids",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.ph",
+   "nom": "Fashion TV",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOSignature.ph",
+   "nom": "HBO Signature",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOFamily.ph",
+   "nom": "HBO Family",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOHits.ph",
+   "nom": "HBO Hits",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "EWTN.ph",
+   "nom": "EWTN",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "EWTN_DR"
+   ]
+  },
+  {
+   "id": "OutdoorChannel.ph",
+   "nom": "Outdoor Channel",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LotusMacau.ph",
+   "nom": "Lotus Macau",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVN.ph",
+   "nom": "TVN",
+   "categorie": "Philippines › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TVN TV"
+   ]
+  },
+  {
+   "id": "beINSports1.ph",
+   "nom": "beIN Sports 1",
+   "categorie": "Philippines › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports2.ph",
+   "nom": "beIN Sports 2",
+   "categorie": "Philippines › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports3.ph",
+   "nom": "beIN Sports 3",
+   "categorie": "Philippines › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "ABCAustralia.ph",
+   "nom": "ABC Australia",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC AUSTRAILIA"
+   ]
+  },
+  {
+   "id": "ABSCBN.ph",
+   "nom": "ABS-CBN",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArirangTVWorld.ph",
+   "nom": "Arirang TV World",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CelestialMoviesPinoy.ph",
+   "nom": "Celestial Movies Pinoy",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "CELESTIAL MOVIE PINOY"
+   ]
+  },
+  {
+   "id": "KapatidChannel.ph",
+   "nom": "Kapatid Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KAPATID TV",
+    "KAPATID 5",
+    "KAPATID ONLINE"
+   ]
+  },
+  {
+   "id": "MOR.ph",
+   "nom": "MOR",
+   "categorie": "Philippines › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVAsia.ph",
+   "nom": "MTV Asia",
+   "categorie": "Philippines › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemoGlobal.ph",
+   "nom": "Cinemo Global",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "cinemo"
+  },
+  {
+   "id": "TFCEurope.ph",
+   "nom": "TFC Europe",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TFCMiddleEast.ph",
+   "nom": "TFC Middle East",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TFC ARABIC"
+   ]
+  },
+  {
+   "id": "TFCUSA.ph",
+   "nom": "TFC USA",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TFC NORTH AMERICA"
+   ]
+  },
+  {
+   "id": "TeleRadyo.ph",
+   "nom": "TeleRadyo",
+   "categorie": "Philippines › Info",
+   "bouquet": "general",
+   "alias": [
+    "TELERADIO SERBISYO",
+    "Teleradio"
+   ]
+  },
+  {
+   "id": "SPOTV.ph",
+   "nom": "SPOTV",
+   "categorie": "Philippines › Sport",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "SPOTV2.ph",
+   "nom": "SPOTV 2",
+   "categorie": "Philippines › Sport",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "TechStorm.ph",
+   "nom": "TechStorm",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5MondeAsie.ph",
+   "nom": "TV5 Monde Asie",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV5 MONDE ASIE DR"
+   ]
+  },
+  {
+   "id": "tvNMoviesPinoy.ph",
+   "nom": "tvN Movies Pinoy",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "tvNPremium.ph",
+   "nom": "tvN Premium",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremierTennis.ph",
+   "nom": "Premier Tennis",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Premier Tennis HD (C)"
+   ]
+  },
+  {
+   "id": "HopeChannelGerman.ph",
+   "nom": "Hope Channel German",
+   "categorie": "Philippines › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HOPE TV"
+   ]
+  },
+  {
+   "id": "TV5OTT.ph",
+   "nom": "TV5 OTT",
+   "categorie": "Philippines › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV5 OTT (C)"
+   ]
+  },
+  {
+   "id": "CinemoNola.ph",
+   "nom": "Cinemo Nola",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "cinemo"
+  },
+  {
+   "id": "CinemoAPAC.ph",
+   "nom": "Cinemo APAC",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "cinemo"
+  },
+  {
+   "id": "ABSCBNSportsAction.ph",
+   "nom": "ABS CBN Sports Action",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "eGGNetwork.ph",
+   "nom": "eGG Network",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Phil.ph",
+   "nom": "TV 5 Phil",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlusChannel.ph",
+   "nom": "Plus Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K-Plus Channel"
+   ]
+  },
+  {
+   "id": "HillsongChannel.ph",
+   "nom": "Hillsong Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrvlChannel.ph",
+   "nom": "Trvl Channel",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrueFMTV.ph",
+   "nom": "True FM TV",
+   "categorie": "Philippines › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TagalogMovieChannel.ph",
+   "nom": "Tagalog Movie Channel",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "TAGALOG MOVIE CHANNEL (TMC)"
+   ]
+  },
+  {
+   "id": "SaltAndLightTV.ph",
+   "nom": "Salt & Light TV",
+   "categorie": "Philippines › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AbanteRadyo.ph",
+   "nom": "Abante Radyo",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rjtv29.ph",
+   "nom": "Rjtv 29",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CgtvDOC.ph",
+   "nom": "Cgtv DOC",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NHKJapan.ph",
+   "nom": "NHK Japan",
+   "categorie": "Philippines › Info",
+   "bouquet": "general",
+   "alias": [
+    "NHK JAPAN DR"
+   ]
+  },
+  {
+   "id": "ArabicTFC.ph",
+   "nom": "Arabic TFC",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RockExtreme.ph",
+   "nom": "Rock Extreme",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TMC.ph",
+   "nom": "TMC",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "TMC TV"
+   ]
+  },
+  {
+   "id": "NBN4.ph",
+   "nom": "NBN 4",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NBN 4 (C)"
+   ]
+  },
+  {
+   "id": "AFN.ph",
+   "nom": "AFN",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GMA7.ph",
+   "nom": "GMA 7",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GTV.ph",
+   "nom": "GTV",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KMoviesPinoy.ph",
+   "nom": "K-Movies Pinoy",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "K-MOVIES"
+   ]
+  },
+  {
+   "id": "NoypiMovies.ph",
+   "nom": "Noypi Movies",
+   "categorie": "Philippines › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABSCBNSPlusA.ph",
+   "nom": "ABS-CBN S+A",
+   "categorie": "Philippines › Sport",
+   "bouquet": "general",
+   "alias": [
+    "S+A"
+   ]
+  },
+  {
+   "id": "SineManila.ph",
+   "nom": "Sine Manila",
+   "categorie": "Philippines › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

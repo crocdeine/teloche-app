@@ -1,0 +1,1343 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "DK",
+ "nom": "Danemark",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes danoises (DR, TV 2, Wikipédia)"
+ ],
+ "explication": "Chaînes du Danemark : DR, TV 2 et ses chaînes régionales, chaînes privées et versions danoises des marques internationales. Une ligne est cherchée ici quand le pays de sa liste est le Danemark (« DK| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "viaplay",
+   "nom": "Viaplay"
+  },
+  {
+   "id": "tv2-play",
+   "nom": "TV 2 Play"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "VFilmPremiere.dk",
+   "nom": "V Film Premiere",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Premiere",
+    "VIASAT FILM PREMIUME",
+    "VIASAT FILM PREMIERA",
+    "VIASAT FILM PREMIER",
+    "V FILM PREMIER",
+    "VIAPLAY Film Premiume"
+   ]
+  },
+  {
+   "id": "VFilmAction.dk",
+   "nom": "V Film Action",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Action",
+    "VIASAT ACTION"
+   ]
+  },
+  {
+   "id": "VFilmHits.dk",
+   "nom": "V Film Hits",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Hits",
+    "VIASAT HITS"
+   ]
+  },
+  {
+   "id": "VFilmFamily.dk",
+   "nom": "V Film Family",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Family",
+    "VIASAT FILM FAMILLY",
+    "VIASAT FAMILY"
+   ]
+  },
+  {
+   "id": "VSeries.dk",
+   "nom": "V Series",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Series",
+    "VIASAT SERIE"
+   ]
+  },
+  {
+   "id": "VNature.dk",
+   "nom": "V Nature",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Nature"
+   ]
+  },
+  {
+   "id": "VHistory.dk",
+   "nom": "V History",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat History"
+   ]
+  },
+  {
+   "id": "VExplore.dk",
+   "nom": "V Explore",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Explore",
+    "Viasat Explorer",
+    "V Explorer"
+   ]
+  },
+  {
+   "id": "VSportGolf.dk",
+   "nom": "V Sport Golf",
+   "categorie": "Danemark › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Golf",
+    "V Golf"
+   ]
+  },
+  {
+   "id": "DR1.dk",
+   "nom": "DR1",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DR 1",
+    "GOLD DR1 SYN RAW"
+   ]
+  },
+  {
+   "id": "DR2.dk",
+   "nom": "DR2",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DR 2",
+    "GOLD DR2 SYN RAW"
+   ]
+  },
+  {
+   "id": "TV2.dk",
+   "nom": "TV 2",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2"
+   ]
+  },
+  {
+   "id": "TV3.dk",
+   "nom": "TV3",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 3"
+   ]
+  },
+  {
+   "id": "Kanal4.dk",
+   "nom": "Kanal 4",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal4"
+   ]
+  },
+  {
+   "id": "Kanal5.dk",
+   "nom": "Kanal 5",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal5"
+   ]
+  },
+  {
+   "id": "6eren.dk",
+   "nom": "6'eren",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "6eren"
+   ]
+  },
+  {
+   "id": "Canal9.dk",
+   "nom": "Canal 9",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal 9"
+   ]
+  },
+  {
+   "id": "DK4.dk",
+   "nom": "DK4",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Fyn.dk",
+   "nom": "TV 2 Fyn",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Fyn"
+   ]
+  },
+  {
+   "id": "TV2Nord.dk",
+   "nom": "TV 2 Nord",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Nord",
+    "TV2 Nord Salto"
+   ]
+  },
+  {
+   "id": "TV2Syd.dk",
+   "nom": "TV 2 Syd",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Syd"
+   ]
+  },
+  {
+   "id": "TV2st.dk",
+   "nom": "TV 2 Øst",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Øst",
+    "TV2 Ost"
+   ]
+  },
+  {
+   "id": "TV2stjylland.dk",
+   "nom": "TV 2 Østjylland",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Østjylland",
+    "TV2 Ostjylland",
+    "TV2 ØSTJYLAND",
+    "TV2 Stjylland",
+    "ØSTJYLAND"
+   ]
+  },
+  {
+   "id": "TV2Midtvest.dk",
+   "nom": "TV 2 Midtvest",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Midtvest"
+   ]
+  },
+  {
+   "id": "TV2Bornholm.dk",
+   "nom": "TV 2 Bornholm",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Bornholm"
+   ]
+  },
+  {
+   "id": "TV2News.dk",
+   "nom": "TV 2 News",
+   "categorie": "Danemark › Info",
+   "bouquet": "general",
+   "alias": [
+    "TV2 News"
+   ]
+  },
+  {
+   "id": "TV2Sport.dk",
+   "nom": "TV 2 Sport",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play",
+   "alias": [
+    "TV2 Sport"
+   ]
+  },
+  {
+   "id": "TV2SportX.dk",
+   "nom": "TV 2 Sport X",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play",
+   "alias": [
+    "TV2 Sport X"
+   ]
+  },
+  {
+   "id": "TV3Max.dk",
+   "nom": "TV3 Max",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "TV 3 Max",
+    "TV3 Max EN"
+   ]
+  },
+  {
+   "id": "TV3Sport.dk",
+   "nom": "TV3 Sport",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "TV 3 Sport",
+    "TV3 Sport 1"
+   ]
+  },
+  {
+   "id": "TV2Charlie.dk",
+   "nom": "TV 2 Charlie",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Charlie",
+    "TV2 CHARLI"
+   ]
+  },
+  {
+   "id": "TV2Zulu.dk",
+   "nom": "TV 2 Zulu",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Zulu",
+    "TV 2 Zula"
+   ]
+  },
+  {
+   "id": "TV2Fri.dk",
+   "nom": "TV 2 Fri",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Fri"
+   ]
+  },
+  {
+   "id": "TV2Echo.dk",
+   "nom": "TV 2 Echo",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Echo"
+   ]
+  },
+  {
+   "id": "TV3Plus.dk",
+   "nom": "TV3+",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV3 Plus"
+   ]
+  },
+  {
+   "id": "TV3Puls.dk",
+   "nom": "TV3 Puls",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV 3 Puls"
+   ]
+  },
+  {
+   "id": "DRRamasjang.dk",
+   "nom": "DR Ramasjang",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Ramasjang",
+    "DR RAM"
+   ]
+  },
+  {
+   "id": "SFkanalen.dk",
+   "nom": "SF-kanalen",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SF Kanalen"
+   ]
+  },
+  {
+   "id": "DanskeKlassikere1.dk",
+   "nom": "Danske Klassikere 1",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Danske Klassikker 1"
+   ]
+  },
+  {
+   "id": "Nickelodeon.dk",
+   "nom": "Nickelodeon",
+   "categorie": "Danemark › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.dk",
+   "nom": "Nick Jr.",
+   "categorie": "Danemark › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr"
+   ]
+  },
+  {
+   "id": "Nicktoons.dk",
+   "nom": "Nicktoons",
+   "categorie": "Danemark › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.dk",
+   "nom": "Cartoon Network",
+   "categorie": "Danemark › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.dk",
+   "nom": "Boomerang",
+   "categorie": "Danemark › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BOOMBRANG"
+   ]
+  },
+  {
+   "id": "DisneyChannel.dk",
+   "nom": "Disney Channel",
+   "categorie": "Danemark › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY CHANNEL DENMARK",
+    "DISNEY CHANNEL DANMARK"
+   ]
+  },
+  {
+   "id": "DisneyJunior.dk",
+   "nom": "Disney Junior",
+   "categorie": "Danemark › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr",
+    "Disney Jr Danmark",
+    "DISNEY JUNIORX"
+   ]
+  },
+  {
+   "id": "TLC.dk",
+   "nom": "TLC",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TLC Danmark"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.dk",
+   "nom": "Investigation Discovery",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ID",
+    "ID Investigation Discovery",
+    "Discovery Investigation"
+   ]
+  },
+  {
+   "id": "BBCNordic.dk",
+   "nom": "BBC Nordic",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCBrit.dk",
+   "nom": "BBC Brit",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BBC BRITH"
+   ]
+  },
+  {
+   "id": "ParamountNetwork.dk",
+   "nom": "Paramount Network",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.dk",
+   "nom": "Discovery Channel",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "DISCOVERY CHANNELS"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.dk",
+   "nom": "Discovery Science",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "DISC SCIENCE"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.dk",
+   "nom": "Animal Planet",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.dk",
+   "nom": "National Geographic",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo"
+   ]
+  },
+  {
+   "id": "NatGeoWild.dk",
+   "nom": "Nat Geo Wild",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.dk",
+   "nom": "History",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "History2.dk",
+   "nom": "History 2",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "MTV.dk",
+   "nom": "MTV",
+   "categorie": "Danemark › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.dk",
+   "nom": "HBO",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.dk",
+   "nom": "HBO 2",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.dk",
+   "nom": "HBO 3",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.dk",
+   "nom": "Cinemax",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.dk",
+   "nom": "Cinemax 2",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.dk",
+   "nom": "AXN",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.dk",
+   "nom": "AXN Black",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.dk",
+   "nom": "AXN White",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.dk",
+   "nom": "AXN Spin",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.dk",
+   "nom": "AMC",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.dk",
+   "nom": "Epic Drama",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.dk",
+   "nom": "FilmBox",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.dk",
+   "nom": "FilmBox Premium",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.dk",
+   "nom": "FilmBox Extra",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.dk",
+   "nom": "FilmBox Family",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.dk",
+   "nom": "FilmBox Action",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.dk",
+   "nom": "FilmBox Stars",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "BBCEarth.dk",
+   "nom": "BBC Earth",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.dk",
+   "nom": "Travel Channel",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.dk",
+   "nom": "Food Network",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.dk",
+   "nom": "24Kitchen",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.dk",
+   "nom": "Da Vinci",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.dk",
+   "nom": "Fishing & Hunting",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.dk",
+   "nom": "Auto Motor Sport",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.dk",
+   "nom": "Golf Channel",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.dk",
+   "nom": "Eurosport 1",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.dk",
+   "nom": "Eurosport 2",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "EURO SP 2"
+   ]
+  },
+  {
+   "id": "Cartoonito.dk",
+   "nom": "Cartoonito",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.dk",
+   "nom": "Minimax",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.dk",
+   "nom": "JimJam",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.dk",
+   "nom": "Baby TV",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "ComedyCentral.dk",
+   "nom": "Comedy Central",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.dk",
+   "nom": "CBS Reality",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.dk",
+   "nom": "E! Entertainment",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "Euronews.dk",
+   "nom": "Euronews",
+   "categorie": "Danemark › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShowtime1.dk",
+   "nom": "SkyShowtime 1",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Sky Showtime 1"
+   ]
+  },
+  {
+   "id": "SkyShowtime2.dk",
+   "nom": "SkyShowtime 2",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Sky Showtime 2"
+   ]
+  },
+  {
+   "id": "DisneyXD.dk",
+   "nom": "Disney XD",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportLive.dk",
+   "nom": "Sport Live",
+   "categorie": "Danemark › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Kosmopol.dk",
+   "nom": "TV 2 Kosmopol",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 2 Lorry",
+    "TV2 LORI"
+   ]
+  },
+  {
+   "id": "TVMidtvest.dk",
+   "nom": "TV Midtvest",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographicWild.dk",
+   "nom": "National Geographic Wild",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "KKRtv.dk",
+   "nom": "KKRtv",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KKR"
+   ]
+  },
+  {
+   "id": "KanalHovedstaden.dk",
+   "nom": "Kanal Hovedstaden",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UptownMusicTV.dk",
+   "nom": "Uptown Music TV",
+   "categorie": "Danemark › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "UptownClassic.dk",
+   "nom": "Uptown Classic",
+   "categorie": "Danemark › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSYD.dk",
+   "nom": "TV SYD",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVHits.dk",
+   "nom": "MTV Hits",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.dk",
+   "nom": "MTV Rocks",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.dk",
+   "nom": "VH1",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VH1 DANMARK"
+   ]
+  },
+  {
+   "id": "LoveNature.dk",
+   "nom": "Love Nature",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorseAndCountry.dk",
+   "nom": "Horse & Country",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.dk",
+   "nom": "France 24",
+   "categorie": "Danemark › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "See.dk",
+   "nom": "See",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Xee",
+    "SEE XEE"
+   ]
+  },
+  {
+   "id": "ViaplaySportNews.dk",
+   "nom": "Viaplay Sport News",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "TV2Play1.dk",
+   "nom": "TV2 Play 1",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play3.dk",
+   "nom": "TV2 Play 3",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play4.dk",
+   "nom": "TV2 Play 4",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play5.dk",
+   "nom": "TV2 Play 5",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play6.dk",
+   "nom": "TV2 Play 6",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play8.dk",
+   "nom": "TV2 Play 8",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play9.dk",
+   "nom": "TV2 Play 9",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play10.dk",
+   "nom": "TV2 Play 10",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play11.dk",
+   "nom": "TV2 Play 11",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play12.dk",
+   "nom": "TV2 Play 12",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play13.dk",
+   "nom": "TV2 Play 13",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2Play14.dk",
+   "nom": "TV2 Play 14",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP1.dk",
+   "nom": "TV2 Play VIP 1",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP2.dk",
+   "nom": "TV2 Play VIP 2",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP3.dk",
+   "nom": "TV2 Play VIP 3",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP4.dk",
+   "nom": "TV2 Play VIP 4",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP5.dk",
+   "nom": "TV2 Play VIP 5",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP6.dk",
+   "nom": "TV2 Play VIP 6",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP7.dk",
+   "nom": "TV2 Play VIP 7",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP8.dk",
+   "nom": "TV2 Play VIP 8",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP9.dk",
+   "nom": "TV2 Play VIP 9",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV2PlayVIP10.dk",
+   "nom": "TV2 Play VIP 10",
+   "categorie": "Danemark › Sport",
+   "bouquet": "tv2-play"
+  },
+  {
+   "id": "TV6.dk",
+   "nom": "TV 6",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatHockey.dk",
+   "nom": "Viasat Hockey",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VIASATSPORTPREMIUM.dk",
+   "nom": "VIASAT SPORT PREMIUM",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "BBCNews.dk",
+   "nom": "BBC News",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatEXP.dk",
+   "nom": "Viasat EXP",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelCH.dk",
+   "nom": "Travel CH",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3SPORT2.dk",
+   "nom": "TV3 SPORT2",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "TV4Series.dk",
+   "nom": "TV4 Series",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4First.dk",
+   "nom": "TV4 First",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatSport.dk",
+   "nom": "Viasat Sport",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIASAT SPORT ULTRA FL"
+   ]
+  },
+  {
+   "id": "TVSYDPlus.dk",
+   "nom": "TV SYD+",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVST.dk",
+   "nom": "TV ØST",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatFilm.dk",
+   "nom": "Viasat Film",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "TV2LorryDanmark.dk",
+   "nom": "TV2 Lorry Danmark",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FolketingetTV.dk",
+   "nom": "Folketinget TV",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Folketinget"
+   ]
+  },
+  {
+   "id": "TV3PlusYellow.dk",
+   "nom": "TV3 Plus Yellow",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonEuropeUkraine.dk",
+   "nom": "Nickelodeon Europe Ukraine",
+   "categorie": "Danemark › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanalstjylland.dk",
+   "nom": "Kanal Østjylland",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalSYD.dk",
+   "nom": "Kanal SYD",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalNord.dk",
+   "nom": "Kanal Nord",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalMidtvest.dk",
+   "nom": "Kanal Midtvest",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2OJ.dk",
+   "nom": "TV2 OJ",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DRTVA.dk",
+   "nom": "DR TV A",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Folketingskanalen.dk",
+   "nom": "Folketingskanalen",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VIAPLAYFilmSeries.dk",
+   "nom": "VIAPLAY Film Series",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VIAPLAYFilmHits.dk",
+   "nom": "VIAPLAY Film Hits",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VIAPLAYFilmAction.dk",
+   "nom": "VIAPLAY Film Action",
+   "categorie": "Danemark › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayDK2.dk",
+   "nom": "Viaplay DK2",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayDK1.dk",
+   "nom": "Viaplay DK1",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "UptownDK.dk",
+   "nom": "Uptown DK",
+   "categorie": "Danemark › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pejs.dk",
+   "nom": "Pejs",
+   "categorie": "Danemark › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Akvarium.dk",
+   "nom": "Akvarium",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Salto.dk",
+   "nom": "TV2 Salto",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DantotoRacing.dk",
+   "nom": "Dantoto Racing",
+   "categorie": "Danemark › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DANTOTO RACING LIVE"
+   ]
+  },
+  {
+   "id": "DiscoveryExtra.dk",
+   "nom": "Discovery Extra",
+   "categorie": "Danemark › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "DISC EXTRA"
+   ]
+  },
+  {
+   "id": "MotorsTV.dk",
+   "nom": "Motors TV",
+   "categorie": "Danemark › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VSportNews.dk",
+   "nom": "V Sport News",
+   "categorie": "Danemark › Sport",
+   "bouquet": "viaplay"
+  }
+ ],
+ "editions": []
+}

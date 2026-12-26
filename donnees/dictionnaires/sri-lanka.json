@@ -1,0 +1,378 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "LK",
+ "nom": "Sri Lanka",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Sri Lanka. Une ligne est cherchée ici quand sa liste porte « LK » ou « SRI LANKA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "VasanthamTV.lk",
+   "nom": "Vasantham TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NethraTV.lk",
+   "nom": "Nethra TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDidula.lk",
+   "nom": "TV Didula",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDerana.lk",
+   "nom": "TV Derana",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SRI LANKA DERANA TV",
+    "SL- DERANA TV"
+   ]
+  },
+  {
+   "id": "Swarnavahini.lk",
+   "nom": "Swarnavahini",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SR SWARNAVAHINI TV"
+   ]
+  },
+  {
+   "id": "SiyathaTV.lk",
+   "nom": "Siyatha TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SirasaTV.lk",
+   "nom": "Sirasa TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DamsatharaTV.lk",
+   "nom": "Damsathara TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShakthiTV.lk",
+   "nom": "Shakthi TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rupavahini.lk",
+   "nom": "Rupavahini",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LK RUPAVAHINI SCHEDULE"
+   ]
+  },
+  {
+   "id": "RideeTV.lk",
+   "nom": "Ridee TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RangiriSriLankaTV.lk",
+   "nom": "Rangiri Sri Lanka TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RANGIRI SRILANKA"
+   ]
+  },
+  {
+   "id": "PragnaTV.lk",
+   "nom": "Pragna TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NenasaSinhalaAL.lk",
+   "nom": "Nenasa Sinhala A/L",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NenasaSinhalaOL.lk",
+   "nom": "Nenasa Sinhala O/L",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NenasaSinhalaGrade15.lk",
+   "nom": "Nenasa Sinhala Grade 1-5",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NenasaTamilGrade69.lk",
+   "nom": "Nenasa Tamil Grade 6-9",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NenasaTamilGrade15.lk",
+   "nom": "Nenasa Tamil Grade 1-5",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NenasaTamilAL.lk",
+   "nom": "Nenasa Tamil A/L",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HiruTV.lk",
+   "nom": "Hiru TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuruTV.lk",
+   "nom": "Guru TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HiTV.lk",
+   "nom": "Hi TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HarithaTV.lk",
+   "nom": "Haritha TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CitiHitz.lk",
+   "nom": "Citi Hitz",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelOne.lk",
+   "nom": "Channel One",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelC.lk",
+   "nom": "Channel C",
+   "categorie": "Sri Lanka › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SupremeTV.lk",
+   "nom": "Supreme TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARTTelevision.lk",
+   "nom": "ART Television",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YarlTV.lk",
+   "nom": "Yarl TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PiraiTV.lk",
+   "nom": "Pirai TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OhmTV.lk",
+   "nom": "Ohm TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HolyMary.lk",
+   "nom": "Holy Mary",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HOLYMARY TV"
+   ]
+  },
+  {
+   "id": "DANTamilOli.lk",
+   "nom": "DAN Tamil Oli",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DANMusic.lk",
+   "nom": "DAN Music",
+   "categorie": "Sri Lanka › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColomboTV.lk",
+   "nom": "Colombo TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1.lk",
+   "nom": "TV 1",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JayamagaTV.lk",
+   "nom": "Jayamaga TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuddhistTV.lk",
+   "nom": "Buddhist TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "The Buddhist TV"
+   ]
+  },
+  {
+   "id": "SRITV.lk",
+   "nom": "SRI TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalviTV.lk",
+   "nom": "Kalvi TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITNTV.lk",
+   "nom": "ITN TV",
+   "categorie": "Sri Lanka › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SRI ITN"
+   ]
+  },
+  {
+   "id": "NethraTVSchedule.lk",
+   "nom": "Nethra TV Schedule",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sstv.lk",
+   "nom": "Sstv",
+   "categorie": "Sri Lanka › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SSTV (Maldives)"
+   ]
+  },
+  {
+   "id": "VocationalEducation.lk",
+   "nom": "Vocational Education",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VOCATIONAL EDU"
+   ]
+  },
+  {
+   "id": "EYESchedule.lk",
+   "nom": "EYE Schedule",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dharmavani.lk",
+   "nom": "Dharmavani",
+   "categorie": "Sri Lanka › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "IBCMusic.lk",
+   "nom": "IBC Music",
+   "categorie": "Sri Lanka › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "IBCKids.lk",
+   "nom": "IBC Kids",
+   "categorie": "Sri Lanka › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dharmavahini.lk",
+   "nom": "Dharmavahini",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LK DHARMAVAHINI",
+    "SRI LANKA DHARMAVAHINI"
+   ]
+  },
+  {
+   "id": "AdaDerana24.lk",
+   "nom": "Ada Derana 24",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SRI ADA DERENA 24x7"
+   ]
+  },
+  {
+   "id": "AthavanTV.lk",
+   "nom": "Athavan TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SRI ATHAVAN"
+   ]
+  },
+  {
+   "id": "BhavanaTV.lk",
+   "nom": "Bhavana TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SRILANKA bhavana"
+   ]
+  },
+  {
+   "id": "VerbumTV.lk",
+   "nom": "Verbum TV",
+   "categorie": "Sri Lanka › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

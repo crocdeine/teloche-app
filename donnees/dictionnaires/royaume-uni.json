@@ -1,0 +1,6477 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "UK",
+ "nom": "Royaume-Uni",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes britanniques (BBC, ITV, Channel 4, Sky, Wikipédia)"
+ ],
+ "explication": "Chaînes du Royaume-Uni, avec les versions régionales de BBC One, BBC Two et ITV1 et les versions +1 (une heure de décalage). Les flux d'événements (clubs, Sky Store, Hub Premier…) ne sont pas ici. Une ligne est cherchée ici quand le pays de sa liste est le Royaume-Uni (« UK| », « GB »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "tnt-sports",
+   "nom": "TNT Sports"
+  },
+  {
+   "id": "sky",
+   "nom": "Sky"
+  },
+  {
+   "id": "optus",
+   "nom": "Optus Sport"
+  },
+  {
+   "id": "spark",
+   "nom": "Spark Sport"
+  },
+  {
+   "id": "now-sports",
+   "nom": "Now Sports"
+  },
+  {
+   "id": "starhub",
+   "nom": "StarHub"
+  },
+  {
+   "id": "mola",
+   "nom": "Mola"
+  },
+  {
+   "id": "astro",
+   "nom": "Astro"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "supersport",
+   "nom": "SuperSport"
+  },
+  {
+   "id": "setanta",
+   "nom": "Setanta Sports"
+  },
+  {
+   "id": "premier-sports",
+   "nom": "Premier Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "BBCOne.uk",
+   "nom": "BBC One",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BBC 1",
+    "BBC1",
+    "BBCONECI"
+   ]
+  },
+  {
+   "id": "BBCTwo.uk",
+   "nom": "BBC Two",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BBC 2",
+    "BBC2"
+   ]
+  },
+  {
+   "id": "BBCThree.uk",
+   "nom": "BBC Three",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BBC 3",
+    "BBC3",
+    "BBCTHREEFROM1900"
+   ]
+  },
+  {
+   "id": "BBCFour.uk",
+   "nom": "BBC Four",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BBC 4",
+    "BBC4",
+    "BBCFOURFROM1900"
+   ]
+  },
+  {
+   "id": "ITV1.uk",
+   "nom": "ITV1",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ITV",
+    "ITV 1"
+   ]
+  },
+  {
+   "id": "STV.uk",
+   "nom": "STV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STV Central West",
+    "STV Central East",
+    "STV East SD",
+    "STV West FHD"
+   ]
+  },
+  {
+   "id": "UTV.uk",
+   "nom": "UTV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel4.uk",
+   "nom": "Channel 4",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "C4",
+    "Channel 4 London",
+    "Channel 4 South & East",
+    "Channel 4 Midlands",
+    "Channel 4 Scotland",
+    "Channel 4 North",
+    "Channel 4 Northern Ireland"
+   ]
+  },
+  {
+   "id": "Channel5.uk",
+   "nom": "Channel 5",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "5",
+    "C5"
+   ]
+  },
+  {
+   "id": "S4C.uk",
+   "nom": "S4C",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCScotland.uk",
+   "nom": "BBC Scotland",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCAlba.uk",
+   "nom": "BBC Alba",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LondonLive.uk",
+   "nom": "London Live",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "London Live TV",
+    "LONDON"
+   ]
+  },
+  {
+   "id": "BBCNews.uk",
+   "nom": "BBC News",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCWorldNews.uk",
+   "nom": "BBC World News",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general",
+   "alias": [
+    "BBC World",
+    "MG BBC WORLD NEWS",
+    "BBCW",
+    "BBC WORLD NEW",
+    "MY BBC World News",
+    "(V+) BBC World news"
+   ]
+  },
+  {
+   "id": "BBCParliament.uk",
+   "nom": "BBC Parliament",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNews.uk",
+   "nom": "Sky News",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general",
+   "alias": [
+    "(M) Sky News International",
+    "MY Sky News"
+   ]
+  },
+  {
+   "id": "GBNews.uk",
+   "nom": "GB News",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TalkTV.uk",
+   "nom": "TalkTV",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general",
+   "alias": [
+    "Talk TV"
+   ]
+  },
+  {
+   "id": "Bloomberg.uk",
+   "nom": "Bloomberg",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general",
+   "alias": [
+    "Bloomberg TV",
+    "Bloomberg TV Europe",
+    "Bloomberg Europe",
+    "Bloomberg EU",
+    "Bloomberg News",
+    "(M) Bloomberg UK-Europe",
+    "BLOOMBERG HD [PLAY+]"
+   ]
+  },
+  {
+   "id": "AlJazeeraEnglish.uk",
+   "nom": "Al Jazeera English",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general",
+   "alias": [
+    "Al Jazeera EN",
+    "Al Jazeera",
+    "Aljazeera News",
+    "VIP AL JAZEERA ENG",
+    "AL JAZEERA ENG RAW",
+    "AL JAZEERA ENGLISH RAW [ES-C]",
+    "T2: AL JAZEERA (ENGLISH)",
+    "AL JAZEERA ENGLISH RAW [PLAY+]",
+    "Jazeera English",
+    "URY AL_JAZEERA",
+    "LATIN UY AL_JAZEERA D",
+    "URUGUAY Al_Jazeera",
+    "ID AL JAZEERA ENGLISH",
+    "(VD) Aljazeera",
+    "AlJazeeraInt",
+    "ALJZENG"
+   ]
+  },
+  {
+   "id": "SkySportsMainEvent.uk",
+   "nom": "Sky Sports Main Event",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Main Events"
+   ]
+  },
+  {
+   "id": "SkySportsPremierLeague.uk",
+   "nom": "Sky Sports Premier League",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports PL",
+    "Sky Sport Prime Lige",
+    "Sky Sports Prem",
+    "Sky Sports Premiere League",
+    "Sky Sports Premier Leauge",
+    "SKY SPORTS PREMIER LEAGUE NOW TV",
+    "SKY SPORT PL",
+    "SKY SPORTS PREMIER LEAGUE 50 FPS"
+   ]
+  },
+  {
+   "id": "SkySportsFootball.uk",
+   "nom": "Sky Sports Football",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT FOOTBALL",
+    "SKY SPORTS FOOTBALL NOW TV"
+   ]
+  },
+  {
+   "id": "SkySportsCricket.uk",
+   "nom": "Sky Sports Cricket",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport Ckreckt",
+    "SKY SPORTS CRICKET NOW TV",
+    "SKY SPORT CRICKET",
+    "P SL SKY SPORTS CRICKET",
+    "SKY SPORTS CRICKET 1",
+    "SKY SPORTS CRICKET 2",
+    "SKY SPORTS CRICKET 3",
+    "SKY SPORTS CRICKET 4",
+    "SKY SPORTS CRICKET 5"
+   ]
+  },
+  {
+   "id": "SkySportsGolf.uk",
+   "nom": "Sky Sports Golf",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT GOLF"
+   ]
+  },
+  {
+   "id": "SkySportsF1.uk",
+   "nom": "Sky Sports F1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Formula 1",
+    "F1 Sky Sports F1",
+    "SKY SPORT F1",
+    "SKY SPORTS F1 ( / ) NOW TV",
+    "Sky Sports F1 ULTRA ᵁᴴᴰ (DOLBY ATMOS)",
+    "VIP - SKY SPORTS F1 4K"
+   ]
+  },
+  {
+   "id": "SkySportsAction.uk",
+   "nom": "Sky Sports Action",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT ACTION",
+    "SKY SPORTS ACTION NOW TV"
+   ]
+  },
+  {
+   "id": "SkySportsArena.uk",
+   "nom": "Sky Sports Arena",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORTS ARENA 50 FPS"
+   ]
+  },
+  {
+   "id": "SkySportsTennis.uk",
+   "nom": "Sky Sports Tennis",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT TENNIS",
+    "SKY SPORTS TENNIS NOW TV",
+    "SKY SPOIRTS TENNIS"
+   ]
+  },
+  {
+   "id": "SkySportsRacing.uk",
+   "nom": "Sky Sports Racing",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport Racing",
+    "SKY SPORTS RACING NOW TV",
+    "ATTHERACES"
+   ]
+  },
+  {
+   "id": "SkySportsMix.uk",
+   "nom": "Sky Sports Mix",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Mix",
+    "Sky Sport Mix",
+    "SKY SPORTS MIX NOW TV"
+   ]
+  },
+  {
+   "id": "SkySportsNews.uk",
+   "nom": "Sky Sports News",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT NEWS",
+    "SKY SPORTS NEWS HQ NOW TV"
+   ]
+  },
+  {
+   "id": "SkySportsNFL.uk",
+   "nom": "Sky Sports NFL",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Action / NFL"
+   ]
+  },
+  {
+   "id": "LaLigaTV.uk",
+   "nom": "LaLiga TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Premier Sport LaLiga TV"
+   ]
+  },
+  {
+   "id": "SkySportsPlus.uk",
+   "nom": "Sky Sports+",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Plus",
+    "Sky Sport Plus",
+    "SKY SPORTS+ NOW TV"
+   ]
+  },
+  {
+   "id": "TNTSports1.uk",
+   "nom": "TNT Sports 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sport 1",
+    "VIP TNT SPORTS 1 RAW 50 FPS",
+    "CHILE TNT SPORTS 1 HD",
+    "CHI - TNT SPORTS 1 HD"
+   ],
+   "anciens_noms": [
+    "BT Sport 1"
+   ]
+  },
+  {
+   "id": "TNTSports2.uk",
+   "nom": "TNT Sports 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sport 2",
+    "VIP TNT SPORTS 2 RAW 50 FPS"
+   ],
+   "anciens_noms": [
+    "BT Sport 2"
+   ]
+  },
+  {
+   "id": "TNTSports3.uk",
+   "nom": "TNT Sports 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sport 3",
+    "VIP TNT SPORTS 3 RAW 50 FPS"
+   ],
+   "anciens_noms": [
+    "BT Sport 3"
+   ]
+  },
+  {
+   "id": "TNTSports4.uk",
+   "nom": "TNT Sports 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sport 4",
+    "TNT Sports ESPN",
+    "VIP TNT SPORTS 4 RAW 50 FPS"
+   ],
+   "anciens_noms": [
+    "BT Sport 4"
+   ]
+  },
+  {
+   "id": "TNTSports5.uk",
+   "nom": "TNT Sports 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sport 5"
+   ]
+  },
+  {
+   "id": "PremierSports1.uk",
+   "nom": "Premier Sports 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "premier-sports",
+   "alias": [
+    "Viaplay 1",
+    "Viaplay Sports 1",
+    "Viaplay Sport 1",
+    "PREMIER SPORT 1"
+   ]
+  },
+  {
+   "id": "PremierSports2.uk",
+   "nom": "Premier Sports 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "premier-sports",
+   "alias": [
+    "Viaplay 2",
+    "Viaplay Sports 2",
+    "Viaplay Sport 2",
+    "PREMIER SPORT 2"
+   ]
+  },
+  {
+   "id": "RacingTV.uk",
+   "nom": "Racing TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Racing"
+   ]
+  },
+  {
+   "id": "MUTV.uk",
+   "nom": "MUTV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MANCHESTER UNITED",
+    "MAN UNITED"
+   ]
+  },
+  {
+   "id": "LFCTV.uk",
+   "nom": "LFCTV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "LFC TV",
+    "LFC",
+    "Liverpool FC TV",
+    "Liverpool TV"
+   ]
+  },
+  {
+   "id": "SkyCinemaPremiere.uk",
+   "nom": "Sky Cinema Premiere",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Premier",
+    "SKY CINEMA PREMIERE NOW TV",
+    "NOW Cinema Premiere",
+    "SKY MOVIES PREMIER",
+    "VIPSKYMOVIESPREMIERE"
+   ]
+  },
+  {
+   "id": "SkyCinemaHits.uk",
+   "nom": "Sky Cinema Hits",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY MOVIES HITS"
+   ]
+  },
+  {
+   "id": "SkyCinemaAction.uk",
+   "nom": "Sky Cinema Action",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaComedy.uk",
+   "nom": "Sky Cinema Comedy",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaThriller.uk",
+   "nom": "Sky Cinema Thriller",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaDrama.uk",
+   "nom": "Sky Cinema Drama",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Drama/Christmas"
+   ]
+  },
+  {
+   "id": "SkyCinemaFamily.uk",
+   "nom": "Sky Cinema Family",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY MOVIES FAMILY"
+   ]
+  },
+  {
+   "id": "SkyCinemaGreats.uk",
+   "nom": "Sky Cinema Greats",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaSciFiandHorror.uk",
+   "nom": "Sky Cinema Sci-Fi & Horror",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema SciFi Horror",
+    "Sky Cinema Sci-Fi",
+    "Sky Cinema SciFi",
+    "Sky Cinema Sci Fi",
+    "SKY CINEMA SCFI HORROR",
+    "NOW SKY SCFI/HOR",
+    "SKY SCFI/HOR HD",
+    "SKY SCFI/HOR HD NOWTV}",
+    "SKY SCI-FI & HOR"
+   ]
+  },
+  {
+   "id": "SkyCinemaAnimation.uk",
+   "nom": "Sky Cinema Animation",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY ANIMATION",
+    "SKYANIMATION NOW TV"
+   ]
+  },
+  {
+   "id": "SkyCinemaSelect.uk",
+   "nom": "Sky Cinema Select",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Select/Feel Good",
+    "Sky Cinema Select/Oscars",
+    "SKY CINEMA OSCARS",
+    "SKY MOVIES SELECT",
+    "SKY MOVIES SELECT/OSCARS"
+   ]
+  },
+  {
+   "id": "SkyAtlantic.uk",
+   "nom": "Sky Atlantic",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY ATLANTIC NOW TV"
+   ]
+  },
+  {
+   "id": "SkyShowcase.uk",
+   "nom": "Sky One",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "anciens_noms": [
+    "Sky Showcase"
+   ],
+   "alias": [
+    "SKY SHOWCASE NOW TV",
+    "SKY 1"
+   ]
+  },
+  {
+   "id": "SkyMax.uk",
+   "nom": "Sky Max",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyWitness.uk",
+   "nom": "Sky Witness",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY WITNESS NOW TV"
+   ]
+  },
+  {
+   "id": "SkyCrime.uk",
+   "nom": "Sky Crime",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyComedy.uk",
+   "nom": "Sky Comedy",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Film4.uk",
+   "nom": "Film4",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Film 4"
+   ]
+  },
+  {
+   "id": "GreatMovies.uk",
+   "nom": "Great Movies",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreatAction.uk",
+   "nom": "Great Action",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Great! Movies Action",
+    "Sony Movies Action",
+    "Sony Action"
+   ]
+  },
+  {
+   "id": "TCM.uk",
+   "nom": "TCM",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TCM Movies"
+   ]
+  },
+  {
+   "id": "TalkingPicturesTV.uk",
+   "nom": "Talking Pictures TV",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Talking Pictures"
+   ]
+  },
+  {
+   "id": "Legend.uk",
+   "nom": "Legend",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorrorChannel.uk",
+   "nom": "Horror Channel",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Syfy.uk",
+   "nom": "Syfy",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sky Sci-Fi"
+   ]
+  },
+  {
+   "id": "AMC.uk",
+   "nom": "AMC",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Alibi.uk",
+   "nom": "Alibi",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "U&Alibi"
+   ]
+  },
+  {
+   "id": "Drama.uk",
+   "nom": "Drama",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "U&Drama",
+    "DRAMA TV",
+    "D DRAMA"
+   ]
+  },
+  {
+   "id": "5USA.uk",
+   "nom": "5USA",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "5 USA",
+    "5USA (E)"
+   ]
+  },
+  {
+   "id": "CBSDrama.uk",
+   "nom": "CBS Drama",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "True Crime Xtra",
+    "Reality Xtra IE"
+   ]
+  },
+  {
+   "id": "SonyTV.uk",
+   "nom": "Sony TV",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sony Asia",
+    "Sony Channel",
+    "VIP SONY CHANNEL",
+    "Sony TV Asia"
+   ]
+  },
+  {
+   "id": "CBBC.uk",
+   "nom": "CBBC",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BBC CBBC"
+   ]
+  },
+  {
+   "id": "CBeebies.uk",
+   "nom": "CBeebies",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BBC CBEEBIES"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.uk",
+   "nom": "Cartoon Network",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CARTOON NETWORK NOW TV",
+    "CARTOON NETWORK 1"
+   ]
+  },
+  {
+   "id": "Cartoonito.uk",
+   "nom": "Cartoonito",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.uk",
+   "nom": "Boomerang",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BOOMERANG 1"
+   ]
+  },
+  {
+   "id": "Nickelodeon.uk",
+   "nom": "Nickelodeon",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICKELODEON NOW TV",
+    "Nick"
+   ]
+  },
+  {
+   "id": "NickJr.uk",
+   "nom": "Nick Jr.",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.uk",
+   "nom": "Nicktoons",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.uk",
+   "nom": "Disney Channel",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.uk",
+   "nom": "Disney Junior",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY JR"
+   ]
+  },
+  {
+   "id": "DisneyXD.uk",
+   "nom": "Disney XD",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pop.uk",
+   "nom": "Pop",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TinyPop.uk",
+   "nom": "Tiny Pop",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "PopMax.uk",
+   "nom": "Pop Max",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyKids.uk",
+   "nom": "Sky Kids",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "sky"
+  },
+  {
+   "id": "BabyTV.uk",
+   "nom": "Baby TV",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "ITV2.uk",
+   "nom": "ITV2",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ITV 2"
+   ]
+  },
+  {
+   "id": "ITV3.uk",
+   "nom": "ITV3",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ITV 3"
+   ]
+  },
+  {
+   "id": "ITV4.uk",
+   "nom": "ITV4",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ITV 4"
+   ]
+  },
+  {
+   "id": "ITVBe.uk",
+   "nom": "ITVBe",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ITV Be"
+   ]
+  },
+  {
+   "id": "ITVQuiz.uk",
+   "nom": "ITV Quiz",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "E4.uk",
+   "nom": "E4",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "More4.uk",
+   "nom": "More4",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "More 4"
+   ]
+  },
+  {
+   "id": "4seven.uk",
+   "nom": "4seven",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "4 Seven",
+    "Channel 4seven"
+   ]
+  },
+  {
+   "id": "5Star.uk",
+   "nom": "5Star",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "5 Star"
+   ]
+  },
+  {
+   "id": "5Select.uk",
+   "nom": "5Select",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "5 Select"
+   ]
+  },
+  {
+   "id": "5Action.uk",
+   "nom": "5Action",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "5 Action"
+   ]
+  },
+  {
+   "id": "Dave.uk",
+   "nom": "Dave",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "U&Dave"
+   ]
+  },
+  {
+   "id": "Gold.uk",
+   "nom": "Gold",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "U&Gold"
+   ]
+  },
+  {
+   "id": "Eden.uk",
+   "nom": "Eden",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "U&Eden"
+   ]
+  },
+  {
+   "id": "Yesterday.uk",
+   "nom": "Yesterday",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "U&Yesterday"
+   ]
+  },
+  {
+   "id": "W.uk",
+   "nom": "W",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "U&W",
+    "W! - Watch",
+    "WATCH"
+   ],
+   "anciens_noms": [
+    "Watch"
+   ]
+  },
+  {
+   "id": "Really.uk",
+   "nom": "Really",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Quest.uk",
+   "nom": "Quest",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "QuestRed.uk",
+   "nom": "Quest Red",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMAX.uk",
+   "nom": "DMAX",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Challenge.uk",
+   "nom": "Challenge",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Blaze.uk",
+   "nom": "Blaze",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+   ]
+  },
+  {
+   "id": "Pick.uk",
+   "nom": "Pick",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Pick TV"
+   ]
+  },
+  {
+   "id": "ComedyCentral.uk",
+   "nom": "Comedy Central",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "COMEDY CENTRAL NOW TV"
+   ]
+  },
+  {
+   "id": "ComedyCentralExtra.uk",
+   "nom": "Comedy Central Extra",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Comedy Xtra",
+    "VIP COMEDY CENTRAL XTRA"
+   ]
+  },
+  {
+   "id": "TLC.uk",
+   "nom": "TLC",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.uk",
+   "nom": "Food Network",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.uk",
+   "nom": "HGTV",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.uk",
+   "nom": "Travel Channel",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.uk",
+   "nom": "E! Entertainment",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "OSN E! F HD"
+   ]
+  },
+  {
+   "id": "SkyArts.uk",
+   "nom": "Sky Arts",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SKY ARTS 1 NOW TV"
+   ]
+  },
+  {
+   "id": "CBSReality.uk",
+   "nom": "CBS Reality",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "True Crime",
+    "BEIN CBS REALITY",
+    "BEIN CBS REALLITY UHD"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.uk",
+   "nom": "Crime+Investigation",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Crime & Investigation",
+    "Crime and Investigation",
+    "CRIME+INV"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.uk",
+   "nom": "Investigation Discovery",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ID",
+    "INVESTIGATION DISCOVERY ID",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "QVC.uk",
+   "nom": "QVC",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "QVCBeauty.uk",
+   "nom": "QVC Beauty",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "QVCExtra.uk",
+   "nom": "QVC Extra",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "QVCStyle.uk",
+   "nom": "QVC Style",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "UtsavPlus.uk",
+   "nom": "Utsav Plus",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Star Plus UK"
+   ]
+  },
+  {
+   "id": "UtsavGold.uk",
+   "nom": "Utsav Gold",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Colors.uk",
+   "nom": "Colors",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Colors TV",
+    "Colors UK",
+    "Colors EU",
+    "Colors TV s"
+   ]
+  },
+  {
+   "id": "SonyMax.uk",
+   "nom": "Sony Max",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Sony Max EU"
+   ]
+  },
+  {
+   "id": "IdealWorld.uk",
+   "nom": "Ideal World",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Daystar.uk",
+   "nom": "Daystar",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNature.uk",
+   "nom": "Sky Nature",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyDocumentaries.uk",
+   "nom": "Sky Documentaries",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "sky",
+   "alias": [
+    "SKY DOCUMENTARIES NOW TV"
+   ]
+  },
+  {
+   "id": "SkyHistory.uk",
+   "nom": "Sky History",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "sky",
+   "alias": [
+    "History",
+    "SKY HISTORY NOW TV"
+   ]
+  },
+  {
+   "id": "SkyHistory2.uk",
+   "nom": "Sky History 2",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "sky",
+   "alias": [
+    "History 2",
+    "SKY HISTORY/H2"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.uk",
+   "nom": "Discovery Channel",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.uk",
+   "nom": "Discovery Science",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHistory.uk",
+   "nom": "Discovery History",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryTurbo.uk",
+   "nom": "Discovery Turbo",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.uk",
+   "nom": "Animal Planet",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.uk",
+   "nom": "National Geographic",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "Nat Geographic",
+    "National Geo"
+   ]
+  },
+  {
+   "id": "NatGeoWild.uk",
+   "nom": "Nat Geo Wild",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild"
+   ]
+  },
+  {
+   "id": "PBSAmerica.uk",
+   "nom": "PBS America",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV.uk",
+   "nom": "MTV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVMusic.uk",
+   "nom": "MTV Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVClassic.uk",
+   "nom": "MTV Classic",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVBase.uk",
+   "nom": "MTV Base",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Now70s.uk",
+   "nom": "Now 70s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Now80s.uk",
+   "nom": "Now 80s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "STARZPLAY - NOW 80S HD"
+   ]
+  },
+  {
+   "id": "NowRock.uk",
+   "nom": "Now Rock",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "4Music.uk",
+   "nom": "4Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "4 Music"
+   ]
+  },
+  {
+   "id": "ClublandTV.uk",
+   "nom": "Clubland TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Clubland"
+   ]
+  },
+  {
+   "id": "DWEnglish.uk",
+   "nom": "DW English",
+   "categorie": "Royaume-Uni › Information",
+   "bouquet": "general",
+   "alias": [
+    "DW",
+    "Deutsche Welle",
+    "DW News",
+    "DW engleski",
+    "DW News English",
+    "(VD) DW English",
+    "(V+) DW"
+   ]
+  },
+  {
+   "id": "Euronews.uk",
+   "nom": "Euronews",
+   "categorie": "Royaume-Uni › Information",
+   "bouquet": "general",
+   "alias": [
+    "Euronews English",
+    "Euronews EN",
+    "NPL Euro News English"
+   ]
+  },
+  {
+   "id": "France24English.uk",
+   "nom": "France 24 English",
+   "categorie": "Royaume-Uni › Information",
+   "bouquet": "general",
+   "alias": [
+    "France 24",
+    "France24",
+    "France 24 EN",
+    "France 24 Eng",
+    "FRANCE 24 (IN ENGLISH)",
+    "FRANCE 24 (IN ENGLISH) HD [PLAY+]",
+    "T2: FRANCE24 (ENGLISH)",
+    "CLARO CO FRANCE 24 INGLES",
+    "FRANCE 24 ENGLESKI",
+    "FRANCE 24 ENGLISH HD [VO]",
+    "24 ENGLISH",
+    "NEWS FRANCE 24 HD EN"
+   ]
+  },
+  {
+   "id": "AriseNews.uk",
+   "nom": "Arise News",
+   "categorie": "Royaume-Uni › Information",
+   "bouquet": "general",
+   "alias": [
+    "DSTV ARISE NEWS",
+    "SAF - ARISE NEWS SD",
+    "VIP ARISE NEWS FHD",
+    "VIP ARISE NEWS HD B",
+    "GENERAL ARIS NEWS",
+    "C+AF- ARIS NEWS",
+    "NG ARISE NEWS"
+   ]
+  },
+  {
+   "id": "TogetherTV.uk",
+   "nom": "Together TV",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Together"
+   ]
+  },
+  {
+   "id": "GreatTV.uk",
+   "nom": "Great! TV",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Great TV",
+    "GREAT tv"
+   ]
+  },
+  {
+   "id": "UtsavBharat.uk",
+   "nom": "Utsav Bharat",
+   "categorie": "Royaume-Uni › Indien",
+   "bouquet": "general",
+   "alias": [
+    "Star Utsav Bharat",
+    "Star Bharat UK",
+    "Star Bharat EU"
+   ]
+  },
+  {
+   "id": "ZeeTV.uk",
+   "nom": "Zee TV",
+   "categorie": "Royaume-Uni › Indien",
+   "bouquet": "general",
+   "alias": [
+    "Zee TV UK",
+    "Zee TV EU"
+   ]
+  },
+  {
+   "id": "TraceUrban.uk",
+   "nom": "Trace Urban",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BestDirect.uk",
+   "nom": "Best Direct",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyReplay.uk",
+   "nom": "Sky Replay",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Two"
+   ]
+  },
+  {
+   "id": "LegendXtra.uk",
+   "nom": "Legend Xtra",
+   "categorie": "Royaume-Uni › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Horror Xtra"
+   ]
+  },
+  {
+   "id": "TVWarehouse.uk",
+   "nom": "TV Warehouse",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "TJC.uk",
+   "nom": "TJC",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general",
+   "alias": [
+    "The Jewellery Channel",
+    "TJCLIVE"
+   ]
+  },
+  {
+   "id": "HorseandCountry.uk",
+   "nom": "Horse & Country",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Horse and Country"
+   ]
+  },
+  {
+   "id": "BBCRedButton.uk",
+   "nom": "BBC Red Button",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BBC Red Button 1"
+   ]
+  },
+  {
+   "id": "Eurosport1.uk",
+   "nom": "Eurosport 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport2.uk",
+   "nom": "Eurosport 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "DAZN1.uk",
+   "nom": "DAZN 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DAZN",
+    "DZDAZN1",
+    "DAZNTV",
+    "DAZN UK 1"
+   ]
+  },
+  {
+   "id": "TNTSportsBoxOffice.uk",
+   "nom": "TNT Sports Box Office",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT BOX OFFICE"
+   ]
+  },
+  {
+   "id": "SkySportsBoxOffice.uk",
+   "nom": "Sky Sports Box Office",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Box Office"
+   ]
+  },
+  {
+   "id": "MTVHits.uk",
+   "nom": "MTV Hits",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperLeaguePlus3.uk",
+   "nom": "Super League+ 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AkaalChannel.uk",
+   "nom": "Akaal Channel",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Akaal TV UK"
+   ]
+  },
+  {
+   "id": "SikhChannel.uk",
+   "nom": "Sikh Channel",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SangatTV.uk",
+   "nom": "Sangat TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sangat UK",
+    "Sangat",
+    "SANGAT  UK V",
+    "PJB - PUNJABI SANGAT TV"
+   ]
+  },
+  {
+   "id": "BritAsiaTV.uk",
+   "nom": "BritAsia TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Brit Asia TV EU",
+    "PUNJABI BRIT ASIA",
+    "PJB - BRIT ASIA",
+    "PB BRIT ASIA",
+    "BRITASIA",
+    "PU BRIT ASIA"
+   ]
+  },
+  {
+   "id": "ChannelS.uk",
+   "nom": "Channel S",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MATVNational.uk",
+   "nom": "MATV National",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IBCTamil.uk",
+   "nom": "IBC Tamil",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "IBCBakthi.uk",
+   "nom": "IBC Bakthi",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "IBCPagadi.uk",
+   "nom": "IBC Pagadi",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "IBC COMEDY"
+   ]
+  },
+  {
+   "id": "IBCIsai.uk",
+   "nom": "IBC Isai",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportsPlus1.uk",
+   "nom": "Sky Sports+ 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 1"
+   ]
+  },
+  {
+   "id": "SkySportsPlus10.uk",
+   "nom": "Sky Sports+ 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 10"
+   ]
+  },
+  {
+   "id": "SkySportsPlus11.uk",
+   "nom": "Sky Sports+ 11",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 11"
+   ]
+  },
+  {
+   "id": "SkySportsPlus12.uk",
+   "nom": "Sky Sports+ 12",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 12"
+   ]
+  },
+  {
+   "id": "SkySportsPlus13.uk",
+   "nom": "Sky Sports+ 13",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 13"
+   ]
+  },
+  {
+   "id": "SkySportsPlus14.uk",
+   "nom": "Sky Sports+ 14",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 14"
+   ]
+  },
+  {
+   "id": "SkySportsPlus15.uk",
+   "nom": "Sky Sports+ 15",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 15"
+   ]
+  },
+  {
+   "id": "SkySportsPlus16.uk",
+   "nom": "Sky Sports+ 16",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 16"
+   ]
+  },
+  {
+   "id": "SkySportsPlus17.uk",
+   "nom": "Sky Sports+ 17",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 17"
+   ]
+  },
+  {
+   "id": "SkySportsPlus18.uk",
+   "nom": "Sky Sports+ 18",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 18"
+   ]
+  },
+  {
+   "id": "SkySportsPlus19.uk",
+   "nom": "Sky Sports+ 19",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 19"
+   ]
+  },
+  {
+   "id": "SkySportsPlus20.uk",
+   "nom": "Sky Sports+ 20",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 20"
+   ]
+  },
+  {
+   "id": "SkySportsPlus21.uk",
+   "nom": "Sky Sports+ 21",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 21"
+   ]
+  },
+  {
+   "id": "SkySportsPlus22.uk",
+   "nom": "Sky Sports+ 22",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 22"
+   ]
+  },
+  {
+   "id": "SkySportsPlus23.uk",
+   "nom": "Sky Sports+ 23",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 23"
+   ]
+  },
+  {
+   "id": "SkySportsPlus24.uk",
+   "nom": "Sky Sports+ 24",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 24"
+   ]
+  },
+  {
+   "id": "SkySportsPlus25.uk",
+   "nom": "Sky Sports+ 25",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 25"
+   ]
+  },
+  {
+   "id": "SkySportsPlus26.uk",
+   "nom": "Sky Sports+ 26",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 26"
+   ]
+  },
+  {
+   "id": "SkySportsPlus27.uk",
+   "nom": "Sky Sports+ 27",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 27"
+   ]
+  },
+  {
+   "id": "SkySportsPlus28.uk",
+   "nom": "Sky Sports+ 28",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 28"
+   ]
+  },
+  {
+   "id": "SkySportsPlus29.uk",
+   "nom": "Sky Sports+ 29",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 29"
+   ]
+  },
+  {
+   "id": "SkySportsPlus30.uk",
+   "nom": "Sky Sports+ 30",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 30"
+   ]
+  },
+  {
+   "id": "SkySportsPlus31.uk",
+   "nom": "Sky Sports+ 31",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 31"
+   ]
+  },
+  {
+   "id": "SkySportsPlus32.uk",
+   "nom": "Sky Sports+ 32",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 32"
+   ]
+  },
+  {
+   "id": "SkySportsPlus33.uk",
+   "nom": "Sky Sports+ 33",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 33"
+   ]
+  },
+  {
+   "id": "SkySportsPlus34.uk",
+   "nom": "Sky Sports+ 34",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 34"
+   ]
+  },
+  {
+   "id": "SkySportsPlus35.uk",
+   "nom": "Sky Sports+ 35",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 35"
+   ]
+  },
+  {
+   "id": "SkySportsPlus36.uk",
+   "nom": "Sky Sports+ 36",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 36"
+   ]
+  },
+  {
+   "id": "SkySportsPlus37.uk",
+   "nom": "Sky Sports+ 37",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 37"
+   ]
+  },
+  {
+   "id": "SkySportsPlus38.uk",
+   "nom": "Sky Sports+ 38",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 38"
+   ]
+  },
+  {
+   "id": "SkySportsPlus39.uk",
+   "nom": "Sky Sports+ 39",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 39"
+   ]
+  },
+  {
+   "id": "SkySportsPlus2.uk",
+   "nom": "Sky Sports+ 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 2"
+   ]
+  },
+  {
+   "id": "SkySportsPlus3.uk",
+   "nom": "Sky Sports+ 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 3"
+   ]
+  },
+  {
+   "id": "SkySportsPlus4.uk",
+   "nom": "Sky Sports+ 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 4"
+   ]
+  },
+  {
+   "id": "SkySportsPlus40.uk",
+   "nom": "Sky Sports+ 40",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 40"
+   ]
+  },
+  {
+   "id": "SkySportsPlus5.uk",
+   "nom": "Sky Sports+ 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 5"
+   ]
+  },
+  {
+   "id": "SkySportsPlus6.uk",
+   "nom": "Sky Sports+ 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 6"
+   ]
+  },
+  {
+   "id": "SkySportsPlus7.uk",
+   "nom": "Sky Sports+ 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 7"
+   ]
+  },
+  {
+   "id": "SkySportsPlus8.uk",
+   "nom": "Sky Sports+ 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 8"
+   ]
+  },
+  {
+   "id": "SkySportsPlus9.uk",
+   "nom": "Sky Sports+ 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport+ 9"
+   ]
+  },
+  {
+   "id": "SkySportsPlus41.uk",
+   "nom": "Sky Sports+ 41",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus42.uk",
+   "nom": "Sky Sports+ 42",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus43.uk",
+   "nom": "Sky Sports+ 43",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus44.uk",
+   "nom": "Sky Sports+ 44",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus45.uk",
+   "nom": "Sky Sports+ 45",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus46.uk",
+   "nom": "Sky Sports+ 46",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus47.uk",
+   "nom": "Sky Sports+ 47",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus48.uk",
+   "nom": "Sky Sports+ 48",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus49.uk",
+   "nom": "Sky Sports+ 49",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus50.uk",
+   "nom": "Sky Sports+ 50",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORTS+ 50FPS"
+   ]
+  },
+  {
+   "id": "SkySportsPlus51.uk",
+   "nom": "Sky Sports+ 51",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus52.uk",
+   "nom": "Sky Sports+ 52",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus53.uk",
+   "nom": "Sky Sports+ 53",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus54.uk",
+   "nom": "Sky Sports+ 54",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus55.uk",
+   "nom": "Sky Sports+ 55",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus56.uk",
+   "nom": "Sky Sports+ 56",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus57.uk",
+   "nom": "Sky Sports+ 57",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus58.uk",
+   "nom": "Sky Sports+ 58",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus59.uk",
+   "nom": "Sky Sports+ 59",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsPlus60.uk",
+   "nom": "Sky Sports+ 60",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton1.uk",
+   "nom": "Sky Sports Red Button 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton2.uk",
+   "nom": "Sky Sports Red Button 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton3.uk",
+   "nom": "Sky Sports Red Button 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton4.uk",
+   "nom": "Sky Sports Red Button 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton5.uk",
+   "nom": "Sky Sports Red Button 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton6.uk",
+   "nom": "Sky Sports Red Button 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton7.uk",
+   "nom": "Sky Sports Red Button 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton8.uk",
+   "nom": "Sky Sports Red Button 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton9.uk",
+   "nom": "Sky Sports Red Button 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton10.uk",
+   "nom": "Sky Sports Red Button 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton11.uk",
+   "nom": "Sky Sports Red Button 11",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton12.uk",
+   "nom": "Sky Sports Red Button 12",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton13.uk",
+   "nom": "Sky Sports Red Button 13",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton14.uk",
+   "nom": "Sky Sports Red Button 14",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton15.uk",
+   "nom": "Sky Sports Red Button 15",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton16.uk",
+   "nom": "Sky Sports Red Button 16",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton17.uk",
+   "nom": "Sky Sports Red Button 17",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton18.uk",
+   "nom": "Sky Sports Red Button 18",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsRedButton19.uk",
+   "nom": "Sky Sports Red Button 19",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "TNTSports6.uk",
+   "nom": "TNT Sports 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT SPORT 6"
+   ]
+  },
+  {
+   "id": "TNTSports7.uk",
+   "nom": "TNT Sports 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT SPORT 7"
+   ]
+  },
+  {
+   "id": "TNTSports8.uk",
+   "nom": "TNT Sports 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT SPORT 8"
+   ]
+  },
+  {
+   "id": "TNTSports9.uk",
+   "nom": "TNT Sports 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT SPORT 9"
+   ]
+  },
+  {
+   "id": "TNTSports10.uk",
+   "nom": "TNT Sports 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT SPORT 10"
+   ]
+  },
+  {
+   "id": "EurosportXtra1.uk",
+   "nom": "Eurosport Xtra 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra10.uk",
+   "nom": "Eurosport Xtra 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra11.uk",
+   "nom": "Eurosport Xtra 11",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra12.uk",
+   "nom": "Eurosport Xtra 12",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra13.uk",
+   "nom": "Eurosport Xtra 13",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra14.uk",
+   "nom": "Eurosport Xtra 14",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra15.uk",
+   "nom": "Eurosport Xtra 15",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra16.uk",
+   "nom": "Eurosport Xtra 16",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra2.uk",
+   "nom": "Eurosport Xtra 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra3.uk",
+   "nom": "Eurosport Xtra 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra4.uk",
+   "nom": "Eurosport Xtra 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra5.uk",
+   "nom": "Eurosport Xtra 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra6.uk",
+   "nom": "Eurosport Xtra 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra7.uk",
+   "nom": "Eurosport Xtra 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra8.uk",
+   "nom": "Eurosport Xtra 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "EurosportXtra9.uk",
+   "nom": "Eurosport Xtra 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "TNTSportsUltimate.uk",
+   "nom": "TNT Sports Ultimate",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sport Ultimate"
+   ]
+  },
+  {
+   "id": "PremierSportsRugby.uk",
+   "nom": "Premier Sports Rugby",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "premier-sports"
+  },
+  {
+   "id": "GemsTV.uk",
+   "nom": "Gems TV",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "HobbyMaker.uk",
+   "nom": "HobbyMaker",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "GODTV.uk",
+   "nom": "GOD TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "God Channel",
+    "SAF - GOD CHANNEL HD",
+    "AFRICA GOD TV"
+   ]
+  },
+  {
+   "id": "GreatRomance.uk",
+   "nom": "GREAT! romance",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "True Movies",
+    "Sony Classic",
+    "GREAT ROMANACE"
+   ]
+  },
+  {
+   "id": "E4Extra.uk",
+   "nom": "E4 Extra",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Movies24.uk",
+   "nom": "Movies 24",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Movies24Plus.uk",
+   "nom": "Movies 24+",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Movies 24 +1"
+   ]
+  },
+  {
+   "id": "Now90sAnd00s.uk",
+   "nom": "NOW 90s & 00s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NOW 90s"
+   ]
+  },
+  {
+   "id": "ThatsTV.uk",
+   "nom": "That's TV",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThatsTV2.uk",
+   "nom": "That's TV 2",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Thats60s.uk",
+   "nom": "That's 60s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "5Drama.uk",
+   "nom": "5Drama",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJrToo.uk",
+   "nom": "Nick Jr. Too",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Junior Too",
+    "Nick Jr Peppa"
+   ]
+  },
+  {
+   "id": "HighStreetTV1.uk",
+   "nom": "High Street TV 1",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "HighStreetTV2.uk",
+   "nom": "High Street TV 2",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "HighStreetTV3.uk",
+   "nom": "High Street TV 3",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "HighStreetTV4.uk",
+   "nom": "High Street TV 4",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "HighStreetTV5.uk",
+   "nom": "High Street TV 5",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "TakbeerTV.uk",
+   "nom": "Takbeer TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TAKBEAR TV"
+   ]
+  },
+  {
+   "id": "Kerrang.uk",
+   "nom": "Kerrang!",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTV.uk",
+   "nom": "NTV Europe",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JMLDirect.uk",
+   "nom": "JML Direct",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNBangla.uk",
+   "nom": "ATN Bangla UK",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATN BANGLA",
+    "ATN BANGLA EU",
+    "ATN",
+    "BANGLA -UK ATN BANGLA UK"
+   ]
+  },
+  {
+   "id": "iONTV.uk",
+   "nom": "iON TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOne.uk",
+   "nom": "TV One UK",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV ONE"
+   ]
+  },
+  {
+   "id": "AhlulbaytTV.uk",
+   "nom": "Ahlulbayt TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ahlulbayt TV EU"
+   ]
+  },
+  {
+   "id": "LoveWorld.uk",
+   "nom": "LoveWorld",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EmanChannel.uk",
+   "nom": "Eman Channel",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Eman TV",
+    "AS Eman Live TV"
+   ]
+  },
+  {
+   "id": "TraceVault.uk",
+   "nom": "Trace Vault",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CraftExtra.uk",
+   "nom": "Craft Extra",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "FaithWorldTV.uk",
+   "nom": "Faith World TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewVisionTV.uk",
+   "nom": "New Vision TV",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general",
+   "alias": [
+    "New Vision",
+    "New Vision (ARY World)"
+   ]
+  },
+  {
+   "id": "CHSTV.uk",
+   "nom": "CHSTV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeenTV.uk",
+   "nom": "Deen TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IQRATV.uk",
+   "nom": "IQRA TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IQRA"
+   ]
+  },
+  {
+   "id": "KICCTV.uk",
+   "nom": "KICC TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RevelationTV.uk",
+   "nom": "Revelation TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Revelation"
+   ]
+  },
+  {
+   "id": "TheBox.uk",
+   "nom": "The Box",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cruise1stTV.uk",
+   "nom": "Cruise1st.tv",
+   "categorie": "Royaume-Uni › Télé-achat",
+   "bouquet": "general"
+  },
+  {
+   "id": "Foodxp.uk",
+   "nom": "Foodxp",
+   "categorie": "Royaume-Uni › Indien",
+   "bouquet": "general",
+   "alias": [
+    "Foodxp EU",
+    "AT&T FOODXP RAW"
+   ]
+  },
+  {
+   "id": "CITV.uk",
+   "nom": "CITV",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTUK.uk",
+   "nom": "RT UK",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoxNation.uk",
+   "nom": "BoxNation",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CelticTV.uk",
+   "nom": "Celtic TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "CELTIC TV HD (LIVE ON MATCHES)"
+   ]
+  },
+  {
+   "id": "RangersTV.uk",
+   "nom": "Rangers TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Rangers FC TV",
+    "RANGERS TV HD (LIVE ON MATCHES)",
+    "RANGERS"
+   ]
+  },
+  {
+   "id": "ChelseaTV.uk",
+   "nom": "Chelsea TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "CHELSEA TV UHD [LIVE ON MATCHES]"
+   ]
+  },
+  {
+   "id": "SkyCinemaDisney.uk",
+   "nom": "Sky Cinema Disney",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Disney+ Cinema"
+   ]
+  },
+  {
+   "id": "GoodFood.uk",
+   "nom": "Good Food",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyCrimeChannel.uk",
+   "nom": "Sony Crime Channel",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sony Crime"
+   ]
+  },
+  {
+   "id": "MusicAndMemories.uk",
+   "nom": "Music & Memories",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreatMystery.uk",
+   "nom": "GREAT! mystery",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DPWorldTour.uk",
+   "nom": "DP World Tour",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DealMasters.uk",
+   "nom": "Deal Masters",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "HistoryHunters.uk",
+   "nom": "History Hunters",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "InsideCrime.uk",
+   "nom": "Inside Crime",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "UAndLaughs.uk",
+   "nom": "U&Laughs",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "UAndRealHeroes.uk",
+   "nom": "U&Real Heroes",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "UAndThePast.uk",
+   "nom": "U&The Past",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "UAndTransport.uk",
+   "nom": "U&Transport",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrueCrimeUK.uk",
+   "nom": "True Crime UK",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITVSigned.uk",
+   "nom": "ITV Signed",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaturdayNightEveryNight.uk",
+   "nom": "Saturday Night, Every Night!",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITVXKids.uk",
+   "nom": "ITVX Kids",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MysteryTV.uk",
+   "nom": "Mystery TV",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "WorldWarTV.uk",
+   "nom": "World War TV",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Live360.uk",
+   "nom": "Live 360",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySports1.uk",
+   "nom": "Sky Sports 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKYSPORTS1ACC",
+    "Sky Sports 1 ULTRA ᵁᴴᴰ (DOLBY ATMOS)"
+   ]
+  },
+  {
+   "id": "SkySports2.uk",
+   "nom": "Sky Sports 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKYSPORTS2ACC",
+    "Sky Sports 2 ULTRA ᵁᴴᴰ (DOLBY ATMOS)"
+   ]
+  },
+  {
+   "id": "EDGEsport.uk",
+   "nom": "EDGEsport",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV80s.uk",
+   "nom": "MTV 80s",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV90s.uk",
+   "nom": "MTV 90s",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MTV 90's / Xmas"
+   ]
+  },
+  {
+   "id": "MTVDance.uk",
+   "nom": "MTV Dance",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.uk",
+   "nom": "VH1",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "OSN - VH UHD"
+   ]
+  },
+  {
+   "id": "ParamountNetwork.uk",
+   "nom": "Paramount Network",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountChannel.uk",
+   "nom": "Paramount Channel",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Paramount"
+   ]
+  },
+  {
+   "id": "UniversalTV.uk",
+   "nom": "Universal TV",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Universal Channel",
+    "Universal"
+   ]
+  },
+  {
+   "id": "LoveNature.uk",
+   "nom": "Love Nature",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCEarth.uk",
+   "nom": "BBC Earth",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCLifestyle.uk",
+   "nom": "BBC Lifestyle",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCBrit.uk",
+   "nom": "BBC Brit",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.uk",
+   "nom": "Fashion TV",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Lifetime.uk",
+   "nom": "Lifetime",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travelxp.uk",
+   "nom": "Travelxp",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StingrayCMusic.uk",
+   "nom": "Stingray CMusic",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CMusic"
+   ]
+  },
+  {
+   "id": "MotorvisionTV.uk",
+   "nom": "Motorvision TV",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MOTORVISION ENGLISH HD (S)"
+   ]
+  },
+  {
+   "id": "TBN.uk",
+   "nom": "TBN",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "SAF - TBN HD",
+    "DSTV TBN HD"
+   ]
+  },
+  {
+   "id": "GINXEsportsTV.uk",
+   "nom": "GINX Esports TV",
+   "categorie": "Royaume-Uni › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "GINX TV",
+    "GINX",
+    "FLOW GINX HD",
+    "USA GINX TV HD",
+    "Ginx Esports",
+    "GINX TV SPORT",
+    "GINX-SPORT TV HD",
+    "GINIX",
+    "OSN GINX ESPORTS"
+   ]
+  },
+  {
+   "id": "Kiss.uk",
+   "nom": "Kiss",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KISS TV"
+   ]
+  },
+  {
+   "id": "Magic.uk",
+   "nom": "Magic",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Magic TV",
+    "VIP MAGIC TV"
+   ]
+  },
+  {
+   "id": "SonyLife.uk",
+   "nom": "Sony Life",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMovies.uk",
+   "nom": "Sony Movies",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VIP SONY MOVIE"
+   ]
+  },
+  {
+   "id": "RTAmerica.uk",
+   "nom": "RT America",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperSportMaximo.uk",
+   "nom": "SuperSport Maximo",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "supersport",
+   "alias": [
+    "SUPERSPORTS MAXIMO"
+   ]
+  },
+  {
+   "id": "i24NEWSEnglish.uk",
+   "nom": "i24NEWS English",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general",
+   "alias": [
+    "I24NEWS EN"
+   ]
+  },
+  {
+   "id": "Dekkoo.uk",
+   "nom": "Dekkoo",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fling.uk",
+   "nom": "Fling",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mola1.uk",
+   "nom": "Mola 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola2.uk",
+   "nom": "Mola 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola3.uk",
+   "nom": "Mola 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola4.uk",
+   "nom": "Mola 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola5.uk",
+   "nom": "Mola 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola6.uk",
+   "nom": "Mola 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola7.uk",
+   "nom": "Mola 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola8.uk",
+   "nom": "Mola 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola9.uk",
+   "nom": "Mola 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola10.uk",
+   "nom": "Mola 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola11.uk",
+   "nom": "Mola 11",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola12.uk",
+   "nom": "Mola 12",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "Mola13.uk",
+   "nom": "Mola 13",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "mola"
+  },
+  {
+   "id": "OptusSport1.uk",
+   "nom": "Optus Sport 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 1"
+   ]
+  },
+  {
+   "id": "OptusSport2.uk",
+   "nom": "Optus Sport 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 2"
+   ]
+  },
+  {
+   "id": "OptusSport3.uk",
+   "nom": "Optus Sport 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 3"
+   ]
+  },
+  {
+   "id": "OptusSport4.uk",
+   "nom": "Optus Sport 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 4"
+   ]
+  },
+  {
+   "id": "OptusSport5.uk",
+   "nom": "Optus Sport 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 5"
+   ]
+  },
+  {
+   "id": "OptusSport6.uk",
+   "nom": "Optus Sport 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 6"
+   ]
+  },
+  {
+   "id": "OptusSport7.uk",
+   "nom": "Optus Sport 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 7"
+   ]
+  },
+  {
+   "id": "OptusSport8.uk",
+   "nom": "Optus Sport 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 8"
+   ]
+  },
+  {
+   "id": "OptusSport9.uk",
+   "nom": "Optus Sport 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 9"
+   ]
+  },
+  {
+   "id": "OptusSport10.uk",
+   "nom": "Optus Sport 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 10"
+   ]
+  },
+  {
+   "id": "OptusSport11.uk",
+   "nom": "Optus Sport 11",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 11"
+   ]
+  },
+  {
+   "id": "OptusSport12.uk",
+   "nom": "Optus Sport 12",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 12"
+   ]
+  },
+  {
+   "id": "SetantaSports1.uk",
+   "nom": "Setanta Sports 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports2.uk",
+   "nom": "Setanta Sports 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports3.uk",
+   "nom": "Setanta Sports 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports4.uk",
+   "nom": "Setanta Sports 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports5.uk",
+   "nom": "Setanta Sports 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports6.uk",
+   "nom": "Setanta Sports 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports7.uk",
+   "nom": "Setanta Sports 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports8.uk",
+   "nom": "Setanta Sports 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports9.uk",
+   "nom": "Setanta Sports 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports10.uk",
+   "nom": "Setanta Sports 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports11.uk",
+   "nom": "Setanta Sports 11",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports12.uk",
+   "nom": "Setanta Sports 12",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SparkSport1.uk",
+   "nom": "Spark Sport 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 1"
+   ]
+  },
+  {
+   "id": "SparkSport2.uk",
+   "nom": "Spark Sport 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 2"
+   ]
+  },
+  {
+   "id": "SparkSport3.uk",
+   "nom": "Spark Sport 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 3"
+   ]
+  },
+  {
+   "id": "SparkSport4.uk",
+   "nom": "Spark Sport 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 4"
+   ]
+  },
+  {
+   "id": "SparkSport5.uk",
+   "nom": "Spark Sport 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 5"
+   ]
+  },
+  {
+   "id": "SparkSport6.uk",
+   "nom": "Spark Sport 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 6"
+   ]
+  },
+  {
+   "id": "SparkSport7.uk",
+   "nom": "Spark Sport 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 7"
+   ]
+  },
+  {
+   "id": "SparkSport8.uk",
+   "nom": "Spark Sport 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 8"
+   ]
+  },
+  {
+   "id": "SparkSport9.uk",
+   "nom": "Spark Sport 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 9"
+   ]
+  },
+  {
+   "id": "SparkSport10.uk",
+   "nom": "Spark Sport 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "spark",
+   "alias": [
+    "SPARK SPORTS 10"
+   ]
+  },
+  {
+   "id": "NowSports1HongKong.uk",
+   "nom": "Now Sports 1 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK NOW SPORTS 1"
+   ]
+  },
+  {
+   "id": "NowSports2HongKong.uk",
+   "nom": "Now Sports 2 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK NOW SPORTS 2"
+   ]
+  },
+  {
+   "id": "NowSports3HongKong.uk",
+   "nom": "Now Sports 3 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK NOW SPORTS 3"
+   ]
+  },
+  {
+   "id": "NowSports4HongKong.uk",
+   "nom": "Now Sports 4 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK NOW SPORTS 4"
+   ]
+  },
+  {
+   "id": "NowSports5HongKong.uk",
+   "nom": "Now Sports 5 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK NOW SPORTS 5"
+   ]
+  },
+  {
+   "id": "NowSports6HongKong.uk",
+   "nom": "Now Sports 6 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK NOW SPORTS 6"
+   ]
+  },
+  {
+   "id": "NowSports7HongKong.uk",
+   "nom": "Now Sports 7 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK NOW SPORTS 7"
+   ]
+  },
+  {
+   "id": "NowPremierSports1HongKong.uk",
+   "nom": "Now Premier Sports 1 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK PREMIER SPORTS 1"
+   ]
+  },
+  {
+   "id": "NowPremierSports2HongKong.uk",
+   "nom": "Now Premier Sports 2 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK PREMIER SPORTS 2"
+   ]
+  },
+  {
+   "id": "NowPremierSports3HongKong.uk",
+   "nom": "Now Premier Sports 3 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK PREMIER SPORTS 3"
+   ]
+  },
+  {
+   "id": "NowPremierSports4HongKong.uk",
+   "nom": "Now Premier Sports 4 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK PREMIER SPORTS 4"
+   ]
+  },
+  {
+   "id": "NowPremierSports5HongKong.uk",
+   "nom": "Now Premier Sports 5 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK PREMIER SPORTS 5"
+   ]
+  },
+  {
+   "id": "NowPremierSports6HongKong.uk",
+   "nom": "Now Premier Sports 6 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK PREMIER SPORTS 6"
+   ]
+  },
+  {
+   "id": "NowPremierSports7HongKong.uk",
+   "nom": "Now Premier Sports 7 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK PREMIER SPORTS 7"
+   ]
+  },
+  {
+   "id": "NowPremierSports8HongKong.uk",
+   "nom": "Now Premier Sports 8 (Hong Kong)",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW HK PREMIER SPORTS 8"
+   ]
+  },
+  {
+   "id": "HubPremier1.uk",
+   "nom": "Hub Premier 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier2.uk",
+   "nom": "Hub Premier 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier3.uk",
+   "nom": "Hub Premier 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier4.uk",
+   "nom": "Hub Premier 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier5.uk",
+   "nom": "Hub Premier 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier6.uk",
+   "nom": "Hub Premier 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier7.uk",
+   "nom": "Hub Premier 7",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier8.uk",
+   "nom": "Hub Premier 8",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier9.uk",
+   "nom": "Hub Premier 9",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier10.uk",
+   "nom": "Hub Premier 10",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubPremier11.uk",
+   "nom": "Hub Premier 11",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "PraiseTVNetwork.uk",
+   "nom": "Praise TV Network",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Revry.uk",
+   "nom": "Revry",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BritishMuslimTV.uk",
+   "nom": "British Muslim TV",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general",
+   "alias": [
+    "British Muslim"
+   ]
+  },
+  {
+   "id": "CBSAction.uk",
+   "nom": "CBS Action",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HopeTV.uk",
+   "nom": "Hope TV",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewMediaTV.uk",
+   "nom": "New Media TV",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general",
+   "alias": [
+    "NEW MEDIA"
+   ]
+  },
+  {
+   "id": "NoorTV.uk",
+   "nom": "Noor TV",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "PBC.uk",
+   "nom": "PBC",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeaceTV.uk",
+   "nom": "Peace TV",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmithsonianChannel.uk",
+   "nom": "Smithsonian Channel",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Smithsonian",
+    "VIP SMITHSONIAN TV FHD"
+   ]
+  },
+  {
+   "id": "SpotlightTV.uk",
+   "nom": "Spotlight TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SPOTLIGHT"
+   ]
+  },
+  {
+   "id": "TalkSport.uk",
+   "nom": "TalkSport",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Virgin2.uk",
+   "nom": "Virgin 2",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIRGIN 2 ˢ"
+   ]
+  },
+  {
+   "id": "Virgin1.uk",
+   "nom": "Virgin 1",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTV.uk",
+   "nom": "Dance TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Viceland.uk",
+   "nom": "Viceland",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AasthaUK.uk",
+   "nom": "Aastha UK",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AASTHA"
+   ]
+  },
+  {
+   "id": "AyozatTV.uk",
+   "nom": "Ayozat TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCThreeCBBC.uk",
+   "nom": "BBC Three/CBBC",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BBC 3 / CBBC"
+   ]
+  },
+  {
+   "id": "BoxHits.uk",
+   "nom": "Box Hits",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VIP BOX HITS"
+   ]
+  },
+  {
+   "id": "CreateandCraft.uk",
+   "nom": "Create and Craft",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FreeSports.uk",
+   "nom": "Free Sports",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreatChristmas.uk",
+   "nom": "Great! Christmas",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreatMoviesClassic.uk",
+   "nom": "Great! Movies Classic",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VIP GREAT! MOVIES CLASSIC",
+    "GREAT CLASSIC"
+   ]
+  },
+  {
+   "id": "IslamTV.uk",
+   "nom": "Islam TV",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Movies4Men.uk",
+   "nom": "Movies4Men",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTA1World.uk",
+   "nom": "MTA1 World",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AS MTA 1",
+    "MTA 1"
+   ]
+  },
+  {
+   "id": "PoliticsPunjab.uk",
+   "nom": "Politics Punjab",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SheffieldLiveTV.uk",
+   "nom": "Sheffield Live TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyMoviesScifihorror.uk",
+   "nom": "Sky Movies Scifihorror",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SpaceLive.uk",
+   "nom": "Space Live",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Thats80s.uk",
+   "nom": "That's 80s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VIP THATS 80S"
+   ]
+  },
+  {
+   "id": "ThatsMelody.uk",
+   "nom": "That's Melody",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheChatShowChannel.uk",
+   "nom": "The Chat Show Channel",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceUK.uk",
+   "nom": "Trace UK",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.uk",
+   "nom": "Discovery World",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY WORLD BJ"
+   ]
+  },
+  {
+   "id": "FOXLIFE.uk",
+   "nom": "FOX LIFE",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINSports5.uk",
+   "nom": "beIN Sports 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports4.uk",
+   "nom": "beIN Sports 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports3.uk",
+   "nom": "beIN Sports 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN SPORT 3"
+   ]
+  },
+  {
+   "id": "beINSports2.uk",
+   "nom": "beIN Sports 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN SPORT 2"
+   ]
+  },
+  {
+   "id": "beINSports1.uk",
+   "nom": "beIN Sports 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "TV3Plus.uk",
+   "nom": "TV3+",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV3 Plus"
+   ]
+  },
+  {
+   "id": "TV2.uk",
+   "nom": "TV 2",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNordic.uk",
+   "nom": "BBC Nordic",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BEIN BBC NORDIC HD"
+   ]
+  },
+  {
+   "id": "DiscoveryKids.uk",
+   "nom": "Discovery Kids",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.uk",
+   "nom": "HBO",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolTV.uk",
+   "nom": "GolTV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FaithTV.uk",
+   "nom": "Faith TV",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "IslamTVUrdu.uk",
+   "nom": "Islam TV Urdu",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "IslamTVEng.uk",
+   "nom": "Islam TV Eng",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoxingTV.uk",
+   "nom": "Boxing TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportsClassics.uk",
+   "nom": "Sky Sports Classics",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsStories.uk",
+   "nom": "Sky Sports Stories",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "ITVCymruWales.uk",
+   "nom": "ITV Cymru Wales",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITE80sFlashback.uk",
+   "nom": "XITE 80s Flashback",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITE90sThrowback.uk",
+   "nom": "XITE 90s Throwback",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEHits.uk",
+   "nom": "XITE Hits",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "XITE Hits UK (1080p)"
+   ]
+  },
+  {
+   "id": "XITECountryToday.uk",
+   "nom": "XITE Country Today",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITECountrysFinest.uk",
+   "nom": "XITE Country's Finest",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITENuevoLatino.uk",
+   "nom": "XITE Nuevo Latino",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITESiempreLatino.uk",
+   "nom": "XITE Siempre Latino",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITERAndBClassicJams.uk",
+   "nom": "XITE R&B Classic Jams",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEIcons.uk",
+   "nom": "XITE Icons",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEOnlyLove.uk",
+   "nom": "XITE Only Love",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITECelebrates.uk",
+   "nom": "XITE Celebrates",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo70s.uk",
+   "nom": "Vevo '70s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo80s.uk",
+   "nom": "Vevo '80s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo90s.uk",
+   "nom": "Vevo '90s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo2K.uk",
+   "nom": "Vevo 2K",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VevoHipHop.uk",
+   "nom": "Vevo Hip-Hop",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VEVO HIP HOP FULL HD"
+   ]
+  },
+  {
+   "id": "VevoCountry.uk",
+   "nom": "Vevo Country",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "VevoFeatures.uk",
+   "nom": "Vevo Features",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "iTVUrbanMusic.uk",
+   "nom": "iTV Urban Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "iTVTurkishMusic.uk",
+   "nom": "iTV Turkish Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "iTVLatinMusic.uk",
+   "nom": "iTV Latin Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "iTVAfrobeatsMusic.uk",
+   "nom": "iTV Afrobeats Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XPTV1.uk",
+   "nom": "XPTV1",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITERockxMetal.uk",
+   "nom": "XITE Rock x Metal",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEHitsGermany.uk",
+   "nom": "XITE Hits Germany",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEClassicCountry.uk",
+   "nom": "XITE Classic Country",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "WaveTV.uk",
+   "nom": "Wave TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "WAVE TV (480p)"
+   ]
+  },
+  {
+   "id": "V2BEAT.uk",
+   "nom": "V2BEAT",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSMusicNetwork.uk",
+   "nom": "TVS Music Network",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "StrykTV.uk",
+   "nom": "Stryk TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpiritTV.uk",
+   "nom": "Spirit TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "RadioUTV.uk",
+   "nom": "Radio U TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "QelloConcerts.uk",
+   "nom": "Qello Concerts",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "POPWorldTV.uk",
+   "nom": "POP World TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MemoriasTVClassic.uk",
+   "nom": "Memorias TV Classic",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Memorias TV Classic (480p)"
+   ]
+  },
+  {
+   "id": "MCN6MusicChannel.uk",
+   "nom": "MCN6 Music Channel",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "JuiceTV.uk",
+   "nom": "Juice TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VIP JUICE TV"
+   ]
+  },
+  {
+   "id": "HitzTV.uk",
+   "nom": "Hitz TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HayatPlus.uk",
+   "nom": "Hayat Plus",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gmtv.uk",
+   "nom": "Gmtv",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeluxeRap.uk",
+   "nom": "Deluxe Rap",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeluxeDance.uk",
+   "nom": "Deluxe Dance",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTVTechnoWarehouse.uk",
+   "nom": "DanceTV Techno Warehouse",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTVDeepHouseDistrict.uk",
+   "nom": "DanceTV Deep House District",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTVAlgorhythm.uk",
+   "nom": "DanceTV Algorhythm",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaliforniaMusicChannel.uk",
+   "nom": "California Music Channel",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "CMC CALIFORNIA MUSIC CHANNEL 1080P",
+    "CMC-USA CALIFORNIA MUSIC CHANNEL 720P"
+   ]
+  },
+  {
+   "id": "Boktv.uk",
+   "nom": "Boktv",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Afrobeats.uk",
+   "nom": "Afrobeats",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "30AMusicChannel.uk",
+   "nom": "30A Music Channel",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "WarnerBros.uk",
+   "nom": "Warner Bros",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyBBCEarthEnglish.uk",
+   "nom": "Sony BBC Earth English",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSports0.uk",
+   "nom": "Setanta Sports 0",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "AstroSports5.uk",
+   "nom": "Astro Sports 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "TELE7Music.uk",
+   "nom": "TELE7 Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DrumbaTVMusic.uk",
+   "nom": "Drumba TV Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalDonaTV.uk",
+   "nom": "Canal Dona TV",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUrbana.uk",
+   "nom": "TV Urbana",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SupersportPlay2.uk",
+   "nom": "Supersport Play 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "supersport"
+  },
+  {
+   "id": "Home.uk",
+   "nom": "Home",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITVX.uk",
+   "nom": "ITV X",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TowieTV.uk",
+   "nom": "Towie TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4TennisSweden.uk",
+   "nom": "TV4 Tennis Sweden",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarGoldMena.uk",
+   "nom": "Star Gold Mena",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMena.uk",
+   "nom": "Sony Mena",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SikhLiveTV.uk",
+   "nom": "Sikh Live TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AhluBITTV.uk",
+   "nom": "Ahlu BIT TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryShed.uk",
+   "nom": "Discovery Shed",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCONEWMID.uk",
+   "nom": "BBC ONE W MID",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCONEWAL.uk",
+   "nom": "BBC ONE WAL",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCONELON.uk",
+   "nom": "BBC ONE LON",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LacrosseTV.uk",
+   "nom": "Lacrosse TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BilliardTV.uk",
+   "nom": "Billiard TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PLLNetwork.uk",
+   "nom": "PLL Network",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ACLCornholeTV.uk",
+   "nom": "ACL Cornhole TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GabonCultur.uk",
+   "nom": "Gabon Cultur",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GABON CULTUR ˢ"
+   ]
+  },
+  {
+   "id": "NickelodeonJR.uk",
+   "nom": "Nickelodeon JR",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "VIP SKY NICKELODEON JR"
+   ]
+  },
+  {
+   "id": "DiscoveryLife.uk",
+   "nom": "Discovery Life",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY LIFE UK"
+   ]
+  },
+  {
+   "id": "SupersportsPlay2.uk",
+   "nom": "Supersports Play 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "supersport"
+  },
+  {
+   "id": "SupersportPlay1.uk",
+   "nom": "Supersport Play 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "supersport",
+   "alias": [
+    "SUPER SPORTS PLAY 1"
+   ]
+  },
+  {
+   "id": "BTSportUltimate.uk",
+   "nom": "BT Sport Ultimate",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports"
+  },
+  {
+   "id": "CnbcTV18PrimeNews.uk",
+   "nom": "Cnbc TV18 Prime News",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BorderScotlandTV.uk",
+   "nom": "Border Scotland TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CoralTV2.uk",
+   "nom": "Coral TV 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CoralTV1.uk",
+   "nom": "Coral TV 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BetfredTV.uk",
+   "nom": "Betfred TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITVNewsGranada.uk",
+   "nom": "ITV News Granada",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "F1TVPRO.uk",
+   "nom": "F1TV PRO",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1MeridianNorth.uk",
+   "nom": "ITV 1 Meridian North",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EQUTV.uk",
+   "nom": "EQU TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AAJNewsLive.uk",
+   "nom": "AAJ News Live",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarStarBharat.uk",
+   "nom": "Star Star Bharat",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RishteyTV.uk",
+   "nom": "Rishtey TV",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RISHTEY",
+    "RISHTEY EURO"
+   ]
+  },
+  {
+   "id": "RishteyCinema.uk",
+   "nom": "Rishtey Cinema",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RISHTEY MOVIES",
+    "RISHTEYCINE"
+   ]
+  },
+  {
+   "id": "BBCOneNews.uk",
+   "nom": "BBC One News",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyCinemaCrime.uk",
+   "nom": "Sky Cinema Crime",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SupersportAfrica.uk",
+   "nom": "Supersport Africa",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "supersport"
+  },
+  {
+   "id": "SupersportKickoff.uk",
+   "nom": "Supersport Kickoff",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "supersport"
+  },
+  {
+   "id": "NTVMIRBaltic.uk",
+   "nom": "NTV MIR Baltic",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QTVReligious.uk",
+   "nom": "QTV Religious",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportsFirstTV.uk",
+   "nom": "Sports First TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GabonTelevision.uk",
+   "nom": "Gabon Television",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GABON TELEVISION [GB]"
+   ]
+  },
+  {
+   "id": "SkySportsDarts.uk",
+   "nom": "Sky Sports Darts",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "TNTSportMosaic.uk",
+   "nom": "TNT Sport Mosaic",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports"
+  },
+  {
+   "id": "TNTSport.uk",
+   "nom": "TNT Sport",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "tnt-sports",
+   "alias": []
+  },
+  {
+   "id": "Skyadventure.uk",
+   "nom": "Skyadventure",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP SKY ADVENTURE OFFLINE"
+   ]
+  },
+  {
+   "id": "SkyThriller.uk",
+   "nom": "Sky Thriller",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyGreats.uk",
+   "nom": "Sky Greats",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyBourne.uk",
+   "nom": "Sky Bourne",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyAction.uk",
+   "nom": "Sky Action",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "DiscoveryPlus.uk",
+   "nom": "Discovery Plus",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaKatcABC3.uk",
+   "nom": "La Katc ABC 3",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALLActionMoviesChannel.uk",
+   "nom": "ALL Action Movies Channel",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITVChannelIslands.uk",
+   "nom": "ITV Channel Islands",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITVAngliaTVWest.uk",
+   "nom": "ITV Anglia TV West",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NICKPlusTheSmurfs.uk",
+   "nom": "NICK+ The Smurfs",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICK+ THE SMURFS HD (EN)"
+   ]
+  },
+  {
+   "id": "NICKPlusOcomelon.uk",
+   "nom": "NICK+ Ocomelon",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICK+ OCOMELON HD (EN)"
+   ]
+  },
+  {
+   "id": "StarWorldPremier.uk",
+   "nom": "Star World Premier",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTNewsEnglish.uk",
+   "nom": "RT News English",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "News18.uk",
+   "nom": "News 18",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SabrasRadionLondon.uk",
+   "nom": "Sabras Radion London",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCBBCWorldService.uk",
+   "nom": "BBC BBC World Service",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyArts1.uk",
+   "nom": "Sky Arts 1",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ASTROGrandstand.uk",
+   "nom": "ASTRO Grandstand",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "FalkirkTV.uk",
+   "nom": "Falkirk TV",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DawoodKidsTV.uk",
+   "nom": "Dawood Kids TV",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleAfricaGabon.uk",
+   "nom": "Tele Africa Gabon",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELE AFRICA GABON [GB]"
+   ]
+  },
+  {
+   "id": "Gabon24.uk",
+   "nom": "Gabon 24",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GABON 24 [GB]"
+   ]
+  },
+  {
+   "id": "Vera.uk",
+   "nom": "Vera",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVBanglaUK.uk",
+   "nom": "NTV Bangla UK",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTV"
+   ]
+  },
+  {
+   "id": "AlJazeeraAmerica.uk",
+   "nom": "Al Jazeera America",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceThrowbackJams.uk",
+   "nom": "Music Choice Throwback Jams",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MCTHROWBACKJAMS",
+    "THROWBACKJAMS",
+    "MUSIC CHOICE THROWBACK JAMZ"
+   ]
+  },
+  {
+   "id": "MusicChoiceKidsOnly.uk",
+   "nom": "Music Choice Kids Only",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MCKIDZONLY",
+    "MCKIDSONLY",
+    "KIDSONLY",
+    "MUSIC CHOICE KIDZ Only"
+   ]
+  },
+  {
+   "id": "MusicChoiceToddlerJams.uk",
+   "nom": "Music Choice Toddler Jams",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MCTODDLERJAMS",
+    "MUSIC CHOICE TODDLER TUNES"
+   ]
+  },
+  {
+   "id": "MusicChoiceY2K.uk",
+   "nom": "Music Choice Y2K",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceTeenBeats.uk",
+   "nom": "Music Choice Teen Beats",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceRAndBSoul.uk",
+   "nom": "Music Choice R&B Soul",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceDanceEDM.uk",
+   "nom": "Music Choice Dance EDM",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNB4UMusic.uk",
+   "nom": "ATN B4U Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurodance90.uk",
+   "nom": "Eurodance 90",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyDrama.uk",
+   "nom": "Sky Drama",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "UFC.uk",
+   "nom": "UFC",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "UFC TV"
+   ]
+  },
+  {
+   "id": "BBCFourCBeebies.uk",
+   "nom": "BBC Four CBeebies",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BBC 4 / CBEEBIES"
+   ]
+  },
+  {
+   "id": "30AMusic.uk",
+   "nom": "30A Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMusicChannel.uk",
+   "nom": "AMusic Channel",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "AMusic Channel (480p)"
+   ]
+  },
+  {
+   "id": "ColorsMENA.uk",
+   "nom": "Colors MENA",
+   "categorie": "Royaume-Uni › Indien",
+   "bouquet": "general",
+   "alias": [
+    "AS COLOR MENA"
+   ]
+  },
+  {
+   "id": "MadaniChannelEnglish.uk",
+   "nom": "Madani Channel English",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AS Madani English"
+   ]
+  },
+  {
+   "id": "BeanoTV.uk",
+   "nom": "Beano TV",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "VIP BEANO TV"
+   ]
+  },
+  {
+   "id": "BFBSSport1.uk",
+   "nom": "BFBS Sport 1",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BFBSSport2.uk",
+   "nom": "BFBS Sport 2",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BFBSSport3.uk",
+   "nom": "BFBS Sport 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BFBSSport4.uk",
+   "nom": "BFBS Sport 4",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BFBSSport5.uk",
+   "nom": "BFBS Sport 5",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BFBSSport6.uk",
+   "nom": "BFBS Sport 6",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoomerangPlus1.uk",
+   "nom": "Boomerang +1",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BOOMRANG +1"
+   ]
+  },
+  {
+   "id": "DanceVision.uk",
+   "nom": "Dance Vision",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceHits80.uk",
+   "nom": "Dance Hits 80",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoverySciencePlus1.uk",
+   "nom": "Discovery Science +1",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "VIP DISC SCI +1 HD"
+   ]
+  },
+  {
+   "id": "DisneyInternational.uk",
+   "nom": "Disney International",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY INTER EN"
+   ]
+  },
+  {
+   "id": "EWTNUKAndIreland.uk",
+   "nom": "EWTN UK & Ireland",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GBCTVGibraltar.uk",
+   "nom": "GBC TV Gibraltar",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GBC"
+   ]
+  },
+  {
+   "id": "GetFactual.uk",
+   "nom": "Get.factual",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Go3SportOpen.uk",
+   "nom": "Go3 Sport Open",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GO3 OPEN"
+   ]
+  },
+  {
+   "id": "GreatMysteryPlus1.uk",
+   "nom": "Great! Mystery +1",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP GREAT! MYSTERY +1"
+   ]
+  },
+  {
+   "id": "GustoTV.uk",
+   "nom": "Gusto TV",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP GUSTO TV"
+   ]
+  },
+  {
+   "id": "IconFilmChannel.uk",
+   "nom": "Icon Film Channel",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "InspirationTV.uk",
+   "nom": "Inspiration TV",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general",
+   "alias": [
+    "VIP INSPIRATION TV"
+   ]
+  },
+  {
+   "id": "LiveXLive.uk",
+   "nom": "LiveXLive",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MAXTVMusic.uk",
+   "nom": "MAX TV Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Max TV (1080p)"
+   ]
+  },
+  {
+   "id": "MusicChoiceHipHop.uk",
+   "nom": "Music Choice Hip-Hop",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MCHIPHOP",
+    "HIPHOP"
+   ]
+  },
+  {
+   "id": "MusicChoice90s.uk",
+   "nom": "Music Choice 90s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceAlternative.uk",
+   "nom": "Music Choice Alternative",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceHitList.uk",
+   "nom": "Music Choice Hit List",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceMexicana.uk",
+   "nom": "Music Choice Mexicana",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoicePopAndCountry.uk",
+   "nom": "Music Choice Pop & Country",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoicePopLatino.uk",
+   "nom": "Music Choice Pop Latino",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceRap.uk",
+   "nom": "Music Choice Rap",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceRap2K.uk",
+   "nom": "Music Choice Rap 2K",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceRock.uk",
+   "nom": "Music Choice Rock",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicChoiceTodaysCountry.uk",
+   "nom": "Music Choice Today's Country",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "N4Iceland.uk",
+   "nom": "N4 Iceland",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PowerMusic.uk",
+   "nom": "Power Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremierSports3.uk",
+   "nom": "Premier Sports 3",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "premier-sports"
+  },
+  {
+   "id": "QwestTVJazzAndBeyond.uk",
+   "nom": "Qwest TV Jazz & Beyond",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Reuters.uk",
+   "nom": "Reuters",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyCinemaSuperheroes.uk",
+   "nom": "Sky Cinema Superheroes",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY CINEMA HERO"
+   ]
+  },
+  {
+   "id": "SkyMixPlus1.uk",
+   "nom": "Sky Mix +1",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP SKY MIX +1",
+    "Pick +1 SD*"
+   ]
+  },
+  {
+   "id": "SkyCinemaFeelGood.uk",
+   "nom": "Sky Cinema Feel Good",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY MOVIES FEEL GOOD"
+   ]
+  },
+  {
+   "id": "SonLife.uk",
+   "nom": "SonLife",
+   "categorie": "Royaume-Uni › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyCrimeChannel2.uk",
+   "nom": "Sony Crime Channel 2",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SONY CRIME 2"
+   ]
+  },
+  {
+   "id": "SuperToonsTV.uk",
+   "nom": "SuperToons TV",
+   "categorie": "Royaume-Uni › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "VIP SUPERTOONS TV"
+   ]
+  },
+  {
+   "id": "Thats70s.uk",
+   "nom": "That's 70s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "THAT'S 70S 576P"
+   ]
+  },
+  {
+   "id": "ThatsDance.uk",
+   "nom": "That's Dance",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThatsMemories.uk",
+   "nom": "That's Memories",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThatsRock.uk",
+   "nom": "That's Rock",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceHits.uk",
+   "nom": "Trace Hits",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VIP TRACE HITS OFFLINE"
+   ]
+  },
+  {
+   "id": "TrueCrimePlus1.uk",
+   "nom": "True Crime +1",
+   "categorie": "Royaume-Uni › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TZiK.uk",
+   "nom": "TZiK",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArisePlay.uk",
+   "nom": "Arise Play",
+   "categorie": "Royaume-Uni › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HomePlus1.uk",
+   "nom": "Home +1",
+   "categorie": "Royaume-Uni › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewKPop.uk",
+   "nom": "New K-Pop",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SyfyPlus1.uk",
+   "nom": "Syfy +1",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "WPlus1.uk",
+   "nom": "W +1",
+   "categorie": "Royaume-Uni › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "U&W +1 SD*",
+    "WATCH +1"
+   ]
+  },
+  {
+   "id": "Vevo2010s.uk",
+   "nom": "Vevo 2010s",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VantageDance.uk",
+   "nom": "Vantage Dance",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VantageMusic.uk",
+   "nom": "Vantage Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VantageMusicUK.uk",
+   "nom": "Vantage Music UK",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VantageRock.uk",
+   "nom": "Vantage Rock",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VibeMusic.uk",
+   "nom": "Vibe Music",
+   "categorie": "Royaume-Uni › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremierGreyhoundRacing.uk",
+   "nom": "Premier Greyhound Racing",
+   "categorie": "Royaume-Uni › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Uniresat.uk",
+   "nom": "Uniresat",
+   "categorie": "Royaume-Uni › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "BBCOne.uk@London",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One London",
+   "alias": [
+    "BBC 1 London",
+    "BBC1 London"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@Scotland",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Scotland",
+   "alias": [
+    "BBC 1 Scotland",
+    "BBC1 Scotland",
+    "BBC ONE SCOTTLAND"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@Scot",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Scot",
+   "alias": [
+    "BBC 1 Scot",
+    "BBC1 Scot"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@Wales",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Wales",
+   "alias": [
+    "BBC 1 Wales",
+    "BBC1 Wales"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@NI",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One NI",
+   "alias": [
+    "BBC 1 NI",
+    "BBC1 NI"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@NorthernIreland",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Northern Ireland",
+   "alias": [
+    "BBC 1 Northern Ireland",
+    "BBC1 Northern Ireland",
+    "BBC One Northen Island",
+    "VIP BBC 1 NOTHERN IRELAND FHD",
+    "BBC ONE NI BBCI",
+    "BBC ONE NORTHEN IRELAND",
+    "BBC ONE NORTHERN IERLAND"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@SouthEast",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One South East",
+   "alias": [
+    "BBC 1 South East",
+    "BBC1 South East"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@South",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One South",
+   "alias": [
+    "BBC 1 South",
+    "BBC1 South"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@SouthWest",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One South West",
+   "alias": [
+    "BBC 1 South West",
+    "BBC1 South West",
+    "BBC ONE S WEST"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@West",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One West",
+   "alias": [
+    "BBC 1 West",
+    "BBC1 West"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@WestMidlands",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One West Midlands",
+   "alias": [
+    "BBC 1 West Midlands",
+    "BBC1 West Midlands"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@EastMidlands",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One East Midlands",
+   "alias": [
+    "BBC 1 East Midlands",
+    "BBC1 East Midlands"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@East",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One East",
+   "alias": [
+    "BBC 1 East",
+    "BBC1 East",
+    "BBC ONE EAST E"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@NorthWest",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One North West",
+   "alias": [
+    "BBC 1 North West",
+    "BBC1 North West"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@NorthEast",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One North East",
+   "alias": [
+    "BBC 1 North East",
+    "BBC1 North East",
+    "BBC One North East & Cumbria",
+    "BBC One North East& Cam"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@Yorkshire",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Yorkshire",
+   "alias": [
+    "BBC 1 Yorkshire",
+    "BBC1 Yorkshire",
+    "BBC One Yorks",
+    "BBC One York",
+    "BBC One Yorkshire & North Midlands"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@ChannelIslands",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Channel Islands",
+   "alias": [
+    "BBC 1 Channel Islands",
+    "BBC1 Channel Islands",
+    "BBC One Channel Island"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@Oxford",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Oxford",
+   "alias": [
+    "BBC 1 Oxford",
+    "BBC1 Oxford"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOne.uk@Cambridge",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Cambridge",
+   "alias": [
+    "BBC 1 Cambridge",
+    "BBC1 Cambridge",
+    "BBC One East W"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCTwo.uk@Wales",
+   "parent": "BBCTwo.uk",
+   "nom": "BBC Two Wales",
+   "alias": [
+    "BBC 2 Wales",
+    "BBC2 Wales",
+    "BBC Two Wal"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCTwo.uk@Scotland",
+   "parent": "BBCTwo.uk",
+   "nom": "BBC Two Scotland",
+   "alias": [
+    "BBC 2 Scotland",
+    "BBC2 Scotland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCTwo.uk@NorthernIreland",
+   "parent": "BBCTwo.uk",
+   "nom": "BBC Two Northern Ireland",
+   "alias": [
+    "BBC 2 Northern Ireland",
+    "BBC2 Northern Ireland",
+    "BBC Two NI",
+    "BBC Two Northen Ireland",
+    "BBC TWO NI BBCI",
+    "BBC TWO NORTHEN IRELAND TOW"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCTwo.uk@England",
+   "parent": "BBCTwo.uk",
+   "nom": "BBC Two England",
+   "alias": [
+    "BBC 2 England",
+    "BBC2 England"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@London",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 London",
+   "alias": [
+    "ITV London",
+    "ITV 1 London"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@Granada",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Granada",
+   "alias": [
+    "ITV Granada",
+    "ITV 1 Granada",
+    "ITV 1 GRANADA +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@Central",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Central",
+   "alias": [
+    "ITV Central",
+    "ITV 1 Central"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@CentralEast",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Central East",
+   "alias": [
+    "ITV Central East",
+    "ITV 1 Central East"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@CentralWest",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Central West",
+   "alias": [
+    "ITV Central West",
+    "ITV 1 Central West"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@Yorkshire",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Yorkshire",
+   "alias": [
+    "ITV Yorkshire",
+    "ITV 1 Yorkshire"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@TyneTees",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Tyne Tees",
+   "alias": [
+    "ITV Tyne Tees",
+    "ITV 1 Tyne Tees",
+    "ITV TYNE TEES TV NORTH"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@Anglia",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Anglia",
+   "alias": [
+    "ITV Anglia",
+    "ITV 1 Anglia"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@Meridian",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Meridian",
+   "alias": [
+    "ITV Meridian",
+    "ITV 1 Meridian",
+    "ITV Meridian South",
+    "ITV Meridian TV South",
+    "ITV Meridian North",
+    "ITV Meridian Thames Valley",
+    "ITV MERIDIAN TV NORTH HD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@WestCountry",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 West Country",
+   "alias": [
+    "ITV West Country",
+    "ITV 1 West Country",
+    "ITV Westcountry South West"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@Border",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Border",
+   "alias": [
+    "ITV Border",
+    "ITV 1 Border",
+    "ITV Border Scotland",
+    "ITV1 Border Scotland",
+    "ITV BORDER SCOTLAND TV FHD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@Wales",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Wales",
+   "alias": [
+    "ITV Wales",
+    "ITV 1 Wales"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@Plus1",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 +1",
+   "alias": [
+    "ITV1 Plus 1",
+    "ITV +1",
+    "ITV 1 +1",
+    "ITV +1 London",
+    "ITV +1 Central West",
+    "ITV +1 Granada",
+    "ITV Central West +1",
+    "ITV 1+"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel4.uk@Plus1",
+   "parent": "Channel4.uk",
+   "nom": "Channel 4 +1",
+   "alias": [
+    "Channel 4 Plus 1",
+    "C4 +1",
+    "CHANNEL 4+1 SOUTH & EAST"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel5.uk@Plus1",
+   "parent": "Channel5.uk",
+   "nom": "Channel 5 +1",
+   "alias": [
+    "Channel 5 Plus 1",
+    "5 +1",
+    "C5 +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyAtlantic.uk@Plus1",
+   "parent": "SkyAtlantic.uk",
+   "nom": "Sky Atlantic +1",
+   "alias": [
+    "Sky Atlantic Plus 1"
+   ],
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyWitness.uk@Plus1",
+   "parent": "SkyWitness.uk",
+   "nom": "Sky Witness +1",
+   "alias": [
+    "Sky Witness Plus 1"
+   ],
+   "bouquet": "sky"
+  },
+  {
+   "id": "Film4.uk@Plus1",
+   "parent": "Film4.uk",
+   "nom": "Film4 +1",
+   "alias": [
+    "Film4 Plus 1",
+    "Film 4 +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Alibi.uk@Plus1",
+   "parent": "Alibi.uk",
+   "nom": "Alibi +1",
+   "alias": [
+    "Alibi Plus 1",
+    "U&Alibi +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Drama.uk@Plus1",
+   "parent": "Drama.uk",
+   "nom": "Drama +1",
+   "alias": [
+    "Drama Plus 1",
+    "U&Drama +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "5USA.uk@Plus1",
+   "parent": "5USA.uk",
+   "nom": "5USA +1",
+   "alias": [
+    "5USA Plus 1",
+    "5 USA +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV2.uk@Plus1",
+   "parent": "ITV2.uk",
+   "nom": "ITV2 +1",
+   "alias": [
+    "ITV2 Plus 1",
+    "ITV 2 +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV3.uk@Plus1",
+   "parent": "ITV3.uk",
+   "nom": "ITV3 +1",
+   "alias": [
+    "ITV3 Plus 1",
+    "ITV 3 +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV4.uk@Plus1",
+   "parent": "ITV4.uk",
+   "nom": "ITV4 +1",
+   "alias": [
+    "ITV4 Plus 1",
+    "ITV 4 +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITVBe.uk@Plus1",
+   "parent": "ITVBe.uk",
+   "nom": "ITVBe +1",
+   "alias": [
+    "ITVBe Plus 1",
+    "ITV Be +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "E4.uk@Plus1",
+   "parent": "E4.uk",
+   "nom": "E4 +1",
+   "alias": [
+    "E4 Plus 1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "More4.uk@Plus1",
+   "parent": "More4.uk",
+   "nom": "More4 +1",
+   "alias": [
+    "More4 Plus 1",
+    "More 4 +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "5Star.uk@Plus1",
+   "parent": "5Star.uk",
+   "nom": "5Star +1",
+   "alias": [
+    "5Star Plus 1",
+    "5 Star +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Dave.uk@Plus1",
+   "parent": "Dave.uk",
+   "nom": "Dave +1",
+   "alias": [
+    "Dave Plus 1",
+    "U&Dave +1",
+    "Dave Ja Vu",
+    "U&Dave Ja Vu"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Gold.uk@Plus1",
+   "parent": "Gold.uk",
+   "nom": "Gold +1",
+   "alias": [
+    "Gold Plus 1",
+    "U&Gold +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Eden.uk@Plus1",
+   "parent": "Eden.uk",
+   "nom": "Eden +1",
+   "alias": [
+    "Eden Plus 1",
+    "U&Eden +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Yesterday.uk@Plus1",
+   "parent": "Yesterday.uk",
+   "nom": "Yesterday +1",
+   "alias": [
+    "Yesterday Plus 1",
+    "U&Yesterday +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Quest.uk@Plus1",
+   "parent": "Quest.uk",
+   "nom": "Quest +1",
+   "alias": [
+    "Quest Plus 1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "QuestRed.uk@Plus1",
+   "parent": "QuestRed.uk",
+   "nom": "Quest Red +1",
+   "alias": [
+    "Quest Red Plus 1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "DMAX.uk@Plus1",
+   "parent": "DMAX.uk",
+   "nom": "DMAX +1",
+   "alias": [
+    "DMAX Plus 1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.uk@Plus1",
+   "parent": "ComedyCentral.uk",
+   "nom": "Comedy Central +1",
+   "alias": [
+    "Comedy Central Plus 1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.uk@Plus1",
+   "parent": "TLC.uk",
+   "nom": "TLC +1",
+   "alias": [
+    "TLC Plus 1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.uk@Plus1",
+   "parent": "FoodNetwork.uk",
+   "nom": "Food Network +1",
+   "alias": [
+    "Food Network Plus 1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.uk@Plus1",
+   "parent": "CBSReality.uk",
+   "nom": "CBS Reality +1",
+   "alias": [
+    "CBS Reality Plus 1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyHistory.uk@Plus1",
+   "parent": "SkyHistory.uk",
+   "nom": "Sky History +1",
+   "alias": [
+    "Sky History Plus 1",
+    "History +1"
+   ],
+   "bouquet": "sky"
+  },
+  {
+   "id": "DiscoveryChannel.uk@Plus1",
+   "parent": "DiscoveryChannel.uk",
+   "nom": "Discovery Channel +1",
+   "alias": [
+    "Discovery Channel Plus 1",
+    "Discovery +1"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ITV1.uk@MeridianEast",
+   "parent": "ITV1.uk",
+   "nom": "ITV1 Meridian East",
+   "bouquet": "general",
+   "alias": [
+    "ITV Meridian East"
+   ]
+  },
+  {
+   "id": "STV.uk@North",
+   "parent": "STV.uk",
+   "nom": "STV North",
+   "bouquet": "general",
+   "alias": [
+    "STV Aberdeen"
+   ]
+  },
+  {
+   "id": "BBCOne.uk@YorkshireLincolnshire",
+   "parent": "BBCOne.uk",
+   "nom": "BBC One Yorkshire & Lincolnshire",
+   "bouquet": "general",
+   "alias": [
+    "BBC One YK LI",
+    "BBC ONE EAST YORKSHIRE & LINCOLNSHIRE",
+    "BBC ONE EAST YORKSHIRE & LINCOLNSHIRE BBCI"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.uk@Plus1",
+   "parent": "InvestigationDiscovery.uk",
+   "nom": "Investigation Discovery +1",
+   "bouquet": "general",
+   "alias": [
+    "ID +1",
+    "DISCOVERY ID+1"
+   ]
+  },
+  {
+   "id": "Nickelodeon.uk@Plus1",
+   "parent": "Nickelodeon.uk",
+   "nom": "Nick +1",
+   "bouquet": "general",
+   "alias": [
+    "Nickelodeon +1 SD*"
+   ]
+  },
+  {
+   "id": "LegendXtra.uk@Plus1",
+   "parent": "LegendXtra.uk",
+   "nom": "Legend Xtra +1",
+   "bouquet": "general",
+   "alias": [
+    "Horror Xtra +1"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.uk@Plus1",
+   "parent": "AnimalPlanet.uk",
+   "nom": "Animal Planet +1",
+   "bouquet": "general",
+   "alias": [
+    "Animal Plnt +1"
+   ]
+  },
+  {
+   "id": "ComedyCentralExtra.uk@Plus1",
+   "parent": "ComedyCentralExtra.uk",
+   "nom": "Comedy Central Extra +1",
+   "bouquet": "general",
+   "alias": [
+    "Comedy Cent Xtra +1",
+    "ComedyXtra +1 SD*"
+   ]
+  },
+  {
+   "id": "DiscoveryTurbo.uk@Plus1",
+   "parent": "DiscoveryTurbo.uk",
+   "nom": "Discovery Turbo +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.uk@Plus1",
+   "parent": "NickJr.uk",
+   "nom": "Nick Jr. +1",
+   "bouquet": "general",
+   "alias": [
+    "Nick Junior +1"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.uk@Plus1",
+   "parent": "CrimePlusInvestigation.uk",
+   "nom": "Crime+Investigation +1",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation +1"
+   ]
+  },
+  {
+   "id": "SkyCrime.uk@Plus1",
+   "parent": "SkyCrime.uk",
+   "nom": "Sky Crime +1",
+   "bouquet": "sky"
+  },
+  {
+   "id": "CartoonNetwork.uk@Plus1",
+   "parent": "CartoonNetwork.uk",
+   "nom": "Cartoon Network +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTV.uk@Plus1",
+   "parent": "UTV.uk",
+   "nom": "UTV +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHistory.uk@Plus1",
+   "parent": "DiscoveryHistory.uk",
+   "nom": "Discovery History +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.uk@Plus1",
+   "parent": "NationalGeographic.uk",
+   "nom": "National Geographic +1",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo +1"
+   ]
+  },
+  {
+   "id": "HGTV.uk@Plus1",
+   "parent": "HGTV.uk",
+   "nom": "HGTV +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyCinemaPremiere.uk@Plus1",
+   "parent": "SkyCinemaPremiere.uk",
+   "nom": "Sky Cinema Premiere +1",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Premiere +1"
+   ]
+  },
+  {
+   "id": "TinyPop.uk@Plus1",
+   "parent": "TinyPop.uk",
+   "nom": "Tiny Pop +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pop.uk@Plus1",
+   "parent": "Pop.uk",
+   "nom": "Pop +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "PopMax.uk@Plus1",
+   "parent": "PopMax.uk",
+   "nom": "Pop Max +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreatTV.uk@Plus1",
+   "parent": "GreatTV.uk",
+   "nom": "Great! TV +1",
+   "bouquet": "general",
+   "alias": [
+    "Great TV Channel +1",
+    "Sony Channel +1"
+   ]
+  },
+  {
+   "id": "GreatMovies.uk@Plus1",
+   "parent": "GreatMovies.uk",
+   "nom": "Great Movies +1",
+   "bouquet": "general",
+   "alias": [
+    "Sony Movies +1"
+   ]
+  },
+  {
+   "id": "GreatAction.uk@Plus1",
+   "parent": "GreatAction.uk",
+   "nom": "Great Action +1",
+   "bouquet": "general",
+   "alias": [
+    "Sony Action +1",
+    "GREAT MOVIES ACTION +1",
+    "VIP GREAT! MOVIES ACTION +1",
+    "SONY MOVIES ACTION +1"
+   ]
+  },
+  {
+   "id": "GreatRomance.uk@Plus1",
+   "parent": "GreatRomance.uk",
+   "nom": "GREAT! romance +1",
+   "bouquet": "general",
+   "alias": [
+    "True Movies +1",
+    "Sony Classic +1"
+   ]
+  },
+  {
+   "id": "SkyShowcase.uk@Plus1",
+   "parent": "SkyShowcase.uk",
+   "nom": "Sky One +1",
+   "bouquet": "sky",
+   "anciens_noms": [
+    "Sky Showcase +1"
+   ]
+  },
+  {
+   "id": "HorrorChannel.uk@Plus1",
+   "parent": "HorrorChannel.uk",
+   "nom": "Horror Channel +1",
+   "bouquet": "general"
+  }
+ ]
+}

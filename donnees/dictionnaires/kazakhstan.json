@@ -1,0 +1,343 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "KZ",
+ "nom": "Kazakhstan",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Kazakhstan. Une ligne est cherchée ici quand sa liste porte « KZ » ou « KAZAKHSTAN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "setanta",
+   "nom": "Setanta Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Qostanai.kz",
+   "nom": "Qostanai",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ertis.kz",
+   "nom": "Ertis",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtamekenBusiness.kz",
+   "nom": "Atameken Business",
+   "categorie": "Kazakhstan › Info",
+   "bouquet": "general",
+   "alias": [
+    "ATAMEKEN BUSINES"
+   ]
+  },
+  {
+   "id": "MuzzOne.kz",
+   "nom": "MuzzOne",
+   "categorie": "Kazakhstan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "24KZ.kz",
+   "nom": "24KZ",
+   "categorie": "Kazakhstan › Info",
+   "bouquet": "general",
+   "alias": [
+    "KZ 24 KZ"
+   ]
+  },
+  {
+   "id": "31Kanal.kz",
+   "nom": "31 Kanal",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Novoetelevidenie.kz",
+   "nom": "Novoe televidenie",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NEW TELEVISION",
+    "NEW TV"
+   ]
+  },
+  {
+   "id": "JibekJoly.kz",
+   "nom": "Jibek Joly",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UZ Jibek Joly KG"
+   ]
+  },
+  {
+   "id": "Balapan.kz",
+   "nom": "Balapan",
+   "categorie": "Kazakhstan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstanaTV.kz",
+   "nom": "Astana TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ASTANA"
+   ]
+  },
+  {
+   "id": "QazSport.kz",
+   "nom": "QazSport",
+   "categorie": "Kazakhstan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "KAZSPORT"
+   ]
+  },
+  {
+   "id": "Aqtobe.kz",
+   "nom": "Aqtobe",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Khabar24.kz",
+   "nom": "Khabar 24",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "KazakhTV.kz",
+   "nom": "Kazakh TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "KaragandyTV.kz",
+   "nom": "Karagandy TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KokshetauTV.kz",
+   "nom": "Kokshetau TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTK.kz",
+   "nom": "KTK",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KZ КТК",
+    "KZ КТК HD KZ"
+   ]
+  },
+  {
+   "id": "QostanayTV.kz",
+   "nom": "Qostanay TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KOSTANAY TV"
+   ]
+  },
+  {
+   "id": "AlmatyTV.kz",
+   "nom": "Almaty TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALMAYTI"
+   ]
+  },
+  {
+   "id": "Atameken.kz",
+   "nom": "Atameken",
+   "categorie": "Kazakhstan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KazakhWorldTV.kz",
+   "nom": "Kazakh World TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pavlodar.kz",
+   "nom": "Pavlodar",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SemeyTV.kz",
+   "nom": "Semey TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KZ.kz",
+   "nom": "Первый канал Евразия KZ",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KZ2.kz",
+   "nom": "Седьмой канал KZ",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Music.kz",
+   "nom": "ТНТ Music",
+   "categorie": "Kazakhstan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KZ22.kz",
+   "nom": "Туран ТВ KZ",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "31KZ.kz",
+   "nom": "31 канал KZ",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "5KZ.kz",
+   "nom": "5 канал KZ",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JibekJolyTVKZ.kz",
+   "nom": "Jibek Joly TV KZ",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSports1KZ.kz",
+   "nom": "Setanta Sports 1 KZ",
+   "categorie": "Kazakhstan › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports2KZ.kz",
+   "nom": "Setanta Sports 2 KZ",
+   "categorie": "Kazakhstan › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SedymoyKanal.kz",
+   "nom": "Sedymoy Kanal",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PervyyKanalEvraziya.kz",
+   "nom": "Pervyy Kanal Evraziya",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OralTV.kz",
+   "nom": "Oral TV",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ORAL TV [KZ]"
+   ]
+  },
+  {
+   "id": "Qazaqstan.kz",
+   "nom": "Qazaqstan",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BD QAZAQUSTAN",
+    "KZ Kazakhstan KZ"
+   ]
+  },
+  {
+   "id": "Jabyl.kz",
+   "nom": "Jabyl",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JABYL KZ",
+    "KZ JABYL"
+   ]
+  },
+  {
+   "id": "ElArna.kz",
+   "nom": "El Arna",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KZ El Arna KZ"
+   ]
+  },
+  {
+   "id": "Khabar.kz",
+   "nom": "Khabar",
+   "categorie": "Kazakhstan › Info",
+   "bouquet": "general",
+   "alias": [
+    "KZ HABAR",
+    "KZ Хабар HD KZ"
+   ]
+  },
+  {
+   "id": "QazaqstanQaraganda.kz",
+   "nom": "Qazaqstan Qaraganda",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KZ KAZAHSTAN KARAGANDA"
+   ]
+  },
+  {
+   "id": "Saryarqa.kz",
+   "nom": "Saryarqa",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KZ Saryarqa KZ"
+   ]
+  },
+  {
+   "id": "NTK.kz",
+   "nom": "НТК",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KZ НТК",
+    "KZ НТК KZ"
+   ]
+  },
+  {
+   "id": "STV.kz",
+   "nom": "СТВ",
+   "categorie": "Kazakhstan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KZ СТВ"
+   ]
+  }
+ ]
+}

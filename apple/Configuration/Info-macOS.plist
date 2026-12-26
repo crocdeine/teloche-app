@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Langue de repli quand l’app n’a pas celle de l’appareil. Les clés du code restent en français (Langue.swift). -->
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<!-- Affiches de films servies en http par les fournisseurs, serveurs inconnus d'avance.
+	     Seules les images passent par URLSession ; le reste du réseau passe par le cœur et VLC. -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Téloche utilise le réseau local uniquement pour relier la télécommande de l’iPhone au lecteur du Mac.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_teloche-remote._tcp</string>
+	</array>
+	<key>NSUserActivityTypes</key>
+	<array>
+		<string>io.github.crocdeine.teloche.continuer-chaine</string>
+	</array>
+</dict>
+</plist>

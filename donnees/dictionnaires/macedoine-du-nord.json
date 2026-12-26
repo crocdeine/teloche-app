@@ -1,0 +1,1491 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "MK",
+ "nom": "Macédoine du Nord",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Macédoine du Nord, Wikipédia)"
+ ],
+ "explication": "Chaînes de Macédoine du Nord : MRT, chaînes privées nationales, Arena. Une ligne est cherchée ici quand sa liste porte « MK ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "arena-sport",
+   "nom": "Arena Sport"
+  },
+  {
+   "id": "sport-klub",
+   "nom": "Sport Klub"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "MRT1.mk",
+   "nom": "MRT 1",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MRT1"
+   ]
+  },
+  {
+   "id": "MRT2.mk",
+   "nom": "MRT 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MRT2",
+    "RTM 2"
+   ]
+  },
+  {
+   "id": "MRT3.mk",
+   "nom": "MRT 3",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MRT3"
+   ]
+  },
+  {
+   "id": "MRT4.mk",
+   "nom": "MRT 4",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MRT4"
+   ]
+  },
+  {
+   "id": "MRT5.mk",
+   "nom": "MRT 5",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MRT5"
+   ]
+  },
+  {
+   "id": "Sitel.mk",
+   "nom": "Sitel",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sitel TV"
+   ]
+  },
+  {
+   "id": "Kanal5.mk",
+   "nom": "Kanal 5",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal5"
+   ]
+  },
+  {
+   "id": "Telma.mk",
+   "nom": "Telma",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telma TV"
+   ]
+  },
+  {
+   "id": "Alfa.mk",
+   "nom": "Alfa",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alfa TV"
+   ]
+  },
+  {
+   "id": "Alsat.mk",
+   "nom": "Alsat",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alsat M"
+   ]
+  },
+  {
+   "id": "TV21.mk",
+   "nom": "TV 21",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV21"
+   ]
+  },
+  {
+   "id": "Kanal8.mk",
+   "nom": "Kanal 8",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NashaTV.mk",
+   "nom": "Nasha TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nasa TV",
+    "NASA TV (NASHA TV)",
+    "Nasa"
+   ]
+  },
+  {
+   "id": "SonceTV.mk",
+   "nom": "Sonce TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Sonce"
+   ]
+  },
+  {
+   "id": "24Vesti.mk",
+   "nom": "24 Vesti",
+   "categorie": "Macédoine du Nord › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPTSobraniski.mk",
+   "nom": "MPT Sobraniski",
+   "categorie": "Macédoine du Nord › Info",
+   "bouquet": "general",
+   "alias": [
+    "Sobraniski kanal",
+    "MRT SOBRANISKI",
+    "MAK MRT 3 (SOBRANISKI)"
+   ]
+  },
+  {
+   "id": "ArenaM1Premium.mk",
+   "nom": "Arena M1 Premium",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaM2Premium.mk",
+   "nom": "Arena M2 Premium",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaM3Premium.mk",
+   "nom": "Arena M3 Premium",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "Arena Sport Premium M3"
+   ]
+  },
+  {
+   "id": "SportskaTV.mk",
+   "nom": "Sportska TV",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyFolk.mk",
+   "nom": "Sky Folk",
+   "categorie": "Macédoine du Nord › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Skyfolk",
+    "SKY FOLK TV",
+    "MAK SKY FOLK MAKEDONIJA"
+   ]
+  },
+  {
+   "id": "M1Gold.mk",
+   "nom": "M1 Gold",
+   "categorie": "Macédoine du Nord › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetaTV.mk",
+   "nom": "Planeta TV",
+   "categorie": "Macédoine du Nord › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeraBitola.mk",
+   "nom": "Tera Bitola",
+   "categorie": "Macédoine du Nord › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV Tera Bitola"
+   ]
+  },
+  {
+   "id": "TVPlusKumanovo.mk",
+   "nom": "TV+ Kumanovo",
+   "categorie": "Macédoine du Nord › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV KUMANOVO"
+   ]
+  },
+  {
+   "id": "RomaTV.mk",
+   "nom": "Roma TV",
+   "categorie": "Macédoine du Nord › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.mk",
+   "nom": "HBO",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1"
+   ]
+  },
+  {
+   "id": "HBO2.mk",
+   "nom": "HBO 2",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.mk",
+   "nom": "HBO 3",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.mk",
+   "nom": "Cinemax",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.mk",
+   "nom": "Cinemax 2",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.mk",
+   "nom": "AXN",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.mk",
+   "nom": "AXN Black",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.mk",
+   "nom": "AXN White",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.mk",
+   "nom": "AXN Spin",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.mk",
+   "nom": "AMC",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.mk",
+   "nom": "Epic Drama",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.mk",
+   "nom": "FilmBox",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.mk",
+   "nom": "FilmBox Premium",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.mk",
+   "nom": "FilmBox Extra",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.mk",
+   "nom": "FilmBox Family",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.mk",
+   "nom": "FilmBox Action",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.mk",
+   "nom": "FilmBox Stars",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.mk",
+   "nom": "Viasat History",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.mk",
+   "nom": "Viasat Explore",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.mk",
+   "nom": "Viasat Nature",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.mk",
+   "nom": "National Geographic",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.mk",
+   "nom": "Nat Geo Wild",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.mk",
+   "nom": "Discovery Channel",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.mk",
+   "nom": "Discovery Science",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.mk",
+   "nom": "Investigation Discovery",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.mk",
+   "nom": "Animal Planet",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.mk",
+   "nom": "TLC",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.mk",
+   "nom": "History",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.mk",
+   "nom": "History 2",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.mk",
+   "nom": "BBC Earth",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.mk",
+   "nom": "Travel Channel",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.mk",
+   "nom": "Food Network",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.mk",
+   "nom": "24Kitchen",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.mk",
+   "nom": "Da Vinci",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.mk",
+   "nom": "Fishing & Hunting",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.mk",
+   "nom": "Auto Motor Sport",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.mk",
+   "nom": "Golf Channel",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.mk",
+   "nom": "Eurosport 1",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.mk",
+   "nom": "Eurosport 2",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.mk",
+   "nom": "Cartoon Network",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.mk",
+   "nom": "Cartoonito",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.mk",
+   "nom": "Boomerang",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.mk",
+   "nom": "Nickelodeon",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.mk",
+   "nom": "Nick Jr.",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.mk",
+   "nom": "Nicktoons",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.mk",
+   "nom": "Disney Channel",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.mk",
+   "nom": "Disney Junior",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.mk",
+   "nom": "Minimax",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.mk",
+   "nom": "JimJam",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.mk",
+   "nom": "Baby TV",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.mk",
+   "nom": "MTV",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.mk",
+   "nom": "Comedy Central",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.mk",
+   "nom": "CBS Reality",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.mk",
+   "nom": "E! Entertainment",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "Entertainment"
+   ]
+  },
+  {
+   "id": "SutelTV.mk",
+   "nom": "Sutel TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalkanMusicTV.mk",
+   "nom": "Balkan Music TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BALKAN MUSIC"
+   ]
+  },
+  {
+   "id": "FolkTV.mk",
+   "nom": "Folk TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Folk"
+   ]
+  },
+  {
+   "id": "MNetKids.mk",
+   "nom": "M-Net Kids",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVEdo.mk",
+   "nom": "TV Edo",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Edo"
+   ]
+  },
+  {
+   "id": "MNetInfo.mk",
+   "nom": "M-Net Info",
+   "categorie": "Macédoine du Nord › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarFolkTV.mk",
+   "nom": "Star Folk TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Star Folk"
+   ]
+  },
+  {
+   "id": "TVKanalVIS.mk",
+   "nom": "TV Kanal VIS",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal VIS"
+   ]
+  },
+  {
+   "id": "MNetSport.mk",
+   "nom": "M-Net Sport",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "general",
+   "alias": [
+    "NET SPORT HD"
+   ]
+  },
+  {
+   "id": "KohaTV.mk",
+   "nom": "Koha TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNOVA12.mk",
+   "nom": "TV NOVA 12",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nova 12"
+   ]
+  },
+  {
+   "id": "TVOrbis.mk",
+   "nom": "TV Orbis",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaSportPremiumM2.mk",
+   "nom": "Arena Sport Premium M2",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSportPremiumM1.mk",
+   "nom": "Arena Sport Premium M1",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "TVShenja.mk",
+   "nom": "TV Shenja",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV24.mk",
+   "nom": "TV 24",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpektraTV.mk",
+   "nom": "Spektra TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeraTV.mk",
+   "nom": "Tera TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPlus.mk",
+   "nom": "TVPlus",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV+"
+   ]
+  },
+  {
+   "id": "TVERA.mk",
+   "nom": "TV ERA",
+   "categorie": "Macédoine du Nord › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ERA TV"
+   ]
+  },
+  {
+   "id": "BBCFirst.mk",
+   "nom": "BBC First",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlus.mk",
+   "nom": "FilmBox Plus",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000.mk",
+   "nom": "TV 1000",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannel.mk",
+   "nom": "Star Channel",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX",
+    "FOX Channel"
+   ]
+  },
+  {
+   "id": "StarLife.mk",
+   "nom": "Star Life",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Life"
+   ]
+  },
+  {
+   "id": "StarMovies.mk",
+   "nom": "Star Movies",
+   "categorie": "Macédoine du Nord › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Movies"
+   ]
+  },
+  {
+   "id": "BTVVistinska.mk",
+   "nom": "B TV Vistinska",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtraTV.mk",
+   "nom": "Extra TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmAksion.mk",
+   "nom": "Film Aksion",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FolkKlubTV.mk",
+   "nom": "Folk Klub TV",
+   "categorie": "Macédoine du Nord › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FOLK CLUB TV",
+    "FOLK KLUB HD",
+    "FOLK CLUB HD"
+   ]
+  },
+  {
+   "id": "HugoTV.mk",
+   "nom": "Hugo TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Hugo"
+   ]
+  },
+  {
+   "id": "Hugo2.mk",
+   "nom": "Hugo 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Hugo 2",
+    "HUGO 2 TV",
+    "HUGO TV 2"
+   ]
+  },
+  {
+   "id": "INTVAvstralija.mk",
+   "nom": "INTV Avstralija",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "K3.mk",
+   "nom": "K3",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal21.mk",
+   "nom": "Kanal 21",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANAL 21 TV"
+   ]
+  },
+  {
+   "id": "KTVKavadarci.mk",
+   "nom": "KTV Kavadarci",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LeskovacTV.mk",
+   "nom": "Leskovac TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MakedonskaTV.mk",
+   "nom": "Makedonska TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaBitola.mk",
+   "nom": "Mega Bitola",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "O2Ohrid.mk",
+   "nom": "O2 Ohrid",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNova.mk",
+   "nom": "TV Nova",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nova TV"
+   ]
+  },
+  {
+   "id": "ArenaSport1.mk",
+   "nom": "Arena Sport 1",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport2.mk",
+   "nom": "Arena Sport 2",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport3.mk",
+   "nom": "Arena Sport 3",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport4.mk",
+   "nom": "Arena Sport 4",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport5.mk",
+   "nom": "Arena Sport 5",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport6.mk",
+   "nom": "Arena Sport 6",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport7.mk",
+   "nom": "Arena Sport 7",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport8.mk",
+   "nom": "Arena Sport 8",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport9.mk",
+   "nom": "Arena Sport 9",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport10.mk",
+   "nom": "Arena Sport 10",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "FolkPlus.mk",
+   "nom": "Folk Plus",
+   "categorie": "Macédoine du Nord › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "InTV.mk",
+   "nom": "InTV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAT IN TV"
+   ]
+  },
+  {
+   "id": "InTV1.mk",
+   "nom": "InTV 1",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InTV2.mk",
+   "nom": "InTV 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InTVAustralia.mk",
+   "nom": "InTV Australia",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INTV AVSRALIJA"
+   ]
+  },
+  {
+   "id": "Kanal5Plus.mk",
+   "nom": "Kanal 5 Plus",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPT1.mk",
+   "nom": "MPT 1",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPT2.mk",
+   "nom": "MPT 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPT3.mk",
+   "nom": "MPT 3",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkajFolk.mk",
+   "nom": "Skaj Folk",
+   "categorie": "Macédoine du Nord › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVHugo1.mk",
+   "nom": "TV Hugo 1",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 1",
+    "Hugo TV 1",
+    "HUGO 1 TV"
+   ]
+  },
+  {
+   "id": "TVHugo3.mk",
+   "nom": "TV Hugo 3",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 3"
+   ]
+  },
+  {
+   "id": "TVHugo4.mk",
+   "nom": "TV Hugo 4",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 4"
+   ]
+  },
+  {
+   "id": "TVHugo5.mk",
+   "nom": "TV Hugo 5",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 5"
+   ]
+  },
+  {
+   "id": "TVHugo6.mk",
+   "nom": "TV Hugo 6",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 6"
+   ]
+  },
+  {
+   "id": "TVHugo7.mk",
+   "nom": "TV Hugo 7",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 7"
+   ]
+  },
+  {
+   "id": "TVHugo8.mk",
+   "nom": "TV Hugo 8",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 8"
+   ]
+  },
+  {
+   "id": "TVHugo9.mk",
+   "nom": "TV Hugo 9",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 9"
+   ]
+  },
+  {
+   "id": "TVHugo10.mk",
+   "nom": "TV Hugo 10",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUGO 10"
+   ]
+  },
+  {
+   "id": "MTM.mk",
+   "nom": "MTM",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MTM TV"
+   ]
+  },
+  {
+   "id": "OTV.mk",
+   "nom": "OTV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmTriler.mk",
+   "nom": "Film Triler",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILM TRILLER"
+   ]
+  },
+  {
+   "id": "RTLPASSION.mk",
+   "nom": "RTL PASSION",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLCRIME.mk",
+   "nom": "RTL CRIME",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL2.mk",
+   "nom": "RTL 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARENA1X2.mk",
+   "nom": "ARENA 1X2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "SPORTTV3.mk",
+   "nom": "SPORT TV 3",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MK RS - SPORT TV 3",
+    "SPORT 3 HD",
+    "GOLD SPORT 3 RAW"
+   ]
+  },
+  {
+   "id": "SPORTTV2.mk",
+   "nom": "SPORT TV 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MK RS - SPORT TV 2"
+   ]
+  },
+  {
+   "id": "SPORTTV1.mk",
+   "nom": "SPORT TV 1",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MK RS - SPORT TV 1"
+   ]
+  },
+  {
+   "id": "GP1.mk",
+   "nom": "GP1",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DOMATV.mk",
+   "nom": "DOMA TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIVA.mk",
+   "nom": "DIVA",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV.mk",
+   "nom": "VTV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KITCHENTV.mk",
+   "nom": "KITCHEN TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Smile.mk",
+   "nom": "Smile",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizi.mk",
+   "nom": "Dizi",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CINESTARTVPREMIERE2.mk",
+   "nom": "CINESTAR TV PREMIERE 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR PRIEMIERE 2"
+   ]
+  },
+  {
+   "id": "SportKlubSpecial.mk",
+   "nom": "Sport Klub Special",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "SportKlub.mk",
+   "nom": "Sport Klub",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "MK RS - SPORT KLUB UHD"
+   ]
+  },
+  {
+   "id": "NickjrMaster.mk",
+   "nom": "Nickjr Master",
+   "categorie": "Macédoine du Nord › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZonaM1TV.mk",
+   "nom": "Zona M1 TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VistinskaTV.mk",
+   "nom": "Vistinska TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NasaRockTV.mk",
+   "nom": "Nasa Rock TV",
+   "categorie": "Macédoine du Nord › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NasaLoveTV.mk",
+   "nom": "Nasa Love TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarPlus.mk",
+   "nom": "Star Plus",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NasaCoolTV.mk",
+   "nom": "Nasa Cool TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FolkTV2.mk",
+   "nom": "Folk TV 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMBOXPlusFestival.mk",
+   "nom": "FILMBOX+ Festival",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMBOXPlusEmotion.mk",
+   "nom": "FILMBOX+ Emotion",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMBOXPlusLOVEAndCRIME.mk",
+   "nom": "FILMBOX+ LOVE&CRIME",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKino.mk",
+   "nom": "Viasat Kino",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatEpicDrama.mk",
+   "nom": "Viasat Epic Drama",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal8Kocani.mk",
+   "nom": "Kanal 8 Kocani",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cineplex.mk",
+   "nom": "Cineplex",
+   "categorie": "Macédoine du Nord › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaM4Premium.mk",
+   "nom": "Arena M4 Premium",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA PREMIUM 4",
+    "ARENA SPORT PREMIUM M4"
+   ]
+  },
+  {
+   "id": "ArenaM5Premium.mk",
+   "nom": "Arena M5 Premium",
+   "categorie": "Macédoine du Nord › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT PREMIUM M5"
+   ]
+  },
+  {
+   "id": "DMCTV.mk",
+   "nom": "DMC TV",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DMC"
+   ]
+  },
+  {
+   "id": "MNetHD.mk",
+   "nom": "M Net HD",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "M Netᴴᴰ"
+   ]
+  },
+  {
+   "id": "Sitel2.mk",
+   "nom": "Sitel 2",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAK SITEL 2 TV"
+   ]
+  },
+  {
+   "id": "Sitel3.mk",
+   "nom": "Sitel 3",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAK SITEL 3"
+   ]
+  },
+  {
+   "id": "MDoku.mk",
+   "nom": "M Doku",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Takcion.mk",
+   "nom": "Takcion",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TPrime1.mk",
+   "nom": "TPrime 1",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Gostivar.mk",
+   "nom": "TV2 Gostivar",
+   "categorie": "Macédoine du Nord › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

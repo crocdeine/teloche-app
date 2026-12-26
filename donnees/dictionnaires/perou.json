@@ -1,0 +1,1850 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "PE",
+ "nom": "Pérou",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Pérou, Wikipédia)"
+ ],
+ "explication": "Chaînes péruviennes. Une ligne est cherchée ici quand sa liste porte « PE », « PER » ou « PERU ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "movistar",
+   "nom": "Movistar Deportes"
+  },
+  {
+   "id": "liga1",
+   "nom": "Liga 1 Max"
+  },
+  {
+   "id": "best-cable",
+   "nom": "Best Cable"
+  },
+  {
+   "id": "directv",
+   "nom": "DirecTV Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "AmericaTV.pe",
+   "nom": "América TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "America Television",
+    "America TV Peru",
+    "América"
+   ]
+  },
+  {
+   "id": "ATV.pe",
+   "nom": "ATV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVPlus.pe",
+   "nom": "ATV+",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV Plus"
+   ]
+  },
+  {
+   "id": "Panamericana.pe",
+   "nom": "Panamericana",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Panamericana Televisión",
+    "PanamericanaTV"
+   ]
+  },
+  {
+   "id": "Latina.pe",
+   "nom": "Latina",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latina Televisión",
+    "Frecuencia Latina",
+    "Latina TV",
+    "Latina Opc. 1",
+    "Latina Opc. 2",
+    "LATINA PERU",
+    "LATINA OPC. 3",
+    "LATINA LIGA 1",
+    "LATINARU",
+    "PERU L LATINA HD"
+   ]
+  },
+  {
+   "id": "TVPeru.pe",
+   "nom": "TV Perú",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Peru",
+    "TVrú",
+    "Tv Peru ˢ"
+   ]
+  },
+  {
+   "id": "Willax.pe",
+   "nom": "Willax",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Willax TV"
+   ]
+  },
+  {
+   "id": "Exitosa.pe",
+   "nom": "Exitosa",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Exitosa TV",
+    "EXITOSA TV PERU",
+    "LATIN EXITOSA TV PERU",
+    "Exitosa ᴴᴰ PER"
+   ]
+  },
+  {
+   "id": "PeruMagico.pe",
+   "nom": "Perú Mágico",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Peru Magico"
+   ]
+  },
+  {
+   "id": "CapitalTV.pe",
+   "nom": "Capital TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalN.pe",
+   "nom": "Canal N",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "Canal N ˢ"
+   ]
+  },
+  {
+   "id": "RPP.pe",
+   "nom": "RPP",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "RPP TV",
+    "RPP PY"
+   ]
+  },
+  {
+   "id": "MovistarDeportes.pe",
+   "nom": "Movistar Deportes",
+   "categorie": "Pérou › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes Peru",
+    "MOVISTAR DEPORTES LIGA 1",
+    "MOVISTAR DEPORTES #2"
+   ]
+  },
+  {
+   "id": "Liga1Max.pe",
+   "nom": "Liga 1 Max",
+   "categorie": "Pérou › Sport",
+   "bouquet": "liga1",
+   "alias": [
+    "L1 Max",
+    "LIGA 1 MAX LIGA 1"
+   ]
+  },
+  {
+   "id": "GolPeru.pe",
+   "nom": "GolPerú",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Gol Peru",
+    "GolPeru",
+    "GOL PERU OPC 1",
+    "GOLRU LIGA 1",
+    "GOL RU",
+    "PERU L GOL PERU"
+   ]
+  },
+  {
+   "id": "PlusTVLife.pe",
+   "nom": "+Plus TV Life",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalIPe.pe",
+   "nom": "Canal IPe",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IPe"
+   ]
+  },
+  {
+   "id": "ATVSur.pe",
+   "nom": "ATV Sur",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cultura24.pe",
+   "nom": "Cultura24",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cultura 24 TV"
+   ]
+  },
+  {
+   "id": "TVPeruNoticias.pe",
+   "nom": "TVPerú Noticias",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "TVrú Noticias"
+   ]
+  },
+  {
+   "id": "KaribenaTV.pe",
+   "nom": "Karibeña TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Karibeña"
+   ]
+  },
+  {
+   "id": "PBOTV.pe",
+   "nom": "PBO TV",
+   "categorie": "Pérou › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "VivaTV.pe",
+   "nom": "Viva TV (Perú)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Viva TV",
+    "Viva Perú TV"
+   ]
+  },
+  {
+   "id": "BestCableMusic.pe",
+   "nom": "Best Cable Music",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "best-cable"
+  },
+  {
+   "id": "MonterricoTV.pe",
+   "nom": "Monterrico TV",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Monterrico Hipódromo",
+    "HIPODROMO MONTERRICO"
+   ]
+  },
+  {
+   "id": "TeleColorYurimaguas.pe",
+   "nom": "TeleColor (Yurimaguas)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaAltomayo.pe",
+   "nom": "Vía Altomayo",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIA TV Alto Mayo"
+   ]
+  },
+  {
+   "id": "OvacionTV.pe",
+   "nom": "Ovación TV",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Ovación"
+   ]
+  },
+  {
+   "id": "GlobalPeru.pe",
+   "nom": "Global TV (Perú)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Global TV",
+    "Global",
+    "Global ˢ"
+   ]
+  },
+  {
+   "id": "TopLatinoTV.pe",
+   "nom": "Top Latino TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Top Latino"
+   ]
+  },
+  {
+   "id": "USMPTV.pe",
+   "nom": "USMP TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "USMP Musica"
+   ]
+  },
+  {
+   "id": "LaTelePeru.pe",
+   "nom": "La Tele (Perú)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La Tele",
+    "LA TELE #2"
+   ]
+  },
+  {
+   "id": "Liga1.pe",
+   "nom": "Liga 1",
+   "categorie": "Pérou › Sport",
+   "bouquet": "liga1",
+   "alias": [
+    "Peru Liga 1",
+    "LIGA PERU"
+   ]
+  },
+  {
+   "id": "AsiriTV.pe",
+   "nom": "Asiri TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AsiriTV Lima"
+   ]
+  },
+  {
+   "id": "BHTV.pe",
+   "nom": "BHTV (Lima)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BHTV"
+   ]
+  },
+  {
+   "id": "CNCCajamarca.pe",
+   "nom": "CNC Señal Digital",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "CNC (Cajamarca)",
+    "CNC (Cajamarca) TV"
+   ]
+  },
+  {
+   "id": "CreoTVCajamarca.pe",
+   "nom": "Creo TV (Cajamarca)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GeniosTV.pe",
+   "nom": "Genios TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Genios TV (Moyobamba)"
+   ]
+  },
+  {
+   "id": "IdentidadTV.pe",
+   "nom": "Identidad TV",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "IDENTIDAD TV (CHANCHAMAYO)"
+   ]
+  },
+  {
+   "id": "ImpactoCajamarca.pe",
+   "nom": "Impacto Televisión (Cajamarca)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaAbeja.pe",
+   "nom": "La Abeja",
+   "categorie": "Pérou › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLaLuz.pe",
+   "nom": "TV La Luz",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La Luz TV"
+   ]
+  },
+  {
+   "id": "SelvaTVRioja.pe",
+   "nom": "Selva TV (Rioja)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La Selva Televisión (Rioja)"
+   ]
+  },
+  {
+   "id": "LotPlusTV.pe",
+   "nom": "LotPlus TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LotPlus TV (Piura)"
+   ]
+  },
+  {
+   "id": "MasterTVMoyobamba.pe",
+   "nom": "Máster Televisión (Moyobamba)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Master TV Moyobamba"
+   ]
+  },
+  {
+   "id": "MegaTVArequipa.pe",
+   "nom": "Mega TV (Arequipa)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVNorSelva.pe",
+   "nom": "RTV Nor Selva",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NorSelva RTV (Rioja)",
+    "NOR SELVA TV HDD"
+   ]
+  },
+  {
+   "id": "PaxTV.pe",
+   "nom": "Pax TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pax TV Lima"
+   ]
+  },
+  {
+   "id": "QTTelevision.pe",
+   "nom": "QT Televisión",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "QT Televisión (Cuzco)",
+    "QT TELEVISION (PUCALLPA)"
+   ]
+  },
+  {
+   "id": "RNTelevision.pe",
+   "nom": "RN Televisión",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "RN Televisión (Yurimaguas)"
+   ]
+  },
+  {
+   "id": "SuperCanalYurimaguas.pe",
+   "nom": "Super Canal (Yurimaguas)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tele2000.pe",
+   "nom": "Tele 2000",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tele2000 (Ayacucho)"
+   ]
+  },
+  {
+   "id": "TelevisionTarapoto.pe",
+   "nom": "Televisión Tarapoto",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TPTO TV (Tarapoto)"
+   ]
+  },
+  {
+   "id": "TropicalTV.pe",
+   "nom": "Tropical TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tropical TV (Puerto Maldonado)",
+    "TROPICAL TV (HUARAZ)",
+    "AMP TROPICAL"
+   ]
+  },
+  {
+   "id": "UnitelHuancayo.pe",
+   "nom": "Unitel TV Huancayo",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Unitel (Huancayo)"
+   ]
+  },
+  {
+   "id": "VisionNoticiasPeru.pe",
+   "nom": "Visión Noticias Perú",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "Visión Noticias VNP",
+    "VISIÓN NOTICIAS PERÚ (VNP)",
+    "VISION NOTICIASRU (VNP)"
+   ]
+  },
+  {
+   "id": "VZTV.pe",
+   "nom": "VZ TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VZ TV Digital"
+   ]
+  },
+  {
+   "id": "Nativa.pe",
+   "nom": "Nativa",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nativa TV",
+    "Nativa Televisión",
+    "NATIVA TV Cable",
+    "NATIVA +",
+    "NATIVA + (CHANCHAMAYO)"
+   ]
+  },
+  {
+   "id": "RadioNacionalTV.pe",
+   "nom": "Radio Nacional TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NacionalTV",
+    "NACIONAL TV (MOYOBAMBA)"
+   ]
+  },
+  {
+   "id": "LatinaNoticias247.pe",
+   "nom": "Latina Noticias 24/7",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "Latina Noticias"
+   ]
+  },
+  {
+   "id": "AutenticaTV.pe",
+   "nom": "Auténtica TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Conecta2TV.pe",
+   "nom": "Conecta2 TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Conecta2TV (Lima)",
+    "Conecta2",
+    "CONECTAD2",
+    "CONECTAD2 (CUZCO)"
+   ]
+  },
+  {
+   "id": "CTC.pe",
+   "nom": "CTC Canal de los Cusqueños",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKTeVe.pe",
+   "nom": "OK TeVe",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OK TeVe (Yurimaguas)"
+   ]
+  },
+  {
+   "id": "PucallpaTelevision.pe",
+   "nom": "Pucallpa Televisión",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pucallpa TV",
+    "PUCALLPA TV (PUCALLPA)",
+    "Pucallpa) SDT"
+   ]
+  },
+  {
+   "id": "RWTelevision.pe",
+   "nom": "RW Televisión",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RW Televisión (Tarapoto)"
+   ]
+  },
+  {
+   "id": "TelesurCamana.pe",
+   "nom": "Telesur (Camaná)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelesurIlo.pe",
+   "nom": "Telesur (Ilo)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSistemasCusco.pe",
+   "nom": "TV Sistemas Cusco Perú",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Sistemas Cuzco (Cuzco)"
+   ]
+  },
+  {
+   "id": "CharapaTV.pe",
+   "nom": "Charapa TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CharapaTV (Pucallpa)"
+   ]
+  },
+  {
+   "id": "MaticesTV.pe",
+   "nom": "Matices TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MaticesTV (Cañete)"
+   ]
+  },
+  {
+   "id": "YATVUcayali.pe",
+   "nom": "YA TV Ucayali",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Millenium 49 TV (Pucallpa)"
+   ]
+  },
+  {
+   "id": "Quillavision.pe",
+   "nom": "Quillavisión TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Quillavision (Cuzco)"
+   ]
+  },
+  {
+   "id": "RiberenaTV.pe",
+   "nom": "Ribereña TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ribereña TV (Bellavista)"
+   ]
+  },
+  {
+   "id": "Canal8Catacaos.pe",
+   "nom": "Canal 8 (Catacaos)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AgroTVPeru.pe",
+   "nom": "Agro TV (Perú)",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IntuitivaTV.pe",
+   "nom": "Intuitiva TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SelvaMiaTV.pe",
+   "nom": "Selva Mía TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SelvaMía TV (Aguaytía)"
+   ]
+  },
+  {
+   "id": "SolStereoTV.pe",
+   "nom": "Sol Stereo TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sol Stereo TV (Casma)"
+   ]
+  },
+  {
+   "id": "UnicentroTV.pe",
+   "nom": "Unicentro TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MiMusicaPeru.pe",
+   "nom": "Mi Musica Peru",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AgroTV.pe",
+   "nom": "Agro TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XTVChachapoyas.pe",
+   "nom": "X TV Chachapoyas",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SanjuaneraTV.pe",
+   "nom": "SanjuaneraTV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SANJUANERA"
+   ]
+  },
+  {
+   "id": "RadioSanBorjaTV.pe",
+   "nom": "Radio San Borja TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PiuraTV.pe",
+   "nom": "PiuraTV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeruvianRadioTV.pe",
+   "nom": "PeruvianRadio TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NazarenasTV.pe",
+   "nom": "Nazarenas TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVMasAncash.pe",
+   "nom": "MTV Mas Ancash",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ModaHuancayoTV.pe",
+   "nom": "Moda Huancayo TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LimaLive.pe",
+   "nom": "LimaLive",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LIMA LIVE TV"
+   ]
+  },
+  {
+   "id": "KoraTV.pe",
+   "nom": "Kora TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KORA TV (Pucallpa)"
+   ]
+  },
+  {
+   "id": "JNETV.pe",
+   "nom": "JNE TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HatunTV.pe",
+   "nom": "Hatun TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChicosIPe.pe",
+   "nom": "Chicos IPe",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BestCableMasCumbia.pe",
+   "nom": "Best Cable Mas Cumbia",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "best-cable"
+  },
+  {
+   "id": "BethelTV.pe",
+   "nom": "Bethel TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bethel"
+   ]
+  },
+  {
+   "id": "WayraTV.pe",
+   "nom": "Wayra TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UranioTV.pe",
+   "nom": "Uranio TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBellaAsuncion.pe",
+   "nom": "TV Bella Asuncion",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bella Asunción TV"
+   ]
+  },
+  {
+   "id": "Teleselva.pe",
+   "nom": "Teleselva",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperCanal.pe",
+   "nom": "Super Canal",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RSelvaTV.pe",
+   "nom": "RSelvaTV",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "RSELVA",
+    "RSelvaTV (Tarapoto)"
+   ]
+  },
+  {
+   "id": "ONDADIGITAL.pe",
+   "nom": "ONDA DIGITAL",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CadenaTV.pe",
+   "nom": "Cadena TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VivaTVYurimaguas.pe",
+   "nom": "Viva TV Yurimaguas",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VamisaTV.pe",
+   "nom": "VamisaTV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VAMISATV (LIMA)"
+   ]
+  },
+  {
+   "id": "TVPeruInternacional.pe",
+   "nom": "TV Peru Internacional",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPeruanisima.pe",
+   "nom": "TV Peruanisima",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPalmeras.pe",
+   "nom": "TV Palmeras",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVTotalYurimaguas.pe",
+   "nom": "RTV Total Yurimaguas",
+   "categorie": "Pérou › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegionTVCallao.pe",
+   "nom": "Region TV Callao",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaTVTarapoto.pe",
+   "nom": "Mega TV Tarapoto",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaTVJaen.pe",
+   "nom": "Mega TV Jaen",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HuachoPeruTV.pe",
+   "nom": "Huacho Peru TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hoynet.pe",
+   "nom": "Hoynet",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CreoTV.pe",
+   "nom": "CreoTV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CREOTV (ICA)"
+   ]
+  },
+  {
+   "id": "SenalPeruTV.pe",
+   "nom": "Senal Peru TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SEÑAL PERÚ"
+   ]
+  },
+  {
+   "id": "CajamarcaTV.pe",
+   "nom": "Cajamarca TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BestCableSportsPeru.pe",
+   "nom": "Best Cable Sports Peru",
+   "categorie": "Pérou › Sport",
+   "bouquet": "best-cable"
+  },
+  {
+   "id": "BestCablePeru.pe",
+   "nom": "Best Cable Peru",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "best-cable"
+  },
+  {
+   "id": "MovistarPlus.pe",
+   "nom": "Movistar Plus",
+   "categorie": "Pérou › Divertissement",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Plus TV"
+   ]
+  },
+  {
+   "id": "CNCTV.pe",
+   "nom": "CNC TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExitosaNoticias.pe",
+   "nom": "Exitosa Noticias",
+   "categorie": "Pérou › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Magico.pe",
+   "nom": "Mágico",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN PERU MAGICO A"
+   ]
+  },
+  {
+   "id": "WillaxTV2.pe",
+   "nom": "Willax TV 2",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Willax TV OPC 02."
+   ]
+  },
+  {
+   "id": "AndesTelevision.pe",
+   "nom": "Andes Televisión",
+   "categorie": "Pérou › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ANDES TELEVISION (SICUSANI)"
+   ]
+  },
+  {
+   "id": "BellaAbanquinaTV.pe",
+   "nom": "Bella Abanquina TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNCDigital.pe",
+   "nom": "CNC Digital",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CNC DIGITAL (IQUITOS)",
+    "CNC IQUITOS (TUMBES)"
+   ]
+  },
+  {
+   "id": "ControversiaTV.pe",
+   "nom": "Controversia TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Controversia TV (Moyobamba)"
+   ]
+  },
+  {
+   "id": "DiarioHechicera.pe",
+   "nom": "Diario Hechicera",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DIARIO HECHICERA (TUMBES)"
+   ]
+  },
+  {
+   "id": "Expresion.pe",
+   "nom": "Expresión",
+   "categorie": "Pérou › Information",
+   "bouquet": "general",
+   "alias": [
+    "Expresion TV",
+    "EXPRESION (TACNA)"
+   ]
+  },
+  {
+   "id": "ImperialTelevision.pe",
+   "nom": "Imperial Televisión",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMPERIAL TELEVISION (HUANCAYO)"
+   ]
+  },
+  {
+   "id": "Inkavision.pe",
+   "nom": "Inkavisión",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MasterTV.pe",
+   "nom": "Master TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlaneaTV.pe",
+   "nom": "Planea TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PLANEA TV (LIMA)"
+   ]
+  },
+  {
+   "id": "RadioTvJuanjui.pe",
+   "nom": "Radio Tv Juanjuí",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sistema1.pe",
+   "nom": "Sistema 1",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SISTEMA 1 (HUARAZ)"
+   ]
+  },
+  {
+   "id": "Telecanal.pe",
+   "nom": "Telecanal",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TumpisTV.pe",
+   "nom": "Tumpis TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TUMPIS TV (TUMBES)",
+    "TUMPIS TV (LIMA)"
+   ]
+  },
+  {
+   "id": "TVenLinea.pe",
+   "nom": "TVenLinea",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVenLinea (Cuzco)"
+   ]
+  },
+  {
+   "id": "CableNetworkTV.pe",
+   "nom": "Cable Network TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CABLE NETWORD TV"
+   ]
+  },
+  {
+   "id": "CMDTelevision.pe",
+   "nom": "CMD Televisión",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTC2.pe",
+   "nom": "CTC",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMJ.pe",
+   "nom": "DMJ",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESPNPeru.pe",
+   "nom": "ESPN Perú",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "JN19TV.pe",
+   "nom": "JN 19 TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JN19 TV (HUARAZ)"
+   ]
+  },
+  {
+   "id": "La5ta.pe",
+   "nom": "La 5ta",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La 5ta TV",
+    "LA 5TA TV (YURIMAGUAS)"
+   ]
+  },
+  {
+   "id": "MegaTV.pe",
+   "nom": "Mega TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OmegaTV.pe",
+   "nom": "Omega TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OMEGA TV (YURIMAGUAS)"
+   ]
+  },
+  {
+   "id": "QosqoTimes.pe",
+   "nom": "Qosqo Times",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "QOSQO TIMES TV",
+    "QOSQO TIMES TV (CUZCO)"
+   ]
+  },
+  {
+   "id": "RadioTropical.pe",
+   "nom": "Radio Tropical",
+   "categorie": "Pérou › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RADIO TROPICAL TV"
+   ]
+  },
+  {
+   "id": "RadioInkaTV.pe",
+   "nom": "Radio Inka TV",
+   "categorie": "Pérou › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RadioInka",
+    "RadioInka (Abancay)"
+   ]
+  },
+  {
+   "id": "ReddeComunicacionRegional.pe",
+   "nom": "Red de Comunicación Regional",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Red de Comunicación Regional (RCR)"
+   ]
+  },
+  {
+   "id": "RegionTV.pe",
+   "nom": "Región TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroPlus2.pe",
+   "nom": "Retro Plus 2",
+   "categorie": "Pérou › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroPlus3.pe",
+   "nom": "Retro Plus 3",
+   "categorie": "Pérou › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVTotal.pe",
+   "nom": "RTV Total",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telelima.pe",
+   "nom": "Telelima",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telelima TV",
+    "TELELIMA TV (LIMA)"
+   ]
+  },
+  {
+   "id": "TopFMTV.pe",
+   "nom": "Top FM TV",
+   "categorie": "Pérou › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TOP FM TV (ATALAYA)"
+   ]
+  },
+  {
+   "id": "UCITV.pe",
+   "nom": "UCI TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UCI"
+   ]
+  },
+  {
+   "id": "VNP.pe",
+   "nom": "VNP",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VNP TV"
+   ]
+  },
+  {
+   "id": "FoxSports1.pe",
+   "nom": "Fox Sports 1",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZooMoo.pe",
+   "nom": "ZooMoo",
+   "categorie": "Pérou › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryKids.pe",
+   "nom": "Discovery Kids",
+   "categorie": "Pérou › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.pe",
+   "nom": "HGTV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalD.pe",
+   "nom": "Kanal D",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemundo.pe",
+   "nom": "Telemundo",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMovies.pe",
+   "nom": "Sony Movies",
+   "categorie": "Pérou › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1.pe",
+   "nom": "TV1",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV1 (CUZCO)"
+   ]
+  },
+  {
+   "id": "SanBorjaTV.pe",
+   "nom": "San Borja TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalMiFibra.pe",
+   "nom": "Canal Mi Fibra",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntaresTV.pe",
+   "nom": "Antares TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WILLAXTVLiga1.pe",
+   "nom": "WILLAX TV Liga 1",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvfacesOnline.pe",
+   "nom": "Tvfaces Online",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVruInternacional.pe",
+   "nom": "TVrú Internacional",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVruanisima.pe",
+   "nom": "TVruanísima",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopMixTV.pe",
+   "nom": "Top Mix TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StereoTV.pe",
+   "nom": "Stereo TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STEREO TV (PERU)"
+   ]
+  },
+  {
+   "id": "RadioTVTurboMIX.pe",
+   "nom": "RadioTV Turbo MIX",
+   "categorie": "Pérou › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RadioTV Turbo MIX (Yurimaguas)"
+   ]
+  },
+  {
+   "id": "QTTVDigital.pe",
+   "nom": "QT TV Digital",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Primavera15Radiotelevision.pe",
+   "nom": "Primavera 15 Radiotelevisión",
+   "categorie": "Pérou › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetaTVBagua.pe",
+   "nom": "Planeta TV Bagua",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NCTVLima.pe",
+   "nom": "NC TV Lima",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HuachoruTV.pe",
+   "nom": "Huachorú TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GOLTVLiga1.pe",
+   "nom": "GOLTV Liga 1",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalRUANISIMATV.pe",
+   "nom": "CanalRUANISIMA TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTVSports2.pe",
+   "nom": "DTV Sports 2",
+   "categorie": "Pérou › Sport",
+   "bouquet": "directv"
+  },
+  {
+   "id": "DTVSports1.pe",
+   "nom": "DTV Sports 1",
+   "categorie": "Pérou › Sport",
+   "bouquet": "directv"
+  },
+  {
+   "id": "DTVSportsPlus.pe",
+   "nom": "DTV Sports Plus",
+   "categorie": "Pérou › Sport",
+   "bouquet": "directv"
+  },
+  {
+   "id": "Odtv2.pe",
+   "nom": "Odtv 2",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Odtv.pe",
+   "nom": "Odtv",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UnitelCanal27.pe",
+   "nom": "Unitel Canal 27",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UcayalinaTV.pe",
+   "nom": "Ucayalina TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVHuacho.pe",
+   "nom": "TV Huacho",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SolarTV.pe",
+   "nom": "Solar TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVLibertad.pe",
+   "nom": "RTV Libertad",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telenostalgia.pe",
+   "nom": "Telenostalgia",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMAndARTS.pe",
+   "nom": "FILM&ARTS",
+   "categorie": "Pérou › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antena3.pe",
+   "nom": "Antena 3",
+   "categorie": "Pérou › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalNorselva.pe",
+   "nom": "Canal Norselva",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DirectvSports2.pe",
+   "nom": "Directv Sports 2",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DIRECTV SPORTS 2 PERU"
+   ]
+  },
+  {
+   "id": "MPlusDeportes.pe",
+   "nom": "M+ Deportes",
+   "categorie": "Pérou › Sport",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "PlusCUMBIATV.pe",
+   "nom": "+CUMBIA TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tvpe.pe",
+   "nom": "Tvpe",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Futbol.pe",
+   "nom": "Fútbol",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FÚTBOL PERU"
+   ]
+  },
+  {
+   "id": "ECOTV.pe",
+   "nom": "ECO TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MittosTV.pe",
+   "nom": "Mittos TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MITTOS TV (CHACHAPOYAS)"
+   ]
+  },
+  {
+   "id": "VIATV.pe",
+   "nom": "VIA TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CablePeruTV.pe",
+   "nom": "Cable Perú TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CABLE PERÚ TV (LIMA)"
+   ]
+  },
+  {
+   "id": "UsilTelevision.pe",
+   "nom": "Usil Televisión",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvnpVision.pe",
+   "nom": "Tvnp Visión",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TacalaTV.pe",
+   "nom": "Tacala TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrivuTVLima.pe",
+   "nom": "Trivu TV Lima",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRIVU TV LIMA (PERU)"
+   ]
+  },
+  {
+   "id": "TVCanalVisionNoticias.pe",
+   "nom": "TV Canal Visión Noticias",
+   "categorie": "Pérou › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalMatices.pe",
+   "nom": "Canal Matices",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL MATICES (DEPORTES)"
+   ]
+  },
+  {
+   "id": "SatipoNativaTV.pe",
+   "nom": "Satipo Nativa TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevisionCPNCable.pe",
+   "nom": "Televisión CPN Cable",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMJCuzcoTV.pe",
+   "nom": "DMJ Cuzco TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DMJ (CUZCO)",
+    "DMJ CUZCO TV (HUARAZ)"
+   ]
+  },
+  {
+   "id": "CanalTVPeruInternacional.pe",
+   "nom": "Canal TV Perú Internacional",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalRTVLibertadYurimaguas.pe",
+   "nom": "Canal RTV Libertad Yurimaguas",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OndaDigitalRadioTV.pe",
+   "nom": "Onda Digital Radio TV",
+   "categorie": "Pérou › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AVPlusTV.pe",
+   "nom": "AV+ TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AV+ TV (LIMA)"
+   ]
+  },
+  {
+   "id": "Primavera15.pe",
+   "nom": "Primavera 15",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PRIMAVERA 15 RADIOTELEVISION (MOQUEGUA)"
+   ]
+  },
+  {
+   "id": "MovistarTV.pe",
+   "nom": "Movistar TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "MetropolitanadelCuzco.pe",
+   "nom": "Metropolitana del Cuzco",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "METROPOLITANA DEL CUZCO (CCTVRADIO)"
+   ]
+  },
+  {
+   "id": "MasterTVTarapoto.pe",
+   "nom": "Master TV Tarapoto",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImpactoTV.pe",
+   "nom": "Impacto TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ContactoDeportivo.pe",
+   "nom": "Contacto Deportivo",
+   "categorie": "Pérou › Sport",
+   "bouquet": "general",
+   "alias": [
+    "CONTACTO DEPORTIVO FUTBOL (DIRECTV)",
+    "CONTACTO DEPORTIVO FUTBOL (MOYOBAMBA)"
+   ]
+  },
+  {
+   "id": "BestCableSports.pe",
+   "nom": "Best Cable Sports",
+   "categorie": "Pérou › Sport",
+   "bouquet": "best-cable",
+   "alias": [
+    "BEST CABLE SPORTSRU"
+   ]
+  },
+  {
+   "id": "BestCable.pe",
+   "nom": "Best Cable",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "best-cable",
+   "alias": [
+    "BEST CABLERU",
+    "BEST CABLE (HATUNTV)"
+   ]
+  },
+  {
+   "id": "RTV.pe",
+   "nom": "RTV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVNoticias.pe",
+   "nom": "ATV Noticias",
+   "categorie": "Pérou › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmazonasTV.pe",
+   "nom": "Amazonas TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Amazonas)"
+   ]
+  },
+  {
+   "id": "Canal8Lima.pe",
+   "nom": "Canal 8 Lima",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal8Tacna.pe",
+   "nom": "Canal 8 Tacna",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UrbanoTV.pe",
+   "nom": "Urbano TV",
+   "categorie": "Pérou › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "SV",
+ "nom": "Salvador",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Salvador. Une ligne est cherchée ici quand sa liste porte « SV » ou « SALVADOR ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "WOWTV.sv",
+   "nom": "WOW TV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegavisionCanal21.sv",
+   "nom": "Megavision Canal 21",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEGAVISION CANAL 21 OPC #1"
+   ]
+  },
+  {
+   "id": "MegavisionCanal19.sv",
+   "nom": "Megavision Canal 19",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEGAVISION CANAL 19 OPC #2",
+    "EL SALVADOR MEGAVISION CANAL 19",
+    "70WCANAL19ESASTARONE"
+   ]
+  },
+  {
+   "id": "Canal6.sv",
+   "nom": "Canal 6",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 6 OPC #2",
+    "CANAL 6 OPC #1",
+    "SV 6",
+    "SLV 6 EL SALVADOR"
+   ]
+  },
+  {
+   "id": "Canal2.sv",
+   "nom": "Canal 2",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 2 OPC #2",
+    "SV 2"
+   ]
+  },
+  {
+   "id": "Canal12.sv",
+   "nom": "Canal 12",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 12 OPC #1",
+    "SV 12 VA CON VOS"
+   ]
+  },
+  {
+   "id": "Canal10.sv",
+   "nom": "Canal 10",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EL SALVADOR CANAL 10",
+    "SV 10",
+    "SLV TVES CANAL 10 OPC #2",
+    "Tves Canal 10",
+    "TVES CANAL 10 [SL]"
+   ]
+  },
+  {
+   "id": "TaberTV.sv",
+   "nom": "TaberTV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOCanal23.sv",
+   "nom": "TVO Canal 23",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EL SALVADOR CANAL 23"
+   ]
+  },
+  {
+   "id": "OrbitaTV.sv",
+   "nom": "Orbita TV",
+   "categorie": "Salvador › Info",
+   "bouquet": "general",
+   "alias": [
+    "Orbita TV Canal 25 HD SV"
+   ]
+  },
+  {
+   "id": "Canal4.sv",
+   "nom": "Canal 4",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SV 4"
+   ]
+  },
+  {
+   "id": "ES24.sv",
+   "nom": "ES24",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EL SALVADOR 24",
+    "EL SALVADOR 24 FHD (S)",
+    "LATIN ES24 ELSALVADORE24"
+   ]
+  },
+  {
+   "id": "Tooncast.sv",
+   "nom": "Tooncast",
+   "categorie": "Salvador › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal19.sv",
+   "nom": "Canal 19",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AwapaSportsSV.sv",
+   "nom": "Awapa Sports SV",
+   "categorie": "Salvador › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal19MegavisionSV.sv",
+   "nom": "Canal 19 Megavision SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal19SV.sv",
+   "nom": "Canal 19 SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal21SV.sv",
+   "nom": "Canal 21 SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal3SV.sv",
+   "nom": "Canal 3 SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SV 3"
+   ]
+  },
+  {
+   "id": "CanalMegavisionSV.sv",
+   "nom": "Canal Megavision SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElimTVSV.sv",
+   "nom": "Elim TV SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTaberSV.sv",
+   "nom": "Canal Taber SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTVCASV.sv",
+   "nom": "Canal TVCA SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTVMSV.sv",
+   "nom": "Canal TVM SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WTVM25ESASTARONE"
+   ]
+  },
+  {
+   "id": "CanalTVR25SV.sv",
+   "nom": "Canal TVR 25 SV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal6ElSalvador.sv",
+   "nom": "Canal 6 El Salvador",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCSPlusTV.sv",
+   "nom": "TCS Plus TV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TCS Plus",
+    "SLV TCS+ OPC #2",
+    "TCS Plus TV SLV"
+   ]
+  },
+  {
+   "id": "TVGAmerica.sv",
+   "nom": "TVG América",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal6SLV.sv",
+   "nom": "Canal 6 SLV",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tutv.sv",
+   "nom": "Tutv",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SV TUTV [HD]",
+    "SLV TUTV CANAL 11 OPC# 1",
+    "Canal 11 TuTV",
+    "SV Canal 11 TuTV",
+    "TUTV Canal 11"
+   ]
+  },
+  {
+   "id": "TVLeondeJuda.sv",
+   "nom": "TV León de Judá",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SV TV León de Judá"
+   ]
+  },
+  {
+   "id": "TVGetsemani.sv",
+   "nom": "TV Getsemaní",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SV  TV Getsemaní"
+   ]
+  },
+  {
+   "id": "FoxSportsElSalvador.sv",
+   "nom": "Fox Sports El Salvador",
+   "categorie": "Salvador › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Catv.sv",
+   "nom": "Catv",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tabertv17.sv",
+   "nom": "Tabertv 17",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NuevoTiempo.sv",
+   "nom": "Nuevo Tiempo",
+   "categorie": "Salvador › Religion",
+   "bouquet": "general",
+   "alias": [
+    "PA NUEVO TIEMPO HD"
+   ]
+  },
+  {
+   "id": "TastemadeenEspanol.sv",
+   "nom": "Tastemade en Espanol",
+   "categorie": "Salvador › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CHL TASTEMADE EN ESPANOL FHD",
+    "PA TASTEMADE EN ESPANOL HD"
+   ]
+  },
+  {
+   "id": "TeleElSalvador.sv",
+   "nom": "Tele El Salvador",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN TELE EL SALVADOR",
+    "LATIN TELE EL SALVADOR S",
+    "TELE EL SALVADOR FHD (S)"
+   ]
+  },
+  {
+   "id": "TVOriente.sv",
+   "nom": "TV Oriente",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WTVORIENTEESASTARONE"
+   ]
+  },
+  {
+   "id": "VTVCanal35.sv",
+   "nom": "VTV Canal 35",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WVTVCANAL35ESASTARONE"
+   ]
+  },
+  {
+   "id": "ElCamino.sv",
+   "nom": "El Camino",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "El Camino SV"
+   ]
+  },
+  {
+   "id": "UCL.sv",
+   "nom": "UCL",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EL SALVADOR UCL",
+    "SV UCL"
+   ]
+  },
+  {
+   "id": "AsambleaLegislativa.sv",
+   "nom": "Asamblea Legislativa",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Legislative Assembly Salvador SV"
+   ]
+  },
+  {
+   "id": "LSVCasaManana.sv",
+   "nom": "LSV Casa Mañana",
+   "categorie": "Salvador › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

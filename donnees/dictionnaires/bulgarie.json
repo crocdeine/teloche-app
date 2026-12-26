@@ -1,0 +1,1945 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "BG",
+ "nom": "Bulgarie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Bulgarie, Wikipédia)"
+ ],
+ "explication": "Chaînes de Bulgarie : BNT, bTV, Nova, Diema, Max Sport. Une ligne est cherchée ici quand le pays de sa liste est la Bulgarie (« BG| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "diema-xtra",
+   "nom": "Diema Xtra"
+  },
+  {
+   "id": "max-sport",
+   "nom": "Max Sport"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "nova-sport",
+   "nom": "Nova Sport"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "BNT1.bg",
+   "nom": "BNT 1",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BNT1",
+    "BNT"
+   ]
+  },
+  {
+   "id": "BNT2.bg",
+   "nom": "BNT 2",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BNT2"
+   ]
+  },
+  {
+   "id": "BNT3.bg",
+   "nom": "BNT 3",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BNT3"
+   ]
+  },
+  {
+   "id": "BNT4.bg",
+   "nom": "BNT 4",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BNT4",
+    "BNT 4 WORLD"
+   ]
+  },
+  {
+   "id": "bTV.bg",
+   "nom": "bTV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BTV",
+    "BTV 1+"
+   ]
+  },
+  {
+   "id": "Nova.bg",
+   "nom": "Nova",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nova TV"
+   ]
+  },
+  {
+   "id": "BulgariaONAIR.bg",
+   "nom": "Bulgaria ON AIR",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bulgaria On Air",
+    "ON AIR",
+    "BUL ON AIR HD",
+    "BGONAIR"
+   ]
+  },
+  {
+   "id": "TV1.bg",
+   "nom": "TV1",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 1"
+   ]
+  },
+  {
+   "id": "Evrokom.bg",
+   "nom": "Evrokom",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bulgaria24.bg",
+   "nom": "Bulgaria 24",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlfaTV.bg",
+   "nom": "Alfa TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal3.bg",
+   "nom": "Kanal 3",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaNews.bg",
+   "nom": "Nova News",
+   "categorie": "Bulgarie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiemaSport.bg",
+   "nom": "Diema Sport",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "diema-xtra",
+   "alias": [
+    "Diema Sport 1",
+    "Diema Sports 1"
+   ]
+  },
+  {
+   "id": "DiemaSport2.bg",
+   "nom": "Diema Sport 2",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "diema-xtra",
+   "alias": [
+    "Diema Sports 2"
+   ]
+  },
+  {
+   "id": "DiemaSport3.bg",
+   "nom": "Diema Sport 3",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "diema-xtra"
+  },
+  {
+   "id": "NovaSport.bg",
+   "nom": "Nova Sport",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "nova-sport"
+  },
+  {
+   "id": "MaxSport1.bg",
+   "nom": "Max Sport 1",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "max-sport"
+  },
+  {
+   "id": "MaxSport2.bg",
+   "nom": "Max Sport 2",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "max-sport"
+  },
+  {
+   "id": "MaxSport3.bg",
+   "nom": "Max Sport 3",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "max-sport"
+  },
+  {
+   "id": "MaxSport4.bg",
+   "nom": "Max Sport 4",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "max-sport"
+  },
+  {
+   "id": "Ring.bg",
+   "nom": "Ring",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Ring BG",
+    "Ring TV"
+   ]
+  },
+  {
+   "id": "bTVAction.bg",
+   "nom": "bTV Action",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BTV Action"
+   ]
+  },
+  {
+   "id": "bTVCinema.bg",
+   "nom": "bTV Cinema",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BTV Cinema",
+    "B CINEMA"
+   ]
+  },
+  {
+   "id": "bTVComedy.bg",
+   "nom": "bTV Comedy",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BTV Comedy",
+    "BTV COMEDY +1"
+   ]
+  },
+  {
+   "id": "bTVStory.bg",
+   "nom": "bTV Story",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BTV Story"
+   ]
+  },
+  {
+   "id": "Diema.bg",
+   "nom": "Diema",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "DiemaFamily.bg",
+   "nom": "Diema Family",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Bu- Diema Family"
+   ]
+  },
+  {
+   "id": "KinoNova.bg",
+   "nom": "Kino Nova",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovieStar.bg",
+   "nom": "Movie Star",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FenTV.bg",
+   "nom": "Fen TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FEN"
+   ]
+  },
+  {
+   "id": "FenFolkTV.bg",
+   "nom": "Fen Folk TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Fen Folk"
+   ]
+  },
+  {
+   "id": "Planeta.bg",
+   "nom": "Planeta",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Planeta TV"
+   ]
+  },
+  {
+   "id": "PlanetaFolk.bg",
+   "nom": "Planeta Folk",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TiankovFolk.bg",
+   "nom": "Tiankov Folk",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FolklorTV.bg",
+   "nom": "Folklor TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Folklor"
+   ]
+  },
+  {
+   "id": "TheVoice.bg",
+   "nom": "The Voice",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "The Voice TV"
+   ]
+  },
+  {
+   "id": "CityTV.bg",
+   "nom": "City TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CITY MUSIC"
+   ]
+  },
+  {
+   "id": "MagicTV.bg",
+   "nom": "Magic TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Magic"
+   ]
+  },
+  {
+   "id": "EKids.bg",
+   "nom": "E Kids",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "eKids"
+   ]
+  },
+  {
+   "id": "TravelTV.bg",
+   "nom": "Travel TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoxTV.bg",
+   "nom": "Box TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BOX HD"
+   ]
+  },
+  {
+   "id": "HBO.bg",
+   "nom": "HBO",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1",
+    "HBO +1"
+   ]
+  },
+  {
+   "id": "HBO2.bg",
+   "nom": "HBO 2",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.bg",
+   "nom": "HBO 3",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.bg",
+   "nom": "Cinemax",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.bg",
+   "nom": "Cinemax 2",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.bg",
+   "nom": "AXN",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.bg",
+   "nom": "AXN Black",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.bg",
+   "nom": "AXN White",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.bg",
+   "nom": "AXN Spin",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.bg",
+   "nom": "AMC",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.bg",
+   "nom": "Epic Drama",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.bg",
+   "nom": "FilmBox",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.bg",
+   "nom": "FilmBox Premium",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.bg",
+   "nom": "FilmBox Extra",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.bg",
+   "nom": "FilmBox Family",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.bg",
+   "nom": "FilmBox Action",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.bg",
+   "nom": "FilmBox Stars",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.bg",
+   "nom": "Viasat History",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.bg",
+   "nom": "Viasat Explore",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.bg",
+   "nom": "Viasat Nature",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NATURE &amp; HISTORY"
+   ]
+  },
+  {
+   "id": "NationalGeographic.bg",
+   "nom": "National Geographic",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "NGC",
+    "NATIONAL GEOGRAFIC"
+   ]
+  },
+  {
+   "id": "NatGeoWild.bg",
+   "nom": "Nat Geo Wild",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild",
+    "NGC Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.bg",
+   "nom": "Discovery Channel",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.bg",
+   "nom": "Discovery Science",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.bg",
+   "nom": "Investigation Discovery",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.bg",
+   "nom": "Animal Planet",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.bg",
+   "nom": "TLC",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TLC Balkans"
+   ]
+  },
+  {
+   "id": "History.bg",
+   "nom": "History",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.bg",
+   "nom": "History 2",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.bg",
+   "nom": "BBC Earth",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.bg",
+   "nom": "Travel Channel",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.bg",
+   "nom": "Food Network",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.bg",
+   "nom": "24Kitchen",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.bg",
+   "nom": "Da Vinci",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.bg",
+   "nom": "Fishing & Hunting",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.bg",
+   "nom": "Auto Motor Sport",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport",
+    "AUTO MOTO SPORT"
+   ]
+  },
+  {
+   "id": "GolfChannel.bg",
+   "nom": "Golf Channel",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.bg",
+   "nom": "Eurosport 1",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.bg",
+   "nom": "Eurosport 2",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.bg",
+   "nom": "Cartoon Network",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.bg",
+   "nom": "Cartoonito",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.bg",
+   "nom": "Boomerang",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Boomerang TV"
+   ]
+  },
+  {
+   "id": "Nickelodeon.bg",
+   "nom": "Nickelodeon",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick"
+   ]
+  },
+  {
+   "id": "NickJr.bg",
+   "nom": "Nick Jr.",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.bg",
+   "nom": "Nicktoons",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.bg",
+   "nom": "Disney Channel",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.bg",
+   "nom": "Disney Junior",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.bg",
+   "nom": "Minimax",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.bg",
+   "nom": "JimJam",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.bg",
+   "nom": "Baby TV",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.bg",
+   "nom": "MTV",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.bg",
+   "nom": "Comedy Central",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.bg",
+   "nom": "CBS Reality",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CBS REAILTY"
+   ]
+  },
+  {
+   "id": "EEntertainment.bg",
+   "nom": "E! Entertainment",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "bTVLady.bg",
+   "nom": "bTV Lady",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarLife.bg",
+   "nom": "Star Life",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarCrime.bg",
+   "nom": "Star Crime",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannel.bg",
+   "nom": "Star Channel",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX",
+    "FOX Channel"
+   ],
+   "alias": [
+    "STAR"
+   ]
+  },
+  {
+   "id": "FoxCrime.bg",
+   "nom": "Fox Crime",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bu-FOX CRIME"
+   ]
+  },
+  {
+   "id": "FoxLife.bg",
+   "nom": "Fox Life",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTK.bg",
+   "nom": "VTK",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Balkanika.bg",
+   "nom": "Balkanika",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Balkanika Music TV",
+    "BALKANIKA TV",
+    "Balkanika Music",
+    "BALKANIKA MTV"
+   ]
+  },
+  {
+   "id": "RodinaTV.bg",
+   "nom": "Rodina TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BHTV.bg",
+   "nom": "BHTV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HobbyTV.bg",
+   "nom": "Hobby TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HobbyLov.bg",
+   "nom": "Hobby Lov",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bu-Hobby Lov",
+    "DOCU Hobby Lov"
+   ]
+  },
+  {
+   "id": "CodeFashionTV.bg",
+   "nom": "Code Fashion TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CodeFashion TV",
+    "Code Fashion"
+   ]
+  },
+  {
+   "id": "SkatTV.bg",
+   "nom": "Skat TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SKAT"
+   ]
+  },
+  {
+   "id": "WildTV.bg",
+   "nom": "Wild TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomaTV.bg",
+   "nom": "Roma TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVEvropa.bg",
+   "nom": "TV Evropa",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV EUROPA",
+    "TV EUROPE"
+   ]
+  },
+  {
+   "id": "TVT.bg",
+   "nom": "TVT",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergTVBulgaria.bg",
+   "nom": "Bloomberg TV Bulgaria",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BGMusic.bg",
+   "nom": "BG Music",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BG Music Channel",
+    "BGMUSIK"
+   ]
+  },
+  {
+   "id": "HitMix.bg",
+   "nom": "Hit Mix",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hit Mix Channel"
+   ]
+  },
+  {
+   "id": "TiankovOrientFolk.bg",
+   "nom": "Tiankov Orient Folk",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineBox.bg",
+   "nom": "CineBox",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cine Box"
+   ]
+  },
+  {
+   "id": "ComedyBox.bg",
+   "nom": "Comedy Box",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ActionBox.bg",
+   "nom": "Action Box",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheWorld.bg",
+   "nom": "The World",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "The World TV"
+   ]
+  },
+  {
+   "id": "TDCDizi.bg",
+   "nom": "TDC Dizi",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMSat.bg",
+   "nom": "DM Sat",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AgroTV.bg",
+   "nom": "Agro TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DSTV.bg",
+   "nom": "DSTV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "78TV.bg",
+   "nom": "7/8 TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVart.bg",
+   "nom": "TVart",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000.bg",
+   "nom": "TV1000",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "WnessTV.bg",
+   "nom": "Wness TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNBulgaria.bg",
+   "nom": "TVN-Bulgaria",
+   "categorie": "Bulgarie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVZagora.bg",
+   "nom": "TV Zagora",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV999.bg",
+   "nom": "TV 999",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThisisBulgariaHD.bg",
+   "nom": "This is Bulgaria",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportalTV.bg",
+   "nom": "Sportal TV",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORTAL",
+    "SPORTAL.bg GD"
+   ]
+  },
+  {
+   "id": "SoulPepper.bg",
+   "nom": "Soul & Pepper",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SOUL & PEPPER TV"
+   ]
+  },
+  {
+   "id": "Nostalgia.bg",
+   "nom": "Nostalgia",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOSTALIGA"
+   ]
+  },
+  {
+   "id": "MaxOne.bg",
+   "nom": "Max One",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KISS13.bg",
+   "nom": "KISS 13",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CodeHealthTV.bg",
+   "nom": "Code Health TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CODE HEALTH"
+   ]
+  },
+  {
+   "id": "Kanal0.bg",
+   "nom": "Kanal 0",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "b1bbox.bg",
+   "nom": "b1b.box",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "100AutoMotoTV.bg",
+   "nom": "100% Auto Moto TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VivacomArena.bg",
+   "nom": "Vivacom Arena",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bu-VIVACOM ARENA"
+   ]
+  },
+  {
+   "id": "V2BeatTV.bg",
+   "nom": "V2Beat TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "V 2 BEAT",
+    "Bu-V2BEAT"
+   ]
+  },
+  {
+   "id": "LightChannel.bg",
+   "nom": "Light Channel",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HopeChannelBulgaria.bg",
+   "nom": "Hope Channel Bulgaria",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportPlus.bg",
+   "nom": "Sport+",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HitMixMusic.bg",
+   "nom": "Hit Mix Music",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroFolkTV.bg",
+   "nom": "EuroFolk TV",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.bg",
+   "nom": "Crime + Investigation",
+   "categorie": "Bulgarie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation",
+    "C&I Network"
+   ]
+  },
+  {
+   "id": "TVStoychev.bg",
+   "nom": "TV Stoychev",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STOYCHEV TV"
+   ]
+  },
+  {
+   "id": "TVStaraZagora.bg",
+   "nom": "TV Stara Zagora",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STARA ZAGORA TV"
+   ]
+  },
+  {
+   "id": "TVShumen.bg",
+   "nom": "TV Shumen",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHUMEN TV"
+   ]
+  },
+  {
+   "id": "MTVHits.bg",
+   "nom": "MTV Hits",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVClassic.bg",
+   "nom": "MTV Classic",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.bg",
+   "nom": "MTV Dance",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.bg",
+   "nom": "Discovery World",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryShowcase.bg",
+   "nom": "Discovery Showcase",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "IDXtra.bg",
+   "nom": "ID Xtra",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "INVESTIGATION DISCOVERY XTRA"
+   ]
+  },
+  {
+   "id": "HGTV.bg",
+   "nom": "HGTV",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.bg",
+   "nom": "Love Nature",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergTV.bg",
+   "nom": "Bloomberg TV",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Bloomberg"
+   ]
+  },
+  {
+   "id": "TraceUrban.bg",
+   "nom": "Trace Urban",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightNetwork.bg",
+   "nom": "Fight Network",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.bg",
+   "nom": "Euronews",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.bg",
+   "nom": "Fashion TV",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travelxp.bg",
+   "nom": "Travelxp",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorvisionTV.bg",
+   "nom": "Motorvision TV",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Motorvision"
+   ]
+  },
+  {
+   "id": "SkyShowtime1.bg",
+   "nom": "SkyShowtime 1",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShowtime2.bg",
+   "nom": "SkyShowtime 2",
+   "categorie": "Bulgarie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ActionPlus.bg",
+   "nom": "Action Plus",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Bu-Action Plus"
+   ]
+  },
+  {
+   "id": "ArenaComedy.bg",
+   "nom": "Arena Comedy",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaLife.bg",
+   "nom": "Arena Life",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalkanMusicTV.bg",
+   "nom": "Balkan Music TV",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BGPlus.bg",
+   "nom": "BG+",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BNTWorld.bg",
+   "nom": "BNT World",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BNT WORD"
+   ]
+  },
+  {
+   "id": "CinemaPlus.bg",
+   "nom": "Cinema Plus",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyPlus.bg",
+   "nom": "Comedy Plus",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiziTV.bg",
+   "nom": "Dizi TV",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Dizi Channel"
+   ]
+  },
+  {
+   "id": "FilmBoxPlusFestival.bg",
+   "nom": "FilmBox+ Festival",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlusLoveAndCrime.bg",
+   "nom": "FilmBox+ Love & Crime",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMBOX LOVE & CRIME"
+   ]
+  },
+  {
+   "id": "LTVBulgaria.bg",
+   "nom": "LTV Bulgaria",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MateKitchen.bg",
+   "nom": "Mate Kitchen",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRJ.bg",
+   "nom": "NRJ",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PPTV.bg",
+   "nom": "PP TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RimexTV.bg",
+   "nom": "Rimex TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPlus.bg",
+   "nom": "TV Plus",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViamediaTV.bg",
+   "nom": "Viamedia TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTKTV.bg",
+   "nom": "BTK TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineTVPlus.bg",
+   "nom": "Cine TV Plus",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VIP CINE PLUS"
+   ]
+  },
+  {
+   "id": "DnesPlus.bg",
+   "nom": "Dnes+",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dnes",
+    "DNESTV"
+   ]
+  },
+  {
+   "id": "NashvilleTV.bg",
+   "nom": "Nashville TV",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NASHVILLE",
+    "AT&T NASHVILLE RAW"
+   ]
+  },
+  {
+   "id": "SportPlus2.bg",
+   "nom": "Sport Plus",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telenews.bg",
+   "nom": "Telenews",
+   "categorie": "Bulgarie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITE80sFlashback.bg",
+   "nom": "XITE 80s Flashback",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITE90sThrowback.bg",
+   "nom": "XITE 90s Throwback",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITECelebrates.bg",
+   "nom": "XITE Celebrates",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEChristianHits.bg",
+   "nom": "XITE Christian Hits",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEClassicCountry.bg",
+   "nom": "XITE Classic Country",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITECountryToday.bg",
+   "nom": "XITE Country Today",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEGospel.bg",
+   "nom": "XITE Gospel",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEHipHopEvolution.bg",
+   "nom": "XITE Hip-Hop Evolution",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITEHits.bg",
+   "nom": "XITE Hits",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITENuevoLatino.bg",
+   "nom": "XITE Nuevo Latino",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITERAndBClassicJams.bg",
+   "nom": "XITE R&B Classic Jams",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITERAndBFeels.bg",
+   "nom": "XITE R&B Feels",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITERapGame.bg",
+   "nom": "XITE Rap Game",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITERockxMetal.bg",
+   "nom": "XITE Rock x Metal",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo70s.bg",
+   "nom": "Vevo '70s",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo80s.bg",
+   "nom": "Vevo '80s",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo90s.bg",
+   "nom": "Vevo '90s",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo2K.bg",
+   "nom": "Vevo 2K",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VevoCountry.bg",
+   "nom": "Vevo Country",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VevoHipHop.bg",
+   "nom": "Vevo Hip-Hop",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FineLiving.bg",
+   "nom": "Fine Living",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EdgeSports.bg",
+   "nom": "Edge Sports",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatTrueCrime.bg",
+   "nom": "Viasat True Crime",
+   "categorie": "Bulgarie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKinoPremier.bg",
+   "nom": "Viasat Kino Premier",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "IDJMusicTV.bg",
+   "nom": "IDJ Music TV",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "IDJMUSIC"
+   ]
+  },
+  {
+   "id": "Home.bg",
+   "nom": "Home",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroTV.bg",
+   "nom": "Retro TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiziTDC.bg",
+   "nom": "Dizi TDC",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuKANAL4.bg",
+   "nom": "Bu-KANAL 4",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuFENTV.bg",
+   "nom": "Bu-FEN TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuWNessSport.bg",
+   "nom": "Bu-W Ness Sport",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuFoxTv.bg",
+   "nom": "Bu-Fox Tv",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuMMTvMusic.bg",
+   "nom": "Bu-MM Tv Music",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuTraceSportStars.bg",
+   "nom": "Bu-Trace Sport Stars",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuRetroMusicTV.bg",
+   "nom": "Bu-Retro Music TV",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuMTVMusic.bg",
+   "nom": "Bu-MTV Music",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuMTVHits.bg",
+   "nom": "Bu-MTV Hits",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlovdivskaPravoslavnaTV.bg",
+   "nom": "Plovdivska Pravoslavna TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FANTV.bg",
+   "nom": "FAN TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaSPORT1.bg",
+   "nom": "Nova SPORT1",
+   "categorie": "Bulgarie › Sport",
+   "bouquet": "nova-sport"
+  },
+  {
+   "id": "ViasatKino.bg",
+   "nom": "Viasat Kino",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmPlus.bg",
+   "nom": "Film Plus",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Bu-Film Plus"
+   ]
+  },
+  {
+   "id": "TVChernoMore.bg",
+   "nom": "TV Cherno More",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatureAndHistory.bg",
+   "nom": "Nature & History",
+   "categorie": "Bulgarie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Diva.bg",
+   "nom": "Diva",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BITTV.bg",
+   "nom": "BIT TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BIT FHD"
+   ]
+  },
+  {
+   "id": "Kanal4.bg",
+   "nom": "Kanal 4",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Galaxy.bg",
+   "nom": "Galaxy",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioplayBGCAFE.bg",
+   "nom": "Radioplay BG-CAFE",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioplayBGVANILLA.bg",
+   "nom": "Radioplay BG-VANILLA",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Avtoradio.bg",
+   "nom": "Avtoradio",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "АВТОРАДИО"
+   ]
+  },
+  {
+   "id": "Energy.bg",
+   "nom": "Energy",
+   "categorie": "Bulgarie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVRadio.bg",
+   "nom": "BTV Radio",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tvsb.bg",
+   "nom": "Tvsb",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "POTVTrakia.bg",
+   "nom": "PO TV Trakia",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMATV.bg",
+   "nom": "MMA TV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Djazz.bg",
+   "nom": "Djazz",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaAction.bg",
+   "nom": "Arena Action",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pickbox1.bg",
+   "nom": "Pickbox 1",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SL PICKBOX 1",
+    "PICKBOXTV1"
+   ]
+  },
+  {
+   "id": "Destinations.bg",
+   "nom": "Destinations",
+   "categorie": "Bulgarie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Destination"
+   ]
+  },
+  {
+   "id": "FPlus.bg",
+   "nom": "F Plus",
+   "categorie": "Bulgarie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "F+"
+   ]
+  },
+  {
+   "id": "TV78.bg",
+   "nom": "TV 7/8",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BezBagaj.bg",
+   "nom": "Bez Bagaj",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BNMusic.bg",
+   "nom": "BN Music",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Bu-BN MUSIC"
+   ]
+  },
+  {
+   "id": "SunriseMusic.bg",
+   "nom": "Sunrise Music",
+   "categorie": "Bulgarie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperToons.bg",
+   "nom": "SuperToons",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SUPPERTOONS"
+   ]
+  },
+  {
+   "id": "VTV.bg",
+   "nom": "VTV",
+   "categorie": "Bulgarie › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

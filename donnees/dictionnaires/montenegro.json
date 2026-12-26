@@ -1,0 +1,564 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "ME",
+ "nom": "Monténégro",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Monténégro. Une ligne est cherchée ici quand sa liste porte « ME » ou « MONTENEGRO ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "adriatic",
+   "nom": "Adriatic Sport"
+  },
+  {
+   "id": "arena-sport",
+   "nom": "Arena Sport"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "PinkM.me",
+   "nom": "Pink M",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PINK M TV"
+   ]
+  },
+  {
+   "id": "TVCGMNE.me",
+   "nom": "TVCG MNE",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTCG SAT",
+    "RTV CG SAT"
+   ]
+  },
+  {
+   "id": "SrpskaTV.me",
+   "nom": "Srpska TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTeuta.me",
+   "nom": "TV Teuta",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TEUTA TV"
+   ]
+  },
+  {
+   "id": "TVVijesti.me",
+   "nom": "TV Vijesti",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIJESTI",
+    "VIJESTI TV",
+    "VIJEST"
+   ]
+  },
+  {
+   "id": "TVCG2.me",
+   "nom": "TVCG 2",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTCG 2",
+    "RTVCG 2"
+   ]
+  },
+  {
+   "id": "TVCG1.me",
+   "nom": "TVCG 1",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTCG 1",
+    "RTVCG 1",
+    "RTCG"
+   ]
+  },
+  {
+   "id": "RTVBudva.me",
+   "nom": "RTV Budva",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV BUDVA"
+   ]
+  },
+  {
+   "id": "PrvaMontenegro.me",
+   "nom": "Prva Montenegro",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PRVA CG",
+    "PRVATVCG",
+    "MNG CG PRVA"
+   ]
+  },
+  {
+   "id": "WOWMontenegro.me",
+   "nom": "WOW Montenegro",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsMontenegro.me",
+   "nom": "Euronews Montenegro",
+   "categorie": "Monténégro › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdriaTV.me",
+   "nom": "Adria TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNiksic.me",
+   "nom": "TV Niksic",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NIKSIC TV",
+    "TV NIKŠI?"
+   ]
+  },
+  {
+   "id": "TVBoin.me",
+   "nom": "TV Boin",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "general",
+   "alias": [
+    "BOIN TV"
+   ]
+  },
+  {
+   "id": "ArenaSport5.me",
+   "nom": "Arena Sport 5",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "arena-sport",
+   "alias": []
+  },
+  {
+   "id": "ArenaSport4.me",
+   "nom": "Arena Sport 4",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "arena-sport",
+   "alias": []
+  },
+  {
+   "id": "ArenaSport3.me",
+   "nom": "Arena Sport 3",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "arena-sport",
+   "alias": []
+  },
+  {
+   "id": "ArenaSport2.me",
+   "nom": "Arena Sport 2",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "arena-sport",
+   "alias": []
+  },
+  {
+   "id": "ArenaSport1.me",
+   "nom": "Arena Sport 1",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "arena-sport",
+   "alias": []
+  },
+  {
+   "id": "TVPljevlja.me",
+   "nom": "TV Pljevlja",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV PLJEVLJA",
+    "Pljevlja TV"
+   ]
+  },
+  {
+   "id": "BloombergAdria.me",
+   "nom": "Bloomberg Adria",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EXYUMelody.me",
+   "nom": "EX YU Melody",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FolkMelody.me",
+   "nom": "Folk Melody",
+   "categorie": "Monténégro › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HitsMelody.me",
+   "nom": "Hits Melody",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KitchenTV.me",
+   "nom": "Kitchen TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNEsport1.me",
+   "nom": "MNE sport 1",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MNE SOPRT 1",
+    "MNE SOPRT 1 [ME]"
+   ]
+  },
+  {
+   "id": "MNEsport2.me",
+   "nom": "MNE sport 2",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MNE SOPRT 2",
+    "MNE SOPRT 2 [ME]"
+   ]
+  },
+  {
+   "id": "MNEsport3.me",
+   "nom": "MNE sport 3",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MNE SOPRT 3",
+    "MNE SOPRT 3 [ME]"
+   ]
+  },
+  {
+   "id": "PopMelody.me",
+   "nom": "Pop Melody",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdriaticSport1.me",
+   "nom": "Adriatic Sport 1",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "adriatic"
+  },
+  {
+   "id": "AdriaticSport2.me",
+   "nom": "Adriatic Sport 2",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "adriatic"
+  },
+  {
+   "id": "AdriaticSport3.me",
+   "nom": "Adriatic Sport 3",
+   "categorie": "Monténégro › Sport",
+   "bouquet": "adriatic"
+  },
+  {
+   "id": "Adrenalin.me",
+   "nom": "Adrenalin",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmariTV.me",
+   "nom": "Amari TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AMARI",
+    "AMARI [MNG]"
+   ]
+  },
+  {
+   "id": "GradskaTV.me",
+   "nom": "Gradska TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVHercegNovi.me",
+   "nom": "TV Herceg Novi",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HERCEG NOVI",
+    "RTV HN",
+    "CG RTV HN VIP RAW",
+    "MNG RTV HN VIP RAW"
+   ]
+  },
+  {
+   "id": "KCN1.me",
+   "nom": "K::CN 1",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "K CN 1 MNG"
+   ]
+  },
+  {
+   "id": "KCNMusic2.me",
+   "nom": "K::CN Music 2",
+   "categorie": "Monténégro › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KCNSvetPlus3.me",
+   "nom": "K::CN Svet Plus 3",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NasaTV.me",
+   "nom": "Naša TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OTVValentinoMusic.me",
+   "nom": "OTV Valentino Music",
+   "categorie": "Monténégro › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Parlamentarnikanal.me",
+   "nom": "Parlamentarni kanal",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTCG PARLAMENTARNI"
+   ]
+  },
+  {
+   "id": "SarajevoTV.me",
+   "nom": "Sarajevo TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperKids.me",
+   "nom": "Super Kids",
+   "categorie": "Monténégro › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TB1.me",
+   "nom": "TB1",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Televizija7.me",
+   "nom": "Televizija 7",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV777Podgorica.me",
+   "nom": "TV 777 Podgorica",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVAPlus.me",
+   "nom": "TV A+",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVE.me",
+   "nom": "TV E",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPobeda.me",
+   "nom": "TV Pobeda",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VikomTV.me",
+   "nom": "Vikom TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIMTV.me",
+   "nom": "DIM TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARENASPORT6.me",
+   "nom": "ARENASPORT 6",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ARENASPORT7.me",
+   "nom": "ARENASPORT 7",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ARENASPORT8.me",
+   "nom": "ARENASPORT 8",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ARENASPORT9.me",
+   "nom": "ARENASPORT 9",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ARENASPORT10.me",
+   "nom": "ARENASPORT 10",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "TV7.me",
+   "nom": "TV7",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTRS.me",
+   "nom": "RTRS",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVOJVODINA2.me",
+   "nom": "RT VOJVODINA 2",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVOJVODINA1.me",
+   "nom": "RT VOJVODINA 1",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NICKMUSIC.me",
+   "nom": "NICK MUSIC",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.me",
+   "nom": "HGTV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIVA.me",
+   "nom": "DIVA",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DEUTSCHEWELLE.me",
+   "nom": "DEUTSCHE WELLE",
+   "categorie": "Monténégro › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.me",
+   "nom": "CCTV-4",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARTE.me",
+   "nom": "ARTE",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WOWTV.me",
+   "nom": "WOW TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLHR.me",
+   "nom": "RTL HR",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HustlerTV.me",
+   "nom": "Hustler TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BrazzersTV.me",
+   "nom": "Brazzers TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OxicTV.me",
+   "nom": "Oxic TV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETV.me",
+   "nom": "ETV",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MN ETV"
+   ]
+  },
+  {
+   "id": "Melody.me",
+   "nom": "Melody",
+   "categorie": "Monténégro › Musique",
+   "bouquet": "general",
+   "alias": [
+    "CG EG MELODY RAW",
+    "MO EG MELODY"
+   ]
+  },
+  {
+   "id": "TVCG3.me",
+   "nom": "TVCG 3",
+   "categorie": "Monténégro › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MN RTCG 3",
+    "RTCG 3 Parlamentarni HD MNE"
+   ]
+  }
+ ]
+}

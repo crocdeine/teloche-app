@@ -1,0 +1,407 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "AZ",
+ "nom": "Azerbaïdjan",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Azerbaïdjan, Wikipédia)"
+ ],
+ "explication": "Chaînes azerbaïdjanaises. Une ligne est cherchée ici quand sa liste porte « AZ » ou « AZE ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "setanta",
+   "nom": "Setanta Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "AzTV.az",
+   "nom": "AzTV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AZ TV"
+   ]
+  },
+  {
+   "id": "IctimaiTV.az",
+   "nom": "İctimai TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ictimai TV",
+    "Ictimai"
+   ]
+  },
+  {
+   "id": "ARB.az",
+   "nom": "ARB",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARB TV"
+   ]
+  },
+  {
+   "id": "ARB24.az",
+   "nom": "ARB 24",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARBGunes.az",
+   "nom": "ARB Günəş",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARB Gunes"
+   ]
+  },
+  {
+   "id": "SpaceTV.az",
+   "nom": "Space TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MedeniyyetTV.az",
+   "nom": "Mədəniyyət TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Medeniyyet TV"
+   ]
+  },
+  {
+   "id": "ATVAzerbaijan.az",
+   "nom": "ATV Azerbaijan",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV",
+    "ATV AZ",
+    "Azad TV"
+   ]
+  },
+  {
+   "id": "XezerTV.az",
+   "nom": "Xəzər TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Xezer TV",
+    "Xezer",
+    "XAZAR"
+   ]
+  },
+  {
+   "id": "RealTV.az",
+   "nom": "Real TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBC.az",
+   "nom": "CBC",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CBC Azerbaijan",
+    "CBC Azerbajan",
+    "CBC AZERBAYCAN"
+   ]
+  },
+  {
+   "id": "IdmanTV.az",
+   "nom": "İdman TV",
+   "categorie": "Azerbaïdjan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Idman TV",
+    "İdman"
+   ]
+  },
+  {
+   "id": "CBCSport.az",
+   "nom": "CBC Sport",
+   "categorie": "Azerbaïdjan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MuzTV.az",
+   "nom": "Muz TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StartTV.az",
+   "nom": "Start TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AyazTV.az",
+   "nom": "Ayaz TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShowPlusTV.az",
+   "nom": "Show Plus TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHOWPLUS"
+   ]
+  },
+  {
+   "id": "BakuTV.az",
+   "nom": "Baku.TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "APATv.az",
+   "nom": "APA Tv",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlvinChannelTV.az",
+   "nom": "Alvin Channel TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alvin Channel"
+   ]
+  },
+  {
+   "id": "ELTV.az",
+   "nom": "EL TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VilayetTV.az",
+   "nom": "Vilayet TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KNMusicTV.az",
+   "nom": "KN Music TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KapazTV.az",
+   "nom": "Kapaz TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NaxcivanTV.az",
+   "nom": "Naxcivan TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal35.az",
+   "nom": "Kanal 35",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalS.az",
+   "nom": "Kanal S",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "DunyaTV.az",
+   "nom": "Dunya TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTV.az",
+   "nom": "MTV",
+   "categorie": "Azerbaïdjan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.az",
+   "nom": "AMC",
+   "categorie": "Azerbaïdjan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "STARTV.az",
+   "nom": "STARTV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlZahra.az",
+   "nom": "Al Zahra",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL ZAHRA TV"
+   ]
+  },
+  {
+   "id": "GunazTV.az",
+   "nom": "Gunaz TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizitv.az",
+   "nom": "Dizitv",
+   "categorie": "Azerbaïdjan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AzadsozTV.az",
+   "nom": "Azadsoz TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlvinTV.az",
+   "nom": "Alvin TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SirvanTV.az",
+   "nom": "Sirvan TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharAzeri.az",
+   "nom": "Sahar Azeri",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4Music.az",
+   "nom": "4 Music",
+   "categorie": "Azerbaïdjan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonUmidTV.az",
+   "nom": "Son Umid TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KepezTV.az",
+   "nom": "Kepez TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KPZTV.az",
+   "nom": "KƏPƏZ TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSportsEurasia1.az",
+   "nom": "Setanta Sports Eurasia 1",
+   "categorie": "Azerbaïdjan › Sport",
+   "bouquet": "setanta",
+   "alias": [
+    "SETANTA EURASIA"
+   ]
+  },
+  {
+   "id": "DalgaTV.az",
+   "nom": "Dalga TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TMBTV.az",
+   "nom": "TMB TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVAzadTV.az",
+   "nom": "ATV Azad TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ASTV.az",
+   "nom": "AS TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HadiTV3.az",
+   "nom": "Hadi TV 3",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AzstarTV.az",
+   "nom": "Azstar TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STAR",
+    "GOLD AZ STAR TV RAW"
+   ]
+  },
+  {
+   "id": "ANTTV.az",
+   "nom": "ANT TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AN.T HD"
+   ]
+  },
+  {
+   "id": "SetantaSportsEurasia2.az",
+   "nom": "Setanta Sports Eurasia 2",
+   "categorie": "Azerbaïdjan › Sport",
+   "bouquet": "setanta",
+   "alias": [
+    "SETANTA EURASIA 2",
+    "SETANTA SPORTS EURASIA 2 OFFLINE"
+   ]
+  },
+  {
+   "id": "Topaz.az",
+   "nom": "Topaz",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TOP"
+   ]
+  },
+  {
+   "id": "UmidTV.az",
+   "nom": "Ümid TV",
+   "categorie": "Azerbaïdjan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UMID TV OFFLINE"
+   ]
+  }
+ ]
+}

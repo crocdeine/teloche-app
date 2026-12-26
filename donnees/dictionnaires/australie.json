@@ -1,0 +1,2146 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "AU",
+ "nom": "Australie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Australie, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Australie : Seven, Nine, 10, ABC, SBS et leurs éditions par ville, Foxtel. Une ligne est cherchée ici quand le pays de sa liste est l'Australie (« AU| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "optus",
+   "nom": "Optus Sport"
+  },
+  {
+   "id": "sky-racing",
+   "nom": "Sky Racing"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Seven.au",
+   "nom": "Seven",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 7",
+    "7",
+    "7 OLYMPIC"
+   ]
+  },
+  {
+   "id": "Nine.au",
+   "nom": "Nine",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 9",
+    "9",
+    "9NOW CHANNEL 9",
+    "9NOW CHANNEL 9 (NEWCASTLE)",
+    "9NOW CHANNEL 9 (LISMORE)",
+    "9NOW CHANNEL 9 (GOLD-COAST)",
+    "9NOW CHANNEL 9 (QLD)",
+    "9NOW CHANNEL 9 (VIC)"
+   ]
+  },
+  {
+   "id": "10.au",
+   "nom": "10",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 10",
+    "Ten",
+    "10 CANBERRA",
+    "10 DARWIN",
+    "10 HOBART"
+   ]
+  },
+  {
+   "id": "ABCTV.au",
+   "nom": "ABC TV",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC",
+    "ABC1"
+   ]
+  },
+  {
+   "id": "SBS.au",
+   "nom": "SBS",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SBS One",
+    "SBS CANBERRA",
+    "SBS DARWIN",
+    "SBS HOBART"
+   ]
+  },
+  {
+   "id": "NITV.au",
+   "nom": "NITV",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCNews.au",
+   "nom": "ABC News",
+   "categorie": "Australie › Info",
+   "bouquet": "general",
+   "alias": [
+    "ABC News 24",
+    "ABC NEWS ADELAIDE",
+    "ABC NEWS PERTH",
+    "ABC NEWS MELBOURNE"
+   ]
+  },
+  {
+   "id": "SkyNewsAustralia.au",
+   "nom": "Sky News Australia",
+   "categorie": "Australie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Sky News Live"
+   ]
+  },
+  {
+   "id": "SkyNewsExtra1.au",
+   "nom": "Sky News Extra 1",
+   "categorie": "Australie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Sky News Extra 1 (Feeds)"
+   ]
+  },
+  {
+   "id": "SkyNewsExtra2.au",
+   "nom": "Sky News Extra 2",
+   "categorie": "Australie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Sky News Extra 2 (Feeds)"
+   ]
+  },
+  {
+   "id": "FoxSports501.au",
+   "nom": "Fox Sports 501",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports 1",
+    "FOX SPORTS 501 CRICKET",
+    "KAYO FOX SPORTS 501 CRICKET D"
+   ]
+  },
+  {
+   "id": "FoxSports502.au",
+   "nom": "Fox Sports 502",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports 2",
+    "FOX SPORTS 502 LEAUGE"
+   ]
+  },
+  {
+   "id": "FoxSports503.au",
+   "nom": "Fox Sports 503",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports 3"
+   ]
+  },
+  {
+   "id": "FoxSports504.au",
+   "nom": "Fox Sports 504",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports 4",
+    "FOX SPORTS 504 FOTTY",
+    "KAYO FOX SPORTS 504 FOTTY D"
+   ]
+  },
+  {
+   "id": "FoxSports505.au",
+   "nom": "Fox Sports 505",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports 5"
+   ]
+  },
+  {
+   "id": "FoxSports506.au",
+   "nom": "Fox Sports 506",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports 6",
+    "OXSPORTS506"
+   ]
+  },
+  {
+   "id": "FoxSports507.au",
+   "nom": "Fox Sports 507",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports 7",
+    "OXSPORTS507"
+   ]
+  },
+  {
+   "id": "FoxSportsNews.au",
+   "nom": "Fox Sports News",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FoxCricket.au",
+   "nom": "Fox Cricket",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FoxFooty.au",
+   "nom": "Fox Footy",
+   "categorie": "Australie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "ESPN.au",
+   "nom": "ESPN",
+   "categorie": "Australie › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 1"
+   ]
+  },
+  {
+   "id": "ESPN2.au",
+   "nom": "ESPN 2",
+   "categorie": "Australie › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN2"
+   ]
+  },
+  {
+   "id": "beINSports1.au",
+   "nom": "beIN Sports 1",
+   "categorie": "Australie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN SPORTS AU 1 HD"
+   ]
+  },
+  {
+   "id": "beINSports2.au",
+   "nom": "beIN Sports 2",
+   "categorie": "Australie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN SPORTS AU 2 HD"
+   ]
+  },
+  {
+   "id": "beINSports3.au",
+   "nom": "beIN Sports 3",
+   "categorie": "Australie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN SPORTS AU 3 HD"
+   ]
+  },
+  {
+   "id": "SkyRacing1.au",
+   "nom": "Sky Racing 1",
+   "categorie": "Australie › Sport",
+   "bouquet": "sky-racing",
+   "alias": [
+    "Sky Racing"
+   ]
+  },
+  {
+   "id": "SkyRacing2.au",
+   "nom": "Sky Racing 2",
+   "categorie": "Australie › Sport",
+   "bouquet": "sky-racing"
+  },
+  {
+   "id": "Racingcom.au",
+   "nom": "Racing.com",
+   "categorie": "Australie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Racing com",
+    "RACING.COM MELBOURNE",
+    "RACING.COM PERTH",
+    "RACING.COM SYDNEY",
+    "RACING.COM ADELAIDE"
+   ]
+  },
+  {
+   "id": "7two.au",
+   "nom": "7two",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "7 Two",
+    "CHANNEL 7TWO SYDNEY",
+    "7TWO PERTH",
+    "7TWO ADELAIDE",
+    "7TWO BRISBANE",
+    "7TWO BRISHBANE",
+    "7TWO CANBERRA",
+    "7TWO DARWIN",
+    "7TWO HOBART"
+   ]
+  },
+  {
+   "id": "7mate.au",
+   "nom": "7mate",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "7 Mate",
+    "7MATE DARWIN",
+    "7MATE ADELAIDE",
+    "7MATE BRISBANE",
+    "7MATE PERTH",
+    "7MATE BRISHBANE",
+    "7MATE HOBART"
+   ]
+  },
+  {
+   "id": "7flix.au",
+   "nom": "7flix",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "7 Flix",
+    "7 Flix Brisbane",
+    "7 Flix Perth",
+    "7 FLIX MELBOURNE",
+    "7 FLIX ADELAIDE",
+    "7FLIX BIRSHBANE",
+    "7FLIX DARWIN",
+    "7FLIX HOBART"
+   ]
+  },
+  {
+   "id": "9Go.au",
+   "nom": "9Go!",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "9Go",
+    "9 Go",
+    "9GO! PERTH",
+    "9Go! Adelaide",
+    "9NOW 9GO!",
+    "9GO! BRISBANE",
+    "9NOW 9GO! (NEWCASTLE)",
+    "9NOW 9GO! (LISMORE)",
+    "9NOW 9GO! (GOLD-COAST)",
+    "9NOW 9GO! (QLD)",
+    "9NOW 9GO! (VIC)",
+    "9NOW 9GO! (NSW)",
+    "9GO! ADELIADE"
+   ]
+  },
+  {
+   "id": "9Gem.au",
+   "nom": "9Gem",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "9 Gem",
+    "9Gem TV",
+    "9 gem Adelaide",
+    "9GEM MELBOURNE",
+    "9NOW 9GEM",
+    "9GEM PERTH",
+    "9GEM BRISBANE",
+    "9 GEM SYDNEY",
+    "9NOW 9GEM (NEWCASTLE)",
+    "9NOW 9GEM (LISMORE)",
+    "9NOW 9GEM (GOLD-COAST)",
+    "9NOW 9GEM (QLD)",
+    "9NOW 9GEM (VIC)",
+    "9NOW 9GEM (NSW)",
+    "9GEM ADELIADE",
+    "9GEM CANBERRA"
+   ]
+  },
+  {
+   "id": "9Life.au",
+   "nom": "9Life",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "9 Life",
+    "9 Life Perth",
+    "9 Life Sydney",
+    "9Life Adelaide",
+    "9Life Melbourne",
+    "9NOW 9LIFE",
+    "9NOW 9LIFE (NEWCASTLE)",
+    "9NOW 9LIFE (LISMORE)",
+    "9NOW 9LIFE (GOLD-COAST)",
+    "9NOW 9LIFE (QLD)",
+    "9NOW 9LIFE (VIC)",
+    "9NOW 9LIFE (NSW)"
+   ]
+  },
+  {
+   "id": "10Bold.au",
+   "nom": "10 Bold",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "10 Bold",
+    "10 BOLD DARWIN",
+    "10 BOLD SYDNEY",
+    "10 BOLD MELBOURNE",
+    "10 BOLD ADELAIDE",
+    "10 BOLD BRISBANE",
+    "10 BOLD PERTH",
+    "10 BOLD HOBART",
+    "10 BOLD CANBERRA",
+    "10 Bold Drama"
+   ]
+  },
+  {
+   "id": "10Peach.au",
+   "nom": "10 Peach",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "10 Peach",
+    "10 PEACH DARWIN",
+    "10 PEACH SYDNEY",
+    "10 PEACH MELBOURNE",
+    "10 PEACH ADELAIDE",
+    "10 PEACH BRISBANE",
+    "10 PEACH PERTH",
+    "10 PEACH HOBART",
+    "10 PEACH CANBERRA"
+   ]
+  },
+  {
+   "id": "10Shake.au",
+   "nom": "10 Shake",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "10 Shake",
+    "10 SHAKE CANBERRA",
+    "10 SHAKE DARWIN",
+    "10 SHAKE HOBART",
+    "10 SHAKE MELBOURNE",
+    "10 SHAKE SYDNEY",
+    "10 Shake Adelaide",
+    "10 Shake Brisbane"
+   ]
+  },
+  {
+   "id": "SBSViceland.au",
+   "nom": "SBS Viceland",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SBS VICELAND",
+    "SBS VICELAND SYDNEY"
+   ]
+  },
+  {
+   "id": "SBSWorldMovies.au",
+   "nom": "SBS World Movies",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SBS World Movies"
+   ]
+  },
+  {
+   "id": "SBSFood.au",
+   "nom": "SBS Food",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SBS Food",
+    "SBS FOOD PERTH",
+    "SBS FOOD SYDNEY"
+   ]
+  },
+  {
+   "id": "ABCMe.au",
+   "nom": "ABC Me",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ABC ME",
+    "ABC ME MELBOURNE",
+    "ABC ME SYDNEY",
+    "ABC ME PERTH",
+    "ABC ME ADELAIDE",
+    "ABC ME BRISBANE",
+    "ABC ME (D)"
+   ]
+  },
+  {
+   "id": "ABCKids.au",
+   "nom": "ABC Kids",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ABC Kids",
+    "ABC KIDS ADELAIDE",
+    "ABC KIDS PERTH",
+    "ABC Kids Sydney",
+    "ABC KIDS MELBOURNE",
+    "ABC KIDS BRISBANE"
+   ]
+  },
+  {
+   "id": "HBO.au",
+   "nom": "HBO",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.au",
+   "nom": "HBO 2",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.au",
+   "nom": "HBO 3",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.au",
+   "nom": "Cinemax",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.au",
+   "nom": "Cinemax 2",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.au",
+   "nom": "AXN",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.au",
+   "nom": "AXN Black",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.au",
+   "nom": "AXN White",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.au",
+   "nom": "AXN Spin",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.au",
+   "nom": "AMC",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.au",
+   "nom": "Epic Drama",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.au",
+   "nom": "FilmBox",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.au",
+   "nom": "FilmBox Premium",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.au",
+   "nom": "FilmBox Extra",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.au",
+   "nom": "FilmBox Family",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.au",
+   "nom": "FilmBox Action",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.au",
+   "nom": "FilmBox Stars",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.au",
+   "nom": "Viasat History",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.au",
+   "nom": "Viasat Explore",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.au",
+   "nom": "Viasat Nature",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.au",
+   "nom": "National Geographic",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.au",
+   "nom": "Nat Geo Wild",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.au",
+   "nom": "Discovery Channel",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.au",
+   "nom": "Discovery Science",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.au",
+   "nom": "Investigation Discovery",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.au",
+   "nom": "Animal Planet",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.au",
+   "nom": "TLC",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.au",
+   "nom": "History",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.au",
+   "nom": "History 2",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.au",
+   "nom": "BBC Earth",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.au",
+   "nom": "Travel Channel",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.au",
+   "nom": "Food Network",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.au",
+   "nom": "24Kitchen",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.au",
+   "nom": "Da Vinci",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.au",
+   "nom": "Fishing & Hunting",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.au",
+   "nom": "Auto Motor Sport",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.au",
+   "nom": "Golf Channel",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.au",
+   "nom": "Eurosport 1",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.au",
+   "nom": "Eurosport 2",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.au",
+   "nom": "Cartoon Network",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.au",
+   "nom": "Cartoonito",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.au",
+   "nom": "Boomerang",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.au",
+   "nom": "Nickelodeon",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.au",
+   "nom": "Nick Jr.",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.au",
+   "nom": "Nicktoons",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.au",
+   "nom": "Disney Channel",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.au",
+   "nom": "Disney Junior",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.au",
+   "nom": "Minimax",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.au",
+   "nom": "JimJam",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.au",
+   "nom": "Baby TV",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.au",
+   "nom": "MTV",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.au",
+   "nom": "Comedy Central",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.au",
+   "nom": "CBS Reality",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.au",
+   "nom": "E! Entertainment",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "OutdoorChannel.au",
+   "nom": "Outdoor Channel",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AFLTV1.au",
+   "nom": "AFL TV 1",
+   "categorie": "Australie › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "AFLTV2.au",
+   "nom": "AFL TV 2",
+   "categorie": "Australie › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "AFLTV3.au",
+   "nom": "AFL TV 3",
+   "categorie": "Australie › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "IndozTV.au",
+   "nom": "Indoz TV",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "JonmobhumiTV.au",
+   "nom": "Jonmobhumi TV",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxLeague.au",
+   "nom": "Fox League",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "SkyNewsExtra3.au",
+   "nom": "Sky News Extra 3",
+   "categorie": "Australie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Sky News Extra 3 (Feeds)"
+   ]
+  },
+  {
+   "id": "SBSWorldWatch.au",
+   "nom": "SBS WorldWatch",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "9Rush.au",
+   "nom": "9Rush",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "9NOW 9RUSH",
+    "9RUSH ADELAIDE",
+    "9RUSH SYDNEY",
+    "9RUSH MELBOURNE",
+    "9RUSH PERTH",
+    "9RUSH BRISBANE",
+    "9NOW 9RUSH (NEWCASTLE)",
+    "9NOW 9RUSH (LISMORE)",
+    "9NOW 9RUSH (GOLD-COAST)",
+    "9NOW 9RUSH (QLD)",
+    "9NOW 9RUSH (VIC)",
+    "9NOW 9RUSH (NSW)",
+    "9Rush MELBORUNE"
+   ]
+  },
+  {
+   "id": "ABCEntertains.au",
+   "nom": "ABC Entertains",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCAustralia.au",
+   "nom": "ABC Australia",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ABC AUSTRALIA PLUS",
+    "MY ABC Australia",
+    "ABC AUSTRALIA TV"
+   ]
+  },
+  {
+   "id": "WeatherSpy.au",
+   "nom": "WeatherSpy",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSN.au",
+   "nom": "TVSN",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TVSN SHOPPING"
+   ]
+  },
+  {
+   "id": "OptusSport12.au",
+   "nom": "Optus Sport 12",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 12"
+   ]
+  },
+  {
+   "id": "OptusSport11.au",
+   "nom": "Optus Sport 11",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 11"
+   ]
+  },
+  {
+   "id": "OptusSport10.au",
+   "nom": "Optus Sport 10",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 10"
+   ]
+  },
+  {
+   "id": "OptusSport9.au",
+   "nom": "Optus Sport 9",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 9"
+   ]
+  },
+  {
+   "id": "OptusSport8.au",
+   "nom": "Optus Sport 8",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 8"
+   ]
+  },
+  {
+   "id": "OptusSport7.au",
+   "nom": "Optus Sport 7",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 7"
+   ]
+  },
+  {
+   "id": "OptusSport6.au",
+   "nom": "Optus Sport 6",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 6"
+   ]
+  },
+  {
+   "id": "OptusSport5.au",
+   "nom": "Optus Sport 5",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 5"
+   ]
+  },
+  {
+   "id": "OptusSport4.au",
+   "nom": "Optus Sport 4",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 4"
+   ]
+  },
+  {
+   "id": "OptusSport3.au",
+   "nom": "Optus Sport 3",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 3"
+   ]
+  },
+  {
+   "id": "OptusSport2.au",
+   "nom": "Optus Sport 2",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 2"
+   ]
+  },
+  {
+   "id": "OptusSport1.au",
+   "nom": "Optus Sport 1",
+   "categorie": "Australie › Sport",
+   "bouquet": "optus",
+   "alias": [
+    "OPTUS 1"
+   ]
+  },
+  {
+   "id": "SkyThoroughbredCentral.au",
+   "nom": "Sky Thoroughbred Central",
+   "categorie": "Australie › Sport",
+   "bouquet": "sky-racing"
+  },
+  {
+   "id": "7bravo.au",
+   "nom": "7bravo",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GOOD.au",
+   "nom": "GOOD.",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ACC TV"
+   ]
+  },
+  {
+   "id": "AusbizTV.au",
+   "nom": "Ausbiz TV",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTVPlus.au",
+   "nom": "ABC TV Plus",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ABC COMEDY MELBOURNE"
+   ]
+  },
+  {
+   "id": "Channel44.au",
+   "nom": "Channel 44",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "C31Melbourne.au",
+   "nom": "C31 Melbourne",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AuroraTV.au",
+   "nom": "Aurora TV",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNewsExtra.au",
+   "nom": "Sky News Extra",
+   "categorie": "Australie › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "SkyNewsWeatherChannel.au",
+   "nom": "Sky News Weather Channel",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SKY NEWS WEATHER"
+   ]
+  },
+  {
+   "id": "LoveNature.au",
+   "nom": "Love Nature",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergTV.au",
+   "nom": "Bloomberg TV",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Bloomberg"
+   ]
+  },
+  {
+   "id": "AlJazeera.au",
+   "nom": "Al Jazeera",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceUrban.au",
+   "nom": "Trace Urban",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNews.au",
+   "nom": "Sky News",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travelxp.au",
+   "nom": "Travelxp",
+   "categorie": "Australie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EWTNAsiaPacific.au",
+   "nom": "EWTN Asia-Pacific",
+   "categorie": "Australie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "7MateCanberra.au",
+   "nom": "7Mate Canberra",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTVNT.au",
+   "nom": "ABC TV NT",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdelaideChannel44.au",
+   "nom": "Adelaide Channel 44",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RacingcomNational.au",
+   "nom": "Racing.com National",
+   "categorie": "Australie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSFoodCanberra.au",
+   "nom": "SBS Food Canberra",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNewsExtra4.au",
+   "nom": "Sky News Extra 4",
+   "categorie": "Australie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Sky News Extra 4 (Feeds)"
+   ]
+  },
+  {
+   "id": "SkyNewsExtra5.au",
+   "nom": "Sky News Extra 5",
+   "categorie": "Australie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Sky News Extra 5 (Feeds)"
+   ]
+  },
+  {
+   "id": "SkyNewsNow.au",
+   "nom": "Sky News Now",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FailArmy.au",
+   "nom": "FailArmy",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremierSports2.au",
+   "nom": "Premier Sports 2",
+   "categorie": "Australie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSFoodNetwork.au",
+   "nom": "SBS Food Network",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Racing.au",
+   "nom": "Racing",
+   "categorie": "Australie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSWorldMoviesBrisbane.au",
+   "nom": "SBS World Movies Brisbane",
+   "categorie": "Australie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSVicelandBrisbane.au",
+   "nom": "SBS Viceland Brisbane",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCNewsBrisbane.au",
+   "nom": "ABC News Brisbane",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo90s.au",
+   "nom": "Vevo 90s",
+   "categorie": "Australie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo80s.au",
+   "nom": "Vevo 80s",
+   "categorie": "Australie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo70s.au",
+   "nom": "Vevo 70s",
+   "categorie": "Australie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VevoCountry.au",
+   "nom": "Vevo Country",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo2K.au",
+   "nom": "Vevo 2K",
+   "categorie": "Australie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ToonGoggles.au",
+   "nom": "Toon Goggles",
+   "categorie": "Australie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BreakingNewsByLeadstory.au",
+   "nom": "Breaking News By Leadstory",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "7NEWSSpotlight.au",
+   "nom": "7NEWS Spotlight",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ActionHollywoodMovies.au",
+   "nom": "Action Hollywood Movies",
+   "categorie": "Australie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheWickedTunaChannel.au",
+   "nom": "The Wicked Tuna Channel",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PetClubTV.au",
+   "nom": "Pet Club TV",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeopleAreAwesome.au",
+   "nom": "People Are Awesome",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThePetCollective.au",
+   "nom": "The Pet Collective",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSNitv.au",
+   "nom": "SBS Nitv",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SBS NITV (D)"
+   ]
+  },
+  {
+   "id": "SBSChill.au",
+   "nom": "SBS Chill",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SBS Chill (D)"
+   ]
+  },
+  {
+   "id": "KordiaTV.au",
+   "nom": "Kordia TV",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JuiceTV.au",
+   "nom": "Juice TV",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTVVIC.au",
+   "nom": "ABC TV VIC",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC TV VIC (D)"
+   ]
+  },
+  {
+   "id": "ABCTVTAS.au",
+   "nom": "ABC TV TAS",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC TV TAS (D)"
+   ]
+  },
+  {
+   "id": "ABCTVSA.au",
+   "nom": "ABC TV SA",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC TV SA (D)"
+   ]
+  },
+  {
+   "id": "ABCTVQLD.au",
+   "nom": "ABC TV QLD",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC TV QLD (D)"
+   ]
+  },
+  {
+   "id": "ABCTVNSW.au",
+   "nom": "ABC TV NSW",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC TV NSW (D)"
+   ]
+  },
+  {
+   "id": "ABCTVACT.au",
+   "nom": "ABC TV ACT",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC TV ACT (D)"
+   ]
+  },
+  {
+   "id": "ABCPlusSydney.au",
+   "nom": "ABC Plus Sydney",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC Plus Sydney (D)"
+   ]
+  },
+  {
+   "id": "SkyRacingThoroughbredCentral.au",
+   "nom": "Sky Racing Thoroughbred Central",
+   "categorie": "Australie › Sport",
+   "bouquet": "sky-racing"
+  },
+  {
+   "id": "FuelTVSydney.au",
+   "nom": "Fuel TV Sydney",
+   "categorie": "Australie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNMoviesPinoy.au",
+   "nom": "TVN Movies Pinoy",
+   "categorie": "Australie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCComedySydney.au",
+   "nom": "ABC Comedy Sydney",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OutdoorChannelPerth.au",
+   "nom": "Outdoor Channel Perth",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCNewsAustralia.au",
+   "nom": "ABC News Australia",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSFoodNation.au",
+   "nom": "SBS Food Nation",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCNewsCanberra.au",
+   "nom": "ABC News Canberra",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCKidsCanberra.au",
+   "nom": "ABC Kids Canberra",
+   "categorie": "Australie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNewsElectionChannel.au",
+   "nom": "Sky News Election Channel",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergAustralia.au",
+   "nom": "Bloomberg Australia",
+   "categorie": "Australie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCOne.au",
+   "nom": "ABC One",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BondiVet.au",
+   "nom": "Bondi Vet",
+   "categorie": "Australie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlueLight.au",
+   "nom": "Blue Light",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "7Now.au",
+   "nom": "7Now",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CricketGold.au",
+   "nom": "Cricket Gold",
+   "categorie": "Australie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Cricket Gold Test stream via Stirr source",
+    "Cricket Gold via plex source"
+   ]
+  },
+  {
+   "id": "INWILD.au",
+   "nom": "INWILD",
+   "categorie": "Australie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "JuiceX.au",
+   "nom": "JuiceX",
+   "categorie": "Australie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "M4TV.au",
+   "nom": "M4 TV",
+   "categorie": "Australie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTRSPT1.au",
+   "nom": "MTRSPT1",
+   "categorie": "Australie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PulseTV.au",
+   "nom": "Pulse TV",
+   "categorie": "Australie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "QwestTV.au",
+   "nom": "Qwest TV",
+   "categorie": "Australie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Qwest TV Jazz and Beyond"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "Seven.au@Sydney",
+   "parent": "Seven.au",
+   "nom": "Seven Sydney",
+   "alias": [
+    "Channel 7 Sydney",
+    "7 Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Seven.au@Melbourne",
+   "parent": "Seven.au",
+   "nom": "Seven Melbourne",
+   "alias": [
+    "Channel 7 Melbourne",
+    "7 Melbourne",
+    "SEVEN MALBOURNE"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Seven.au@Brisbane",
+   "parent": "Seven.au",
+   "nom": "Seven Brisbane",
+   "alias": [
+    "Channel 7 Brisbane",
+    "7 Brisbane",
+    "SEVEN BRISHBANE"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Seven.au@Adelaide",
+   "parent": "Seven.au",
+   "nom": "Seven Adelaide",
+   "alias": [
+    "Channel 7 Adelaide",
+    "7 Adelaide"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Seven.au@Perth",
+   "parent": "Seven.au",
+   "nom": "Seven Perth",
+   "alias": [
+    "Channel 7 Perth",
+    "7 Perth"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Nine.au@Sydney",
+   "parent": "Nine.au",
+   "nom": "Nine Sydney",
+   "alias": [
+    "Channel 9 Sydney",
+    "9 Sydney",
+    "CHANNEL 9 (NINE) SYDNEY",
+    "Channel 9 (NINE) Sydney (D)"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Nine.au@Melbourne",
+   "parent": "Nine.au",
+   "nom": "Nine Melbourne",
+   "alias": [
+    "Channel 9 Melbourne",
+    "9 Melbourne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Nine.au@Brisbane",
+   "parent": "Nine.au",
+   "nom": "Nine Brisbane",
+   "alias": [
+    "Channel 9 Brisbane",
+    "9 Brisbane"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Nine.au@Adelaide",
+   "parent": "Nine.au",
+   "nom": "Nine Adelaide",
+   "alias": [
+    "Channel 9 Adelaide",
+    "9 Adelaide"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Nine.au@Perth",
+   "parent": "Nine.au",
+   "nom": "Nine Perth",
+   "alias": [
+    "Channel 9 Perth",
+    "9 Perth"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "10.au@Sydney",
+   "parent": "10.au",
+   "nom": "10 Sydney",
+   "alias": [
+    "Channel 10 Sydney",
+    "Ten Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "10.au@Melbourne",
+   "parent": "10.au",
+   "nom": "10 Melbourne",
+   "alias": [
+    "Channel 10 Melbourne",
+    "Ten Melbourne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "10.au@Brisbane",
+   "parent": "10.au",
+   "nom": "10 Brisbane",
+   "alias": [
+    "Channel 10 Brisbane",
+    "Ten Brisbane"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "10.au@Adelaide",
+   "parent": "10.au",
+   "nom": "10 Adelaide",
+   "alias": [
+    "Channel 10 Adelaide",
+    "Ten Adelaide"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "10.au@Perth",
+   "parent": "10.au",
+   "nom": "10 Perth",
+   "alias": [
+    "Channel 10 Perth",
+    "Ten Perth"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.au@Sydney",
+   "parent": "ABCTV.au",
+   "nom": "ABC TV Sydney",
+   "alias": [
+    "ABC Sydney",
+    "ABC1 Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.au@Melbourne",
+   "parent": "ABCTV.au",
+   "nom": "ABC TV Melbourne",
+   "alias": [
+    "ABC Melbourne",
+    "ABC1 Melbourne",
+    "BC MELBOURNE"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.au@Brisbane",
+   "parent": "ABCTV.au",
+   "nom": "ABC TV Brisbane",
+   "alias": [
+    "ABC Brisbane",
+    "ABC1 Brisbane"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.au@Adelaide",
+   "parent": "ABCTV.au",
+   "nom": "ABC TV Adelaide",
+   "alias": [
+    "ABC Adelaide",
+    "ABC1 Adelaide"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.au@Perth",
+   "parent": "ABCTV.au",
+   "nom": "ABC TV Perth",
+   "alias": [
+    "ABC Perth",
+    "ABC1 Perth"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.au@Canberra",
+   "parent": "ABCTV.au",
+   "nom": "ABC TV Canberra",
+   "alias": [
+    "ABC Canberra",
+    "ABC1 Canberra"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.au@Hobart",
+   "parent": "ABCTV.au",
+   "nom": "ABC TV Hobart",
+   "alias": [
+    "ABC Hobart",
+    "ABC1 Hobart"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.au@Darwin",
+   "parent": "ABCTV.au",
+   "nom": "ABC TV Darwin",
+   "alias": [
+    "ABC Darwin",
+    "ABC1 Darwin"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBS.au@Sydney",
+   "parent": "SBS.au",
+   "nom": "SBS Sydney",
+   "alias": [
+    "SBS One Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBS.au@Melbourne",
+   "parent": "SBS.au",
+   "nom": "SBS Melbourne",
+   "alias": [
+    "SBS One Melbourne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBS.au@Brisbane",
+   "parent": "SBS.au",
+   "nom": "SBS Brisbane",
+   "alias": [
+    "SBS One Brisbane"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBS.au@Adelaide",
+   "parent": "SBS.au",
+   "nom": "SBS Adelaide",
+   "alias": [
+    "SBS One Adelaide"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBS.au@Perth",
+   "parent": "SBS.au",
+   "nom": "SBS Perth",
+   "alias": [
+    "SBS One Perth"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCNews.au@Sydney",
+   "parent": "ABCNews.au",
+   "nom": "ABC News Sydney",
+   "alias": [
+    "ABC News 24 Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "7two.au@Sydney",
+   "parent": "7two.au",
+   "nom": "7two Sydney",
+   "alias": [
+    "7 Two Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "7two.au@Melbourne",
+   "parent": "7two.au",
+   "nom": "7two Melbourne",
+   "alias": [
+    "7 Two Melbourne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "7mate.au@Sydney",
+   "parent": "7mate.au",
+   "nom": "7mate Sydney",
+   "alias": [
+    "7 Mate Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "7mate.au@Melbourne",
+   "parent": "7mate.au",
+   "nom": "7mate Melbourne",
+   "alias": [
+    "7 Mate Melbourne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "7flix.au@Sydney",
+   "parent": "7flix.au",
+   "nom": "7flix Sydney",
+   "alias": [
+    "7 Flix Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "7flix.au@Canberra",
+   "parent": "7flix.au",
+   "nom": "7flix Canberra",
+   "alias": [
+    "7 Flix Canberra"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "9Go.au@Sydney",
+   "parent": "9Go.au",
+   "nom": "9Go! Sydney",
+   "alias": [
+    "9Go Sydney",
+    "9 Go Sydney"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "9Go.au@Melbourne",
+   "parent": "9Go.au",
+   "nom": "9Go! Melbourne",
+   "alias": [
+    "9Go Melbourne",
+    "9 Go Melbourne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "9Life.au@Brisbane",
+   "parent": "9Life.au",
+   "nom": "9Life Brisbane",
+   "alias": [
+    "9 Life Brisbane"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "10Shake.au@Perth",
+   "parent": "10Shake.au",
+   "nom": "10 Shake Perth",
+   "alias": [
+    "10 Shake Perth"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSViceland.au@National",
+   "parent": "SBSViceland.au",
+   "nom": "SBS Viceland National",
+   "alias": [
+    "SBS VICELAND National"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSViceland.au@Melbourne",
+   "parent": "SBSViceland.au",
+   "nom": "SBS Viceland Melbourne",
+   "alias": [
+    "SBS VICELAND Melbourne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSViceland.au@Perth",
+   "parent": "SBSViceland.au",
+   "nom": "SBS Viceland Perth",
+   "alias": [
+    "SBS VICELAND Perth"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSWorldMovies.au@National",
+   "parent": "SBSWorldMovies.au",
+   "nom": "SBS World Movies National",
+   "alias": [
+    "SBS World Movies National"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSWorldMovies.au@Perth",
+   "parent": "SBSWorldMovies.au",
+   "nom": "SBS World Movies Perth",
+   "alias": [
+    "SBS World Movies Perth"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSFood.au@Melbourne",
+   "parent": "SBSFood.au",
+   "nom": "SBS Food Melbourne",
+   "alias": [
+    "SBS Food Melbourne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCMe.au@National",
+   "parent": "ABCMe.au",
+   "nom": "ABC Me National",
+   "alias": [
+    "ABC ME National"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCKids.au@National",
+   "parent": "ABCKids.au",
+   "nom": "ABC Kids National",
+   "alias": [
+    "ABC Kids National"
+   ],
+   "bouquet": "general"
+  }
+ ]
+}

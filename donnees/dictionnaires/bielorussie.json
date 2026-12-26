@@ -1,0 +1,140 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "BY",
+ "nom": "Biélorussie",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Biélorussie. Une ligne est cherchée ici quand sa liste porte « BY » ou « BELARUS ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Belarus24.by",
+   "nom": "Belarus-24",
+   "categorie": "Biélorussie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Беларусь 24 BY"
+   ]
+  },
+  {
+   "id": "NTVBelarus.by",
+   "nom": "NTV-Belarus",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Belarus5.by",
+   "nom": "Belarus-5",
+   "categorie": "Biélorussie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "BELARUSY 5",
+    "Беларусь 5 BY"
+   ]
+  },
+  {
+   "id": "Belarus4.by",
+   "nom": "Belarus-4",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Belarus3.by",
+   "nom": "Belarus-3",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BELARUSY 3",
+    "Беларусь 3 BY"
+   ]
+  },
+  {
+   "id": "Belarus2.by",
+   "nom": "Belarus-2",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BELARUSY 2",
+    "Беларусь 2 BY"
+   ]
+  },
+  {
+   "id": "Belarus1.by",
+   "nom": "Belarus-1",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BELARUSY 1",
+    "Беларусь 1 BY"
+   ]
+  },
+  {
+   "id": "NasheTV.by",
+   "nom": "Nashe TV",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "8Kanal.by",
+   "nom": "8 Kanal",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "8 CHANNEL",
+    "8 Канал HD BY"
+   ]
+  },
+  {
+   "id": "BelrosTV.by",
+   "nom": "Belros TV",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BELROS",
+    "БелРос BY"
+   ]
+  },
+  {
+   "id": "CTV.by",
+   "nom": "CTV",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BY СТВ HD"
+   ]
+  },
+  {
+   "id": "TV3Belarus.by",
+   "nom": "TV3 Belarus",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTRBelarus.by",
+   "nom": "РТР-Беларусь",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BY PTP HD"
+   ]
+  },
+  {
+   "id": "ONT.by",
+   "nom": "ОНТ",
+   "categorie": "Biélorussie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BY ОНТ HD",
+    "ОНТ BY"
+   ]
+  }
+ ]
+}

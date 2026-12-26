@@ -1,0 +1,114 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "NI",
+ "nom": "Nicaragua",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Nicaragua. Une ligne est cherchée ici quand sa liste porte « NI » ou « NICARAGUA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Canal15.ni",
+   "nom": "Canal 15",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal10.ni",
+   "nom": "Canal 10",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal6.ni",
+   "nom": "Canal 6",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NIC CANAL 6"
+   ]
+  },
+  {
+   "id": "Canal2.ni",
+   "nom": "Canal 2",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WTVCanal20.ni",
+   "nom": "WTV Canal 20",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VosTV.ni",
+   "nom": "Vos TV",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WCANAL14NICSTARONE",
+    "CANAL 14 NI",
+    "NIC CANAL 14"
+   ]
+  },
+  {
+   "id": "TV45.ni",
+   "nom": "TV 45",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 45"
+   ]
+  },
+  {
+   "id": "Canal12.ni",
+   "nom": "Canal 12",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4.ni",
+   "nom": "Canal 4",
+   "categorie": "Nicaragua › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Canal13.ni",
+   "nom": "Canal 13",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 13 [NI]",
+    "NIC CANAL 13"
+   ]
+  },
+  {
+   "id": "NicaraoTV.ni",
+   "nom": "Nicarao TV",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WNICARAOTVSTARONE"
+   ]
+  },
+  {
+   "id": "Canal8.ni",
+   "nom": "Canal 8",
+   "categorie": "Nicaragua › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 8 NI",
+    "NIC CANAL 8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,678 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "VE",
+ "nom": "Venezuela",
+ "mise_a_jour": "2026-12-22",
+ "sources": [
+  "Sites officiels des chaînes (Venezuela)"
+ ],
+ "explication": "Chaînes du Venezuela. Une ligne est cherchée ici quand sa liste porte « VE », « VEN » ou « VENEZUELA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Globovision.ve",
+   "nom": "Globovisión",
+   "categorie": "Venezuela › Information",
+   "bouquet": "general",
+   "alias": [
+    "Globovisión TV"
+   ]
+  },
+  {
+   "id": "PromarTV.ve",
+   "nom": "Promar TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Promar"
+   ]
+  },
+  {
+   "id": "Televen.ve",
+   "nom": "Televen",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VEN TELEVEN SDT VE"
+   ]
+  },
+  {
+   "id": "Venevision.ve",
+   "nom": "Venevisión",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Venevision OPC2",
+    "Venevision VE"
+   ]
+  },
+  {
+   "id": "VenezolanaDeTelevision.ve",
+   "nom": "Venezolana de Televisión",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VTV"
+   ]
+  },
+  {
+   "id": "IVC.ve",
+   "nom": "IVC",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VEN IVC VENEZUELA"
+   ]
+  },
+  {
+   "id": "VePlus.ve",
+   "nom": "Ve Plus",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Venevisión Plus",
+    "Venesion Plus",
+    "VE VE PLUS [FHD]",
+    "Ve Plus (SDT)",
+    "VEN VE PLUS SDT"
+   ]
+  },
+  {
+   "id": "TVes.ve",
+   "nom": "TVes",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PY TVES"
+   ]
+  },
+  {
+   "id": "TVFamilia.ve",
+   "nom": "TV Familia",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VepacoTV.ve",
+   "nom": "Vepaco TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Vepaco"
+   ]
+  },
+  {
+   "id": "MeridianoTV.ve",
+   "nom": "Meridiano TV",
+   "categorie": "Venezuela › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Meridiano",
+    "MERIDIANO (MDA)"
+   ]
+  },
+  {
+   "id": "CanalI.ve",
+   "nom": "Canal i",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ValeTV.ve",
+   "nom": "Vale TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Vale TV (SDT)",
+    "VEN VALE TV SDT"
+   ]
+  },
+  {
+   "id": "Canal11Zulia.ve",
+   "nom": "Canal 11 del Zulia",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PortuTV.ve",
+   "nom": "Portuguesa Televisión",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Portu TV"
+   ]
+  },
+  {
+   "id": "UniTV.ve",
+   "nom": "UniTV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelesurEnglish.ve",
+   "nom": "teleSUR English",
+   "categorie": "Venezuela › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalTV.ve",
+   "nom": "Global TV (Zulia)",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GLOBAL TV"
+   ]
+  },
+  {
+   "id": "TVS.ve",
+   "nom": "TVS (Aragua)",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CantinaTV.ve",
+   "nom": "Cantina TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SunChannel.ve",
+   "nom": "Sun Channel (Venezuela)",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANTV.ve",
+   "nom": "ANTV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANTV [480p]"
+   ]
+  },
+  {
+   "id": "Vive.ve",
+   "nom": "Vive",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalOnce.ve",
+   "nom": "Canal Once",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AguacateTV.ve",
+   "nom": "Aguacate TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovieFe.ve",
+   "nom": "MovieFe",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal21Tachira.ve",
+   "nom": "Canal 21 Tachira",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VEN CANAL 21 TV HD"
+   ]
+  },
+  {
+   "id": "OxigenoTV.ve",
+   "nom": "Oxigeno TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Oxigeno Network"
+   ]
+  },
+  {
+   "id": "eSportsMaxTV.ve",
+   "nom": "eSports Max TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AS3SportTV.ve",
+   "nom": "AS3 Sport TV",
+   "categorie": "Venezuela › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VEN AS3 DEPORTES VENEZUELA FHD"
+   ]
+  },
+  {
+   "id": "InterTV.ve",
+   "nom": "Inter TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LatinaTV.ve",
+   "nom": "Latina TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlousTV.ve",
+   "nom": "Plous TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleAragua.ve",
+   "nom": "TeleAragua",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEARAGUA TV"
+   ]
+  },
+  {
+   "id": "TVFANB.ve",
+   "nom": "TV FANB",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReformaTV.ve",
+   "nom": "Reforma TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Reforma",
+    "REFORMA TV (Religión)",
+    "VEN REFORMA TV RELIGION"
+   ]
+  },
+  {
+   "id": "BTATV.ve",
+   "nom": "BTA TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VEN BTA FHD"
+   ]
+  },
+  {
+   "id": "CatatumboTV.ve",
+   "nom": "Catatumbo TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Catatumbo"
+   ]
+  },
+  {
+   "id": "OnzaTV.ve",
+   "nom": "Onza TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telebocono.ve",
+   "nom": "Telebocono",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KandelaTV.ve",
+   "nom": "KandelaTV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelesolTV.ve",
+   "nom": "Telesol TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELESOL"
+   ]
+  },
+  {
+   "id": "Panavision.ve",
+   "nom": "Panavision",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Italianissimo.ve",
+   "nom": "Italianissimo",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVVenezuela.ve",
+   "nom": "TV Venezuela",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VENEZUELA",
+    "VENEZUELA TV"
+   ]
+  },
+  {
+   "id": "TorococoTV.ve",
+   "nom": "Torococo TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VPItv.ve",
+   "nom": "VPItv",
+   "categorie": "Venezuela › Information",
+   "bouquet": "general",
+   "alias": [
+    "VEN VPI"
+   ]
+  },
+  {
+   "id": "MonagasVision.ve",
+   "nom": "Monagas Vision",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VenezuelaNews.ve",
+   "nom": "Venezuela News",
+   "categorie": "Venezuela › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ConCienciaTV.ve",
+   "nom": "ConCiencia TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CONCIENCIA",
+    "Conciencia TV [480p]",
+    "VENEZUELA TV CONCIENCIA"
+   ]
+  },
+  {
+   "id": "SomosTV.ve",
+   "nom": "Somos TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EXCTV.ve",
+   "nom": "EXC TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnzoateguiTV.ve",
+   "nom": "Anzoategui TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MasTalk.ve",
+   "nom": "Más Talk",
+   "categorie": "Venezuela › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "VenevisionInternacional.ve",
+   "nom": "Venevisión Internacional",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VENEVISIÓN INERNACIONAL"
+   ]
+  },
+  {
+   "id": "HBOMundi.ve",
+   "nom": "HBO Mundi",
+   "categorie": "Venezuela › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EWTN.ve",
+   "nom": "EWTN",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVS2.ve",
+   "nom": "TVS",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cgntv.ve",
+   "nom": "Cgntv",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VenezolanaTV.ve",
+   "nom": "Venezolana TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VE VENEZOLANA TV [FHD]"
+   ]
+  },
+  {
+   "id": "7TVAndalucia.ve",
+   "nom": "7TV Andalucía",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rtve.ve",
+   "nom": "Rtve",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemundoInt.ve",
+   "nom": "Telemundo Int",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telehit.ve",
+   "nom": "Telehit",
+   "categorie": "Venezuela › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RealMadridTVEN.ve",
+   "nom": "Real Madrid TV EN",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaracolInternacional.ve",
+   "nom": "Caracol Internacional",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AvilaTV.ve",
+   "nom": "AvilaTV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AvilaTV [480p]"
+   ]
+  },
+  {
+   "id": "ShowVenTV.ve",
+   "nom": "ShowVen TV",
+   "categorie": "Venezuela › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ShowVen TV [480p]"
+   ]
+  },
+  {
+   "id": "Telecolor.ve",
+   "nom": "Telecolor",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VEN TELECOLOR TV"
+   ]
+  },
+  {
+   "id": "TNOTV.ve",
+   "nom": "TNO TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRVTV.ve",
+   "nom": "TRV TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MDATV.ve",
+   "nom": "MDA TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NubehTV.ve",
+   "nom": "Nubeh TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChivacoaTV.ve",
+   "nom": "Chivacoa TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSony.ve",
+   "nom": "Canal Sony",
+   "categorie": "Venezuela › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CANAL SONY HD",
+    "CLARO EC CANAL SONY"
+   ]
+  },
+  {
+   "id": "UntvNoticias.ve",
+   "nom": "Untv Noticias",
+   "categorie": "Venezuela › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "EvtvMiami.ve",
+   "nom": "Evtv Miami",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboVENTV.ve",
+   "nom": "Globo VEN TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTAMVE.ve",
+   "nom": "Canal TAM VE",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTVMPlusParaTI.ve",
+   "nom": "Canal TVM+ Para TI",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlowTelevision.ve",
+   "nom": "Glow Televisión",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FrecuenciaTVInternacional.ve",
+   "nom": "Frecuencia TV Internacional",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CgtnEspanol.ve",
+   "nom": "Cgtn Español",
+   "categorie": "Venezuela › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal11Zulia2.ve",
+   "nom": "Canal 11 Zulia",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalAguacateTV.ve",
+   "nom": "Canal Aguacate TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSportsVenezuela.ve",
+   "nom": "Fox Sports Venezuela",
+   "categorie": "Venezuela › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "VePlusTV.ve",
+   "nom": "VePlus TV",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN VEPLUS A"
+   ]
+  },
+  {
+   "id": "ByMSports.ve",
+   "nom": "ByM Sports",
+   "categorie": "Venezuela › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VEN BYM SPORTS"
+   ]
+  },
+  {
+   "id": "Colombeia.ve",
+   "nom": "Colombeia",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Colombeia 480p"
+   ]
+  },
+  {
+   "id": "TLT.ve",
+   "nom": "TLT",
+   "categorie": "Venezuela › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VEN TLT",
+    "Venezuela TLT"
+   ]
+  }
+ ]
+}

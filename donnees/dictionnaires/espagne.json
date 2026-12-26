@@ -1,0 +1,5419 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "ES",
+ "nom": "Espagne",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes espagnoles (RTVE, Atresmedia, Mediaset España, Movistar Plus+, chaînes autonomiques, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Espagne : nationales, autonomiques, thématiques, et chaînes M+ (Movistar Plus+). Les flux d'événements (« M+ Series 1-10 », replays de LaLiga, DAZN ACB…) ne sont pas ici. Une ligne est cherchée ici quand le pays de sa liste est l'Espagne (« ES| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "dazn",
+   "nom": "DAZN"
+  },
+  {
+   "id": "movistar",
+   "nom": "Movistar Plus+"
+  },
+  {
+   "id": "laliga",
+   "nom": "LaLiga TV"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "regions",
+   "nom": "Régions"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "La1.es",
+   "nom": "La 1",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La1",
+    "TVE 1",
+    "TVE La 1",
+    "La1 Catalunya",
+    "La 1 Cataluna",
+    "La 1 neutra"
+   ]
+  },
+  {
+   "id": "La2.es",
+   "nom": "La 2",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La2",
+    "TVE 2"
+   ]
+  },
+  {
+   "id": "Antena3.es",
+   "nom": "Antena 3",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VO ANTENA 3 MX HD"
+   ]
+  },
+  {
+   "id": "Cuatro.es",
+   "nom": "Cuatro",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telecinco.es",
+   "nom": "Telecinco",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "laSexta.es",
+   "nom": "laSexta",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La Sexta"
+   ]
+  },
+  {
+   "id": "Trece.es",
+   "nom": "Trece",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "13TV",
+    "13 TV",
+    "Trece TV",
+    "O TR3CE",
+    "M+ TRECE INT HD"
+   ]
+  },
+  {
+   "id": "TVEInternacional.es",
+   "nom": "TVE Internacional",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVE Int",
+    "TV ESPAÑOLA INTERNACIONAL",
+    "LATIN TVE A",
+    "EQ TVE",
+    "TVE INTERNATIONAL",
+    "TVEI  HD [VO]"
+   ]
+  },
+  {
+   "id": "MovistarPlusPlus.es",
+   "nom": "Movistar Plus+",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar+",
+    "M+",
+    "Movistar Plus",
+    "M. Plus+",
+    "M+ PLUS+",
+    "M+ PLUS",
+    "MOVISTAR+ PLUS",
+    "M Movistar+",
+    "M Plus",
+    "M+ M.PLUS HD",
+    "PORTADAM+"
+   ]
+  },
+  {
+   "id": "MovistarPlusPlus2.es",
+   "nom": "Movistar Plus+ 2",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar+ 2",
+    "M+ 2",
+    "M Plus+2",
+    "M Plus 2",
+    "M Plus+ 2",
+    "M+ PLUS+ 2",
+    "M+ 2 PLUS",
+    "MOVISTAR+ PLUS 2"
+   ]
+  },
+  {
+   "id": "Telemadrid.es",
+   "nom": "Telemadrid",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LaOtra.es",
+   "nom": "La Otra",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TV3.es",
+   "nom": "TV3",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV3 Cat",
+    "TV3 Catalunya",
+    "TV3 Cataluña",
+    "TV3 Catalan",
+    "TV3 CAST"
+   ]
+  },
+  {
+   "id": "Esport3.es",
+   "nom": "Esport3",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Esport 3 Catalunya",
+    "ESPORT 3 CATALUNIA"
+   ]
+  },
+  {
+   "id": "ETB1.es",
+   "nom": "ETB 1",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ETB1"
+   ]
+  },
+  {
+   "id": "ETB2.es",
+   "nom": "ETB 2",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ETB2"
+   ]
+  },
+  {
+   "id": "TVG.es",
+   "nom": "TVG",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Galicia",
+    "TVG TV Galicia",
+    "Galicia TV",
+    "OGALICIATV",
+    "VO TV CALICIA HD",
+    "TV CALICIA HD VO"
+   ]
+  },
+  {
+   "id": "TVG2.es",
+   "nom": "TVG 2",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TVG2",
+    "TVGA2",
+    "M+ TVG 2 FHD"
+   ]
+  },
+  {
+   "id": "CanalSur.es",
+   "nom": "Canal Sur",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Canal Sur Andalucía",
+    "Canal Sur A",
+    "Canal Sur Andalucía TV",
+    "Canal Sur AndalucÃ­a"
+   ]
+  },
+  {
+   "id": "AndaluciaTV.es",
+   "nom": "Andalucía TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV ANDALUCIA HD"
+   ]
+  },
+  {
+   "id": "AragonTV.es",
+   "nom": "Aragón TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Aragon TV",
+    "Aragón"
+   ]
+  },
+  {
+   "id": "AragonTVInternacional.es",
+   "nom": "Aragón TV Internacional",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Aragon TV Int"
+   ]
+  },
+  {
+   "id": "CMM.es",
+   "nom": "CMM",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "CMM TV",
+    "Castilla La Mancha",
+    "Castilla-La Mancha Media",
+    "Castilla-La-Mancha TV",
+    "CMT"
+   ]
+  },
+  {
+   "id": "CanalExtremadura.es",
+   "nom": "Canal Extremadura",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Extremadura TV",
+    "AV CANALE EXTREMADURA",
+    "EXTRAMADUR"
+   ]
+  },
+  {
+   "id": "TelevisionCanaria.es",
+   "nom": "Televisión Canaria",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTVC",
+    "RTVC Canarias",
+    "TV Canaria"
+   ]
+  },
+  {
+   "id": "APunt.es",
+   "nom": "À Punt",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "A Punt",
+    "Apunt"
+   ]
+  },
+  {
+   "id": "IB3.es",
+   "nom": "IB3",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "IB3 Global"
+   ]
+  },
+  {
+   "id": "La7.es",
+   "nom": "La 7",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "La Séptima",
+    "La 7 TV",
+    "7RM",
+    "7 TV Región Murcia",
+    "7 Región de Murcia"
+   ]
+  },
+  {
+   "id": "CanalMalaga.es",
+   "nom": "Canal Málaga",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "MALAGA"
+   ]
+  },
+  {
+   "id": "24h.es",
+   "nom": "24h",
+   "categorie": "Espagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "24 Horas",
+    "Canal 24 Horas",
+    "24H TVE",
+    "Canal 24H",
+    "TVE 24 HORAS"
+   ]
+  },
+  {
+   "id": "CanalParlamento.es",
+   "nom": "Canal Parlamento",
+   "categorie": "Espagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NegociosTV.es",
+   "nom": "Negocios TV",
+   "categorie": "Espagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElToroTV.es",
+   "nom": "El Toro TV",
+   "categorie": "Espagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "ElToro TV",
+    "El Toro"
+   ]
+  },
+  {
+   "id": "Teledeporte.es",
+   "nom": "Teledeporte",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TDP",
+    "TELEDEPORTES"
+   ]
+  },
+  {
+   "id": "DAZN1.es",
+   "nom": "DAZN 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN1",
+    "DAZN 1 HD (DZ)"
+   ]
+  },
+  {
+   "id": "DAZN2.es",
+   "nom": "DAZN 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN2"
+   ]
+  },
+  {
+   "id": "DAZN3.es",
+   "nom": "DAZN 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN3"
+   ]
+  },
+  {
+   "id": "DAZN4.es",
+   "nom": "DAZN 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN4"
+   ]
+  },
+  {
+   "id": "DAZNLaLiga.es",
+   "nom": "DAZN LaLiga",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN La Liga",
+    "DAZN LALIGA SPANISH",
+    "DAZN LIGA",
+    "4K DAZN LA LIGA TV"
+   ]
+  },
+  {
+   "id": "DAZNLaLiga2.es",
+   "nom": "DAZN LaLiga 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN La Liga 2",
+    "DAZN LIGA 2",
+    "DAZN LIGA 2 B"
+   ]
+  },
+  {
+   "id": "DAZNF1.es",
+   "nom": "DAZN F1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Fórmula 1",
+    "DAZN Formula 1",
+    "DAZNT F1",
+    "DAZNT FORMULA 1",
+    "DANZ F1",
+    "MOVISTAR F1"
+   ]
+  },
+  {
+   "id": "DAZNMotoGP.es",
+   "nom": "DAZN MotoGP",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "Eurosport1.es",
+   "nom": "Eurosport 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.es",
+   "nom": "Eurosport 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "RealMadridTV.es",
+   "nom": "Real Madrid TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "RMadrid TV",
+    "R Madrid TV",
+    "REAL MADRID",
+    "RMTV",
+    "(VD) Real Madrid TV"
+   ]
+  },
+  {
+   "id": "BetisTV.es",
+   "nom": "Betis TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Betis",
+    "Betis live"
+   ]
+  },
+  {
+   "id": "GolPlay.es",
+   "nom": "GolPlay",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Gol Play",
+    "M+ GOL PLAY"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion.es",
+   "nom": "LaLiga TV Hypermotion",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion",
+    "LaLiga TV Hypermotion 1",
+    "LaLiga 123",
+    "LaLiga Hypermotion TV",
+    "Liga SmartBank",
+    "LaLiga SmartBankTV",
+    "Liga SmartBank 1",
+    "LALIGA HYPERMOTION 1",
+    "M+ LALIGA TV HYPERMOTION",
+    "M L HYPERMOTION"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion2.es",
+   "nom": "LaLiga TV Hypermotion 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion 2",
+    "LaLiga Hypermotion TV 2",
+    "Liga SmartBank 2",
+    "LaLiga SmartBankTV 2",
+    "La LigaTV 2 Hypermotion",
+    "M+ LALIGA TV HYPERMOTION M2",
+    "M L HYPERMOTION 2",
+    "LALIGA SMARTBANK 2"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion3.es",
+   "nom": "LaLiga TV Hypermotion 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion 3",
+    "LaLiga Hypermotion TV 3",
+    "Liga SmartBank 3",
+    "LaLiga SmartBankTV 3",
+    "La LigaTV 3 Hypermotion",
+    "M+ LALIGA TV HYPERMOTION M3",
+    "M L HYPERMOTION 3"
+   ]
+  },
+  {
+   "id": "LaLigaTVBar.es",
+   "nom": "LaLiga TV Bar",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "DAZN Bar 1",
+    "DAZN Bar",
+    "M+ LALIGATV BAR",
+    "LA LIGA BAR",
+    "M+ LALIGA BAR UHD"
+   ]
+  },
+  {
+   "id": "IberaliaTV.es",
+   "nom": "Iberalia TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Iberalia"
+   ]
+  },
+  {
+   "id": "IberaliaCaza.es",
+   "nom": "Iberalia Caza",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Iberalia 100% Caza"
+   ]
+  },
+  {
+   "id": "IberaliaPesca.es",
+   "nom": "Iberalia Pesca",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Iberalia 100% Pesca"
+   ]
+  },
+  {
+   "id": "BarcaTV.es",
+   "nom": "Barça TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Barca TV"
+   ]
+  },
+  {
+   "id": "CazayPesca.es",
+   "nom": "Caza y Pesca",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Caza & Pesca",
+    "CAZA Y PESCA LHD"
+   ]
+  },
+  {
+   "id": "Cazavision.es",
+   "nom": "Cazavisión",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Caza Vision"
+   ]
+  },
+  {
+   "id": "Toros.es",
+   "nom": "Toros",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneToro.es",
+   "nom": "OneToro",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "One Toro",
+    "One Toro TV"
+   ]
+  },
+  {
+   "id": "Dbike.es",
+   "nom": "Dbike",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "D Bike"
+   ]
+  },
+  {
+   "id": "AXN.es",
+   "nom": "AXN",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNMovies.es",
+   "nom": "AXN Movies",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "AXN White"
+   ],
+   "alias": [
+    "AXN MOVIES VOS",
+    "AXN MOVIE"
+   ]
+  },
+  {
+   "id": "AMC.es",
+   "nom": "AMC",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMCBreak.es",
+   "nom": "AMC Break",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMCCrime.es",
+   "nom": "AMC Crime",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Crimen+ Investigación",
+    "CRIMEN INVESTIGACION",
+    "CRIMEN & INVESTIGATION",
+    "CRIMEN INVES",
+    "CRIMEN Y INVES",
+    "CRIMEN+INVES",
+    "VO CRIMEN+INVES HD"
+   ]
+  },
+  {
+   "id": "AMCSelekt.es",
+   "nom": "AMC Selekt",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AMC Selekt TV"
+   ]
+  },
+  {
+   "id": "Calle13.es",
+   "nom": "Calle 13",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Calle 13 TV",
+    "CALLE 13 VOS"
+   ]
+  },
+  {
+   "id": "Cosmo.es",
+   "nom": "Cosmo",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Syfy.es",
+   "nom": "Syfy",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SYFY FHD VOS"
+   ]
+  },
+  {
+   "id": "TCM.es",
+   "nom": "TCM",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TCM FHD VOS"
+   ]
+  },
+  {
+   "id": "Hollywood.es",
+   "nom": "Hollywood",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Canal Hollywood",
+    "HWD HOLLYWOOD",
+    "HOLLYWOOD TV"
+   ]
+  },
+  {
+   "id": "SundanceTV.es",
+   "nom": "Sundance TV",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sundance",
+    "SundanceTV"
+   ]
+  },
+  {
+   "id": "WarnerTV.es",
+   "nom": "Warner TV",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TNT",
+    "Warner",
+    "M WARNER TV",
+    "WARNER TV VOS",
+    "WARNERBROS",
+    "WARNER BROS TV"
+   ]
+  },
+  {
+   "id": "StarChannel.es",
+   "nom": "Star Channel",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Fox"
+   ],
+   "alias": [
+    "Star Channel (Fox)"
+   ]
+  },
+  {
+   "id": "Somos.es",
+   "nom": "Somos",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Somos TV"
+   ]
+  },
+  {
+   "id": "Dark.es",
+   "nom": "Dark",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Dark TV",
+    "M DARK"
+   ]
+  },
+  {
+   "id": "BomCine.es",
+   "nom": "Bom Cine",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BomCine",
+    "M Bom Cine",
+    "M+ BOM CINE",
+    "ZAP BOM",
+    "BOME CINEMA"
+   ]
+  },
+  {
+   "id": "Atreseries.es",
+   "nom": "Atreseries",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "A3Series",
+    "A3 Series",
+    "Atres Series (East)",
+    "A Tres Series",
+    "M A3SERIES",
+    "A3S Atreseries"
+   ]
+  },
+  {
+   "id": "ParamountNetwork.es",
+   "nom": "Paramount Network",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Paramount",
+    "ParamountN"
+   ]
+  },
+  {
+   "id": "ParamountChannel.es",
+   "nom": "Paramount Channel",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XTRM.es",
+   "nom": "XTRM",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Clan.es",
+   "nom": "Clan",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Clan TVE",
+    "Clan TV",
+    "CLAN TVE HD (TVE)"
+   ]
+  },
+  {
+   "id": "Boing.es",
+   "nom": "Boing",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.es",
+   "nom": "Nickelodeon",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick"
+   ]
+  },
+  {
+   "id": "NickJr.es",
+   "nom": "Nick Jr.",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "DisneyChannel.es",
+   "nom": "Disney Channel",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY",
+    "ODISNEY",
+    "AV DISNEY CHANEL"
+   ]
+  },
+  {
+   "id": "DisneyJunior.es",
+   "nom": "Disney Junior",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "CanalPanda.es",
+   "nom": "Canal Panda",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Panda"
+   ]
+  },
+  {
+   "id": "DreamWorks.es",
+   "nom": "DreamWorks",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DreamWorks Channel",
+    "DREAM WORK",
+    "Dreamsworks (Truevision)"
+   ]
+  },
+  {
+   "id": "BabyTV.es",
+   "nom": "Baby TV",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "Neox.es",
+   "nom": "Neox",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nova.es",
+   "nom": "Nova",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mega.es",
+   "nom": "Mega",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Energy.es",
+   "nom": "Energy",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E.Energy"
+   ]
+  },
+  {
+   "id": "Divinity.es",
+   "nom": "Divinity",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Divinty"
+   ]
+  },
+  {
+   "id": "BeMad.es",
+   "nom": "BeMad",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BeMad TV",
+    "Bedmad",
+    "OBEMADTV",
+    "M+ BE MAD FHD",
+    "AV BE MAD",
+    "MAD",
+    "MAD RAW ES-C"
+   ]
+  },
+  {
+   "id": "FDF.es",
+   "nom": "FDF",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Factoría de Ficción",
+    "Factor A de Ficcin"
+   ]
+  },
+  {
+   "id": "Ten.es",
+   "nom": "Ten",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DKiss.es",
+   "nom": "DKiss",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "D Kiss",
+    "DKiss TV"
+   ]
+  },
+  {
+   "id": "CanalCocina.es",
+   "nom": "Canal Cocina",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Decasa.es",
+   "nom": "Decasa",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Canal Decasa",
+    "Canal de Casa"
+   ]
+  },
+  {
+   "id": "ComedyCentral.es",
+   "nom": "Comedy Central",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Comedy CentralHD"
+   ]
+  },
+  {
+   "id": "Blaze.es",
+   "nom": "Blaze",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuenViaje.es",
+   "nom": "Buen Viaje",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Â¡Buenviaje!"
+   ]
+  },
+  {
+   "id": "Enfamilia.es",
+   "nom": "Enfamilia",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "En Familia",
+    "Enfamilia TV"
+   ]
+  },
+  {
+   "id": "Odisea.es",
+   "nom": "Odisea",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Canal Odisea",
+    "8ᴋ ODISEA ES"
+   ]
+  },
+  {
+   "id": "Historia.es",
+   "nom": "Historia",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Canal Historia"
+   ]
+  },
+  {
+   "id": "NationalGeographic.es",
+   "nom": "National Geographic",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NAT GEOGRAPHIC"
+   ]
+  },
+  {
+   "id": "NatGeoWild.es",
+   "nom": "Nat Geo Wild",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NAT WILD",
+    "NG WILD"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.es",
+   "nom": "Discovery Channel",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DMAX.es",
+   "nom": "DMAX",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVEspana.es",
+   "nom": "MTV España",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MTV",
+    "MTV Spain",
+    "MTV EspaÃ±a"
+   ]
+  },
+  {
+   "id": "Classica.es",
+   "nom": "Classica",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ubeat.es",
+   "nom": "Ubeat",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FlamencoAuditorio.es",
+   "nom": "Flamenco Auditorio",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPlusLaLiga.es",
+   "nom": "M+ LaLiga",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar LaLiga",
+    "M LaLiga",
+    "M+LaLiga",
+    "M+ LaLiga 1",
+    "M LaLiga 1",
+    "M+ LaLiga TV",
+    "M. LaLiga",
+    "M LaLiga TV",
+    "LALIGATV",
+    "M LA LIGA TV SAT",
+    "M. LALIGA TV 1 HD",
+    "M LA LIGA FHD Multiaudio",
+    "VIP - MOVISTAR LALIGA 4K"
+   ]
+  },
+  {
+   "id": "MPlusLaLiga2.es",
+   "nom": "M+ LaLiga 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar LaLiga 2",
+    "M LaLiga 2",
+    "M+LaLiga2",
+    "M. LaLiga 2",
+    "M+ LaLigaTV 2",
+    "M. LALIGA TV 2",
+    "M+ LALIGA PLUS 2",
+    "MOVISTAR+ LALIGA 2"
+   ]
+  },
+  {
+   "id": "MPlusLaLiga3.es",
+   "nom": "M+ LaLiga 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar LaLiga 3",
+    "M LaLiga 3",
+    "M+LaLiga3",
+    "M. LaLiga 3",
+    "M+ LaLigaTV 3",
+    "M. LALIGA TV 3",
+    "MOVISTAR+ LA LIGA TV 3"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones.es",
+   "nom": "M+ Liga de Campeones",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones",
+    "M Liga de Campeones",
+    "M+LigadeCampeones",
+    "M+ Liga de Campeones 1",
+    "M Liga de Campeones 1",
+    "M. Liga de Campeones",
+    "M.LCampeones",
+    "M+LCampeon",
+    "M+ LaLiga de Campeones 1",
+    "M. LaLiga de Campeones 1",
+    "MLIGACAMPEONEST1",
+    "M+ LCAMPEONES",
+    "M. LIGA DE CAMPEONES 1 LOW",
+    "### M. LIGA DE CAMPEONES LOW ###",
+    "LIGA CAMPEONES",
+    "M Liga de LCAMPEON SAT",
+    "M Liga de LCAMPEON",
+    "LIGA DE CAMPEONES",
+    "LIGA DE CAMPEONES 1",
+    "OLIGADECAMPEONES",
+    "M+ LIGA DE CAMPEONES SD LOW",
+    "M.LIGA CAMPEONES1",
+    "M.LIGA CAMPEONES",
+    "M+ LCAMPEON 1 HD",
+    "M+ LCAMPEONS 4K",
+    "M. LCAMPEONES 1"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones2.es",
+   "nom": "M+ Liga de Campeones 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 2",
+    "M Liga de Campeones 2",
+    "M+LigadeCampeones2",
+    "M. Liga de Campeones 2",
+    "M.LCampeones 2",
+    "M+ LaLiga de Campeones 2",
+    "M. LaLiga de Campeones 2",
+    "MLIGACAMPEONEST2",
+    "M. LIGA DE CAMPEONES 2 LOW",
+    "M+LCAMPEON 2",
+    "M+ L.CAMPEONES 2",
+    "M. CAMPEONES 2",
+    "LIGA DE CAMPEONES 2",
+    "OLIGADECAMPEONES2",
+    "M.LIGA CAMPEONES2"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones3.es",
+   "nom": "M+ Liga de Campeones 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 3",
+    "M Liga de Campeones 3",
+    "M+LigadeCampeones3",
+    "M. Liga de Campeones 3",
+    "M+ LaLiga de Campeones 3",
+    "M. LaLiga de Campeones 3",
+    "MLIGACAMPEONEST3",
+    "M.LCAMPEONES 3",
+    "M+LCAMPEON 3",
+    "M+ L.CAMPEONES 3",
+    "OLIGADECAMPEONES3",
+    "M.LIGA CAMPEONES 3"
+   ]
+  },
+  {
+   "id": "MPlusDeportes.es",
+   "nom": "M+ Deportes",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes",
+    "M Deportes",
+    "M+Deportes",
+    "M+ Deportes 1",
+    "M Deportes 1",
+    "M. Deportes",
+    "DEPORTES POR M+",
+    "M+ DEPORTE 1 HD"
+   ]
+  },
+  {
+   "id": "MPlusDeportes2.es",
+   "nom": "M+ Deportes 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes 2",
+    "M Deportes 2",
+    "M+Deportes2",
+    "M. Deportes 2"
+   ]
+  },
+  {
+   "id": "MPlusDeportes3.es",
+   "nom": "M+ Deportes 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes 3",
+    "M Deportes 3",
+    "M+Deportes3",
+    "M. Deportes 3"
+   ]
+  },
+  {
+   "id": "MPlusDeportes4.es",
+   "nom": "M+ Deportes 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes 4",
+    "M Deportes 4",
+    "M+Deportes4",
+    "M. Deportes 4"
+   ]
+  },
+  {
+   "id": "MPlusDeportes5.es",
+   "nom": "M+ Deportes 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes 5",
+    "M Deportes 5",
+    "M+Deportes5",
+    "M. Deportes 5"
+   ]
+  },
+  {
+   "id": "MPlusDeportes6.es",
+   "nom": "M+ Deportes 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes 6",
+    "M Deportes 6",
+    "M+Deportes6",
+    "M. Deportes 6"
+   ]
+  },
+  {
+   "id": "MPlusCopadelRey.es",
+   "nom": "M+ Copa del Rey",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Copa del Rey",
+    "M Copa del Rey",
+    "M+CopadelRey",
+    "M. Copa del Rey",
+    "Copa del Rey",
+    "MOVISTAR+ COPA DEL REY"
+   ]
+  },
+  {
+   "id": "MPlusFormula1.es",
+   "nom": "M+ Fórmula 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Fórmula 1",
+    "M Fórmula 1",
+    "M+Fórmula1",
+    "M. Fórmula 1"
+   ]
+  },
+  {
+   "id": "MPlusGolf.es",
+   "nom": "M+ Golf",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Golf",
+    "M Golf",
+    "M+Golf",
+    "M. Golf",
+    "GO M+ MOVISTAR GOLF RAW"
+   ]
+  },
+  {
+   "id": "MPlusGolf2.es",
+   "nom": "M+ Golf 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Golf 2",
+    "M Golf 2",
+    "M+Golf2",
+    "M. Golf 2",
+    "M+ GOLF+ 2",
+    "GO M+ MOVISTAR GOLF 2 RAW"
+   ]
+  },
+  {
+   "id": "MPlusVamos.es",
+   "nom": "M+ Vamos",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Vamos",
+    "M Vamos",
+    "M+Vamos",
+    "Vamos",
+    "M. Vamos"
+   ]
+  },
+  {
+   "id": "MPlusBaloncesto.es",
+   "nom": "M+ Baloncesto",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Baloncesto",
+    "M Baloncesto",
+    "M+Baloncesto",
+    "M. Baloncesto",
+    "Movistar Baloncesto 1",
+    "+ Baloncesto"
+   ]
+  },
+  {
+   "id": "MPlusAccion.es",
+   "nom": "M+ Acción",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Acción",
+    "M Acción",
+    "M+Acción",
+    "M. Acción",
+    "M+ ACCI©N",
+    "VO M.ACCI N HD"
+   ]
+  },
+  {
+   "id": "MPlusComedia.es",
+   "nom": "M+ Comedia",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Comedia",
+    "M Comedia",
+    "M+Comedia",
+    "M. Comedia"
+   ]
+  },
+  {
+   "id": "MPlusDrama.es",
+   "nom": "M+ Drama",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Drama",
+    "M Drama",
+    "M+Drama",
+    "M. Drama"
+   ]
+  },
+  {
+   "id": "MPlusEstrenos.es",
+   "nom": "M+ Estrenos",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Estrenos",
+    "M Estrenos",
+    "M+Estrenos",
+    "M. Estrenos",
+    "MOVISTAR ESTRENOS 2"
+   ]
+  },
+  {
+   "id": "MPlusClasicos.es",
+   "nom": "M+ Clásicos",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Clásicos",
+    "M Clásicos",
+    "M+Clásicos",
+    "M. Clásicos",
+    "GO M+ CLASICOS RAW",
+    "CLÁSICOS POR",
+    "VO M.CLASSICOS HD"
+   ]
+  },
+  {
+   "id": "MPlusIndie.es",
+   "nom": "M+ Indie",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Indie",
+    "M Indie",
+    "M+Indie",
+    "M. Indie"
+   ]
+  },
+  {
+   "id": "MPlusCineEspanol.es",
+   "nom": "M+ Cine Español",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Cine Español",
+    "M Cine Español",
+    "M+CineEspañol",
+    "M. Cine Español",
+    "M. Cine Ñ",
+    "M+ Cine Ñ",
+    "M Cine Espaæol",
+    "M+ CINE ESPAÃNOL"
+   ]
+  },
+  {
+   "id": "MPlusSeries.es",
+   "nom": "M+ Series",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Series",
+    "M Series",
+    "M+Series",
+    "M. Series",
+    "M. SERIES XTRA"
+   ]
+  },
+  {
+   "id": "MPlusSeries2.es",
+   "nom": "M+ Series 2",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Series 2",
+    "M Series 2",
+    "M+Series2",
+    "M. Series 2"
+   ]
+  },
+  {
+   "id": "MPlusOriginales.es",
+   "nom": "M+ Originales",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Originales",
+    "M Originales",
+    "M+Originales",
+    "M. Originales"
+   ]
+  },
+  {
+   "id": "MPlusDocumentales.es",
+   "nom": "M+ Documentales",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Documentales",
+    "M Documentales",
+    "M+Documentales",
+    "M. Documentales"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones4.es",
+   "nom": "M+ Liga de Campeones 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 4",
+    "M Liga de Campeones 4",
+    "M. Liga de Campeones 4",
+    "M+ LaLiga de Campeones 4",
+    "M. LaLiga de Campeones 4",
+    "MLIGACAMPEONEST4",
+    "OLIGADECAMPEONES4",
+    "M.LIGA CAMPEONES 4"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones5.es",
+   "nom": "M+ Liga de Campeones 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 5",
+    "M Liga de Campeones 5",
+    "M. Liga de Campeones 5",
+    "M+ LaLiga de Campeones 5",
+    "M. LaLiga de Campeones 5",
+    "MLIGACAMPEONEST5",
+    "OLIGADECAMPEONES5",
+    "M.LIGA CAMPEONES 5"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones6.es",
+   "nom": "M+ Liga de Campeones 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 6",
+    "M Liga de Campeones 6",
+    "M. Liga de Campeones 6",
+    "M+ LaLiga de Campeones 6",
+    "M. LaLiga de Campeones 6",
+    "MLIGACAMPEONEST6",
+    "OLIGADECAMPEONES6",
+    "M.LIGA CAMPEONES 6"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones7.es",
+   "nom": "M+ Liga de Campeones 7",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 7",
+    "M Liga de Campeones 7",
+    "M. Liga de Campeones 7",
+    "M+ LaLiga de Campeones 7",
+    "M. LaLiga de Campeones 7",
+    "MLIGACAMPEONEST7",
+    "OLIGADECAMPEONES7",
+    "M.LIGA CAMPEONES 7"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones8.es",
+   "nom": "M+ Liga de Campeones 8",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 8",
+    "M Liga de Campeones 8",
+    "M. Liga de Campeones 8",
+    "M+ LaLiga de Campeones 8",
+    "M. LaLiga de Campeones 8",
+    "MLIGACAMPEONEST8",
+    "OLIGADECAMPEONES8",
+    "M.LIGA CAMPEONES 8"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones9.es",
+   "nom": "M+ Liga de Campeones 9",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 9",
+    "M Liga de Campeones 9",
+    "M. Liga de Campeones 9",
+    "M+ LaLiga de Campeones 9",
+    "M. LaLiga de Campeones 9",
+    "MLIGACAMPEONEST9",
+    "OLIGADECAMPEONES9"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones10.es",
+   "nom": "M+ Liga de Campeones 10",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 10",
+    "M Liga de Campeones 10",
+    "M. Liga de Campeones 10",
+    "M+ LaLiga de Campeones 10",
+    "M. LaLiga de Campeones 10",
+    "MLIGACAMPEONEST10",
+    "M+ L.CAMPEONES 10",
+    "M+LCAMPEON 10",
+    "M L CAMPEONES F 10",
+    "OLIGADECAMPEONES10"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones11.es",
+   "nom": "M+ Liga de Campeones 11",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 11",
+    "M Liga de Campeones 11",
+    "M. Liga de Campeones 11",
+    "M+ LaLiga de Campeones 11",
+    "M. LaLiga de Campeones 11",
+    "MLIGACAMPEONEST11",
+    "OLIGADECAMPEONES11"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones12.es",
+   "nom": "M+ Liga de Campeones 12",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 12",
+    "M Liga de Campeones 12",
+    "M. Liga de Campeones 12",
+    "M+ LaLiga de Campeones 12",
+    "M. LaLiga de Campeones 12",
+    "MLIGACAMPEONEST12",
+    "OLIGADECAMPEONES12"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones13.es",
+   "nom": "M+ Liga de Campeones 13",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 13",
+    "M Liga de Campeones 13",
+    "M. Liga de Campeones 13",
+    "M+ LaLiga de Campeones 13",
+    "M. LaLiga de Campeones 13",
+    "MLIGACAMPEONEST13",
+    "OLIGADECAMPEONES13"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones14.es",
+   "nom": "M+ Liga de Campeones 14",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 14",
+    "M Liga de Campeones 14",
+    "M. Liga de Campeones 14",
+    "OLIGADECAMPEONES14"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones15.es",
+   "nom": "M+ Liga de Campeones 15",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 15",
+    "M Liga de Campeones 15",
+    "M. Liga de Campeones 15",
+    "OLIGADECAMPEONES15"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones16.es",
+   "nom": "M+ Liga de Campeones 16",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 16",
+    "M Liga de Campeones 16",
+    "M. Liga de Campeones 16",
+    "OLIGADECAMPEONES16"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones17.es",
+   "nom": "M+ Liga de Campeones 17",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 17",
+    "M Liga de Campeones 17",
+    "M. Liga de Campeones 17",
+    "OLIGADECAMPEONES17"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones18.es",
+   "nom": "M+ Liga de Campeones 18",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Liga de Campeones 18",
+    "M Liga de Campeones 18",
+    "M. Liga de Campeones 18"
+   ]
+  },
+  {
+   "id": "MPlusBaloncesto2.es",
+   "nom": "M+ Baloncesto 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Baloncesto 2",
+    "M Baloncesto 2",
+    "M. Baloncesto 2",
+    "+ Baloncesto 2"
+   ]
+  },
+  {
+   "id": "MPlusBaloncesto3.es",
+   "nom": "M+ Baloncesto 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Baloncesto 3",
+    "M Baloncesto 3",
+    "M. Baloncesto 3"
+   ]
+  },
+  {
+   "id": "MPlusBaloncesto4.es",
+   "nom": "M+ Baloncesto 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Baloncesto 4",
+    "M Baloncesto 4",
+    "M. Baloncesto 4"
+   ]
+  },
+  {
+   "id": "MPlusBaloncesto5.es",
+   "nom": "M+ Baloncesto 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Baloncesto 5",
+    "M Baloncesto 5",
+    "M. Baloncesto 5"
+   ]
+  },
+  {
+   "id": "MPlusDeportes7.es",
+   "nom": "M+ Deportes 7",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes 7",
+    "M Deportes 7",
+    "M. Deportes 7"
+   ]
+  },
+  {
+   "id": "MPlusDeportes8.es",
+   "nom": "M+ Deportes 8",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Deportes 8",
+    "M Deportes 8",
+    "M. Deportes 8",
+    "M.DEPORTES 8 SDv"
+   ]
+  },
+  {
+   "id": "MPlusLaLiga4.es",
+   "nom": "M+ LaLiga 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar LaLiga 4",
+    "M LaLiga 4",
+    "M. LaLiga 4",
+    "MOVISTAR+ LALIGA TV 4",
+    "LA LIGA OPC4"
+   ]
+  },
+  {
+   "id": "MPlusLaLiga5.es",
+   "nom": "M+ LaLiga 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar LaLiga 5",
+    "M LaLiga 5",
+    "M. LaLiga 5"
+   ]
+  },
+  {
+   "id": "MPlusEllasVamos.es",
+   "nom": "M+ Ellas Vamos",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Ellas Vamos",
+    "M+ Ellas V",
+    "M. Ellas V",
+    "M Ellas V",
+    "Movistar Ellas V",
+    "ELLAS #V",
+    "M. ELLAS VAMOS",
+    "ELLAS V POR M+"
+   ]
+  },
+  {
+   "id": "MPlusLaResistencia.es",
+   "nom": "M+ La Resistencia",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar La Resistencia",
+    "M. La Resistencia",
+    "M La Resistencia",
+    "M. Resistencia",
+    "LA RESISTENCIA",
+    "La Resistencia 24"
+   ]
+  },
+  {
+   "id": "MPlusSeriesmana.es",
+   "nom": "M+ Seriesmanía",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "Movistar Seriesmania",
+    "M+ Seriesmania",
+    "M.Seriesmania",
+    "M. Seriesmania",
+    "M Seriesmania",
+    "SERIESMANIA"
+   ]
+  },
+  {
+   "id": "DAZNBaloncesto.es",
+   "nom": "DAZN Baloncesto",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Baloncesto 1",
+    "DAZN ACB 1"
+   ]
+  },
+  {
+   "id": "DAZNBaloncesto2.es",
+   "nom": "DAZN Baloncesto 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN ACB 2"
+   ]
+  },
+  {
+   "id": "DAZNBaloncesto3.es",
+   "nom": "DAZN Baloncesto 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN ACB 3"
+   ]
+  },
+  {
+   "id": "TNTSeries.es",
+   "nom": "TNT Series",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTNovelas.es",
+   "nom": "TNT Novelas",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryKids.es",
+   "nom": "Discovery Kids",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlcarriaTV.es",
+   "nom": "Alcarria TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVGirona.es",
+   "nom": "TV Girona",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LancelotTV.es",
+   "nom": "Lancelot TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Lancelot Televisión"
+   ]
+  },
+  {
+   "id": "MPlusHits.es",
+   "nom": "M+ Hits",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M. Hits",
+    "MOVISTAR HITS"
+   ]
+  },
+  {
+   "id": "MPlusSuspense.es",
+   "nom": "M+ Suspense",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M. Suspense"
+   ]
+  },
+  {
+   "id": "MPlusEllas.es",
+   "nom": "M+ Ellas",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "MPlusDisneyPlus.es",
+   "nom": "M+ Disney+",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M. Disney+",
+    "M+ Disney Plus",
+    "MOVISTAR DISNEY"
+   ]
+  },
+  {
+   "id": "AMCWestern.es",
+   "nom": "AMC Western",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Western",
+    "M+ M+ WESTERN FHD"
+   ]
+  },
+  {
+   "id": "BBCDrama.es",
+   "nom": "BBC Drama",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCHistory.es",
+   "nom": "BBC History",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCFood.es",
+   "nom": "BBC Food",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevisiondeGalicia.es",
+   "nom": "Televisión de Galicia",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVGA"
+   ]
+  },
+  {
+   "id": "Gol.es",
+   "nom": "Gol",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Gol TV",
+    "GolTV"
+   ]
+  },
+  {
+   "id": "TorosTV.es",
+   "nom": "Toros TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Torole",
+    "Torole TV"
+   ]
+  },
+  {
+   "id": "DAZNLaLiga3.es",
+   "nom": "DAZN LaLiga 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNLaLiga4.es",
+   "nom": "DAZN LaLiga 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNLaLiga5.es",
+   "nom": "DAZN LaLiga 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN5.es",
+   "nom": "DAZN 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN6.es",
+   "nom": "DAZN 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DWEspanol.es",
+   "nom": "DW Español",
+   "categorie": "Espagne › Information",
+   "bouquet": "general",
+   "alias": [
+    "DW en Español",
+    "DW Espanol",
+    "DW Latinoamérica",
+    "O DEUTSCHE W",
+    "CLARO DW ESPANOL D",
+    "DWZTV",
+    "DW",
+    "SV DW",
+    "PA DW HD"
+   ]
+  },
+  {
+   "id": "CGTNEspanol.es",
+   "nom": "CGTN Español",
+   "categorie": "Espagne › Information",
+   "bouquet": "general",
+   "alias": [
+    "CGTN Espanol",
+    "CGTN Espanhol",
+    "CGTN EspaÃ±ol",
+    "LATIN CGTN ESPANOL HD",
+    "USA LATIN CGTN ESPANOL HD",
+    "CGTN Spanish"
+   ]
+  },
+  {
+   "id": "ElPais.es",
+   "nom": "El País",
+   "categorie": "Espagne › Information",
+   "bouquet": "general",
+   "alias": [
+    "El Pais",
+    "El Pais TV"
+   ]
+  },
+  {
+   "id": "ElConfidencialTV.es",
+   "nom": "El Confidencial TV",
+   "categorie": "Espagne › Information",
+   "bouquet": "general",
+   "alias": [
+    "El Confedencial TV",
+    "El Confidencial"
+   ]
+  },
+  {
+   "id": "PopularTVMelilla.es",
+   "nom": "Popular TV Melilla",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Canal25Barbastro.es",
+   "nom": "Canal 25 Barbastro",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Condavision.es",
+   "nom": "Condavisión",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Condavision"
+   ]
+  },
+  {
+   "id": "EITB.es",
+   "nom": "EITB",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "EITB Basque",
+    "EITB País Vasco",
+    "EITB P.Vasco",
+    "ETB Sat",
+    "ETB Basque",
+    "EITB P.VASCO (PV)"
+   ]
+  },
+  {
+   "id": "ExtremaduraSat.es",
+   "nom": "Extremadura Sat",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Canal Extremadura Sat"
+   ]
+  },
+  {
+   "id": "SophiaTV.es",
+   "nom": "Sophia TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SolidariaTV.es",
+   "nom": "Solidaria TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MirameTV.es",
+   "nom": "Mírame TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Mirame TV"
+   ]
+  },
+  {
+   "id": "EscapaTV.es",
+   "nom": "Escapa TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaLigaTVHypermotion10.es",
+   "nom": "LaLiga TV Hypermotion 10",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 10",
+    "Liga SmartBank 10",
+    "LaLiga SmartBankTV 10",
+    "La LigaTV 10 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion11.es",
+   "nom": "LaLiga TV Hypermotion 11",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 11",
+    "Liga SmartBank 11",
+    "LaLiga SmartBankTV 11",
+    "La LigaTV 11 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion12.es",
+   "nom": "LaLiga TV Hypermotion 12",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 12",
+    "Liga SmartBank 12",
+    "LaLiga SmartBankTV 12",
+    "La LigaTV 12 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion4.es",
+   "nom": "LaLiga TV Hypermotion 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 4",
+    "Liga SmartBank 4",
+    "LaLiga SmartBankTV 4",
+    "La LigaTV 4 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion5.es",
+   "nom": "LaLiga TV Hypermotion 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 5",
+    "Liga SmartBank 5",
+    "LaLiga SmartBankTV 5",
+    "La LigaTV 5 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion6.es",
+   "nom": "LaLiga TV Hypermotion 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 6",
+    "Liga SmartBank 6",
+    "LaLiga SmartBankTV 6",
+    "La LigaTV 6 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion7.es",
+   "nom": "LaLiga TV Hypermotion 7",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 7",
+    "Liga SmartBank 7",
+    "LaLiga SmartBankTV 7",
+    "La LigaTV 7 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion8.es",
+   "nom": "LaLiga TV Hypermotion 8",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 8",
+    "Liga SmartBank 8",
+    "LaLiga SmartBankTV 8",
+    "La LigaTV 8 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVHypermotion9.es",
+   "nom": "LaLiga TV Hypermotion 9",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLiga Hypermotion TV 9",
+    "Liga SmartBank 9",
+    "LaLiga SmartBankTV 9",
+    "La LigaTV 9 Hypermotion"
+   ]
+  },
+  {
+   "id": "LaLigaTVBar2.es",
+   "nom": "LaLiga TV Bar 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLigaTVMulti2"
+   ]
+  },
+  {
+   "id": "LaLigaTVBar3.es",
+   "nom": "LaLiga TV Bar 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLigaTVMulti3"
+   ]
+  },
+  {
+   "id": "LaLigaTVBar4.es",
+   "nom": "LaLiga TV Bar 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LaLigaTVMulti4"
+   ]
+  },
+  {
+   "id": "DAZN1Bar.es",
+   "nom": "DAZN 1 Bar",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN2Bar.es",
+   "nom": "DAZN 2 Bar",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Bar 2"
+   ]
+  },
+  {
+   "id": "MPlusLigadeCampeones19.es",
+   "nom": "M+ Liga de Campeones 19",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "M. Liga de Campeones 19"
+   ]
+  },
+  {
+   "id": "MPlusVamos2.es",
+   "nom": "M+ Vamos 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Vamos 2"
+   ]
+  },
+  {
+   "id": "GolMundial1.es",
+   "nom": "Gol Mundial 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolMundial2.es",
+   "nom": "Gol Mundial 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolMundial3.es",
+   "nom": "Gol Mundial 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolMundial4.es",
+   "nom": "Gol Mundial 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolMundial5.es",
+   "nom": "Gol Mundial 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVAndalucia.es",
+   "nom": "7TV Andalucía",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "7 Andalucía",
+    "7TV Andalusia",
+    "M+ LA 7 ANDALUCIA FHD"
+   ]
+  },
+  {
+   "id": "7TVSevilla.es",
+   "nom": "7TV Sevilla",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVGAmerica.es",
+   "nom": "TVG América",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Televisión de Galicia América"
+   ]
+  },
+  {
+   "id": "TVGEuropa.es",
+   "nom": "TVG Europa",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Televisión de Galicia Europa"
+   ]
+  },
+  {
+   "id": "TelemadridInternacional.es",
+   "nom": "Telemadrid Internacional",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Tele Madrid Int"
+   ]
+  },
+  {
+   "id": "EsteponaTV.es",
+   "nom": "Estepona TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OndaAlgeciras.es",
+   "nom": "Onda Algeciras TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ONDA ALGECIRAS"
+   ]
+  },
+  {
+   "id": "IntercomarcalTV.es",
+   "nom": "Intercomarcal TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Intercomercal TV",
+    "TY TEST 2 INTERCOMERCAL TV"
+   ]
+  },
+  {
+   "id": "AfortunadasTV.es",
+   "nom": "Afortunadas TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TY TEST 4 AFORTUNADAS TV"
+   ]
+  },
+  {
+   "id": "TeveCat.es",
+   "nom": "Teve.cat",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVMelilla.es",
+   "nom": "Televisión Melilla",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Melilla",
+    "MELILLA TV HD"
+   ]
+  },
+  {
+   "id": "CanalSierradeCadiz.es",
+   "nom": "Canal Sierra de Cádiz",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "DejatedeHistoriasTV.es",
+   "nom": "Déjate de Historias TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GCM.es",
+   "nom": "GCM",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "GCM TV"
+   ]
+  },
+  {
+   "id": "Mijas340TV.es",
+   "nom": "Mijas 3.40 TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TAC12.es",
+   "nom": "TAC12",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TeleRibera.es",
+   "nom": "TeleRibera",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TeleVigo.es",
+   "nom": "TeleVigo",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TuyaTV.es",
+   "nom": "Tuya TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Tuya La Janda TV"
+   ]
+  },
+  {
+   "id": "TVRipolles.es",
+   "nom": "Televisió del Ripollès",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Ripollès"
+   ]
+  },
+  {
+   "id": "CostadelSolTV.es",
+   "nom": "Costa del Sol TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "DiezTV.es",
+   "nom": "Diez TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "M95TV.es",
+   "nom": "M95TV Marbella",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "M95 Marbella"
+   ]
+  },
+  {
+   "id": "OndaCadiz.es",
+   "nom": "Onda Cádiz TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ONDA CADIZ"
+   ]
+  },
+  {
+   "id": "TPA7.es",
+   "nom": "TPA7",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TPA8.es",
+   "nom": "TPA8",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "CanalCosta.es",
+   "nom": "Canalcosta Televisión",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Canal Costa"
+   ]
+  },
+  {
+   "id": "CanalLuz.es",
+   "nom": "Canal Luz Televisión",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Canal Luz"
+   ]
+  },
+  {
+   "id": "ETB1ON.es",
+   "nom": "ETB1 ON",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ETB3"
+   ]
+  },
+  {
+   "id": "ETB2ON.es",
+   "nom": "ETB2 ON",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ETB4"
+   ]
+  },
+  {
+   "id": "HuelvaTV.es",
+   "nom": "Huelva TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "La8Mediterraneo.es",
+   "nom": "La 8 Mediterráneo",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LebrijaTV.es",
+   "nom": "Lebrija Televisión",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Lebrija TV"
+   ]
+  },
+  {
+   "id": "LevanteTV.es",
+   "nom": "Levante TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TeleJumilla.es",
+   "nom": "TeleJumilla",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TeleNerja.es",
+   "nom": "TeleNerja",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Teleonuba.es",
+   "nom": "Teleonuba",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Velevisa.es",
+   "nom": "Velevisa",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "AV VELEVISA RECUERDO",
+    "AV VELEVISARECUERDOS RAW",
+    "VELEVISARECUERDOS RAW ES-AV"
+   ]
+  },
+  {
+   "id": "TeleAranda.es",
+   "nom": "Televisión Aranda",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TeleAranda"
+   ]
+  },
+  {
+   "id": "RTVCE.es",
+   "nom": "Radio Televisión Ceuta",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTVCE"
+   ]
+  },
+  {
+   "id": "VivaRTV.es",
+   "nom": "Viva RTV",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Veo7.es",
+   "nom": "Veo7",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeCineySeries.es",
+   "nom": "Runtime Cine y Series",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeAccion.es",
+   "nom": "Runtime Acción",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RUNTIME COMBA ACCIÓN"
+   ]
+  },
+  {
+   "id": "RuntimeClasicos.es",
+   "nom": "Runtime Clásicos",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Runtime Clásico"
+   ]
+  },
+  {
+   "id": "RuntimeComedia.es",
+   "nom": "Runtime Comedia",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeCrimen.es",
+   "nom": "Runtime Crimen",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RUNTIME LATINO CRIMEN"
+   ]
+  },
+  {
+   "id": "RuntimeRomance.es",
+   "nom": "Runtime Romance",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeThrilleryTerror.es",
+   "nom": "Runtime Thriller y Terror",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Runtime Thriller + Terror",
+    "Runtime Thriller/Terror",
+    "RUNTIME MX TERROR LATINO",
+    "RUNTIME TERROR"
+   ]
+  },
+  {
+   "id": "RuntimeSeries.es",
+   "nom": "Runtime Series",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuntimeFamilia.es",
+   "nom": "Runtime Familia",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Flooxer.es",
+   "nom": "Flooxer",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kidz.es",
+   "nom": "Kidz",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Beteve.es",
+   "nom": "betevé",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "VinxTV.es",
+   "nom": "Vinx TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Vinx TV Asturias"
+   ]
+  },
+  {
+   "id": "SX333.es",
+   "nom": "SX3 / 33",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Super 3-33"
+   ]
+  },
+  {
+   "id": "3CatInfo.es",
+   "nom": "3CatInfo",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "3/24"
+   ]
+  },
+  {
+   "id": "CyL7.es",
+   "nom": "La 7 Castilla y León",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "CyL7",
+    "AV CYL 7HD"
+   ]
+  },
+  {
+   "id": "CyL8.es",
+   "nom": "La 8 Castilla y León",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "CyL8",
+    "AV CYL 8HD"
+   ]
+  },
+  {
+   "id": "TelevisionMurciana.es",
+   "nom": "Televisión Murciana",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Murciana"
+   ]
+  },
+  {
+   "id": "PTVMalaga.es",
+   "nom": "PTV Málaga",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "PTVSevilla.es",
+   "nom": "PTV Sevilla",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "NavarraTV.es",
+   "nom": "Navarra Televisión",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Navarra TV1",
+    "NAVARRA TV"
+   ]
+  },
+  {
+   "id": "101TVAntequera.es",
+   "nom": "101TV Antequera",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "101 Tele Antequera"
+   ]
+  },
+  {
+   "id": "101TVMalaga.es",
+   "nom": "101TV Málaga",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "APuntGlobal.es",
+   "nom": "À Punt Global",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "BonDiaTV.es",
+   "nom": "Bon Dia TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Canal4Televisio.es",
+   "nom": "Canal 4 Televisió",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "VOTV.es",
+   "nom": "Vallès Oriental Televisió",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "VOTV"
+   ]
+  },
+  {
+   "id": "BailenTV.es",
+   "nom": "Bailén TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "CanalDonana.es",
+   "nom": "Canal Doñana TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "CANAL DOÑANA"
+   ]
+  },
+  {
+   "id": "CanalSanRoque.es",
+   "nom": "Canal San Roque",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "HuescaTV.es",
+   "nom": "Huesca TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVMunicipalCordoba.es",
+   "nom": "Televisión Municipal de Córdoba",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Municipal Cordoba"
+   ]
+  },
+  {
+   "id": "Canal56.es",
+   "nom": "Canal 56",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Elche7TV.es",
+   "nom": "Elche 7 TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVMogan.es",
+   "nom": "RTV Mogán",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Antena3Internacional.es",
+   "nom": "Antena 3 Internacional",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Antena 3 Int",
+    "AT&T ANTENA 3 INTERNACIONAL RAW",
+    "ANTENA 3 INTERNACIONAL FHD (S)",
+    "LATIN ANT3IHD",
+    "LATIN ANT3IHD F"
+   ]
+  },
+  {
+   "id": "Squirrel.es",
+   "nom": "Squirrel",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DistritoTV.es",
+   "nom": "Distrito TV",
+   "categorie": "Espagne › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SurfChannel.es",
+   "nom": "Surf Channel",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Surf",
+    "AV SURF CHANEL"
+   ]
+  },
+  {
+   "id": "SevillaFCTV.es",
+   "nom": "Sevilla FC TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sevilla FC"
+   ]
+  },
+  {
+   "id": "FightTime.es",
+   "nom": "Fight Time",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotoADV.es",
+   "nom": "MotoADV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MOTO ADTV"
+   ]
+  },
+  {
+   "id": "NauticaTV.es",
+   "nom": "Náutica TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Náutica"
+   ]
+  },
+  {
+   "id": "RallyTV.es",
+   "nom": "Rally.TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AllFlamenco.es",
+   "nom": "ALL FLAMENCO",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "All Flamengo"
+   ]
+  },
+  {
+   "id": "MPlusMusica.es",
+   "nom": "M+ Música",
+   "categorie": "Espagne › Musique",
+   "bouquet": "movistar",
+   "alias": [
+    "M+ Fest",
+    "M. Musica"
+   ]
+  },
+  {
+   "id": "IbizaGlobalTV.es",
+   "nom": "Ibiza Global TV",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinesVerdiTV.es",
+   "nom": "Cines Verdi TV",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineFeelGoodVerdiTV.es",
+   "nom": "Cine Feel Good Verdi TV",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmandCo.es",
+   "nom": "Film&Co",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalTelenovelas.es",
+   "nom": "Global Telenovelas",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "VivirconGatos.es",
+   "nom": "Vivir con Gatos",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TY TEST 6 VIVIR CON GATOS"
+   ]
+  },
+  {
+   "id": "VivirconPerros.es",
+   "nom": "Vivir con Perros",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalTendencias.es",
+   "nom": "Global Tendencias",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NestingTV.es",
+   "nom": "Nesting TV",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "VinTV.es",
+   "nom": "VinTV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HolaPlay.es",
+   "nom": "¡HOLA! Play",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "IHOLA! PLAY"
+   ]
+  },
+  {
+   "id": "SonyOneExitos.es",
+   "nom": "Sony One Éxitos",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyOneHitsAccion.es",
+   "nom": "Sony One Hits Acción",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyOneHitsComedia.es",
+   "nom": "Sony One Hits Comedia",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyOneSeriesThriller.es",
+   "nom": "Sony One Series Thriller",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPlusTerror.es",
+   "nom": "M+ Terror",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M.TERROR",
+    "MOVISTAR TERROR"
+   ]
+  },
+  {
+   "id": "MPlusEstrenos2.es",
+   "nom": "M+ Estrenos 2",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "ESTRENOS M+ 2",
+    "M.ESTRENOS 2"
+   ]
+  },
+  {
+   "id": "SolMusica.es",
+   "nom": "Sol Música",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Sol Mfasica"
+   ]
+  },
+  {
+   "id": "MPlusPrimeraFederacion.es",
+   "nom": "Primera Federación por M+",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "M+ Primera Federación",
+    "MOVISTAR PRIMERA FEDERACION"
+   ]
+  },
+  {
+   "id": "MPlusSupercopa.es",
+   "nom": "Supercopa por M+",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "M+ Supercopa 1"
+   ]
+  },
+  {
+   "id": "Eurosport3.es",
+   "nom": "Eurosport 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Multideporte.es",
+   "nom": "Multideporte",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MULTIDEPORTES"
+   ]
+  },
+  {
+   "id": "AntenaMotor.es",
+   "nom": "Antena Motor",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaLigaPlus.es",
+   "nom": "LALIGA+",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "M+ LALIGA PLUS FHD",
+    "AV LALIGAPLUS RAW",
+    "LALIGAPLUS RAW ES-AV"
+   ]
+  },
+  {
+   "id": "RFEFTV.es",
+   "nom": "RFEF TV",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GormitiandFriends.es",
+   "nom": "Gormiti & Friends",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrossOutTV.es",
+   "nom": "Gross Out TV",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClanInternacional.es",
+   "nom": "Clan Internacional",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CookingPanda.es",
+   "nom": "Cooking Panda",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MentesInquietas.es",
+   "nom": "Mentes Inquietas",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Viajar.es",
+   "nom": "Viajar",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Onda15TV.es",
+   "nom": "Onda 15 TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "MolaTV.es",
+   "nom": "Mola TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ComediaAtresplayer.es",
+   "nom": "Comedia atresplayer",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mtmad.es",
+   "nom": "Mtmad 24h",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Mtmad"
+   ]
+  },
+  {
+   "id": "EliteTV.es",
+   "nom": "Elite TV",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Cadena Elite",
+    "CADENA ELITE ESPANA HD"
+   ]
+  },
+  {
+   "id": "MulticineAtresplayer.es",
+   "nom": "Multicine atresplayer",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPlusPopUp.es",
+   "nom": "M+ Pop-Up",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M POPUP",
+    "M POPUP 2"
+   ]
+  },
+  {
+   "id": "RakutenTVAccion.es",
+   "nom": "Rakuten TV Acción",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RakutenTVCineEspanol.es",
+   "nom": "Rakuten TV Cine Español",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RakutenTVCrimeSeries.es",
+   "nom": "Rakuten TV Crime Series",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RakutenTVDramaMovies.es",
+   "nom": "Rakuten TV Drama Movies",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RakutenTVFamilyMovies.es",
+   "nom": "Rakuten TV Family Movies",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RakutenTVRomanceMovies.es",
+   "nom": "Rakuten TV Romance Movies",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RakutenTVSciFiMovies.es",
+   "nom": "Rakuten TV Sci-Fi Movies",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RakutenTVThrillerMovies.es",
+   "nom": "Rakuten TV Thriller Movies",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RakutenTVTopMovies.es",
+   "nom": "Rakuten TV Top Movies",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSur2.es",
+   "nom": "Canal Sur 2",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Canal Sur Andalucia 2"
+   ]
+  },
+  {
+   "id": "CableUnion.es",
+   "nom": "Cable Unión",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "AlternativaTV.es",
+   "nom": "Alternativa TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVBenejuzar.es",
+   "nom": "TV Benejúzar",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Bene Juzar"
+   ]
+  },
+  {
+   "id": "TVdeDolores.es",
+   "nom": "TV de Dolores",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVHoradada.es",
+   "nom": "TV Horadada",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "HORADADA"
+   ]
+  },
+  {
+   "id": "MadinforTV.es",
+   "nom": "Madinfor TV",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Madinfor"
+   ]
+  },
+  {
+   "id": "TeleColorCox.es",
+   "nom": "Tele Color Cox",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Telecolor"
+   ]
+  },
+  {
+   "id": "50TV.es",
+   "nom": "50TV",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "HQMKids.es",
+   "nom": "HQM Kids",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineFriki.es",
+   "nom": "Cine Friki",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MundoSeries.es",
+   "nom": "Mundo Series",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZNACB4.es",
+   "nom": "DAZN ACB 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNACB5.es",
+   "nom": "DAZN ACB 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNACB6.es",
+   "nom": "DAZN ACB 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNACB7.es",
+   "nom": "DAZN ACB 7",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNACB8.es",
+   "nom": "DAZN ACB 8",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNACB9.es",
+   "nom": "DAZN ACB 9",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNACB10.es",
+   "nom": "DAZN ACB 10",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "StarTVE.es",
+   "nom": "Star TVE",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Selekt.es",
+   "nom": "Selekt",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SELECK"
+   ]
+  },
+  {
+   "id": "DarkRed.es",
+   "nom": "Dark Red",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GarageTV.es",
+   "nom": "Garage TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "EL GARAGE TV"
+   ]
+  },
+  {
+   "id": "LogosTV.es",
+   "nom": "Logos TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimeVisionClassics.es",
+   "nom": "Anime Vision Classics",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Actualidad360.es",
+   "nom": "Actualidad 360",
+   "categorie": "Espagne › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleSafor.es",
+   "nom": "Tele Safor",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pequeradio.es",
+   "nom": "Pequeradio",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "PEQUERADIO TV"
+   ]
+  },
+  {
+   "id": "Canal2000.es",
+   "nom": "Canal 2000",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANoveTV.es",
+   "nom": "A Nove TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlacantiTV.es",
+   "nom": "Alacanti TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImasTVCiudadReal.es",
+   "nom": "Imas TV Ciudad Real",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Imás TV"
+   ]
+  },
+  {
+   "id": "FuerteventuraTV.es",
+   "nom": "Fuerteventura TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EsteCanalTV.es",
+   "nom": "Este Canal TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RiberaTV.es",
+   "nom": "Ribera TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PopularTVCantabria.es",
+   "nom": "Popular TV Cantabria",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PieraTV.es",
+   "nom": "Piera TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OndaValenciaTV.es",
+   "nom": "Onda Valencia TV",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Onda Valencia"
+   ]
+  },
+  {
+   "id": "Nortevision.es",
+   "nom": "Nortevision",
+   "categorie": "Espagne › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoroesteTV.es",
+   "nom": "Noroeste TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "La1Canarias.es",
+   "nom": "La 1 Canarias",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimeVision.es",
+   "nom": "Anime Vision",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMCLiving.es",
+   "nom": "AMC Living",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGMusigal.es",
+   "nom": "TVG Musigal",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaLigaInside.es",
+   "nom": "LaLiga Inside",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga"
+  },
+  {
+   "id": "HITTV.es",
+   "nom": "HIT TV",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleElx.es",
+   "nom": "Tele Elx",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ELCHE"
+   ]
+  },
+  {
+   "id": "MolahitsTV.es",
+   "nom": "Molahits TV",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCoinTV.es",
+   "nom": "Canal Coin TV",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CANAL COIN"
+   ]
+  },
+  {
+   "id": "PTVCordoba.es",
+   "nom": "PTV Cordoba",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PTVGranada.es",
+   "nom": "PTV Granada",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "La8Salamanca.es",
+   "nom": "La 8 Salamanca",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "La8Bierzo.es",
+   "nom": "La 8 Bierzo",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Squirrel2.es",
+   "nom": "Squirrel 2",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SQUIRREL DOS TV"
+   ]
+  },
+  {
+   "id": "El33.es",
+   "nom": "El 33",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 33"
+   ]
+  },
+  {
+   "id": "FoxLife.es",
+   "nom": "Fox Life",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "CartoonNetwork.es",
+   "nom": "Cartoon Network",
+   "categorie": "Espagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.es",
+   "nom": "MTV Rocks",
+   "categorie": "Espagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.es",
+   "nom": "VH1",
+   "categorie": "Espagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.es",
+   "nom": "VH1 Classic",
+   "categorie": "Espagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VH1 Classics"
+   ]
+  },
+  {
+   "id": "FX.es",
+   "nom": "FX",
+   "categorie": "Espagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShowtime1.es",
+   "nom": "SkyShowtime 1",
+   "categorie": "Espagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "M SKY SHOWTIME 1"
+   ]
+  },
+  {
+   "id": "DAZN7.es",
+   "nom": "DAZN 7",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN8.es",
+   "nom": "DAZN 8",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "0.es",
+   "nom": "#0",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "M+ 0 FHD",
+    "VO 0 HD"
+   ]
+  },
+  {
+   "id": "8TV.es",
+   "nom": "8TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNVOS.es",
+   "nom": "AXN VOS",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineAr.es",
+   "nom": "Cine.Ar",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZNLaLiga1.es",
+   "nom": "DAZN LaLiga 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "Runtime.es",
+   "nom": "Runtime",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ToonGoggles.es",
+   "nom": "Toon Goggles",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Toon Goggles EN",
+    "TI Toon Goggles EN"
+   ]
+  },
+  {
+   "id": "MundotoroTV.es",
+   "nom": "Mundotoro TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MUNDOTORO"
+   ]
+  },
+  {
+   "id": "XtraFMCostaBrava.es",
+   "nom": "Xtra FM Costa Brava",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGSat.es",
+   "nom": "TVG Sat",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4VTelevisionBollullos.es",
+   "nom": "4V Televisión Bollullos",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArirangInternacional.es",
+   "nom": "Arirang Internacional",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TYARIRANGINTERNACIONAL"
+   ]
+  },
+  {
+   "id": "BBCSeries.es",
+   "nom": "BBC Series",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCTopGear.es",
+   "nom": "BBC Top Gear",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComarcalTV.es",
+   "nom": "Comarcal TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "COMARCAL",
+    "COMARCAL  RAW [ES-AV]"
+   ]
+  },
+  {
+   "id": "ComarcalTV2.es",
+   "nom": "Comarcal TV 2",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "COMARCAL2",
+    "COMARCAL2  RAW [ES-AV]"
+   ]
+  },
+  {
+   "id": "El9TV.es",
+   "nom": "El 9 TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EL 9"
+   ]
+  },
+  {
+   "id": "EnlaCalle.es",
+   "nom": "En la Calle",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EN LA CALLE RAW [TF]"
+   ]
+  },
+  {
+   "id": "LasSiete.es",
+   "nom": "Las Siete",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OndaTVCanal10.es",
+   "nom": "Onda TV Canal 10",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SevillaTV.es",
+   "nom": "Sevilla TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SEVILLA FHD"
+   ]
+  },
+  {
+   "id": "TelevisiodeGirona.es",
+   "nom": "Televisió de Girona",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisoTV.es",
+   "nom": "Viso TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VISO",
+    "VISO  RAW [ES-AV]"
+   ]
+  },
+  {
+   "id": "TraceBrasil.es",
+   "nom": "Trace Brasil",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaLigaTV1.es",
+   "nom": "LaLiga TV 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "MOVISTAR LALIGA 1",
+    "La Liga 1",
+    "LA LIGA"
+   ]
+  },
+  {
+   "id": "LaLigaTVHighlights.es",
+   "nom": "LaLiga TV Highlights",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga",
+   "alias": [
+    "LALIGA HIGHLIGHTS"
+   ]
+  },
+  {
+   "id": "MovistarDeportes1.es",
+   "nom": "Movistar Deportes 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "AtresplayerClasicos.es",
+   "nom": "Atresplayer Clásicos",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtresplayerComedia.es",
+   "nom": "Atresplayer Comedia",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtresplayerMentesInquietas.es",
+   "nom": "Atresplayer Mentes Inquietas",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaLiga2.es",
+   "nom": "La Liga 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "laliga"
+  },
+  {
+   "id": "MovistarFutbol.es",
+   "nom": "Movistar Futbol",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "MovistarLaliga6.es",
+   "nom": "Movistar Laliga 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "TodoNovelas.es",
+   "nom": "Todo Novelas",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGMiraRadioGalega.es",
+   "nom": "TVG Mira Radio Galega",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeutscheWelle.es",
+   "nom": "Deutsche Welle",
+   "categorie": "Espagne › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "i24NEWS.es",
+   "nom": "i24NEWS",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINSports5.es",
+   "nom": "beIN Sports 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports4.es",
+   "nom": "beIN Sports 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports3.es",
+   "nom": "beIN Sports 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports2.es",
+   "nom": "beIN Sports 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports1.es",
+   "nom": "beIN Sports 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN SPORTS - ESPANA"
+   ]
+  },
+  {
+   "id": "MTVHits.es",
+   "nom": "MTV Hits",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAPMTVHITS"
+   ]
+  },
+  {
+   "id": "ARTE.es",
+   "nom": "ARTE",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAPARTE"
+   ]
+  },
+  {
+   "id": "TraceLatina.es",
+   "nom": "Trace Latina",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO3.es",
+   "nom": "HBO 3",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.es",
+   "nom": "HBO 2",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "COMEDIA.es",
+   "nom": "COMEDIA",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "COMEDIA RAW [TF]"
+   ]
+  },
+  {
+   "id": "TennisChannel.es",
+   "nom": "Tennis Channel",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VFTENNISCHANNEL"
+   ]
+  },
+  {
+   "id": "tvGTalk.es",
+   "nom": "tvG Talk",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VePlusTV.es",
+   "nom": "Ve Plus TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPolonia.es",
+   "nom": "TV Polonia",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAPTVPOLONIA"
+   ]
+  },
+  {
+   "id": "TVChileInternacional.es",
+   "nom": "TV Chile Internacional",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalInvitado.es",
+   "nom": "Canal Invitado",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleticino.es",
+   "nom": "Teleticino",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MLaligaTV9.es",
+   "nom": "M. Laliga TV 9",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "MLaligaTV10.es",
+   "nom": "M. Laliga TV 10",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "Esport3CAT.es",
+   "nom": "Esport 3 CAT",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViveKanalDDrama.es",
+   "nom": "Vive Kanal D Drama",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleritmo.es",
+   "nom": "Teleritmo",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TOTELERITMO",
+    "LATIN TELERITMO",
+    "LATIN TELERITMO S",
+    "TELERITMO HD (S)"
+   ]
+  },
+  {
+   "id": "UnCanalLatinamericano.es",
+   "nom": "Un Canal Latinamericano",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TOUNCANALLATINAMERICANO"
+   ]
+  },
+  {
+   "id": "EuronewsSpanish.es",
+   "nom": "Euronews Spanish",
+   "categorie": "Espagne › Information",
+   "bouquet": "general",
+   "alias": [
+    "TOEURONEWSSPANISH",
+    "EURONEWS ESPANOL"
+   ]
+  },
+  {
+   "id": "MTVESPA1A.es",
+   "nom": "MTV ESPA¹A",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPlusBALONCESTO1.es",
+   "nom": "M+BALONCESTO 1",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "MTVPartyMusic.es",
+   "nom": "MTV Party Music",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVMusicMadein.es",
+   "nom": "MTV Music Made in",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MTV Music Made in Spain"
+   ]
+  },
+  {
+   "id": "SmartBankTVM3.es",
+   "nom": "SmartBankTV-M3",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gold.es",
+   "nom": "Gold",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlgecirasTV.es",
+   "nom": "Algeciras TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVEUltra.es",
+   "nom": "TVE Ultra",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CostaNoroesteTV.es",
+   "nom": "Costa Noroeste TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UrolaTV.es",
+   "nom": "Urola TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGXabarin.es",
+   "nom": "TVG Xabarin",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSport3Latino.es",
+   "nom": "Fox Sport 3 Latino",
+   "categorie": "Espagne › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FoxSport2Latino.es",
+   "nom": "Fox Sport 2 Latino",
+   "categorie": "Espagne › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FoxSport1Latino.es",
+   "nom": "Fox Sport 1 Latino",
+   "categorie": "Espagne › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "TYCSports.es",
+   "nom": "TYC Sports",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMATV.es",
+   "nom": "MMA TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVHospitalet.es",
+   "nom": "TV Hospitalet",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSURIntenational.es",
+   "nom": "Canal SUR Intenational",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVEi.es",
+   "nom": "TVEi",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SolidariaTVEspana.es",
+   "nom": "Solidaria TV España",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SalTVCadiz.es",
+   "nom": "Sal TV Cadiz",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GaliciaTV2.es",
+   "nom": "Galicia TV 2",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Galicia 2"
+   ]
+  },
+  {
+   "id": "Tele7.es",
+   "nom": "Tele7",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVAljarafe.es",
+   "nom": "7TV Aljarafe",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVMalaga.es",
+   "nom": "7TV Malaga",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVLinares.es",
+   "nom": "7TV Linares",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVJaen.es",
+   "nom": "7TV Jaen",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVGranada.es",
+   "nom": "7TV Granada",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVCordoba.es",
+   "nom": "7TV Cordoba",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVRota.es",
+   "nom": "7TV Rota",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVJerez.es",
+   "nom": "7TV Jerez",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVCadiz.es",
+   "nom": "7TV Cadiz",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVAlgeciras.es",
+   "nom": "7TV Algeciras",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVArcos.es",
+   "nom": "7TV Arcos",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7TVAlmeria.es",
+   "nom": "7TV Almeria",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalDeLaMusica.es",
+   "nom": "Canal De La Musica",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelehitMusicaPlus.es",
+   "nom": "Telehit Musica Plus",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "QuieroMusica.es",
+   "nom": "Quiero Musica",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorTrend.es",
+   "nom": "MotorTrend",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportLaLiga.es",
+   "nom": "Sky Sport La Liga",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "VegafibraTVTelecolor.es",
+   "nom": "Vegafibra TV Telecolor",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVVEGAFIBRATVTELECOLOR"
+   ]
+  },
+  {
+   "id": "VegafibraTVSANMiguel.es",
+   "nom": "Vegafibra TV SAN Miguel",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVVEGAFIBRATVSANMIGUEL"
+   ]
+  },
+  {
+   "id": "VegafibraTVLosDolores.es",
+   "nom": "Vegafibra TV Los Dolores",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVVEGAFIBRATVLOSDOLORES"
+   ]
+  },
+  {
+   "id": "VegaFibraTVHoradada.es",
+   "nom": "Vega Fibra TV Horadada",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVVEGAFIBRATVHORADADA"
+   ]
+  },
+  {
+   "id": "VegafibraTVGarmers.es",
+   "nom": "Vegafibra TV Garmers",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVVEGAFIBRATVGARMERS"
+   ]
+  },
+  {
+   "id": "VegafibraTVComercal2.es",
+   "nom": "Vegafibra TV Comercal 2",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVVEGAFIBRATVCOMERCAL2"
+   ]
+  },
+  {
+   "id": "VegafibraTVComarcal.es",
+   "nom": "Vegafibra TV Comarcal",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVVEGAFIBRATVCOMARCAL"
+   ]
+  },
+  {
+   "id": "VegafibraTVBenejuzar.es",
+   "nom": "Vegafibra TV Benejuzar",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVVEGAFIBRATVBENEJUZAR"
+   ]
+  },
+  {
+   "id": "SFCTV.es",
+   "nom": "SFC TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVSFCTV"
+   ]
+  },
+  {
+   "id": "NickJRAvtael.es",
+   "nom": "Nick JR Avtael",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "AVNICKJRAVTAEL"
+   ]
+  },
+  {
+   "id": "BatisTV.es",
+   "nom": "Batis TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVBATISTV"
+   ]
+  },
+  {
+   "id": "TVRecord.es",
+   "nom": "TV Record",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ZAPTVRECORD"
+   ]
+  },
+  {
+   "id": "TeleMonovar.es",
+   "nom": "Tele Monovar",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAPTELEMONOVAR"
+   ]
+  },
+  {
+   "id": "Teleagost.es",
+   "nom": "Teleagost",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAPTELEAGOST"
+   ]
+  },
+  {
+   "id": "SkyNewsIntl.es",
+   "nom": "Sky News Intl",
+   "categorie": "Espagne › Information",
+   "bouquet": "general",
+   "alias": [
+    "ZAPSKYNEWSINTL"
+   ]
+  },
+  {
+   "id": "RTPInternacional.es",
+   "nom": "RTP Internacional",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAPRTPINTERNACIONAL"
+   ]
+  },
+  {
+   "id": "Parlamento.es",
+   "nom": "Parlamento",
+   "categorie": "Espagne › Information",
+   "bouquet": "general",
+   "alias": [
+    "ZAPPARLAMENTO"
+   ]
+  },
+  {
+   "id": "LollyKids.es",
+   "nom": "Lolly Kids",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ZAPLOLLYKIDS"
+   ]
+  },
+  {
+   "id": "AspeTV.es",
+   "nom": "Aspe TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAPASPETV"
+   ]
+  },
+  {
+   "id": "ProTV.es",
+   "nom": "Pro TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OPROTV"
+   ]
+  },
+  {
+   "id": "MLaligatv6.es",
+   "nom": "M Laligatv 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "OMLALIGATV6"
+   ]
+  },
+  {
+   "id": "MLaligatv5.es",
+   "nom": "M Laligatv 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "OMLALIGATV5"
+   ]
+  },
+  {
+   "id": "MLaligatv4.es",
+   "nom": "M Laligatv 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "OMLALIGATV4"
+   ]
+  },
+  {
+   "id": "MWBtv.es",
+   "nom": "M WB tv",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevisionDeAlicante.es",
+   "nom": "Televisión De Alicante",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3CatalunaRadio.es",
+   "nom": "TV3 Cataluña Ràdio",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryCrimeInvestigation.es",
+   "nom": "Discovery Crime Investigation",
+   "categorie": "Espagne › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVEInternacionalEuropa.es",
+   "nom": "TVE Internacional Europa",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGaliciaInfantil.es",
+   "nom": "TV Galicia Infantil",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGaliciaEuropa.es",
+   "nom": "TV Galicia Europa",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Catalynia.es",
+   "nom": "TV3 Catalynia",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rektv.es",
+   "nom": "Rektv",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovistarSquirrelTV.es",
+   "nom": "Movistar Squirrel TV",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "FoxSport3.es",
+   "nom": "Fox Sport 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FoxSport2.es",
+   "nom": "Fox Sport 2",
+   "categorie": "Espagne › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "MPlusDcine.es",
+   "nom": "M+ Dcine",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M. DCINE"
+   ]
+  },
+  {
+   "id": "MPlusCine.es",
+   "nom": "M+ Cine",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M. CINE",
+    "MOVISTAR CINE"
+   ]
+  },
+  {
+   "id": "MPlusCracks.es",
+   "nom": "M+ Cracks",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "M. CRACKS"
+   ]
+  },
+  {
+   "id": "MPlusFutbol.es",
+   "nom": "M+ Futbol",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "M. FUTBOL"
+   ]
+  },
+  {
+   "id": "AAndE.es",
+   "nom": "A&E",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElClubdelaComedia.es",
+   "nom": "El Club de la Comedia",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "WorldDiscovery.es",
+   "nom": "World Discovery",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaxAvances.es",
+   "nom": "Max Avances",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HBO Max Avances"
+   ]
+  },
+  {
+   "id": "OneAmericaNewsPlus.es",
+   "nom": "One America News Plus",
+   "categorie": "Espagne › Information",
+   "bouquet": "general",
+   "alias": [
+    "ONE AMERICA NEWS PLUS (OAN)",
+    "TY ONE AMERICA NEWS PLUS OAN"
+   ]
+  },
+  {
+   "id": "CurroJimenez.es",
+   "nom": "Curro Jimenez",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheaterDiscovery.es",
+   "nom": "Theater Discovery",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "HomeAndHealthDiscovery.es",
+   "nom": "Home & Health Discovery",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Federacion.es",
+   "nom": "Federacion",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FEDERACION TV",
+    "1 FEDERACION",
+    "1 FEDERACION FHD (LALIGA+)",
+    "1 FEDERACION FHD (MOVISTAR+)",
+    "1ª FEDERACIÓN Backup 3",
+    "PRIMERAFEDERACIONLALIGA+",
+    "PRIMERAFEDERACIONMOVISTAR+",
+    "PRIMERAFEDERACIONORANGE",
+    "M 1° FEDERACION",
+    "M+ REF FEDERACION"
+   ]
+  },
+  {
+   "id": "MPlusClintEastwood.es",
+   "nom": "M+ Clint Eastwood",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "MPlusDemiMoore.es",
+   "nom": "M+ Demi Moore",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "MPlusLosGoya.es",
+   "nom": "M+ Los Goya",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar"
+  },
+  {
+   "id": "TopSeries.es",
+   "nom": "Top Series",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "LQSA.es",
+   "nom": "LQSA",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Peluche.es",
+   "nom": "Peluche",
+   "categorie": "Espagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "PELUCHE TV"
+   ]
+  },
+  {
+   "id": "FoxSportPremium.es",
+   "nom": "Fox Sport Premium",
+   "categorie": "Espagne › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FoxSport1.es",
+   "nom": "Fox Sport 1",
+   "categorie": "Espagne › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "Gamer.es",
+   "nom": "Gamer",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "GAMER TV"
+   ]
+  },
+  {
+   "id": "Viajes.es",
+   "nom": "Viajes",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "VIAJES TV"
+   ]
+  },
+  {
+   "id": "CatalunyaInformacio.es",
+   "nom": "Catalunya Informacio",
+   "categorie": "Espagne › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "BonDiaCataluna.es",
+   "nom": "Bon Dia Cataluna",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinFiltros.es",
+   "nom": "Sin Filtros",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Agrotendencias.es",
+   "nom": "Agrotendencias",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "(TO) Agrotendencias"
+   ]
+  },
+  {
+   "id": "CanalGaleria.es",
+   "nom": "Canal Galería",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CANAL GALERA A"
+   ]
+  },
+  {
+   "id": "ExtremeChannel.es",
+   "nom": "Extreme Channel",
+   "categorie": "Espagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SlowUHD.es",
+   "nom": "Slow UHD",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "VIP SLOW UHD/4K"
+   ]
+  },
+  {
+   "id": "La2Cat.es",
+   "nom": "La 2Cat",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "2 CAT"
+   ]
+  },
+  {
+   "id": "24hCanarias.es",
+   "nom": "24h Canarias",
+   "categorie": "Espagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "24hCatalunya.es",
+   "nom": "24h Catalunya",
+   "categorie": "Espagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CableworldInformativos.es",
+   "nom": "Cableworld Informativos",
+   "categorie": "Espagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "ZAP 24H INFORMATIVOS CABLEWORLD"
+   ]
+  },
+  {
+   "id": "CineEspanol.es",
+   "nom": "Cine Español",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Cine Espaæol"
+   ]
+  },
+  {
+   "id": "DAZNPremierLeague.es",
+   "nom": "DAZN Premier League",
+   "categorie": "Espagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN HD PREMIERELEAGUE"
+   ]
+  },
+  {
+   "id": "Eurosport4.es",
+   "nom": "Eurosport 4",
+   "categorie": "Espagne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport5.es",
+   "nom": "Eurosport 5",
+   "categorie": "Espagne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport6.es",
+   "nom": "Eurosport 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport7.es",
+   "nom": "Eurosport 7",
+   "categorie": "Espagne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport8.es",
+   "nom": "Eurosport 8",
+   "categorie": "Espagne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "FactoriaDeCarnaval.es",
+   "nom": "Factoría de Carnaval",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FlixOle.es",
+   "nom": "FlixOlé",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FlixOle 1",
+    "FlixOle 2"
+   ]
+  },
+  {
+   "id": "VerCine.es",
+   "nom": "VerCine",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TY GOOD VERCINE FEEL DI TV"
+   ]
+  },
+  {
+   "id": "HBO4.es",
+   "nom": "HBO 4",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "VO HBO 4 HD"
+   ]
+  },
+  {
+   "id": "HBO5.es",
+   "nom": "HBO 5",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "VO HBO 5 HD"
+   ]
+  },
+  {
+   "id": "HBO6.es",
+   "nom": "HBO 6",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "VO HBO 6 HD"
+   ]
+  },
+  {
+   "id": "HBO7.es",
+   "nom": "HBO 7",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "VO HBO 7 HD"
+   ]
+  },
+  {
+   "id": "HBO8.es",
+   "nom": "HBO 8",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "VO HBO 8 HD"
+   ]
+  },
+  {
+   "id": "LibertadDigital.es",
+   "nom": "Libertad Digital",
+   "categorie": "Espagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "ZAP LIBERTADDIGITAL"
+   ]
+  },
+  {
+   "id": "MPlusCrimen.es",
+   "nom": "M+ Crimen",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M. CRIMEN",
+    "MOVISTAR CRIMEN"
+   ]
+  },
+  {
+   "id": "MPlusXtra.es",
+   "nom": "M+ Xtra",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "movistar",
+   "alias": [
+    "M. XTRA"
+   ]
+  },
+  {
+   "id": "MPlusCineDocAndRoll.es",
+   "nom": "M+ Cine Doc & Roll",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M.CINE DOC&ROLL"
+   ]
+  },
+  {
+   "id": "MPlusOscars.es",
+   "nom": "M+ Oscars",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "movistar",
+   "alias": [
+    "M.OSCARS"
+   ]
+  },
+  {
+   "id": "MitelePlus.es",
+   "nom": "Mitele Plus",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MundoCofrade.es",
+   "nom": "Mundo Cofrade",
+   "categorie": "Espagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicaYMas.es",
+   "nom": "Música y Más",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Punt3VallDUixo.es",
+   "nom": "Punt 3 Vall d'Uixó",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "PUNT 3 VALL UIXO"
+   ]
+  },
+  {
+   "id": "RTEnEspanol.es",
+   "nom": "RT en Español",
+   "categorie": "Espagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "RT ESP",
+    "RT ESPANOL",
+    "RUSIA TODAY RT",
+    "CLARO CO RT",
+    "RT",
+    "RT UR",
+    "URY RT ESPANOL",
+    "CLARO RT ESPANOL D",
+    "BO RT HD"
+   ]
+  },
+  {
+   "id": "BeINSports6.es",
+   "nom": "beIN Sports 6",
+   "categorie": "Espagne › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "BeINSports7.es",
+   "nom": "beIN Sports 7",
+   "categorie": "Espagne › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "BeINSports8.es",
+   "nom": "beIN Sports 8",
+   "categorie": "Espagne › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "TCMModerno.es",
+   "nom": "TCM Moderno",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ZAP TCM MODERNO"
+   ]
+  },
+  {
+   "id": "CanalTelenovelas.es",
+   "nom": "Canal Telenovelas",
+   "categorie": "Espagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TELE NOVELDA",
+    "ZAP TELENOVELDA"
+   ]
+  },
+  {
+   "id": "TeleSax.es",
+   "nom": "Tele Sax",
+   "categorie": "Espagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ZAP TELE SAX"
+   ]
+  },
+  {
+   "id": "13Cultura.es",
+   "nom": "13 Cultura",
+   "categorie": "Espagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TI 13 Cultura"
+   ]
+  },
+  {
+   "id": "TVGMusica.es",
+   "nom": "TVG Música",
+   "categorie": "Espagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "tvG Music"
+   ]
+  },
+  {
+   "id": "MPlusVamos3.es",
+   "nom": "M+ Vamos 3",
+   "categorie": "Espagne › Sport",
+   "bouquet": "movistar",
+   "alias": [
+    "Vamos 3"
+   ]
+  },
+  {
+   "id": "AndaluciaTurismo.es",
+   "nom": "Andalucía Turismo",
+   "categorie": "Espagne › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

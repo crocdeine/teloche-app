@@ -1,0 +1,633 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CR",
+ "nom": "Costa Rica",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Costa Rica, Wikipédia)"
+ ],
+ "explication": "Chaînes costariciennes. Une ligne est cherchée ici quand sa liste porte « CR ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Teletica.cr",
+   "nom": "Teletica",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Teletica 7",
+    "Teletica Canal 7"
+   ]
+  },
+  {
+   "id": "Repretel4.cr",
+   "nom": "Repretel 4",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70W4REPRETELSTARONE"
+   ]
+  },
+  {
+   "id": "Repretel6.cr",
+   "nom": "Repretel 6",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70W6REPRETELSTARONE"
+   ]
+  },
+  {
+   "id": "Repretel11.cr",
+   "nom": "Repretel 11",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtraTV.cr",
+   "nom": "Extra TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Extra TV 42",
+    "70W42EXTRATV42STARONE"
+   ]
+  },
+  {
+   "id": "Multimedios.cr",
+   "nom": "Multimedios",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Multimedios Costa Rica"
+   ]
+  },
+  {
+   "id": "Trivision.cr",
+   "nom": "Trivisión",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Trivision"
+   ]
+  },
+  {
+   "id": "Enlace.cr",
+   "nom": "Enlace",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Enlace TBN",
+    "ENLACE TV HD"
+   ]
+  },
+  {
+   "id": "FUTV.cr",
+   "nom": "FUTV",
+   "categorie": "Costa Rica › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FUTV CR",
+    "70WFUTVCRSTARONE"
+   ]
+  },
+  {
+   "id": "TigoSports.cr",
+   "nom": "Tigo Sports",
+   "categorie": "Costa Rica › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Tigo Sports Costa Rica",
+    "TIGO SPORT COSTA RICA",
+    "PA TIGO SPORTS PANAMA HD",
+    "HN TIGO SPORTS HONDURAS FHD",
+    "TIGO SPORT HN"
+   ]
+  },
+  {
+   "id": "TeleUno.cr",
+   "nom": "Tele Uno",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "88Stereo.cr",
+   "nom": "88 Stereo",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNosara.cr",
+   "nom": "TV Nosara",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LosSantosTV.cr",
+   "nom": "Los Santos TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GexTV.cr",
+   "nom": "Gex TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NicoyaTV.cr",
+   "nom": "NicoyaTV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZurquiTV.cr",
+   "nom": "Zurqui TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NorteInformativoTV.cr",
+   "nom": "Norte Informativo TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LimonTV.cr",
+   "nom": "Limon TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BestClasicosTV.cr",
+   "nom": "BestClasicosTV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartagoMediosTV.cr",
+   "nom": "Cartago Medios TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telefides.cr",
+   "nom": "Telefides",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEFIBES"
+   ]
+  },
+  {
+   "id": "CostaRicaChannel.cr",
+   "nom": "Costa Rica Channel",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal11.cr",
+   "nom": "Canal 11",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal10.cr",
+   "nom": "Canal 10",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SanJoseTV.cr",
+   "nom": "San Jose TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleBrunca.cr",
+   "nom": "TeleBrunca",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SarapiquiTV.cr",
+   "nom": "Sarapiqui TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroTVPalmares.cr",
+   "nom": "Retro TV Palmares",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TDtv.cr",
+   "nom": "TDtv",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtremaTV.cr",
+   "nom": "Extrema TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CotoBrusTV.cr",
+   "nom": "Coto Brus TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColosalTV.cr",
+   "nom": "Colosal TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntenaSeisTV.cr",
+   "nom": "Antena Seis TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANTENA SEIS"
+   ]
+  },
+  {
+   "id": "360RFTV.cr",
+   "nom": "360 RFTV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TicaVision.cr",
+   "nom": "TicaVision",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LA X TICAVISION"
+   ]
+  },
+  {
+   "id": "Canal2.cr",
+   "nom": "Canal 2",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TDMas2.cr",
+   "nom": "TD Mas 2",
+   "categorie": "Costa Rica › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TD+ 2",
+    "TD+2 OPC. #B"
+   ]
+  },
+  {
+   "id": "SOYPlanchaTV.cr",
+   "nom": "SOY Plancha TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VMLatino.cr",
+   "nom": "VM Latino",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VM LATINO TV"
+   ]
+  },
+  {
+   "id": "CaribeTVCR.cr",
+   "nom": "Caribe TV CR",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal6.cr",
+   "nom": "Canal 6",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnlaceJuvenil.cr",
+   "nom": "Enlace Juvenil",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ENLACE JUVENIL (EJTV)"
+   ]
+  },
+  {
+   "id": "OldiesHits.cr",
+   "nom": "Oldies Hits",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OLDIES HITS TV"
+   ]
+  },
+  {
+   "id": "Canal4.cr",
+   "nom": "Canal 4",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Telesistema.cr",
+   "nom": "Telesistema",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "OpaCanal38.cr",
+   "nom": "¡Opa! Canal 38",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TreceCostaRicaTV.cr",
+   "nom": "Trece Costa Rica TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV.cr",
+   "nom": "TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal13.cr",
+   "nom": "Canal 13",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 13 Sinart",
+    "CANAL TRECE",
+    "SINART 13",
+    "70W13SINARTCRSTARONE"
+   ]
+  },
+  {
+   "id": "Telemundo.cr",
+   "nom": "Telemundo",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Trece.cr",
+   "nom": "Trece",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal14TVSUR.cr",
+   "nom": "Canal 14 TV SUR",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Sur Canal 14",
+    "PEREZ ZELEDON - TV SUR 14",
+    "RICA CANAL 14 TV SUR"
+   ]
+  },
+  {
+   "id": "SonyTEN3.cr",
+   "nom": "Sony TEN 3",
+   "categorie": "Costa Rica › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyTEN1.cr",
+   "nom": "Sony TEN 1",
+   "categorie": "Costa Rica › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSUR14.cr",
+   "nom": "TV SUR 14",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurrialbaTV.cr",
+   "nom": "Turrialba TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnexionTV.cr",
+   "nom": "Anexion TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RepretelCanal6.cr",
+   "nom": "Repretel Canal 6",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroTV.cr",
+   "nom": "Retro TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleclasica.cr",
+   "nom": "Teleclasica",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SANVitoTV.cr",
+   "nom": "SAN Vito TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GaravitoTV.cr",
+   "nom": "Garavito TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtremaTVMusic.cr",
+   "nom": "Extrema TV Music",
+   "categorie": "Costa Rica › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal36.cr",
+   "nom": "Canal 36",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalUNO.cr",
+   "nom": "Canal UNO",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telered.cr",
+   "nom": "Telered",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TicavisionCanal52.cr",
+   "nom": "Ticavision Canal 52",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VintageMusicaTV.cr",
+   "nom": "Vintage Música TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal38TV.cr",
+   "nom": "Canal 38 TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Lstv.cr",
+   "nom": "Lstv",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EjtvEnlaceJuvenil.cr",
+   "nom": "Ejtv Enlace Juvenil",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal38MusicTV.cr",
+   "nom": "Canal 38 Music TV",
+   "categorie": "Costa Rica › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSANJose.cr",
+   "nom": "Canal SAN José",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FutvGritalo.cr",
+   "nom": "Futv Gritalo",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal14TVNorte.cr",
+   "nom": "Canal 14 TV Norte",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal14TVN.cr",
+   "nom": "Canal 14 TVN",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalExtremaTV.cr",
+   "nom": "Canal Extrema TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal15UCR.cr",
+   "nom": "Canal 15 UCR",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroCanal.cr",
+   "nom": "Retro Canal",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Opa.cr",
+   "nom": "Opa",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OPA TV",
+    "RICA OPA"
+   ]
+  },
+  {
+   "id": "EsperanzaTV.cr",
+   "nom": "Esperanza TV",
+   "categorie": "Costa Rica › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antena6.cr",
+   "nom": "Antena 6",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalExtraCR.cr",
+   "nom": "Canal Extra CR",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalGamTV.cr",
+   "nom": "Canal Gam TV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TDPlus.cr",
+   "nom": "TD+",
+   "categorie": "Costa Rica › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TD PLUS"
+   ]
+  },
+  {
+   "id": "TVE.cr",
+   "nom": "TVE",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal5.cr",
+   "nom": "Canal 5",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Costa Rica Canal 5"
+   ]
+  },
+  {
+   "id": "STV.cr",
+   "nom": "STV",
+   "categorie": "Costa Rica › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

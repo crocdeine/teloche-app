@@ -1,0 +1,863 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "NP",
+ "nom": "Népal",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Népal. Une ligne est cherchée ici quand sa liste porte « NP » ou « NEPAL ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "GlobalTV.np",
+   "nom": "Global TV",
+   "categorie": "Népal › Info",
+   "bouquet": "general",
+   "alias": [
+    "GLOBAL"
+   ]
+  },
+  {
+   "id": "TVToday.np",
+   "nom": "TV Today",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AvenuesKhabar.np",
+   "nom": "Avenues Khabar",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SagarmathaTV.np",
+   "nom": "Sagarmatha TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVItahari.np",
+   "nom": "NTV Itahari",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MountainTV.np",
+   "nom": "Mountain TV",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KantipurTV.np",
+   "nom": "Kantipur TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANTIPUR"
+   ]
+  },
+  {
+   "id": "JanataTV.np",
+   "nom": "Janata TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImageChannel.np",
+   "nom": "Image Channel",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HimalayaTV.np",
+   "nom": "Himalaya TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BhaktiDarshanTV.np",
+   "nom": "Bhakti Darshan TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BHAKTI DARSHAN"
+   ]
+  },
+  {
+   "id": "NTVPlus.np",
+   "nom": "NTV Plus",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BodhiTV.np",
+   "nom": "Bodhi TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DharmaTelevision.np",
+   "nom": "Dharma Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeepTV.np",
+   "nom": "Deep TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DivyaDarshanTV.np",
+   "nom": "Divya Darshan TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Divya Darshan"
+   ]
+  },
+  {
+   "id": "JMusicTV.np",
+   "nom": "J Music TV",
+   "categorie": "Népal › Musique",
+   "bouquet": "general",
+   "alias": [
+    "J MUSIC"
+   ]
+  },
+  {
+   "id": "SarokarTV.np",
+   "nom": "Sarokar TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PokharaTV.np",
+   "nom": "Pokhara TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RayTVHD.np",
+   "nom": "Ray TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GorkhaTV.np",
+   "nom": "Gorkha TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AamNepaliTV.np",
+   "nom": "AamNepali TV",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuddhaAwaazTV.np",
+   "nom": "Buddha Awaaz TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Buddha Awaaz"
+   ]
+  },
+  {
+   "id": "LumbiniTV.np",
+   "nom": "Lumbini TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuddhaTV.np",
+   "nom": "Buddha TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SajhaTV.np",
+   "nom": "Sajha TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTodayJanakpur.np",
+   "nom": "TV Today Janakpur",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBirgunj.np",
+   "nom": "TV Birgunj",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BiratTelevision.np",
+   "nom": "Birat Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGoldTV.np",
+   "nom": "National Gold TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "National Gold"
+   ]
+  },
+  {
+   "id": "MukundasenTV.np",
+   "nom": "Mukundasen TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mukundasen"
+   ]
+  },
+  {
+   "id": "CapitalTVHD.np",
+   "nom": "Capital TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RaptiDarpanTV.np",
+   "nom": "Rapti Darpan TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rapti Darpan"
+   ]
+  },
+  {
+   "id": "NewsNepalTV.np",
+   "nom": "News Nepal TV",
+   "categorie": "Népal › Info",
+   "bouquet": "general",
+   "alias": [
+    "News Nepal"
+   ]
+  },
+  {
+   "id": "BagmatiTV.np",
+   "nom": "Bagmati TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParyawaranTV.np",
+   "nom": "Paryawaran TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EverestTV.np",
+   "nom": "Everest TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NepalMandalTV.np",
+   "nom": "Nepal Mandal TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nepal Mandal"
+   ]
+  },
+  {
+   "id": "UniversalTVHD.np",
+   "nom": "Universal TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaTV.np",
+   "nom": "Mega TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewaTVHD.np",
+   "nom": "Newa TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalikaTV.np",
+   "nom": "Kalika TV",
+   "categorie": "Népal › Info",
+   "bouquet": "general",
+   "alias": [
+    "Kalika"
+   ]
+  },
+  {
+   "id": "KrishiTV.np",
+   "nom": "Krishi TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NepalNetworkTV.np",
+   "nom": "Nepal Network TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NariTV.np",
+   "nom": "Nari TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nari"
+   ]
+  },
+  {
+   "id": "BTVBusiness.np",
+   "nom": "BTV Business",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "YohoTV.np",
+   "nom": "Yoho TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "METVHD.np",
+   "nom": "METV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MakaluTV.np",
+   "nom": "Makalu TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KantipurMax.np",
+   "nom": "Kantipur Max",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVKohalpur.np",
+   "nom": "NTV Kohalpur",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeNepal4KTV.np",
+   "nom": "Zee Nepal 4K TV",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "News24.np",
+   "nom": "News 24",
+   "categorie": "Népal › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NepalTelevision.np",
+   "nom": "Nepal Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NEPAL TV"
+   ]
+  },
+  {
+   "id": "ABCNews.np",
+   "nom": "ABC News",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Space.np",
+   "nom": "Space",
+   "categorie": "Népal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Prime.np",
+   "nom": "Prime",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndigenousTV.np",
+   "nom": "Indigenous TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel4.np",
+   "nom": "Channel 4",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaystarTelevision.np",
+   "nom": "Daystar Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KBSKorea.np",
+   "nom": "KBS Korea",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTVAsia.np",
+   "nom": "Fashion TV Asia",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DWTV.np",
+   "nom": "DW-TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTEnglish.np",
+   "nom": "RT English",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AbhiyanTV.np",
+   "nom": "Abhiyan TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RodhiTV.np",
+   "nom": "Rodhi TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SatyaTathyaTV.np",
+   "nom": "Satya Tathya TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SambridhaTV.np",
+   "nom": "Sambridha TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NamasteTV.np",
+   "nom": "Namaste TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhwopaTV.np",
+   "nom": "Khwopa TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SakuraTv.np",
+   "nom": "Sakura Tv",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaptakoshiTV.np",
+   "nom": "Saptakoshi TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GandakiTV.np",
+   "nom": "Gandaki TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANews.np",
+   "nom": "A News",
+   "categorie": "Népal › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanchaliTV.np",
+   "nom": "Panchali TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SamataTV.np",
+   "nom": "Samata TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OmkarTelevision.np",
+   "nom": "Omkar Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DevdahaTV.np",
+   "nom": "Devdaha TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrithiviTV.np",
+   "nom": "Prithivi TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndreniTV.np",
+   "nom": "Indreni TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YESTV.np",
+   "nom": "YES TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AkashTelevision.np",
+   "nom": "Akash Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuryodayaTelevision.np",
+   "nom": "Suryodaya Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TimesTV.np",
+   "nom": "Times TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JanakpurTV.np",
+   "nom": "Janakpur TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyTV.np",
+   "nom": "My TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaTV.np",
+   "nom": "Arena TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JanakiTV.np",
+   "nom": "Janaki TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelACE.np",
+   "nom": "Channel ACE",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JansancharTV.np",
+   "nom": "Jansanchar TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EducationTV.np",
+   "nom": "Education TV",
+   "categorie": "Népal › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "RajyaTelevision.np",
+   "nom": "Rajya Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KisanTV.np",
+   "nom": "Kisan TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MithilaTV.np",
+   "nom": "Mithila TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BhadgaunTelevision.np",
+   "nom": "Bhadgaun Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FewaTV.np",
+   "nom": "Fewa TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KastamandapTelevision.np",
+   "nom": "Kastamandap Television",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HimShikharTV.np",
+   "nom": "Him Shikhar TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7Star.np",
+   "nom": "7 Star",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nepal1TV.np",
+   "nom": "Nepal 1 TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NEPAL 1 TV [NP]"
+   ]
+  },
+  {
+   "id": "A1TV.np",
+   "nom": "A1 TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL A1 TV"
+   ]
+  },
+  {
+   "id": "AP1TV.np",
+   "nom": "AP1 TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL AP1"
+   ]
+  },
+  {
+   "id": "AranikoTV.np",
+   "nom": "Araniko TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Araniko"
+   ]
+  },
+  {
+   "id": "AsthaNepal.np",
+   "nom": "Astha Nepal",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL ASTHA NEPAL"
+   ]
+  },
+  {
+   "id": "BMTV.np",
+   "nom": "BM TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL BM"
+   ]
+  },
+  {
+   "id": "BusinessPlus.np",
+   "nom": "Business Plus",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL BUSSINESS PLUS"
+   ]
+  },
+  {
+   "id": "CityOneTV.np",
+   "nom": "City One TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL City One"
+   ]
+  },
+  {
+   "id": "DeutiTV.np",
+   "nom": "Deuti TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Deuti"
+   ]
+  },
+  {
+   "id": "DibyaDarshanTV.np",
+   "nom": "Dibya Darshan TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Dibya Darshan TV"
+   ]
+  },
+  {
+   "id": "GNN.np",
+   "nom": "GNN",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL GNN"
+   ]
+  },
+  {
+   "id": "HimalayaPremium.np",
+   "nom": "Himalaya Premium",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Himalaya Premium"
+   ]
+  },
+  {
+   "id": "KastamandapGold.np",
+   "nom": "Kastamandap Gold",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Kastamandap Gold"
+   ]
+  },
+  {
+   "id": "KoshiTV.np",
+   "nom": "Koshi TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Koshi"
+   ]
+  },
+  {
+   "id": "NamasteKhowpa.np",
+   "nom": "Namaste Khowpa",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Namaste Khowpa"
+   ]
+  },
+  {
+   "id": "PalikaTV.np",
+   "nom": "Palika TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Palika TV"
+   ]
+  },
+  {
+   "id": "PatanjaliTV.np",
+   "nom": "Patanjali TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL PATANJALI"
+   ]
+  },
+  {
+   "id": "Plus1.np",
+   "nom": "Plus 1",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL PLUS 1"
+   ]
+  },
+  {
+   "id": "PrismaTV.np",
+   "nom": "Prisma TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Prisma TV"
+   ]
+  },
+  {
+   "id": "RedTV.np",
+   "nom": "Red TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Red TV"
+   ]
+  },
+  {
+   "id": "SaptrangiTV.np",
+   "nom": "Saptrangi TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Saptrangi"
+   ]
+  },
+  {
+   "id": "SiddhababaTV.np",
+   "nom": "Siddhababa TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Siddhababa"
+   ]
+  },
+  {
+   "id": "TilotammaTV.np",
+   "nom": "Tilotamma TV",
+   "categorie": "Népal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPL Tilotamma"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5095 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "TR",
+ "nom": "Turquie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes turques (TRT, RTÜK, Wikipédia)"
+ ],
+ "explication": "Chaînes de Turquie : TRT, chaînes privées nationales, info, beIN et Tivibu, thématiques. Une ligne est cherchée ici quand le pays de sa liste est la Turquie (« TR| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "tivibu",
+   "nom": "Tivibu"
+  },
+  {
+   "id": "s-sport",
+   "nom": "S Sport"
+  },
+  {
+   "id": "exxen",
+   "nom": "Exxen"
+  },
+  {
+   "id": "tabii",
+   "nom": "tabii"
+  },
+  {
+   "id": "d-smart",
+   "nom": "D-Smart"
+  },
+  {
+   "id": "sinema-tv",
+   "nom": "Sinema TV"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TRT1.tr",
+   "nom": "TRT 1",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT1"
+   ]
+  },
+  {
+   "id": "TRT2.tr",
+   "nom": "TRT 2",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT2",
+    "TRT 2 HD PLUS"
+   ]
+  },
+  {
+   "id": "ATV.tr",
+   "nom": "ATV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalD.tr",
+   "nom": "Kanal D",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KanalD"
+   ]
+  },
+  {
+   "id": "ShowTV.tr",
+   "nom": "Show TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ShowTV",
+    "Show",
+    "TURKCE SHOW"
+   ]
+  },
+  {
+   "id": "StarTV.tr",
+   "nom": "Star TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "StarTV",
+    "Star"
+   ]
+  },
+  {
+   "id": "Fox.tr",
+   "nom": "Fox",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FOX TV",
+    "NOW",
+    "NOW TV"
+   ]
+  },
+  {
+   "id": "TV8.tr",
+   "nom": "TV8",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 8"
+   ]
+  },
+  {
+   "id": "TV85.tr",
+   "nom": "TV8,5",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV8.5",
+    "TV 8.5",
+    "TV85"
+   ]
+  },
+  {
+   "id": "Kanal7.tr",
+   "nom": "Kanal 7",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal7",
+    "KANAL 7 EU"
+   ]
+  },
+  {
+   "id": "Teve2.tr",
+   "nom": "Teve2",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2"
+   ]
+  },
+  {
+   "id": "BeyazTV.tr",
+   "nom": "Beyaz TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Beyaz"
+   ]
+  },
+  {
+   "id": "360TV.tr",
+   "nom": "360 TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "360TV",
+    "KANAL 360",
+    "360",
+    "TV 360 FHD",
+    "VIP TV 360",
+    "360 TV HD PLUS"
+   ]
+  },
+  {
+   "id": "TV100.tr",
+   "nom": "TV 100",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV100",
+    "TV 100 HD PLUS"
+   ]
+  },
+  {
+   "id": "KanalB.tr",
+   "nom": "Kanal B",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroD.tr",
+   "nom": "Euro D",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EuroD",
+    "EURO D EU"
+   ]
+  },
+  {
+   "id": "EuroStar.tr",
+   "nom": "Euro Star",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EuroStar"
+   ]
+  },
+  {
+   "id": "TRTTurk.tr",
+   "nom": "TRT Türk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT Turk"
+   ]
+  },
+  {
+   "id": "TRTAvaz.tr",
+   "nom": "TRT Avaz",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT Avaz TV"
+   ]
+  },
+  {
+   "id": "TGRTEU.tr",
+   "nom": "TGRT EU",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BRT1.tr",
+   "nom": "BRT 1",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BRT1",
+    "BRT 1 KKTC"
+   ]
+  },
+  {
+   "id": "BRT2.tr",
+   "nom": "BRT 2",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BRT2",
+    "BRT 2 KKTC"
+   ]
+  },
+  {
+   "id": "TRTHaber.tr",
+   "nom": "TRT Haber",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Haberturk.tr",
+   "nom": "Habertürk",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Haberturk"
+   ]
+  },
+  {
+   "id": "CNNTurk.tr",
+   "nom": "CNN Türk",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "CNN Turk"
+   ]
+  },
+  {
+   "id": "NTV.tr",
+   "nom": "NTV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AHaber.tr",
+   "nom": "A Haber",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TGRTHaber.tr",
+   "nom": "TGRT Haber",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HalkTV.tr",
+   "nom": "Halk TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tele1.tr",
+   "nom": "Tele1",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Tele 1"
+   ]
+  },
+  {
+   "id": "UlkeTV.tr",
+   "nom": "Ülke TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Ulke TV"
+   ]
+  },
+  {
+   "id": "AkitTV.tr",
+   "nom": "Akit TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNet.tr",
+   "nom": "TV Net",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "TVNet"
+   ]
+  },
+  {
+   "id": "HaberGlobal.tr",
+   "nom": "Haber Global",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergHT.tr",
+   "nom": "Bloomberg HT",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "BLOOMBERG",
+    "Blommberg HT",
+    "Bloomberg TV",
+    "Blomberg"
+   ]
+  },
+  {
+   "id": "ANews.tr",
+   "nom": "A News",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "A NEWS HD PLUS"
+   ]
+  },
+  {
+   "id": "APara.tr",
+   "nom": "A Para",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "A Para TV",
+    "A PARA HD PLUS"
+   ]
+  },
+  {
+   "id": "UlusalKanal.tr",
+   "nom": "Ulusal Kanal",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTSpor.tr",
+   "nom": "TRT Spor",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TRT SPORT"
+   ]
+  },
+  {
+   "id": "TRTSporYldz.tr",
+   "nom": "TRT Spor Yıldız",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TRT Spor Yildiz",
+    "TRT SPOR 2",
+    "TRT SPORT 2"
+   ]
+  },
+  {
+   "id": "ASpor.tr",
+   "nom": "A Spor",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ASpor",
+    "A SPOR PLUS",
+    "TRK A SPORT HD"
+   ]
+  },
+  {
+   "id": "beINSportsHaber.tr",
+   "nom": "beIN Sports Haber",
+   "categorie": "Turquie › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "SSport.tr",
+   "nom": "S Sport",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S Sport 1",
+    "S Sport TV"
+   ]
+  },
+  {
+   "id": "SSport2.tr",
+   "nom": "S Sport 2",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport"
+  },
+  {
+   "id": "TivibuSpor1.tr",
+   "nom": "Tivibu Spor 1",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tivibu",
+   "alias": [
+    "Tivibu Spor",
+    "TiviBu Sport 1",
+    "TIVIBU SPORT"
+   ]
+  },
+  {
+   "id": "TivibuSpor2.tr",
+   "nom": "Tivibu Spor 2",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tivibu",
+   "alias": [
+    "TiviBu Sport 2"
+   ]
+  },
+  {
+   "id": "TivibuSpor3.tr",
+   "nom": "Tivibu Spor 3",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tivibu",
+   "alias": [
+    "TiviBu Sport 3"
+   ]
+  },
+  {
+   "id": "SportsTV.tr",
+   "nom": "Sports TV",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GREECE SPORTS UHD 4K",
+    "JOR SPORTS UHD",
+    "STC SPORTS HD"
+   ]
+  },
+  {
+   "id": "beINMoviesTurk.tr",
+   "nom": "beIN Movies Turk",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports",
+   "alias": [
+    "MOVIEMAX TURK"
+   ]
+  },
+  {
+   "id": "beINMoviesStars.tr",
+   "nom": "beIN Movies Stars",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINMoviesAction.tr",
+   "nom": "beIN Movies Action",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINMoviesFamily.tr",
+   "nom": "beIN Movies Family",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN MOVIES FAMLY 4 HD"
+   ]
+  },
+  {
+   "id": "beINBoxOffice1.tr",
+   "nom": "beIN Box Office 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports",
+   "alias": [
+    "ELIT BOX OFFICE 1 UHD+"
+   ]
+  },
+  {
+   "id": "beINBoxOffice2.tr",
+   "nom": "beIN Box Office 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINBoxOffice3.tr",
+   "nom": "beIN Box Office 3",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "DizismartMax.tr",
+   "nom": "Dizismart Max",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "SinemaTV.tr",
+   "nom": "Sinema TV",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "SINEMA",
+    "SINEMA TV 1"
+   ]
+  },
+  {
+   "id": "SinemaTVAile.tr",
+   "nom": "Sinema TV Aile",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "Sinema Aile",
+    "ELIT SINEMA AILE",
+    "SINEMA TV AILE 1"
+   ]
+  },
+  {
+   "id": "SinemaTVAksiyon.tr",
+   "nom": "Sinema TV Aksiyon",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "SINEMA AKSIYON",
+    "SINEMA TV ACTION",
+    "TRK SINEMA AKSIYON 1 FHD",
+    "SINEMA TV AKSIYON 1"
+   ]
+  },
+  {
+   "id": "SinemaTVKomedi.tr",
+   "nom": "Sinema TV Komedi",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "SİNEMA KOMEDİ",
+    "SINEMA TV KOMEDI 1"
+   ]
+  },
+  {
+   "id": "SinemaTVYerli.tr",
+   "nom": "Sinema TV Yerli",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "Sinema Yerli TV",
+    "SiNEMA YERLi",
+    "SINEMA TV YERLI 1",
+    "SİNEMA YERLİ1"
+   ]
+  },
+  {
+   "id": "SinemaTV1001.tr",
+   "nom": "Sinema TV 1001",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "Sinema 1001"
+   ]
+  },
+  {
+   "id": "FX.tr",
+   "nom": "FX",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "YabanTV.tr",
+   "nom": "Yaban TV",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Yaban"
+   ]
+  },
+  {
+   "id": "TRTCocuk.tr",
+   "nom": "TRT Çocuk",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TRT Cocuk"
+   ]
+  },
+  {
+   "id": "MinikaCocuk.tr",
+   "nom": "Minika Çocuk",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Minika Cocuk"
+   ]
+  },
+  {
+   "id": "MinikaGo.tr",
+   "nom": "Minika Go",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Minika Go TV",
+    "MINICA GO"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.tr",
+   "nom": "Cartoon Network",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.tr",
+   "nom": "Nickelodeon",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "N?CKELODEON"
+   ]
+  },
+  {
+   "id": "NickJr.tr",
+   "nom": "Nick Jr.",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr"
+   ]
+  },
+  {
+   "id": "DisneyChannel.tr",
+   "nom": "Disney Channel",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.tr",
+   "nom": "Disney Junior",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Boomerang.tr",
+   "nom": "Boomerang",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.tr",
+   "nom": "Baby TV",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "TLC.tr",
+   "nom": "TLC",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TLC TV"
+   ]
+  },
+  {
+   "id": "DMAX.tr",
+   "nom": "DMAX",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Dmax Turk"
+   ]
+  },
+  {
+   "id": "beINGurme.tr",
+   "nom": "beIN Gurme",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN Gourme"
+   ]
+  },
+  {
+   "id": "24Kitchen.tr",
+   "nom": "24Kitchen",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DostTV.tr",
+   "nom": "Dost TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SemerkandTV.tr",
+   "nom": "Semerkand TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Semerkand",
+    "SEMERKANT",
+    "Semerkant TV",
+    "Semerkant HD Plus"
+   ]
+  },
+  {
+   "id": "LalegulTV.tr",
+   "nom": "Lalegül TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Lalegul TV",
+    "Lalegül"
+   ]
+  },
+  {
+   "id": "RehberTV.tr",
+   "nom": "Rehber TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MeltemTV.tr",
+   "nom": "Meltem TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CemTV.tr",
+   "nom": "Cem TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KoyTV.tr",
+   "nom": "Köy TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Koy TV"
+   ]
+  },
+  {
+   "id": "KabeTV.tr",
+   "nom": "Kabe TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTBelgesel.tr",
+   "nom": "TRT Belgesel",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TGRTBelgesel.tr",
+   "nom": "TGRT Belgesel",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.tr",
+   "nom": "Discovery Channel",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "DiSCOWERY CHANNEL"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.tr",
+   "nom": "Discovery Science",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.tr",
+   "nom": "Animal Planet",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.tr",
+   "nom": "National Geographic",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "Nat Geographic",
+    "National Geo",
+    "NGC"
+   ]
+  },
+  {
+   "id": "NatGeoWild.tr",
+   "nom": "Nat Geo Wild",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "NATIONAL GEO WILD",
+    "NGC Wild"
+   ]
+  },
+  {
+   "id": "ViasatHistory.tr",
+   "nom": "Viasat History",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "V History"
+   ]
+  },
+  {
+   "id": "LoveNature.tr",
+   "nom": "Love Nature",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTMuzik.tr",
+   "nom": "TRT Müzik",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TRT Muzik",
+    "TRT MUSIK",
+    "TRT MUSIC",
+    "VZ TRT MUSIC"
+   ]
+  },
+  {
+   "id": "PowerTurk.tr",
+   "nom": "Power Türk",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Power Turk",
+    "PowerTürk",
+    "POWERTURK TV"
+   ]
+  },
+  {
+   "id": "DreamTurk.tr",
+   "nom": "Dream Türk",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Dream Turk"
+   ]
+  },
+  {
+   "id": "KralPop.tr",
+   "nom": "Kral Pop",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KRAL POP TV"
+   ]
+  },
+  {
+   "id": "Number1.tr",
+   "nom": "Number1",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NR1",
+    "Number 1",
+    "NUMBER1 TV"
+   ]
+  },
+  {
+   "id": "A2.tr",
+   "nom": "A2",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "A 2",
+    "A2 TV",
+    "A2 HD PLUS",
+    "A2 Turkiya",
+    "ATV 2"
+   ]
+  },
+  {
+   "id": "TRT4K.tr",
+   "nom": "TRT 4K",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "VIP - TRT 4K"
+   ]
+  },
+  {
+   "id": "24Haber.tr",
+   "nom": "24 Haber",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "24"
+   ]
+  },
+  {
+   "id": "KRT.tr",
+   "nom": "KRT",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "KRT TV"
+   ]
+  },
+  {
+   "id": "CanTV.tr",
+   "nom": "Can TV",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal68.tr",
+   "nom": "Kanal 68",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "TayTV.tr",
+   "nom": "Tay TV",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "BenguTurk.tr",
+   "nom": "Bengü Türk",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Bengu Turk",
+    "BENGU TURK TV"
+   ]
+  },
+  {
+   "id": "beINSports1Turkiye.tr",
+   "nom": "beIN Sports 1 Türkiye",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sports 1",
+    "beIN Sport 1",
+    "BEIN SPORTS 1 FEED",
+    "BEINSPORTS11080",
+    "BEIN SPORTS 1HD"
+   ]
+  },
+  {
+   "id": "beINSports2Turkiye.tr",
+   "nom": "beIN Sports 2 Türkiye",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sports 2",
+    "beIN Sport 2",
+    "BEIN  SPOR 2",
+    "BEINSPORTS21080"
+   ]
+  },
+  {
+   "id": "beINSports3Turkiye.tr",
+   "nom": "beIN Sports 3 Türkiye",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sports 3",
+    "beIN Sport 3",
+    "BEIN  SPOR 3",
+    "BEINSPORTS31080"
+   ]
+  },
+  {
+   "id": "beINSports4Turkiye.tr",
+   "nom": "beIN Sports 4 Türkiye",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sports 4",
+    "beIN Sport 4",
+    "BEINSPORTS41080"
+   ]
+  },
+  {
+   "id": "beINSports5Turkiye.tr",
+   "nom": "beIN Sports 5 Türkiye",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sports 5",
+    "beIN Sport 5",
+    "BEIN SPORTS 5 +"
+   ]
+  },
+  {
+   "id": "beINSportsMax1.tr",
+   "nom": "beIN Sports Max 1",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports",
+   "alias": [
+    "BEIN SPORT MAX 1",
+    "BEIN MAX 1 HD",
+    "BEINSPORTSMAX11080",
+    "BEINSPORTSMAX1720"
+   ]
+  },
+  {
+   "id": "beINSportsMax2.tr",
+   "nom": "beIN Sports Max 2",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport Max 2",
+    "BEIN MAX 2 HD",
+    "BEINSPORTSMAX21080",
+    "BEINSPORTSMAX2720"
+   ]
+  },
+  {
+   "id": "beINIz.tr",
+   "nom": "beIN İz",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Iz",
+    "beIN İz TV",
+    "BEIN SPORTS IZ"
+   ]
+  },
+  {
+   "id": "beINMoviesAction2.tr",
+   "nom": "beIN Movies Action 2",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "ExxenSpor1.tr",
+   "nom": "Exxen Spor 1",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "exxen",
+   "alias": [
+    "Exxen Sport 1",
+    "Exxen Sports 1",
+    "TRK EXXEN 1"
+   ]
+  },
+  {
+   "id": "ExxenSpor2.tr",
+   "nom": "Exxen Spor 2",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "exxen",
+   "alias": [
+    "Exxen Sport 2",
+    "Exxen Sports 2",
+    "TRK EXXEN 2"
+   ]
+  },
+  {
+   "id": "TabiiSpor1.tr",
+   "nom": "Tabii Spor 1",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "tabii",
+   "alias": [
+    "Tabii Sport 1",
+    "Tabii Sports 1"
+   ]
+  },
+  {
+   "id": "TabiiSpor2.tr",
+   "nom": "Tabii Spor 2",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "tabii",
+   "alias": [
+    "Tabii Sport 2",
+    "Tabii Sports 2"
+   ]
+  },
+  {
+   "id": "TabiiSpor3.tr",
+   "nom": "Tabii Spor 3",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "tabii",
+   "alias": [
+    "Tabii Sport 3",
+    "Tabii Sports 3"
+   ]
+  },
+  {
+   "id": "TabiiSpor4.tr",
+   "nom": "Tabii Spor 4",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "tabii",
+   "alias": [
+    "Tabii Sport 4",
+    "Tabii Sports 4"
+   ]
+  },
+  {
+   "id": "TabiiSpor5.tr",
+   "nom": "Tabii Spor 5",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "tabii",
+   "alias": [
+    "Tabii Sport 5",
+    "Tabii Sports 5"
+   ]
+  },
+  {
+   "id": "TabiiSpor6.tr",
+   "nom": "Tabii Spor 6",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "tabii",
+   "alias": [
+    "Tabii Sport 6",
+    "Tabii Sports 6"
+   ]
+  },
+  {
+   "id": "SporSmart.tr",
+   "nom": "Spor Smart",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "d-smart",
+   "alias": [
+    "SporSmart",
+    "Smart Spor",
+    "SMART SPOR 1",
+    "SMAR SPORT 1",
+    "Smart Sport",
+    "Smart Sport 1",
+    "SMART SPOR 1HD",
+    "VIP SPOR SMART 1 4K",
+    "SPORSMART 1"
+   ]
+  },
+  {
+   "id": "ShowMax.tr",
+   "nom": "Show Max",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "ShowMax",
+    "HOW MAX"
+   ]
+  },
+  {
+   "id": "SinemaTV2.tr",
+   "nom": "Sinema TV 2",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "Sinema TV2",
+    "Sinema 2"
+   ]
+  },
+  {
+   "id": "SinemaTVAile2.tr",
+   "nom": "Sinema TV Aile 2",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "Sinema Aile 2",
+    "ELIT SINEMA AILE 2"
+   ]
+  },
+  {
+   "id": "SinemaTV1002.tr",
+   "nom": "Sinema TV 1002",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "SINEMA 1002"
+   ]
+  },
+  {
+   "id": "NBATV.tr",
+   "nom": "NBA TV",
+   "categorie": "Turquie › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.tr",
+   "nom": "HBO",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.tr",
+   "nom": "HBO 2",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.tr",
+   "nom": "HBO 3",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.tr",
+   "nom": "Cinemax",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.tr",
+   "nom": "Cinemax 2",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.tr",
+   "nom": "AXN",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.tr",
+   "nom": "AXN Black",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.tr",
+   "nom": "AXN White",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.tr",
+   "nom": "AXN Spin",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.tr",
+   "nom": "AMC",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.tr",
+   "nom": "Epic Drama",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.tr",
+   "nom": "FilmBox",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox",
+    "FILMBOX HD TURK"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.tr",
+   "nom": "FilmBox Premium",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium",
+    "FILMBOX PREMIER"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.tr",
+   "nom": "FilmBox Extra",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.tr",
+   "nom": "FilmBox Family",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family",
+    "FILMBOX HD AILE"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.tr",
+   "nom": "FilmBox Action",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action",
+    "FILMBOX HD AKSIYON"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.tr",
+   "nom": "FilmBox Stars",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatExplore.tr",
+   "nom": "Viasat Explore",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.tr",
+   "nom": "Viasat Nature",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VIASAT NATURE/HISTORY"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.tr",
+   "nom": "Investigation Discovery",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "ID",
+    "DISCOVERY IDX",
+    "DISCOWERY IDX"
+   ]
+  },
+  {
+   "id": "History.tr",
+   "nom": "History",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.tr",
+   "nom": "History 2",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.tr",
+   "nom": "BBC Earth",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.tr",
+   "nom": "Travel Channel",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.tr",
+   "nom": "Food Network",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaVinci.tr",
+   "nom": "Da Vinci",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.tr",
+   "nom": "Fishing & Hunting",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.tr",
+   "nom": "Auto Motor Sport",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.tr",
+   "nom": "Golf Channel",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.tr",
+   "nom": "Eurosport 1",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.tr",
+   "nom": "Eurosport 2",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Cartoonito.tr",
+   "nom": "Cartoonito",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nicktoons.tr",
+   "nom": "Nicktoons",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.tr",
+   "nom": "Minimax",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.tr",
+   "nom": "JimJam",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "MTV.tr",
+   "nom": "MTV",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.tr",
+   "nom": "Comedy Central",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.tr",
+   "nom": "CBS Reality",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.tr",
+   "nom": "E! Entertainment",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "TRTWorld.tr",
+   "nom": "TRT World",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT WORLD TURQUÍA EN",
+    "TRT WORLD EN HD"
+   ]
+  },
+  {
+   "id": "TV5.tr",
+   "nom": "TV5",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 5"
+   ]
+  },
+  {
+   "id": "TV4.tr",
+   "nom": "TV4",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 4",
+    "TV 4 TV"
+   ]
+  },
+  {
+   "id": "ON4.tr",
+   "nom": "ON4",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ON4 TV"
+   ]
+  },
+  {
+   "id": "KanalV.tr",
+   "nom": "Kanal V",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal V Antalya"
+   ]
+  },
+  {
+   "id": "VatanTV.tr",
+   "nom": "Vatan TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FlashHaber.tr",
+   "nom": "Flash Haber",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalHaber.tr",
+   "nom": "Global Haber",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Global Haber TV"
+   ]
+  },
+  {
+   "id": "UzayHaber.tr",
+   "nom": "Uzay Haber",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Uzay TV Haber"
+   ]
+  },
+  {
+   "id": "SozcuTV.tr",
+   "nom": "Sözcü TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sozcu TV",
+    "SZC TV",
+    "SÖZCÜ SZC TV",
+    "SZC"
+   ]
+  },
+  {
+   "id": "EkolTV.tr",
+   "nom": "Ekol TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ekoturk.tr",
+   "nom": "Ekotürk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ekoturk",
+    "Eko Türk",
+    "Eko Turk TV"
+   ]
+  },
+  {
+   "id": "TempoTV.tr",
+   "nom": "Tempo TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalAvrupa.tr",
+   "nom": "Kanal Avrupa",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANAL AVRUPA EU",
+    "ANAL AVRUPA"
+   ]
+  },
+  {
+   "id": "ATVAvrupa.tr",
+   "nom": "ATV Avrupa",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKayseri.tr",
+   "nom": "TV Kayseri",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KAYSERI TV",
+    "TV Kayser"
+   ]
+  },
+  {
+   "id": "KonTV.tr",
+   "nom": "Kon TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kon TV Konya"
+   ]
+  },
+  {
+   "id": "MaviKaradeniz.tr",
+   "nom": "Mavi Karadeniz",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mavi Karadeniz TV",
+    "MaviKaradeniz TV",
+    "Mavi Karad"
+   ]
+  },
+  {
+   "id": "Kanal23.tr",
+   "nom": "Kanal 23",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal 23 TV"
+   ]
+  },
+  {
+   "id": "Kanal26.tr",
+   "nom": "Kanal 26",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal33.tr",
+   "nom": "Kanal 33",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal58.tr",
+   "nom": "Kanal 58",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANAL 58 SIVAS"
+   ]
+  },
+  {
+   "id": "KanalUrfa.tr",
+   "nom": "Kanal Urfa",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalFirat.tr",
+   "nom": "Kanal Fırat",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal Firat",
+    "Kanal Fırat Elazığ",
+    "Kanal Firat Elazig"
+   ]
+  },
+  {
+   "id": "AltasTV.tr",
+   "nom": "Altaş TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Altas TV",
+    "Altaş TV Ordu",
+    "Altas TV Ordu"
+   ]
+  },
+  {
+   "id": "TV52.tr",
+   "nom": "TV 52",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 52 Ordu"
+   ]
+  },
+  {
+   "id": "PamukkaleTV.tr",
+   "nom": "Pamukkale TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AksuTV.tr",
+   "nom": "Aksu TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Aksu TV (K Maras)"
+   ]
+  },
+  {
+   "id": "RumeliTV.tr",
+   "nom": "Rumeli TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkmeneliTV.tr",
+   "nom": "Türkmeneli TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Turkmeneli TV",
+    "Türkmeneli",
+    "Al Turkmenia TV",
+    "TURKMENELI"
+   ]
+  },
+  {
+   "id": "KardelenTV.tr",
+   "nom": "Kardelen TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KudusTV.tr",
+   "nom": "Kudüs TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kudus TV"
+   ]
+  },
+  {
+   "id": "VAVTV.tr",
+   "nom": "VAV TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiyanetTV.tr",
+   "nom": "Diyanet TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT Diyanet",
+    "Diyanet",
+    "TRT Diyanet TV"
+   ]
+  },
+  {
+   "id": "TRTEBATV.tr",
+   "nom": "TRT EBA TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT EBA",
+    "TRT EBA TV HD ORTAOKUL",
+    "TRT EBA ORTAOKUL",
+    "T EBA ORTAOKUL HD"
+   ]
+  },
+  {
+   "id": "SAT7Turk.tr",
+   "nom": "SAT7 Türk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAT7 Turk"
+   ]
+  },
+  {
+   "id": "MedineTV.tr",
+   "nom": "Medine TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CiftciTV.tr",
+   "nom": "Çiftçi TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ciftci TV"
+   ]
+  },
+  {
+   "id": "AkilliTV.tr",
+   "nom": "Akıllı TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Akilli TV",
+    "AKILI TV"
+   ]
+  },
+  {
+   "id": "FMTV.tr",
+   "nom": "FM TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YolTV.tr",
+   "nom": "Yol TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExxenSpor3.tr",
+   "nom": "Exxen Spor 3",
+   "categorie": "Turquie › Sport",
+   "bouquet": "exxen",
+   "alias": [
+    "Exxen Sport 3",
+    "Exxen Sports 3"
+   ]
+  },
+  {
+   "id": "ExxenSpor4.tr",
+   "nom": "Exxen Spor 4",
+   "categorie": "Turquie › Sport",
+   "bouquet": "exxen",
+   "alias": [
+    "Exxen Sport 4",
+    "Exxen Sports 4"
+   ]
+  },
+  {
+   "id": "TabiiSpor7.tr",
+   "nom": "Tabii Spor 7",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tabii",
+   "alias": [
+    "Tabii Sport 7",
+    "Tabii Sports 7"
+   ]
+  },
+  {
+   "id": "TivibuSpor4.tr",
+   "nom": "Tivibu Spor 4",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tivibu",
+   "alias": [
+    "Tivibuspor 4",
+    "TIVIBU SPORT 4"
+   ]
+  },
+  {
+   "id": "SporSmart2.tr",
+   "nom": "Spor Smart 2",
+   "categorie": "Turquie › Sport",
+   "bouquet": "d-smart",
+   "alias": [
+    "Smart Sport 2",
+    "SMARTSPOR 2"
+   ]
+  },
+  {
+   "id": "TJKTV.tr",
+   "nom": "TJK TV",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TJK"
+   ]
+  },
+  {
+   "id": "HTSpor.tr",
+   "nom": "HT Spor",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "HT SPOR TV",
+    "HABER TURK SPOR"
+   ]
+  },
+  {
+   "id": "FBTV.tr",
+   "nom": "FB TV",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FENERBAHCE TV",
+    "Fenerbahce",
+    "FENERBACHE TV"
+   ]
+  },
+  {
+   "id": "GSTV.tr",
+   "nom": "GS TV",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINSeriesVice.tr",
+   "nom": "beIN Series Vice",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSeriesComedy.tr",
+   "nom": "beIN Series Comedy",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSeriesDrama.tr",
+   "nom": "beIN Series Drama",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINMoviesPremiere.tr",
+   "nom": "beIN Movies Premiere",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Movies Premier",
+    "BEIN MOVIES PRMIERE 4K"
+   ]
+  },
+  {
+   "id": "beINMoviesPremiere2.tr",
+   "nom": "beIN Movies Premiere 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Movies Premier 2"
+   ]
+  },
+  {
+   "id": "MoviesmartTurk.tr",
+   "nom": "Moviesmart Türk",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart",
+   "alias": [
+    "Moviesmart Turk"
+   ]
+  },
+  {
+   "id": "MoviesmartClassic.tr",
+   "nom": "Moviesmart Classic",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "MoviesmartAction.tr",
+   "nom": "Moviesmart Action",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "DizismartPremium.tr",
+   "nom": "Dizismart Premium",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "SinemaTVAksiyon2.tr",
+   "nom": "Sinema TV Aksiyon 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "SINEMA AKSIYON 2"
+   ]
+  },
+  {
+   "id": "SinemaTVYerli2.tr",
+   "nom": "Sinema TV Yerli 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "sinema-tv",
+   "alias": [
+    "Sinema Yerli 2"
+   ]
+  },
+  {
+   "id": "TarihTV.tr",
+   "nom": "Tarih TV",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CocukSmart.tr",
+   "nom": "Çocuk Smart",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "d-smart",
+   "alias": [
+    "Cocuk Smart",
+    "Smart Çocuk",
+    "Smart Cocuk"
+   ]
+  },
+  {
+   "id": "NiloyaTV.tr",
+   "nom": "Niloya TV",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Niloya"
+   ]
+  },
+  {
+   "id": "UcankusTV.tr",
+   "nom": "Uçankuş TV",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Ucankus",
+    "Uçankuş",
+    "Ucankus TV"
+   ]
+  },
+  {
+   "id": "NR1Turk.tr",
+   "nom": "NR1 Türk",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NR 1 Turk",
+    "Number1 Türk",
+    "NR1 Turk",
+    "NR1 Türk TV",
+    "NR 1 TURK HD PLUS"
+   ]
+  },
+  {
+   "id": "NR1Dance.tr",
+   "nom": "NR1 Dance",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Number1 Dance"
+   ]
+  },
+  {
+   "id": "PowerTV.tr",
+   "nom": "Power TV",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Power"
+   ]
+  },
+  {
+   "id": "FlashTV.tr",
+   "nom": "Flash TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Flash"
+   ]
+  },
+  {
+   "id": "KralTV.tr",
+   "nom": "Kral TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kral"
+   ]
+  },
+  {
+   "id": "Kanal3.tr",
+   "nom": "Kanal 3",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal24.tr",
+   "nom": "Kanal 24",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "24 TV",
+    "Kanal 24 TV"
+   ]
+  },
+  {
+   "id": "Kanal32.tr",
+   "nom": "Kanal 32",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANAL 32 ISPARTA"
+   ]
+  },
+  {
+   "id": "Kanal42.tr",
+   "nom": "Kanal 42",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal 42 Konya"
+   ]
+  },
+  {
+   "id": "TV1Kayseri.tr",
+   "nom": "TV1 Kayseri",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 1 Kayseri"
+   ]
+  },
+  {
+   "id": "CayTV.tr",
+   "nom": "Çay TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cay TV",
+    "Cay TV Rize"
+   ]
+  },
+  {
+   "id": "KibrisTV.tr",
+   "nom": "Kıbrıs TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kibris TV"
+   ]
+  },
+  {
+   "id": "KanalT.tr",
+   "nom": "Kanal T",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal T Kibris",
+    "Kanal T Kıbrıs"
+   ]
+  },
+  {
+   "id": "ArtiTV.tr",
+   "nom": "Artı TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Arti TV",
+    "Artı"
+   ]
+  },
+  {
+   "id": "KadirgaTV.tr",
+   "nom": "Kadırga TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kadirga TV"
+   ]
+  },
+  {
+   "id": "ShowTurk.tr",
+   "nom": "Show Turk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Show TURK TV",
+    "SHOW TURK EU"
+   ]
+  },
+  {
+   "id": "SariyerTV.tr",
+   "nom": "Sariyer TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovieSmartPremium2.tr",
+   "nom": "MovieSmart Premium 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "MilyonTV.tr",
+   "nom": "Milyon TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal7Avrupa.tr",
+   "nom": "Kanal 7 Avrupa",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "IcelTV.tr",
+   "nom": "Icel TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IBBTV.tr",
+   "nom": "IBB TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Haber61TV.tr",
+   "nom": "Haber61 TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "HABER 61"
+   ]
+  },
+  {
+   "id": "FinansTurkTV.tr",
+   "nom": "Finans Turk TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "FINANS TURK"
+   ]
+  },
+  {
+   "id": "ErtSahTV.tr",
+   "nom": "Ert Sah TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ERTV.tr",
+   "nom": "ERTV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BursaTV.tr",
+   "nom": "Bursa TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnadoluDernekTV.tr",
+   "nom": "Anadolu Dernek TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANADOLU DERNEK",
+    "ANADOLU DERMEK"
+   ]
+  },
+  {
+   "id": "AfyonTurkTV.tr",
+   "nom": "Afyon Turk TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovieSmartPremium.tr",
+   "nom": "MovieSmart Premium",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "LiderHaber.tr",
+   "nom": "Lider Haber",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "LIDER HABER TV"
+   ]
+  },
+  {
+   "id": "HRTAkdenizTV.tr",
+   "nom": "HRT Akdeniz TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HRT AKDENIZ"
+   ]
+  },
+  {
+   "id": "MalatyaVuslatTV.tr",
+   "nom": "Malatya Vuslat TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VuslatTV.tr",
+   "nom": "Vuslat TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tivi6.tr",
+   "nom": "Tivi 6",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IlkeTV.tr",
+   "nom": "Ilke TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KozaTV.tr",
+   "nom": "Koza TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ADANA KOZA TV",
+    "KOZA TV ADANA"
+   ]
+  },
+  {
+   "id": "KentTurk.tr",
+   "nom": "Kent Turk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DRTDenizli.tr",
+   "nom": "DRT Denizli",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DRT DENIZLI TV",
+    "DRTV DENIZLI"
+   ]
+  },
+  {
+   "id": "TV8int.tr",
+   "nom": "TV8int",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 8 International",
+    "TV 8 INT EU"
+   ]
+  },
+  {
+   "id": "SinemaKomedi2.tr",
+   "nom": "Sinema Komedi 2",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SINEMA TV KOMEDI 2"
+   ]
+  },
+  {
+   "id": "BRTV.tr",
+   "nom": "BRTV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal12.tr",
+   "nom": "Kanal 12",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PowerPlus.tr",
+   "nom": "Power Plus",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNBCe.tr",
+   "nom": "CNBC-e",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTDiyanetCocuk.tr",
+   "nom": "TRT Diyanet Cocuk",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TRT DIYANET CUCUK",
+    "TRT COCUK DIYANET"
+   ]
+  },
+  {
+   "id": "DenizPostasiTV.tr",
+   "nom": "Deniz Postasi TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Deniz_Postasi_HD"
+   ]
+  },
+  {
+   "id": "Cine1.tr",
+   "nom": "Cine 1",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PowerDance.tr",
+   "nom": "Power Dance",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "POWER DANCE TV"
+   ]
+  },
+  {
+   "id": "PowerTurkEnIyiler.tr",
+   "nom": "PowerTurk En Iyiler",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PowerTurkAkustik.tr",
+   "nom": "PowerTurk Akustik",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "POWERTURK AKUSTIK TV"
+   ]
+  },
+  {
+   "id": "AnadoluNetTV.tr",
+   "nom": "Anadolu Net TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KocaeliTV.tr",
+   "nom": "Kocaeli TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KonyaOlayTV.tr",
+   "nom": "Konya Olay TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETVKayseri.tr",
+   "nom": "ETV Kayseri",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifeTV.tr",
+   "nom": "Life TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HunatTV.tr",
+   "nom": "Hunat TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkinTurk.tr",
+   "nom": "Ekin Turk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EKINTURK TV"
+   ]
+  },
+  {
+   "id": "PowerTurkTaptaze.tr",
+   "nom": "PowerTurk Taptaze",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "POWERTURK TAPTAZE TV"
+   ]
+  },
+  {
+   "id": "PowerTurkSlow.tr",
+   "nom": "PowerTurk Slow",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "POWERTURK SLOW TV"
+   ]
+  },
+  {
+   "id": "PowerLove.tr",
+   "nom": "Power Love",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "POWER LOVE TV"
+   ]
+  },
+  {
+   "id": "SpacetoonTurkey.tr",
+   "nom": "Spacetoon Turkey",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "STOON TV",
+    "SPACE TOON TÜRKIYE"
+   ]
+  },
+  {
+   "id": "Habitat.tr",
+   "nom": "Habitat",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TarimTV.tr",
+   "nom": "Tarim TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoncaTV.tr",
+   "nom": "Gonca TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TYTTurk.tr",
+   "nom": "TYT Turk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuneydoguTV.tr",
+   "nom": "Guneydogu TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BirTV.tr",
+   "nom": "Bir TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal1.tr",
+   "nom": "Kanal 1",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BiKanal.tr",
+   "nom": "Bi Kanal",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TekRumeliTV.tr",
+   "nom": "Tek Rumeli TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkHaberTV.tr",
+   "nom": "TurkHaber TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Turk Haber"
+   ]
+  },
+  {
+   "id": "Vizyon58TV.tr",
+   "nom": "Vizyon 58 TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIZYON 58"
+   ]
+  },
+  {
+   "id": "TatlisesTV.tr",
+   "nom": "Tatlises TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EdessaTV.tr",
+   "nom": "Edessa TV",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DehaTV.tr",
+   "nom": "Deha TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal15.tr",
+   "nom": "Kanal 15",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV41.tr",
+   "nom": "TV 41",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "41 TV"
+   ]
+  },
+  {
+   "id": "beINSeriesSciFi.tr",
+   "nom": "beIN Series Sci-Fi",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports",
+   "alias": []
+  },
+  {
+   "id": "TvEM.tr",
+   "nom": "TvEM",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TVDen.tr",
+   "nom": "TV Den",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "KayTV.tr",
+   "nom": "Kay TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "FoxLife.tr",
+   "nom": "Fox Life",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "FoxCrime.tr",
+   "nom": "Fox Crime",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NatGeoPeople.tr",
+   "nom": "Nat Geo People",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NATIONAL GEO PEOPLE"
+   ]
+  },
+  {
+   "id": "YildizTVEn.tr",
+   "nom": "Yildiz TV En",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YILDIZ EN"
+   ]
+  },
+  {
+   "id": "CBeebies.tr",
+   "nom": "CBeebies",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BBC BEEBIES"
+   ]
+  },
+  {
+   "id": "TRTEBAIlkokul.tr",
+   "nom": "TRT EBA Ilkokul",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TRT EBA TV HD ILKOKUL",
+    "T EBA ILKOKUL HD"
+   ]
+  },
+  {
+   "id": "TRTEBALise.tr",
+   "nom": "TRT EBA Lise",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TRT EBA TV HD LISE",
+    "T EBA LISE HD"
+   ]
+  },
+  {
+   "id": "KanalDDrama.tr",
+   "nom": "Kanal D Drama",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTVHits.tr",
+   "nom": "MTV Hits",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryShowcase.tr",
+   "nom": "Discovery Showcase",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.tr",
+   "nom": "Disney XD",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceUrban.tr",
+   "nom": "Trace Urban",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightNetwork.tr",
+   "nom": "Fight Network",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.tr",
+   "nom": "Euronews",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.tr",
+   "nom": "France 24",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.tr",
+   "nom": "TV5 Monde",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoonbugKids.tr",
+   "nom": "Moonbug Kids",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.tr",
+   "nom": "Fashion TV",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyChannel.tr",
+   "nom": "Sony Channel",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Sony TV"
+   ]
+  },
+  {
+   "id": "MCMTop.tr",
+   "nom": "MCM Top",
+   "categorie": "Turquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Belgesel.tr",
+   "nom": "Belgesel",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BestHitMusic.tr",
+   "nom": "Best Hit Music",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BRT3.tr",
+   "nom": "BRT 3",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DreamTV.tr",
+   "nom": "Dream TV",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkinTV.tr",
+   "nom": "Ekin TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkolSports.tr",
+   "nom": "Ekol Sports",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxComedy.tr",
+   "nom": "Filmbox Comedy",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMBOX HD KOMEDI"
+   ]
+  },
+  {
+   "id": "FilmboxFantastic.tr",
+   "nom": "Filmbox Fantastic",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMBOX HD FANTASTIK",
+    "TRK FIBERBOX FANTASTIK HD"
+   ]
+  },
+  {
+   "id": "FilmboxDrama.tr",
+   "nom": "Filmbox Drama",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxRomantic.tr",
+   "nom": "Filmbox Romantic",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxYerli.tr",
+   "nom": "Filmbox Yerli",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxCuneytArkn.tr",
+   "nom": "Filmbox Cüneyt Arkın",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxIlyasSalman.tr",
+   "nom": "Filmbox İlyas Salman",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxKadirInanr.tr",
+   "nom": "Filmbox Kadir İnanır",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxSenerSen.tr",
+   "nom": "Filmbox Şener Şen",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxTarkAkan.tr",
+   "nom": "Filmbox Tarık Akan",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "InsightTV.tr",
+   "nom": "Insight TV",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal3Isparta.tr",
+   "nom": "Kanal 3 Isparta",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KbrsAdaTV.tr",
+   "nom": "Kıbrıs Ada TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KbrsGencTV.tr",
+   "nom": "Kıbrıs Genç TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kukuli.tr",
+   "nom": "Kukuli",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Kukuli TV"
+   ]
+  },
+  {
+   "id": "MedyaHaber.tr",
+   "nom": "Medya Haber",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SSportPlus.tr",
+   "nom": "S Sport Plus",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+",
+    "TRK SS PLUS HD",
+    "TRK S SPORT+ FHD"
+   ]
+  },
+  {
+   "id": "TabiiSpor.tr",
+   "nom": "Tabii Spor",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tabii",
+   "alias": [
+    "TABII SPORT"
+   ]
+  },
+  {
+   "id": "TabiiTV.tr",
+   "nom": "Tabii TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tabii"
+  },
+  {
+   "id": "TabiiSpor8.tr",
+   "nom": "Tabii Spor 8",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tabii"
+  },
+  {
+   "id": "TabiiSpor9.tr",
+   "nom": "Tabii Spor 9",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tabii"
+  },
+  {
+   "id": "TabiiSpor10.tr",
+   "nom": "Tabii Spor 10",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tabii"
+  },
+  {
+   "id": "TRT3.tr",
+   "nom": "TRT 3",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT 3 SPOR",
+    "TRT 3 SPOR TBMM TV"
+   ]
+  },
+  {
+   "id": "TRTKurdi.tr",
+   "nom": "TRT Kurdî",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2020.tr",
+   "nom": "TV2020",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HaberGlobalPlus6h.tr",
+   "nom": "Haber Global (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "KralPopPlus6h.tr",
+   "nom": "Kral Pop (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "PowerTVPlus6h.tr",
+   "nom": "Power TV (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "POWER 4K +6H"
+   ]
+  },
+  {
+   "id": "PowerTurkPlus6h.tr",
+   "nom": "Power Türk (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNNTurkPlus6h.tr",
+   "nom": "CNN Türk (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "KRTPlus6h.tr",
+   "nom": "KRT (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "KRT TV 4K +6H"
+   ]
+  },
+  {
+   "id": "SAT7TurkPlus6h.tr",
+   "nom": "SAT7 Türk (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "BRT3Plus6h.tr",
+   "nom": "BRT 3 (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "Brt2KktcPlus6h.tr",
+   "nom": "Brt 2 Kktc (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "Brt1KktcPlus6h.tr",
+   "nom": "Brt 1 Kktc (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLCPlus6h.tr",
+   "nom": "TLC (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV85Plus6h.tr",
+   "nom": "TV8,5 (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "RumeliTVPlus6h.tr",
+   "nom": "Rumeli TV (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "HaberturkPlus6h.tr",
+   "nom": "Habertürk (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTSporYldzPlus6h.tr",
+   "nom": "TRT Spor Yıldız (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrtSportPlus6h.tr",
+   "nom": "Trt Sport (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTMuzikPlus6h.tr",
+   "nom": "TRT Müzik (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTBelgeselPlus6h.tr",
+   "nom": "TRT Belgesel (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrtBelgelelPlus6h.tr",
+   "nom": "Trt Belgelel (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTCocukPlus6h.tr",
+   "nom": "TRT Çocuk (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTHaberPlus6h.tr",
+   "nom": "TRT Haber (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTWorldPlus6h.tr",
+   "nom": "TRT World (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTTurkPlus6h.tr",
+   "nom": "TRT Türk (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiyanetTVPlus6h.tr",
+   "nom": "Diyanet TV (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "TRT DIYANET TV 4K +6H"
+   ]
+  },
+  {
+   "id": "TRTAvazPlus6h.tr",
+   "nom": "TRT Avaz (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRT1Plus6h.tr",
+   "nom": "TRT 1 (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teve2Plus6h.tr",
+   "nom": "Teve2 (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "A2TurkiyaPlus6h.tr",
+   "nom": "A2 Turkiya (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8Plus6h.tr",
+   "nom": "TV8 (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarTVPlus6h.tr",
+   "nom": "Star TV (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal7Plus6h.tr",
+   "nom": "Kanal 7 (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalDPlus6h.tr",
+   "nom": "Kanal D (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxPlus6h.tr",
+   "nom": "Fox (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "NOW 4K +6H"
+   ]
+  },
+  {
+   "id": "ShowTVPlus6h.tr",
+   "nom": "Show TV (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVPlus6h.tr",
+   "nom": "ATV (+6 h)",
+   "categorie": "Turquie › Décalées de 6 h",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdaTV.tr",
+   "nom": "Ada TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnadoluVuslat.tr",
+   "nom": "Anadolu Vuslat",
+   "categorie": "Turquie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ASTVBursa.tr",
+   "nom": "AS TV Bursa",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Digimax2.tr",
+   "nom": "Digimax 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigimaxAnimasyon.tr",
+   "nom": "Digimax Animasyon",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon1.tr",
+   "nom": "Eno Vizyon 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon2.tr",
+   "nom": "Eno Vizyon 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon3.tr",
+   "nom": "Eno Vizyon 3",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon4.tr",
+   "nom": "Eno Vizyon 4",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon5.tr",
+   "nom": "Eno Vizyon 5",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon7.tr",
+   "nom": "Eno Vizyon 7",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon8.tr",
+   "nom": "Eno Vizyon 8",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon9.tr",
+   "nom": "Eno Vizyon 9",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon10.tr",
+   "nom": "Eno Vizyon 10",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon11.tr",
+   "nom": "Eno Vizyon 11",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon12.tr",
+   "nom": "Eno Vizyon 12",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon14.tr",
+   "nom": "Eno Vizyon 14",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon15.tr",
+   "nom": "Eno Vizyon 15",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoWestern.tr",
+   "nom": "Eno Western",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilSpor1.tr",
+   "nom": "Fil Spor 1",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilSpor2.tr",
+   "nom": "Fil Spor 2",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilSpor3.tr",
+   "nom": "Fil Spor 3",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilSpor4.tr",
+   "nom": "Fil Spor 4",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilSpor5.tr",
+   "nom": "Fil Spor 5",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilSpor6.tr",
+   "nom": "Fil Spor 6",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxHorror.tr",
+   "nom": "Filmbox Horror",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FratTV.tr",
+   "nom": "Fırat TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GencTV.tr",
+   "nom": "Genç TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KentTurkTVKayseri.tr",
+   "nom": "Kent Türk TV Kayseri",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KENT TURK TV KAYSERA"
+   ]
+  },
+  {
+   "id": "LineTV.tr",
+   "nom": "Line TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoviesmartFest.tr",
+   "nom": "Moviesmart Fest",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart",
+   "alias": [
+    "Moviesmart Festival"
+   ]
+  },
+  {
+   "id": "MoviesmartFamily.tr",
+   "nom": "Moviesmart Family",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "MoviesmartGold.tr",
+   "nom": "Moviesmart Gold",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "MoviesmartPlatin1.tr",
+   "nom": "Moviesmart Platin 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "MoviesmartPlatin2.tr",
+   "nom": "Moviesmart Platin 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "MoviesmartPremium1.tr",
+   "nom": "Moviesmart Premium 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "NR1AskTV.tr",
+   "nom": "NR1 Aşk TV",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NR1 ASK HD"
+   ]
+  },
+  {
+   "id": "NR1Damar.tr",
+   "nom": "NR1 Damar",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NR1 DAMAR TV"
+   ]
+  },
+  {
+   "id": "On6.tr",
+   "nom": "On 6",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OrduAltasTV.tr",
+   "nom": "Ordu Altaş TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RafadanTayfaTV.tr",
+   "nom": "Rafadan Tayfa TV",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "RAFADAN TAYFA HD"
+   ]
+  },
+  {
+   "id": "SSportPlus1.tr",
+   "nom": "S Sport Plus 1",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 1",
+    "S SPORT+ 1"
+   ]
+  },
+  {
+   "id": "SSportPlus2.tr",
+   "nom": "S Sport Plus 2",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 2",
+    "S SPORT+ 2"
+   ]
+  },
+  {
+   "id": "SSportPlus3.tr",
+   "nom": "S Sport Plus 3",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 3",
+    "S SPORT+ 3"
+   ]
+  },
+  {
+   "id": "SSportPlus4.tr",
+   "nom": "S Sport Plus 4",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 4",
+    "S SPORT+ 4"
+   ]
+  },
+  {
+   "id": "SSportPlus5.tr",
+   "nom": "S Sport Plus 5",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 5",
+    "S SPORT+ 5"
+   ]
+  },
+  {
+   "id": "SSportPlus6.tr",
+   "nom": "S Sport Plus 6",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 6",
+    "S SPORT+ 6"
+   ]
+  },
+  {
+   "id": "SSportPlus7.tr",
+   "nom": "S Sport Plus 7",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 7",
+    "S SPORT+ 7"
+   ]
+  },
+  {
+   "id": "SSportPlus8.tr",
+   "nom": "S Sport Plus 8",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 8"
+   ]
+  },
+  {
+   "id": "SSportPlus9.tr",
+   "nom": "S Sport Plus 9",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 9"
+   ]
+  },
+  {
+   "id": "SSportPlus10.tr",
+   "nom": "S Sport Plus 10",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport",
+   "alias": [
+    "S SPORT PLUS+ 10"
+   ]
+  },
+  {
+   "id": "Salon2.tr",
+   "nom": "Salon 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Salon3.tr",
+   "nom": "Salon 3",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrexKomedi.tr",
+   "nom": "Trex Komedi",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vizyon58Sivas.tr",
+   "nom": "Vizyon 58 Sivas",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GalatasarayTV.tr",
+   "nom": "Galatasaray TV",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Galatasaray ( GS ) TV"
+   ]
+  },
+  {
+   "id": "Karadenizturk.tr",
+   "nom": "Karadenizturk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HdKaradenizTv.tr",
+   "nom": "Hd Karadeniz Tv",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KARADENIZ"
+   ]
+  },
+  {
+   "id": "SercemTV.tr",
+   "nom": "Sercem TV",
+   "categorie": "Turquie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBMMTV.tr",
+   "nom": "TBMM TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BRTKaradeniz.tr",
+   "nom": "BRT Karadeniz",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cosmosports.tr",
+   "nom": "Cosmosports",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DRT.tr",
+   "nom": "DRT",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DWDeutsch.tr",
+   "nom": "DW Deutsch",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "DEUTSCHE WELLE DEUTSCH"
+   ]
+  },
+  {
+   "id": "EdgeSport.tr",
+   "nom": "Edge Sport",
+   "categorie": "Turquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoVizyon6.tr",
+   "nom": "Eno Vizyon 6",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoAnimasyon.tr",
+   "nom": "Eno Animasyon",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExxenSpor5.tr",
+   "nom": "Exxen Spor 5",
+   "categorie": "Turquie › Sport",
+   "bouquet": "exxen"
+  },
+  {
+   "id": "ExxenSpor6.tr",
+   "nom": "Exxen Spor 6",
+   "categorie": "Turquie › Sport",
+   "bouquet": "exxen"
+  },
+  {
+   "id": "ExxenSpor7.tr",
+   "nom": "Exxen Spor 7",
+   "categorie": "Turquie › Sport",
+   "bouquet": "exxen"
+  },
+  {
+   "id": "ExxenSpor8.tr",
+   "nom": "Exxen Spor 8",
+   "categorie": "Turquie › Sport",
+   "bouquet": "exxen"
+  },
+  {
+   "id": "FashionOne.tr",
+   "nom": "Fashion One",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxSciFi.tr",
+   "nom": "Filmbox Sci-Fi",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxMuzik1.tr",
+   "nom": "Filmbox Müzik 1",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxMuzik2.tr",
+   "nom": "Filmbox Müzik 2",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxMuzik3.tr",
+   "nom": "Filmbox Müzik 3",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxZekiAndMetin.tr",
+   "nom": "Filmbox Zeki & Metin",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMBOX ZEKI & METINV"
+   ]
+  },
+  {
+   "id": "GRTTV.tr",
+   "nom": "GRT TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GRT TV (GAGAVUZCA)",
+    "GRT TV (GAZIANTEP)",
+    "GRT GAZIANTEP"
+   ]
+  },
+  {
+   "id": "GZT.tr",
+   "nom": "GZT",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal6.tr",
+   "nom": "Kanal 6",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaranSport2.tr",
+   "nom": "Saran Sport 2",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport"
+  },
+  {
+   "id": "SinemaTurk1.tr",
+   "nom": "Sinema Türk 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinemaTurk3.tr",
+   "nom": "Sinema Türk 3",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinemaxComedy.tr",
+   "nom": "Sinemax Comedy",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinemaxDrama.tr",
+   "nom": "Sinemax Drama",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinemaxFamily.tr",
+   "nom": "Sinemax Family",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinemaxTurk.tr",
+   "nom": "Sinemax Türk",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TMB.tr",
+   "nom": "TMB",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkcePop.tr",
+   "nom": "Türkçe Pop",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkceSlow.tr",
+   "nom": "Türkçe Slow",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkSanatMuzigi.tr",
+   "nom": "Türk Sanat Müziği",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TURKCE SANAT MUZIGI"
+   ]
+  },
+  {
+   "id": "TV42.tr",
+   "nom": "TV 42",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Salon1.tr",
+   "nom": "Salon 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vizyon1.tr",
+   "nom": "Vizyon 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vizyon2.tr",
+   "nom": "Vizyon 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Loca1.tr",
+   "nom": "Loca 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Loca2.tr",
+   "nom": "Loca 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINSeries3.tr",
+   "nom": "beIN Series 3",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSeries4.tr",
+   "nom": "beIN Series 4",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "TivibuSpor5.tr",
+   "nom": "Tivibu Spor 5",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "SundanceTV.tr",
+   "nom": "Sundance TV",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MAX.tr",
+   "nom": "MAX",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MAX TURK HD"
+   ]
+  },
+  {
+   "id": "TV3.tr",
+   "nom": "TV 3",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1.tr",
+   "nom": "TV1",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZiraatTV.tr",
+   "nom": "Ziraat TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WomanKadinTV.tr",
+   "nom": "Woman Kadin TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Movie.tr",
+   "nom": "TV2 Movie",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRT3MeclisTV.tr",
+   "nom": "TRT 3 Meclis TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TONTVCanakkale.tr",
+   "nom": "TON TV Canakkale",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TivibuVizyon1.tr",
+   "nom": "Tivibu Vizyon 1",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TIVIBUADRENALiN2.tr",
+   "nom": "TIVIBU ADRENALiN 2",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "Tele5.tr",
+   "nom": "Tele 5",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SirinlerTV.tr",
+   "nom": "Sirinler TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SIRINLER HD"
+   ]
+  },
+  {
+   "id": "RTV23Elazig.tr",
+   "nom": "RTV 23 Elazig",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Planet.tr",
+   "nom": "Planet",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PLANET TURK"
+   ]
+  },
+  {
+   "id": "PepeTV.tr",
+   "nom": "Pepe TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarmaraTV.tr",
+   "nom": "Marmara TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MalatyaTV.tr",
+   "nom": "Malatya TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KRTKulturTV.tr",
+   "nom": "KRT Kultur TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KayuTV.tr",
+   "nom": "Kayu TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IstanbulTV.tr",
+   "nom": "Istanbul TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FinestTV.tr",
+   "nom": "Finest TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eskisehir26TV.tr",
+   "nom": "Eskisehir 26 TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EGETV.tr",
+   "nom": "EGE TV",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DugunTV.tr",
+   "nom": "Dugun TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIMTVAlanya.tr",
+   "nom": "DIM TV Alanya",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DamarTV.tr",
+   "nom": "Damar TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CAN24tv.tr",
+   "nom": "CAN 24 tv",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlackLove.tr",
+   "nom": "Black Love",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BursaSporTV.tr",
+   "nom": "Bursa Spor TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVVizyon2.tr",
+   "nom": "BTV Vizyon 2",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVVizyon1.tr",
+   "nom": "BTV Vizyon 1",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVOscar.tr",
+   "nom": "BTV Oscar",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVHorror.tr",
+   "nom": "BTV Horror",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVDram.tr",
+   "nom": "BTV Dram",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVDocumentary.tr",
+   "nom": "BTV Documentary",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVComedy.tr",
+   "nom": "BTV Comedy",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVAnymasyon.tr",
+   "nom": "BTV Anymasyon",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVAction.tr",
+   "nom": "BTV Action",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BJKTV.tr",
+   "nom": "BJK TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BENTVIzmir.tr",
+   "nom": "BEN TV Izmir",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnaduluTV.tr",
+   "nom": "Anadulu TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdanaTV.tr",
+   "nom": "Adana TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBATVLise.tr",
+   "nom": "EBA TV Lise",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBATVOrtaokul.tr",
+   "nom": "EBA TV Ortaokul",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBATVIlkokul.tr",
+   "nom": "EBA TV Ilkokul",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KentTV.tr",
+   "nom": "Kent TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVHaber.tr",
+   "nom": "NTV Haber",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaranSport.tr",
+   "nom": "Saran Sport",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport"
+  },
+  {
+   "id": "ATVEU.tr",
+   "nom": "ATV EU",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HistoryViasat.tr",
+   "nom": "History Viasat",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonTurkiye.tr",
+   "nom": "Nickelodeon Turkiye",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalSIM.tr",
+   "nom": "Kanal SIM",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KibrisKanalT.tr",
+   "nom": "Kibris Kanal T",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Saransport1.tr",
+   "nom": "Saransport 1",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport"
+  },
+  {
+   "id": "KralPopTVRadyo.tr",
+   "nom": "Kral Pop TV Radyo",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kral Pop Radyo"
+   ]
+  },
+  {
+   "id": "TivibuSporPlus.tr",
+   "nom": "Ti̇vi̇bu Spor Plus",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AkitTVPlus.tr",
+   "nom": "Akit TV Plus",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "24HaberPlus.tr",
+   "nom": "24 Haber Plus",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroStarEU.tr",
+   "nom": "Euro Star EU",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CiftTV.tr",
+   "nom": "Cift TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TAYTVPlus.tr",
+   "nom": "TAY TV Plus",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FBTVPlus.tr",
+   "nom": "FB TV Plus",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NR1TvPlus.tr",
+   "nom": "NR1 Tv Plus",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NR 1 HD PLUS"
+   ]
+  },
+  {
+   "id": "Arti1TV.tr",
+   "nom": "Arti 1 TV",
+   "categorie": "Turquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "ARTI 1 HD"
+   ]
+  },
+  {
+   "id": "Radyo7Siir.tr",
+   "nom": "Radyo 7 Siir",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyRadyo.tr",
+   "nom": "Sky Radyo",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radyo7TurkulerleTurkiye.tr",
+   "nom": "Radyo 7 Turkulerle Turkiye",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radyo7PopSlow.tr",
+   "nom": "Radyo 7 Pop Slow",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radyo7Fantezi.tr",
+   "nom": "Radyo 7 Fantezi",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radyo7Sanat.tr",
+   "nom": "Radyo 7 Sanat",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radyo7Nostalji.tr",
+   "nom": "Radyo 7 Nostalji",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radyo7Turku.tr",
+   "nom": "Radyo 7 Turku",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radyo7KURANMeali.tr",
+   "nom": "Radyo 7 KUR'AN Meali",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radyo7.tr",
+   "nom": "Radyo 7",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadyoTrabzon.tr",
+   "nom": "Radyo Trabzon",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AcikRadyo.tr",
+   "nom": "Acik Radyo",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabaRadyo.tr",
+   "nom": "Baba Radyo",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkinRadyo.tr",
+   "nom": "Ekin Radyo",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadyoDejavu.tr",
+   "nom": "Radyo Dejavu",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadyoNET.tr",
+   "nom": "Radyo NET",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadyoPause.tr",
+   "nom": "Radyo Pause",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVSporRadyo.tr",
+   "nom": "NTV Spor Radyo",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadyoFenerbace.tr",
+   "nom": "Radyo Fenerbace",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "REKLAMSZRADYO.tr",
+   "nom": "REKLAMSıZ RADYO",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadyoFenomen.tr",
+   "nom": "Radyo Fenomen",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SSPORTPlusInfo.tr",
+   "nom": "S SPORT+ Info",
+   "categorie": "Turquie › Sport",
+   "bouquet": "s-sport"
+  },
+  {
+   "id": "KralAkustikTV.tr",
+   "nom": "Kral Akustik TV",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KRAL POP AKUST?K",
+    "KRAL POP AKUSTIK"
+   ]
+  },
+  {
+   "id": "SifirTV.tr",
+   "nom": "Sifir TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YaristayizTV.tr",
+   "nom": "Yaristayiz TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SlowRadyoTV.tr",
+   "nom": "Slow Radyo TV",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TarimOrmanTV.tr",
+   "nom": "Tarim Orman TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telenews.tr",
+   "nom": "Telenews",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "IlahiTV2.tr",
+   "nom": "Ilahi TV 2",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SemerkandTVWAY.tr",
+   "nom": "Semerkand TV WAY",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IlahiTV1.tr",
+   "nom": "Ilahi TV 1",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiniSohbetlerTV.tr",
+   "nom": "Dini Sohbetler TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KURANIKerimTV.tr",
+   "nom": "KURAN-I Kerim TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IkraTV.tr",
+   "nom": "Ikra TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CANTempoTV.tr",
+   "nom": "CAN Tempo TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BrtvBKrdniz.tr",
+   "nom": "Brtv B Krdniz",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BRTV B KRDNIZ (KARABÜK)"
+   ]
+  },
+  {
+   "id": "SUNRTV.tr",
+   "nom": "SUN RTV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SUN RTV (MERSIN)"
+   ]
+  },
+  {
+   "id": "TabiiSportYaldiz.tr",
+   "nom": "Tabii Sport Yaldiz",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tabii"
+  },
+  {
+   "id": "ExxenTV.tr",
+   "nom": "Exxen TV",
+   "categorie": "Turquie › Sport",
+   "bouquet": "exxen"
+  },
+  {
+   "id": "Kare.tr",
+   "nom": "Kare",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TivibuCalisirken.tr",
+   "nom": "Tivibu Çalişirken",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuMutlu.tr",
+   "nom": "Tivibu Mutlu",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuLounge.tr",
+   "nom": "Tivibu Lounge",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuAkustik.tr",
+   "nom": "Tivibu Akusti̇k",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuRetro.tr",
+   "nom": "Tivibu Retro",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuKlasikMuzik.tr",
+   "nom": "Tivibu Klasi̇k Müzi̇k",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuJazz.tr",
+   "nom": "Tivibu Jazz",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuBlues.tr",
+   "nom": "Tivibu Blues",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuOldies.tr",
+   "nom": "Tivibu Oldies",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuFilmMuzikleri.tr",
+   "nom": "Tivibu Fi̇lm Müzi̇kleri̇",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuYabanciSlow.tr",
+   "nom": "Tivibu Yabanci Slow",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuYabanciRock.tr",
+   "nom": "Tivibu Yabanci Rock",
+   "categorie": "Turquie › Musique",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuYabanciPop.tr",
+   "nom": "Tivibu Yabanci Pop",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "Tivibu90LAR.tr",
+   "nom": "Tivibu 90 LAR",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuArabesk.tr",
+   "nom": "Tivibu Arabesk",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuDiniMusiki.tr",
+   "nom": "Tivibu Di̇ni̇ Musi̇ki̇",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuTASPlak.tr",
+   "nom": "Tivibu TAS Plak",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuTurkSanatMuzik.tr",
+   "nom": "Tivibu Turk Sanat Muzik",
+   "categorie": "Turquie › Musique",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuTurkHalkMuzik.tr",
+   "nom": "Tivibu Turk Halk Muzik",
+   "categorie": "Turquie › Musique",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuTurkceSlow.tr",
+   "nom": "Tivibu Turkce Slow",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "TivibuTurkcePop.tr",
+   "nom": "Tivibu Turkce Pop",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "tivibu"
+  },
+  {
+   "id": "YildizTV.tr",
+   "nom": "Yildiz TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Marvel.tr",
+   "nom": "Marvel",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MARVEL TV"
+   ]
+  },
+  {
+   "id": "Bilimkurgu1.tr",
+   "nom": "Bilimkurgu 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aksiyon1.tr",
+   "nom": "Aksiyon 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aksiyon2.tr",
+   "nom": "Aksiyon 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aksiyon3.tr",
+   "nom": "Aksiyon 3",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINMoviesFestival.tr",
+   "nom": "beIN Movies Festival",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports",
+   "alias": [
+    "MOVIEMAX FESTIVAL"
+   ]
+  },
+  {
+   "id": "beINMoviesAction1.tr",
+   "nom": "beIN Movies Action 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINMoviesPremier1.tr",
+   "nom": "beIN Movies Premier 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "DiziPremium.tr",
+   "nom": "Dizi Premium",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeutscheWelleEnglish.tr",
+   "nom": "Deutsche Welle English",
+   "categorie": "Turquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExxenSport.tr",
+   "nom": "Exxen Sport",
+   "categorie": "Turquie › Sport",
+   "bouquet": "exxen"
+  },
+  {
+   "id": "PlanetCocuk.tr",
+   "nom": "Planet Cocuk",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaxClassic.tr",
+   "nom": "Max Classic",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxKorku.tr",
+   "nom": "FilmBox Korku",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "A9TV.tr",
+   "nom": "A9 TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Azoomee.tr",
+   "nom": "Azoomee",
+   "categorie": "Turquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bilimkurgu2.tr",
+   "nom": "Bilimkurgu 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVClassic.tr",
+   "nom": "BTV Classic",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVTurk.tr",
+   "nom": "BTV Türk",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAnadolu.tr",
+   "nom": "D Anadolu",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Digimax1.tr",
+   "nom": "Digimax 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DIGIMAX"
+   ]
+  },
+  {
+   "id": "Egemax.tr",
+   "nom": "Egemax",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnoTurk.tr",
+   "nom": "Eno Türk",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TRK ENO TURK",
+    "ENO TURK 1"
+   ]
+  },
+  {
+   "id": "FilmBoxAdrenalin.tr",
+   "nom": "FilmBox Adrenalin",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxAnimasyon.tr",
+   "nom": "FilmBox Animasyon",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FXPlus.tr",
+   "nom": "FX+",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FX+ 4K"
+   ]
+  },
+  {
+   "id": "IBB2.tr",
+   "nom": "İBB 2",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KralAkustik2.tr",
+   "nom": "Kral Akustik 2",
+   "categorie": "Turquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Loca3.tr",
+   "nom": "Loca 3",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagicBoxAksiyon.tr",
+   "nom": "MagicBox Aksiyon",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagicBoxKomedi.tr",
+   "nom": "MagicBox Komedi",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MakinaTV.tr",
+   "nom": "Makina TV",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MercanTV.tr",
+   "nom": "Mercan TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MERCAN TV (ADIYAMAN)"
+   ]
+  },
+  {
+   "id": "MesajTV.tr",
+   "nom": "Mesaj TV",
+   "categorie": "Turquie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoviesmartCocuk.tr",
+   "nom": "Moviesmart Çocuk",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "d-smart"
+  },
+  {
+   "id": "OlayTurkKayseri.tr",
+   "nom": "Olay Türk Kayseri",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetMutfak.tr",
+   "nom": "Planet Mutfak",
+   "categorie": "Turquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SakaryaTV.tr",
+   "nom": "Sakarya TV",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SilkWay.tr",
+   "nom": "Silk Way",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinemaTurk2.tr",
+   "nom": "Sinema Türk 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinemaxFear.tr",
+   "nom": "Sinemax Fear",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinemaxNostalgia.tr",
+   "nom": "Sinemax Nostalgia",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SiNEMAX NOSTALJiA"
+   ]
+  },
+  {
+   "id": "SineTivi.tr",
+   "nom": "SineTivi",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TRK SINETIVI HD"
+   ]
+  },
+  {
+   "id": "SineTivi2.tr",
+   "nom": "SineTivi 2",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SineTiviAdrenalin1.tr",
+   "nom": "SineTivi Adrenalin 1",
+   "categorie": "Turquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TRK SINETIVI ADRENALIN 1 HD"
+   ]
+  },
+  {
+   "id": "TabiiSpor11.tr",
+   "nom": "Tabii Spor 11",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tabii"
+  },
+  {
+   "id": "TabiiSpor12.tr",
+   "nom": "Tabii Spor 12",
+   "categorie": "Turquie › Sport",
+   "bouquet": "tabii"
+  },
+  {
+   "id": "TRTOkul.tr",
+   "nom": "TRT Okul",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrekTurkey.tr",
+   "nom": "Trek Turkey",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV100Balkesir.tr",
+   "nom": "TV 100 Balıkesir",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV264.tr",
+   "nom": "TV 264",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 264 HD (SAKARYA)"
+   ]
+  },
+  {
+   "id": "Van65.tr",
+   "nom": "Van 65",
+   "categorie": "Turquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VAN65 ORT"
+   ]
+  },
+  {
+   "id": "WorldTravel.tr",
+   "nom": "World Travel",
+   "categorie": "Turquie › Découverte",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

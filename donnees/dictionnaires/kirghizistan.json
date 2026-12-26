@@ -1,0 +1,196 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "KG",
+ "nom": "Kirghizistan",
+ "mise_a_jour": "2026-12-24",
+ "sources": [
+  "Noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Kirghizistan. Une ligne est cherchée ici quand sa liste porte « KG » ou « KYRGYZSTAN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "312Kino.kg",
+   "nom": "312 Kino",
+   "categorie": "Kirghizistan › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "312 Кино"
+   ]
+  },
+  {
+   "id": "312Muzyka.kg",
+   "nom": "312 Muzyka",
+   "categorie": "Kirghizistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "312 Музыка"
+   ]
+  },
+  {
+   "id": "312TV.kg",
+   "nom": "312 TV",
+   "categorie": "Kirghizistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "312 ТВ"
+   ]
+  },
+  {
+   "id": "Cinema.kg",
+   "nom": "Cinema",
+   "categorie": "Kirghizistan › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kinoteatr.kg",
+   "nom": "Kinoteatr",
+   "categorie": "Kirghizistan › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSportsQyrgyzstan.kg",
+   "nom": "Setanta Sports Qyrgyzstan",
+   "categorie": "Kirghizistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Setanta Qyrsyzstan"
+   ]
+  },
+  {
+   "id": "AlaToo24.kg",
+   "nom": "Ala-Too 24",
+   "categorie": "Kirghizistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "Ала-Тоо 24"
+   ]
+  },
+  {
+   "id": "Jasha.kg",
+   "nom": "Jasha",
+   "categorie": "Kirghizistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Жаша!"
+   ]
+  },
+  {
+   "id": "IlimBilim.kg",
+   "nom": "Ilim Bilim",
+   "categorie": "Kirghizistan › Culture",
+   "bouquet": "general",
+   "alias": [
+    "Илим Билим"
+   ]
+  },
+  {
+   "id": "Manas.kg",
+   "nom": "Manas",
+   "categorie": "Kirghizistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Манас"
+   ]
+  },
+  {
+   "id": "NTS.kg",
+   "nom": "NTS",
+   "categorie": "Kirghizistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "НТС"
+   ]
+  },
+  {
+   "id": "OshPirim.kg",
+   "nom": "Osh Pirim",
+   "categorie": "Kirghizistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ОшПирим"
+   ]
+  },
+  {
+   "id": "Semeyny.kg",
+   "nom": "Semeyny",
+   "categorie": "Kirghizistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Семейный"
+   ]
+  },
+  {
+   "id": "TNTKyrgyzstan.kg",
+   "nom": "TNT Kyrgyzstan",
+   "categorie": "Kirghizistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТНТ-Кыргызстан"
+   ]
+  },
+  {
+   "id": "UTRK.kg",
+   "nom": "UTRK",
+   "categorie": "Kirghizistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "УТРК",
+    "KTRK"
+   ]
+  },
+  {
+   "id": "UTRKBalastan.kg",
+   "nom": "UTRK Balastan",
+   "categorie": "Kirghizistan › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "УТРК Баластан",
+    "Balastan"
+   ]
+  },
+  {
+   "id": "UTRKMadaniyat.kg",
+   "nom": "UTRK Madaniyat",
+   "categorie": "Kirghizistan › Culture",
+   "bouquet": "general",
+   "alias": [
+    "УТРК Маданият",
+    "Madaniyat"
+   ]
+  },
+  {
+   "id": "UTRKMuzyka.kg",
+   "nom": "UTRK Muzyka",
+   "categorie": "Kirghizistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "УТРК Музыка"
+   ]
+  },
+  {
+   "id": "UTRKSport.kg",
+   "nom": "UTRK Sport",
+   "categorie": "Kirghizistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "УТРК Спорт"
+   ]
+  },
+  {
+   "id": "ElTR.kg",
+   "nom": "ElTR",
+   "categorie": "Kirghizistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЭлТР"
+   ]
+  }
+ ]
+}

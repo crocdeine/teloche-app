@@ -1,0 +1,4242 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "IR",
+ "nom": "Iran",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Iran, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Iran (IRIB) et chaînes persanes de la diaspora (GEM, Persiana, Manoto…). Une ligne est cherchée ici quand le pays de sa liste est l'Iran (« IR| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "IRIBTV1.ir",
+   "nom": "IRIB TV1",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB 1",
+    "GOLD IRIB CHANNEL 1 RAW"
+   ]
+  },
+  {
+   "id": "IRIBTV2.ir",
+   "nom": "IRIB TV2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB 2",
+    "GOLD IRIB CHANNEL 2 RAW"
+   ]
+  },
+  {
+   "id": "IRIBTV3.ir",
+   "nom": "IRIB TV3",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB 3",
+    "IRIB TV 3 LOCAL",
+    "IRIB 3 FOOTBALL",
+    "GOLD IRIB CHANNEL 3 RAW",
+    "RIB TV 3",
+    "TV 3 (1000)"
+   ]
+  },
+  {
+   "id": "IRIBTV4.ir",
+   "nom": "IRIB TV4",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB 4",
+    "GOLD IRIB CHANNEL 4 RAW"
+   ]
+  },
+  {
+   "id": "IRIBTV5.ir",
+   "nom": "IRIB TV5",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB 5",
+    "GOLD IRIB CHANNEL 5 RAW"
+   ]
+  },
+  {
+   "id": "IRIBVarzesh.ir",
+   "nom": "IRIB Varzesh",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VARZESH 3",
+    "Varzesh",
+    "Varzesh TV",
+    "Varzesh (1000)"
+   ]
+  },
+  {
+   "id": "IRIBNamayesh.ir",
+   "nom": "IRIB Namayesh",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IRIBMostanad.ir",
+   "nom": "IRIB Mostanad",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mostanad",
+    "IRIB Mostanad TV"
+   ]
+  },
+  {
+   "id": "IRIBShoma.ir",
+   "nom": "IRIB Shoma",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB Shoma TV"
+   ]
+  },
+  {
+   "id": "IRIBTamasha.ir",
+   "nom": "IRIB Tamasha",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tamasha"
+   ]
+  },
+  {
+   "id": "IRIBOfogh.ir",
+   "nom": "IRIB Ofogh",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB Ofogh TV"
+   ]
+  },
+  {
+   "id": "IRIBOmid.ir",
+   "nom": "IRIB Omid",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB Omid TV",
+    "OMID"
+   ]
+  },
+  {
+   "id": "IRIBKurdistan.ir",
+   "nom": "IRIB Kurdistan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB KORDESTAN",
+    "IRIBKORDESTANTV"
+   ]
+  },
+  {
+   "id": "iFilm.ir",
+   "nom": "iFilm",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iFilm TV",
+    "IRIB IFILM",
+    "GOLD IFILM FARSI RAW",
+    "iFlim 1"
+   ]
+  },
+  {
+   "id": "iFilm2.ir",
+   "nom": "iFilm 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iFilm 2 TV",
+    "IRIB FILM 2 ᶠ"
+   ]
+  },
+  {
+   "id": "PressTV.ir",
+   "nom": "Press TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IranInternational.ir",
+   "nom": "Iran International",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Iran International TV",
+    "IRAN INT 8K",
+    "IRAN INTL HD"
+   ]
+  },
+  {
+   "id": "BBCPersian.ir",
+   "nom": "BBC Persian",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "VOAPersian.ir",
+   "nom": "VOA Persian",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "VOA TV Persian",
+    "VOA FARSI",
+    "GOLD VOA RAW"
+   ]
+  },
+  {
+   "id": "Manoto.ir",
+   "nom": "Manoto",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Manoto TV",
+    "Manoto 1"
+   ]
+  },
+  {
+   "id": "MBCPersia.ir",
+   "nom": "MBC Persia",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalJadid.ir",
+   "nom": "Kanal Jadid",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Kanal Jadeed"
+   ]
+  },
+  {
+   "id": "ParsTV.ir",
+   "nom": "Pars TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PMC.ir",
+   "nom": "PMC",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PMC TV"
+   ]
+  },
+  {
+   "id": "TapeshTV.ir",
+   "nom": "Tapesh TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Tapesh",
+    "Tapesh USA",
+    "PBC TAPESH",
+    "GOLD TAPESH AMERICA RAW",
+    "PBC TAPESH TV"
+   ]
+  },
+  {
+   "id": "GanjeHozour.ir",
+   "nom": "Ganje Hozour",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Ganje Hozour TV",
+    "GANJE HOZOOR",
+    "Ganj e Hozoor TV",
+    "GRAND SPORT GANJE E HOZOOR"
+   ]
+  },
+  {
+   "id": "AvangTV.ir",
+   "nom": "Avang TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Avang"
+   ]
+  },
+  {
+   "id": "ToosheTV.ir",
+   "nom": "Tooshe TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Toosheh TV"
+   ]
+  },
+  {
+   "id": "YourTimeTV.ir",
+   "nom": "Your Time TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Your Time"
+   ]
+  },
+  {
+   "id": "OxirTV.ir",
+   "nom": "Oxir TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Oxir"
+   ]
+  },
+  {
+   "id": "4UTV.ir",
+   "nom": "4U TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "NavaHang.ir",
+   "nom": "Nava Hang",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Navahang",
+    "NAVAHANG TV"
+   ]
+  },
+  {
+   "id": "RadioJavan.ir",
+   "nom": "Radio Javan",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Radio Javan TV"
+   ]
+  },
+  {
+   "id": "PersianMusic.ir",
+   "nom": "Persian Music",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA MUSIC"
+   ]
+  },
+  {
+   "id": "PersianaNostalgia.ir",
+   "nom": "Persiana Nostalgia",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaComedy.ir",
+   "nom": "Persiana Comedy",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaCinema.ir",
+   "nom": "Persiana Cinema",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "PersianaFamily.ir",
+   "nom": "Persiana Family",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA FAMILY +"
+   ]
+  },
+  {
+   "id": "PersianaJunior.ir",
+   "nom": "Persiana Junior",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaIranian.ir",
+   "nom": "Persiana Iranian",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PERSIAN IRANIAN",
+    "ERSIANA IRANIAN",
+    "PERSIANAANIAN"
+   ]
+  },
+  {
+   "id": "PersianaKorea.ir",
+   "nom": "Persiana Korea",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaPlus.ir",
+   "nom": "Persiana Plus",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA+"
+   ]
+  },
+  {
+   "id": "PersianaSports.ir",
+   "nom": "Persiana Sports",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA SPORT"
+   ]
+  },
+  {
+   "id": "AvaFamily.ir",
+   "nom": "Ava Family",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "AvaSeries.ir",
+   "nom": "Ava Series",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "VarzishSport.ir",
+   "nom": "Varzish Sport",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Varzish",
+    "VARZISH SPORT HD TGK"
+   ]
+  },
+  {
+   "id": "KhaneFilm.ir",
+   "nom": "Khane Film",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMTV.ir",
+   "nom": "GEM TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMKids.ir",
+   "nom": "GEM Kids",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMRubix.ir",
+   "nom": "GEM Rubix",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GEM RUBIX +",
+    "GOLD RUBIX RAW",
+    "Rubix TV"
+   ]
+  },
+  {
+   "id": "GEMRubixPlus.ir",
+   "nom": "GEM Rubix Plus",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD RUBIX PLUS RAW"
+   ]
+  },
+  {
+   "id": "GEMBollywood.ir",
+   "nom": "GEM Bollywood",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMClassic.ir",
+   "nom": "GEM Classic",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMDrama.ir",
+   "nom": "GEM Drama",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GEM DRAMA+"
+   ]
+  },
+  {
+   "id": "GEMDramaPlus.ir",
+   "nom": "GEM Drama Plus",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMFilm.ir",
+   "nom": "GEM Film",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMFood.ir",
+   "nom": "GEM Food",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMJunior.ir",
+   "nom": "GEM Junior",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMLife.ir",
+   "nom": "GEM Life",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMOnyx.ir",
+   "nom": "GEM Onyx",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ONYX RAW"
+   ]
+  },
+  {
+   "id": "GEMRiver.ir",
+   "nom": "GEM River",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GEM RIVER+"
+   ]
+  },
+  {
+   "id": "GEMRiverPlus.ir",
+   "nom": "GEM River Plus",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD RIVER PLUS RAW"
+   ]
+  },
+  {
+   "id": "GEMComedy.ir",
+   "nom": "GEM Comedy",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMFit.ir",
+   "nom": "GEM Fit",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMNature.ir",
+   "nom": "GEM Nature",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMSeries.ir",
+   "nom": "GEM Series",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GEM SERIES+"
+   ]
+  },
+  {
+   "id": "GEMSeriesPlus.ir",
+   "nom": "GEM Series Plus",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMArabia.ir",
+   "nom": "GEM Arabia",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMTravel.ir",
+   "nom": "GEM Travel",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMMaxx.ir",
+   "nom": "GEM Maxx",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMLatino.ir",
+   "nom": "GEM Latino",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GEM Latino TV"
+   ]
+  },
+  {
+   "id": "GEMUSA.ir",
+   "nom": "GEM USA",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMMifaMusic.ir",
+   "nom": "GEM Mifa Music",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GEM Mifa",
+    "GEM MIFA +"
+   ]
+  },
+  {
+   "id": "HBO.ir",
+   "nom": "HBO",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.ir",
+   "nom": "HBO 2",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.ir",
+   "nom": "HBO 3",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.ir",
+   "nom": "Cinemax",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.ir",
+   "nom": "Cinemax 2",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.ir",
+   "nom": "AXN",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.ir",
+   "nom": "AXN Black",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.ir",
+   "nom": "AXN White",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.ir",
+   "nom": "AXN Spin",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.ir",
+   "nom": "AMC",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.ir",
+   "nom": "Epic Drama",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.ir",
+   "nom": "FilmBox",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox",
+    "YEM- YEMEN FILM BOX"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.ir",
+   "nom": "FilmBox Premium",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.ir",
+   "nom": "FilmBox Extra",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.ir",
+   "nom": "FilmBox Family",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.ir",
+   "nom": "FilmBox Action",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.ir",
+   "nom": "FilmBox Stars",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.ir",
+   "nom": "Viasat History",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.ir",
+   "nom": "Viasat Explore",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.ir",
+   "nom": "Viasat Nature",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.ir",
+   "nom": "National Geographic",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.ir",
+   "nom": "Nat Geo Wild",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.ir",
+   "nom": "Discovery Channel",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.ir",
+   "nom": "Discovery Science",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.ir",
+   "nom": "Investigation Discovery",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.ir",
+   "nom": "Animal Planet",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.ir",
+   "nom": "TLC",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.ir",
+   "nom": "History",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.ir",
+   "nom": "History 2",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.ir",
+   "nom": "BBC Earth",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.ir",
+   "nom": "Travel Channel",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.ir",
+   "nom": "Food Network",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.ir",
+   "nom": "24Kitchen",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.ir",
+   "nom": "Da Vinci",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.ir",
+   "nom": "Fishing & Hunting",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.ir",
+   "nom": "Auto Motor Sport",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.ir",
+   "nom": "Golf Channel",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.ir",
+   "nom": "Eurosport 1",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.ir",
+   "nom": "Eurosport 2",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.ir",
+   "nom": "Cartoon Network",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.ir",
+   "nom": "Cartoonito",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.ir",
+   "nom": "Boomerang",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.ir",
+   "nom": "Nickelodeon",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.ir",
+   "nom": "Nick Jr.",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.ir",
+   "nom": "Nicktoons",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.ir",
+   "nom": "Disney Channel",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.ir",
+   "nom": "Disney Junior",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.ir",
+   "nom": "Minimax",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.ir",
+   "nom": "JimJam",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.ir",
+   "nom": "Baby TV",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.ir",
+   "nom": "MTV",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.ir",
+   "nom": "Comedy Central",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.ir",
+   "nom": "CBS Reality",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.ir",
+   "nom": "E! Entertainment",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "IRIBNasim.ir",
+   "nom": "IRIB Nasim",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nasim",
+    "IRIB Nasim TV",
+    "Nasim TV"
+   ]
+  },
+  {
+   "id": "IRIBIranKala.ir",
+   "nom": "IRIB Iran Kala",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Iran Kala"
+   ]
+  },
+  {
+   "id": "IRIBSalamat.ir",
+   "nom": "IRIB Salamat",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Salamat",
+    "Salamat TV",
+    "IRIB Salamat TV"
+   ]
+  },
+  {
+   "id": "IRIBAmoozesh.ir",
+   "nom": "IRIB Amoozesh",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Amoozesh",
+    "Amouzesh TV",
+    "IRIB Amoozesh TV"
+   ]
+  },
+  {
+   "id": "IRIBQuran.ir",
+   "nom": "IRIB Quran",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Quran TV",
+    "IRIB Quran TV"
+   ]
+  },
+  {
+   "id": "IRIBSepehr.ir",
+   "nom": "IRIB Sepehr",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sepehr"
+   ]
+  },
+  {
+   "id": "IRINN.ir",
+   "nom": "IRINN",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB News",
+    "IRIB IRINN",
+    "IRIB IRINN 1",
+    "IRINN 6"
+   ]
+  },
+  {
+   "id": "IRIBIsfahan.ir",
+   "nom": "IRIB Isfahan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Isfahan TV",
+    "IRIB Isfahan TV",
+    "IRIB ESFAHAN",
+    "ESFAHAN"
+   ]
+  },
+  {
+   "id": "IRIBBoushehr.ir",
+   "nom": "IRIB Boushehr",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Boushehr TV",
+    "Bushehr TV",
+    "BOOSHEHR"
+   ]
+  },
+  {
+   "id": "IRIBKhuzestan.ir",
+   "nom": "IRIB Khuzestan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Khoozestan TV",
+    "Khuzestan TV",
+    "Khozestan TV",
+    "IRIB KHOOZESTAN",
+    "IRIBKHOZESTANTV",
+    "KHOOZESTAN"
+   ]
+  },
+  {
+   "id": "IRIBAftab.ir",
+   "nom": "IRIB Aftab",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Aftab TV",
+    "AFTAB TV |MARKAZI|"
+   ]
+  },
+  {
+   "id": "IRIBSahand.ir",
+   "nom": "IRIB Sahand",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sahand TV",
+    "IRIB Sahand TV",
+    "IRIB Sahand TV (Tabriz) IR",
+    "SAHAND TV |TABRIZ|",
+    "SAHAND"
+   ]
+  },
+  {
+   "id": "IRIBQazvin.ir",
+   "nom": "IRIB Qazvin",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Qazvin TV",
+    "IRIB Qazvin TV"
+   ]
+  },
+  {
+   "id": "IRIBAlborz.ir",
+   "nom": "IRIB Alborz",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alborz TV",
+    "IRIB Alborz TV",
+    "ALBORZ"
+   ]
+  },
+  {
+   "id": "IRIBAflak.ir",
+   "nom": "IRIB Aflak",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Aflak TV",
+    "IRIB Aflak TV",
+    "IRIB AFLAK TV LORESTAN",
+    "AFLAK TV |LORESTAN|",
+    "IRIB LORESTAN"
+   ]
+  },
+  {
+   "id": "IRIBAtrak.ir",
+   "nom": "IRIB Atrak",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Atrak TV",
+    "ATRAK TV |KHORASAN SHOMALI",
+    "IRIB ATRAK TV KHORASAN SHOMALI"
+   ]
+  },
+  {
+   "id": "IRIBMahabad.ir",
+   "nom": "IRIB Mahabad",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mahabad TV",
+    "IRIB Mahabad TV",
+    "KURD DVB-T MAHABAD HD",
+    "MAHABAD HD"
+   ]
+  },
+  {
+   "id": "IRIBTaban.ir",
+   "nom": "IRIB Taban",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Yazd TV Taban",
+    "Taban TV",
+    "IRIB Taban TV",
+    "TABAN TV |YAZD|"
+   ]
+  },
+  {
+   "id": "PNTV.ir",
+   "nom": "PN TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PNTV",
+    "PN TV (PERSIAN FILM)"
+   ]
+  },
+  {
+   "id": "Shabakeh7.ir",
+   "nom": "Shabakeh 7",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Shabakeh7"
+   ]
+  },
+  {
+   "id": "DidgahTV.ir",
+   "nom": "Didgah TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Didgah"
+   ]
+  },
+  {
+   "id": "PooyaTV.ir",
+   "nom": "Pooya TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "POOYA & NAHAL",
+    "POOYA TV & NAHAL",
+    "IRIB POOYA & NAHAL",
+    "GOLD IRIB POOYA RAW"
+   ]
+  },
+  {
+   "id": "HodhodFarsi.ir",
+   "nom": "Hodhod Farsi",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Hodhod",
+    "Hodhod TV",
+    "HODHOD NILESAT",
+    "Hod Farsi"
+   ]
+  },
+  {
+   "id": "SAT7Pars.ir",
+   "nom": "SAT-7 Pars",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "SAT 7 Pars",
+    "SAT-7 Pars TV"
+   ]
+  },
+  {
+   "id": "VelayatTV.ir",
+   "nom": "Velayat TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalamehFarsi.ir",
+   "nom": "Kalameh Farsi",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Kalmeah Farsi",
+    "Kalameh"
+   ]
+  },
+  {
+   "id": "MihanTV.ir",
+   "nom": "Mihan TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImamHusseinTV1.ir",
+   "nom": "Imam Hussein TV 1",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Imamhussein 1 FA TV",
+    "Imam Hussein 1",
+    "IMAM HUSSEIN 1 TV (PERSIAN)",
+    "Imam Hussein 1 Shia News"
+   ]
+  },
+  {
+   "id": "AyenehTV.ir",
+   "nom": "Ayeneh TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "IraneFarda.ir",
+   "nom": "Iran e Farda",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Iran Farda",
+    "Iran e Farda TV"
+   ]
+  },
+  {
+   "id": "AlZahra.ir",
+   "nom": "Al Zahra",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Al Zahra TV"
+   ]
+  },
+  {
+   "id": "SimayeAzadi.ir",
+   "nom": "Simaye Azadi",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Simaye Azadi TV",
+    "SIMAY AZADI"
+   ]
+  },
+  {
+   "id": "NejatTV.ir",
+   "nom": "Nejat TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Nejat Farsi"
+   ]
+  },
+  {
+   "id": "KanalYek.ir",
+   "nom": "Kanal Yek",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PMCRoyal.ir",
+   "nom": "PMC Royal",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PMC ROYALE"
+   ]
+  },
+  {
+   "id": "iFilmEnglish.ir",
+   "nom": "iFilm English",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "IRIB IFILM ENGLISH"
+   ]
+  },
+  {
+   "id": "iFilmArabic.ir",
+   "nom": "iFilm Arabic",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "iFilm AR",
+    "iFilm TV AR",
+    "LEBANON IFILM ARABIC",
+    "IFILM ARAB"
+   ]
+  },
+  {
+   "id": "MifaMusic.ir",
+   "nom": "Mifa Music",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Mifa Music TV"
+   ]
+  },
+  {
+   "id": "IranBeauty.ir",
+   "nom": "Iran Beauty",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Maxx.ir",
+   "nom": "Maxx",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VOX2.ir",
+   "nom": "VOX2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VOX 2 TV"
+   ]
+  },
+  {
+   "id": "VOX1.ir",
+   "nom": "VOX1",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VOX 1 TV"
+   ]
+  },
+  {
+   "id": "CineFilm.ir",
+   "nom": "Cine Film",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharUrdu.ir",
+   "nom": "Sahar Urdu",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAHAR URDU TV"
+   ]
+  },
+  {
+   "id": "SaharBalkan.ir",
+   "nom": "Sahar Balkan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAHAR FR-BIH"
+   ]
+  },
+  {
+   "id": "iToon.ir",
+   "nom": "iToon",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "I TOON TV"
+   ]
+  },
+  {
+   "id": "MohabatTV.ir",
+   "nom": "Mohabat TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MOHABAT"
+   ]
+  },
+  {
+   "id": "KhalijeFarsTV.ir",
+   "nom": "Khalij-e Fars TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KHALIJ-E FARS TV |HORMOZGAN",
+    "IRIB KHALIJ-E FARS TV (HORMOZGAN) IR"
+   ]
+  },
+  {
+   "id": "247BoxTV.ir",
+   "nom": "247 Box TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "247 BOX"
+   ]
+  },
+  {
+   "id": "IraneAryaeeTV.ir",
+   "nom": "Irane Aryaee TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRANE ARYAEE",
+    "IRAN ARYAEE",
+    "IRAN  ARYAEE TV",
+    "IRAN ARYAEI"
+   ]
+  },
+  {
+   "id": "KhorasanRazaviTV.ir",
+   "nom": "Khorasan Razavi TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB KHORASAN RAZAVI",
+    "IRIB KHORASAN RAZAVI TV",
+    "KHORASAN RAZAVI"
+   ]
+  },
+  {
+   "id": "KermanTV.ir",
+   "nom": "Kerman TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IlamTV.ir",
+   "nom": "Ilam TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HispanTV.ir",
+   "nom": "Hispan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AbadanTV.ir",
+   "nom": "Abadan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OfoghTV.ir",
+   "nom": "Ofogh TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ofogh"
+   ]
+  },
+  {
+   "id": "NamayeshTV.ir",
+   "nom": "Namayesh TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfraSeries.ir",
+   "nom": "Afra Series",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MetaFilmTV.ir",
+   "nom": "Meta Film TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "META FILM"
+   ]
+  },
+  {
+   "id": "GoldStar.ir",
+   "nom": "Gold Star",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewFlix.ir",
+   "nom": "NewFlix",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NamaTV.ir",
+   "nom": "Nama TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NAMA"
+   ]
+  },
+  {
+   "id": "IRINN2.ir",
+   "nom": "IRINN 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB IRINN 2"
+   ]
+  },
+  {
+   "id": "JameJamTV1.ir",
+   "nom": "Jame-Jam TV 1",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Jame Jam 1",
+    "IRIB JAME JAM 1",
+    "IRIB JAME-JAM 1 TV",
+    "IRIB Jame Jam",
+    "IRIB JAAMEJAM 1",
+    "JAME-JAM TV"
+   ]
+  },
+  {
+   "id": "AFNTV.ir",
+   "nom": "AFN TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD AFN RAW",
+    "AFN"
+   ]
+  },
+  {
+   "id": "HamoonTV.ir",
+   "nom": "Hamoon TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HAMOON",
+    "HAMOON TV |SISTAN AND BALUCHESTAN",
+    "IRIB HAMOON",
+    "IRIB HAMOON TV (SISTAN AND BALUCHESTAN) IR"
+   ]
+  },
+  {
+   "id": "AlAlam.ir",
+   "nom": "Al Alam",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL ALAM NEWS HD",
+    "AL ALAM NEWS TV HD",
+    "NEWS Al Aalam"
+   ]
+  },
+  {
+   "id": "PersianFilm.ir",
+   "nom": "Persian Film",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PERSIAN FILM TV"
+   ]
+  },
+  {
+   "id": "towheedtv.ir",
+   "nom": "towheedtv",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Towheed"
+   ]
+  },
+  {
+   "id": "PayvandTV.ir",
+   "nom": "Payvand TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PAYVAND"
+   ]
+  },
+  {
+   "id": "RazaviTV.ir",
+   "nom": "Razavi TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoorTV.ir",
+   "nom": "Noor TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB Noor",
+    "Nour",
+    "QOM"
+   ]
+  },
+  {
+   "id": "iFilmPersian.ir",
+   "nom": "iFilm Persian",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "1TVPersian.ir",
+   "nom": "1TV Persian",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfraFilm.ir",
+   "nom": "Afra Film",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RasoulallahTv.ir",
+   "nom": "RasoulallahTv",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RASOUL ALLAH"
+   ]
+  },
+  {
+   "id": "TBNNejatTV.ir",
+   "nom": "TBN Nejat TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RangarangTV.ir",
+   "nom": "Rangarang TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IranJewishTV.ir",
+   "nom": "Iran Jewish TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FarsTV.ir",
+   "nom": "Fars TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FARS",
+    "FARS TV |SHIRAZ|"
+   ]
+  },
+  {
+   "id": "AtrinaTV.ir",
+   "nom": "Atrina TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TehranTV.ir",
+   "nom": "Tehran TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DejTV.ir",
+   "nom": "Dej TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DatisTV.ir",
+   "nom": "Datis TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArkoTV.ir",
+   "nom": "Arko TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharAzeri.ir",
+   "nom": "Sahar Azeri",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAHAR AZARI",
+    "IRIB SAHAR AZARI"
+   ]
+  },
+  {
+   "id": "T2Movies.ir",
+   "nom": "T2 Movies",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SepanjTV.ir",
+   "nom": "Sepanj TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SEPANJ"
+   ]
+  },
+  {
+   "id": "EkranMovies.ir",
+   "nom": "Ekran Movies",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SemnanTV.ir",
+   "nom": "Semnan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SEMNAN",
+    "PER SEMNAN",
+    "IRIB SEMNAN"
+   ]
+  },
+  {
+   "id": "SabalanTV.ir",
+   "nom": "Sabalan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SABALAN TV |ARDABIL|"
+   ]
+  },
+  {
+   "id": "PrimaTV.ir",
+   "nom": "Prima TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NegahTV.ir",
+   "nom": "Negah TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KordestanTV.ir",
+   "nom": "Kordestan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KORDESTAN"
+   ]
+  },
+  {
+   "id": "TVITN.ir",
+   "nom": "ITN TV",
+   "categorie": "Iran › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ShomaTV.ir",
+   "nom": "Shoma TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TabarestanTV.ir",
+   "nom": "Tabarestan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TABARESTAN TV |MAZANDARAN|",
+    "IRIB TABARESTAN TV (MAZANDARAN) IR"
+   ]
+  },
+  {
+   "id": "ZanjanTV.ir",
+   "nom": "Zanjan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "SabzTV.ir",
+   "nom": "Sabz TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SABZ TV |GOLESTAN|"
+   ]
+  },
+  {
+   "id": "HomePlus.ir",
+   "nom": "HomePlus",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "FX.ir",
+   "nom": "FX",
+   "categorie": "Iran › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24BoxTV.ir",
+   "nom": "24Box TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "24B"
+   ]
+  },
+  {
+   "id": "30TV.ir",
+   "nom": "30 TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4KurdPersiana.ir",
+   "nom": "4 Kurd Persiana",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlKawthar.ir",
+   "nom": "Al Kawthar",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ALKAWTHAR TV"
+   ]
+  },
+  {
+   "id": "AraxTV2.ir",
+   "nom": "Arax TV 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNNews.ir",
+   "nom": "ATN News",
+   "categorie": "Iran › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "IRIBAzarbayjaneGharbi.ir",
+   "nom": "IRIB Azarbayjan-e Gharbi",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AZARBAYJAN-E GHARBI TV",
+    "IRIB AZARBAYJAN-E GHARBI TV",
+    "IRIBAZARBAYJANGHARBI"
+   ]
+  },
+  {
+   "id": "IRIBBaran.ir",
+   "nom": "IRIB Baran",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB BARAN TV GUILAN"
+   ]
+  },
+  {
+   "id": "BartarTV.ir",
+   "nom": "Bartar TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "bartare"
+   ]
+  },
+  {
+   "id": "CaltexMusic.ir",
+   "nom": "Caltex Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "CALTEX MUSIC TV"
+   ]
+  },
+  {
+   "id": "CineSeries.ir",
+   "nom": "Cine Series",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DamacPersianTV.ir",
+   "nom": "Damac Persian TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IRIBDena.ir",
+   "nom": "IRIB Dena",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DENA TV |KOHGILUYEH AND BOYER-AHMAD",
+    "IRIB DENA KOHGILUYEH AND BOYER AHMAD",
+    "IRIB DENA TV",
+    "IRIB DENA TV KOHGILUYEH AND BOYER-AHMAD",
+    "DENA"
+   ]
+  },
+  {
+   "id": "DiyarTV.ir",
+   "nom": "Diyar TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DXBOne.ir",
+   "nom": "DXB One",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ErfanHalghe.ir",
+   "nom": "Erfan Halghe",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ERFAN HALGHEH"
+   ]
+  },
+  {
+   "id": "FXTV.ir",
+   "nom": "FX TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEM24B.ir",
+   "nom": "GEM 24B",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMAcademy.ir",
+   "nom": "GEM Academy",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMAz.ir",
+   "nom": "GEM Az",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GEM AZ 1"
+   ]
+  },
+  {
+   "id": "GEMProperty.ir",
+   "nom": "GEM Property",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMPlus.ir",
+   "nom": "GEM Plus",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GEM TV PLUS"
+   ]
+  },
+  {
+   "id": "GrandCinema.ir",
+   "nom": "Grand Cinema",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GulfMovieFarsi.ir",
+   "nom": "Gulf Movie Farsi",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HadiTV6.ir",
+   "nom": "Hadi TV 6",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HADI 6 TV",
+    "HADI 6 PERSIAN"
+   ]
+  },
+  {
+   "id": "HadiTV3.ir",
+   "nom": "Hadi TV 3",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HADI TV 3 PERSIAN"
+   ]
+  },
+  {
+   "id": "HighVision.ir",
+   "nom": "High Vision",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HIGH VISION TV"
+   ]
+  },
+  {
+   "id": "KhaneHonarmandan.ir",
+   "nom": "Khane Honarmandan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HONARMANDAN TV",
+    "KHANE HONARMANDAN TV"
+   ]
+  },
+  {
+   "id": "ICCPlus.ir",
+   "nom": "ICC Plus",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ICnet1.ir",
+   "nom": "ICnet 1",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ICnet2.ir",
+   "nom": "ICnet 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IranTVNetwork.ir",
+   "nom": "Iran TV Network",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRAN TV NETWORK ITN"
+   ]
+  },
+  {
+   "id": "IRIBAbadan.ir",
+   "nom": "IRIB Abadan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB Abadan TV IR"
+   ]
+  },
+  {
+   "id": "IRIBFars.ir",
+   "nom": "IRIB Fars",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB FARS SHIRAZ",
+    "IRIB FARS TV (SHIRAZ)"
+   ]
+  },
+  {
+   "id": "IRIBGolestan.ir",
+   "nom": "IRIB Golestan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB GOLESTAN SABZ TV",
+    "IRIB SABZ TV (Golestan) IR"
+   ]
+  },
+  {
+   "id": "IRIBHamedan.ir",
+   "nom": "IRIB Hamedan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SINA TV |HAMEDAN",
+    "HAMEDAN"
+   ]
+  },
+  {
+   "id": "IRIBIlam.ir",
+   "nom": "IRIB Ilam",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB Ilam TV IR",
+    "IRIBI ILAM",
+    "ILAM"
+   ]
+  },
+  {
+   "id": "IRIBJahanbin.ir",
+   "nom": "IRIB Jahanbin",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB JAHANBIN TV (CHAHARMAHAL AND BAKHTIARI)",
+    "JAHANBIN TV |CHAHARMAHAL AND BAKHTIARI",
+    "IRIB JAHANBIN TV",
+    "IRIB JAHANBIN CHAHARMAHAL AND BAKHTIARI",
+    "JAHANBIN"
+   ]
+  },
+  {
+   "id": "JameJamTV2.ir",
+   "nom": "Jame-Jam TV 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB JAME JAM 2 TV",
+    "Jame Jam 2",
+    "IRIB JAAMEJAM 2",
+    "IRIB JAME JAM 2"
+   ]
+  },
+  {
+   "id": "JameJamTV3.ir",
+   "nom": "Jame-Jam TV 3",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB JAME-JAM 3 TV",
+    "Jame Jam 3",
+    "IRIB JAAMEJAM 3"
+   ]
+  },
+  {
+   "id": "IRIBKerman.ir",
+   "nom": "IRIB Kerman",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB Kerman TV",
+    "IRIB Kerman TV IR",
+    "KERMAN"
+   ]
+  },
+  {
+   "id": "IRIBKermanshah.ir",
+   "nom": "IRIB Kermanshah",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB KERMANSHAH ZAGROS",
+    "IRIB ZAGROS TV |KERMANSHAH",
+    "IRIB Kermansha",
+    "IRIB KERMANSHAH TV (Zagros)",
+    "KERMANSHAH"
+   ]
+  },
+  {
+   "id": "IRIBKhavaran.ir",
+   "nom": "IRIB Khavaran",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB KHAVARAN TV KHORASAN JONOOBI",
+    "IRIB KHORASAN JONOOBI",
+    "KHAVARAN TV |KHORASAN JONOOBI",
+    "KHORASAN JONOOBI"
+   ]
+  },
+  {
+   "id": "IRIBMazandaran.ir",
+   "nom": "IRIB Mazandaran",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB MAZANDARAN TABARESTAN TV"
+   ]
+  },
+  {
+   "id": "IRIBZanjan.ir",
+   "nom": "IRIB Zanjan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB ZANJAN ESHTAGH TV",
+    "ZANJAN TV |ESHRAGH TV"
+   ]
+  },
+  {
+   "id": "IsraelPars.ir",
+   "nom": "Israel Pars",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITN.ir",
+   "nom": "ITN",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ITN EUROPE RAW"
+   ]
+  },
+  {
+   "id": "KhaterehTV.ir",
+   "nom": "Khatereh TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KHATEREH"
+   ]
+  },
+  {
+   "id": "KalemehTV.ir",
+   "nom": "Kalemeh TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "KALEMEH FARSI"
+   ]
+  },
+  {
+   "id": "MaahTV.ir",
+   "nom": "Maah TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAAH"
+   ]
+  },
+  {
+   "id": "MarjaeyatTV.ir",
+   "nom": "Marjaeyat TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MARJAEYAT"
+   ]
+  },
+  {
+   "id": "MITV.ir",
+   "nom": "MI TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MI TV MOHAJER INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "MifaPlus.ir",
+   "nom": "Mifa+",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTC.ir",
+   "nom": "MTC",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MTC IRAN",
+    "MTC TV"
+   ]
+  },
+  {
+   "id": "MTCMusic.ir",
+   "nom": "MTC Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyMovie.ir",
+   "nom": "My Movie",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MY MOVIE TV"
+   ]
+  },
+  {
+   "id": "ModernEconomy.ir",
+   "nom": "Modern Economy",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Modern Economey"
+   ]
+  },
+  {
+   "id": "MyTV.ir",
+   "nom": "My TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalRevolutionTV.ir",
+   "nom": "National Revolution TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRANIAN NATIONAL REVOLUTION TV F HD",
+    "IRANIAN NATIONAL REVOLUTION TV",
+    "IRAN NATIONAL REVOLUTION",
+    "Iran National Revolution TV",
+    "RÉVOLUTION TV"
+   ]
+  },
+  {
+   "id": "OmidIranTV.ir",
+   "nom": "Omid Iran TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Omid Iran",
+    "OMIDE IRAN"
+   ]
+  },
+  {
+   "id": "OmidJavedan.ir",
+   "nom": "Omid Javedan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OMID E JAVEDAN"
+   ]
+  },
+  {
+   "id": "OmidTV.ir",
+   "nom": "Omid TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PayamAramesh.ir",
+   "nom": "Payam Aramesh",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "PAYAME ARAMESH"
+   ]
+  },
+  {
+   "id": "PayamJavan.ir",
+   "nom": "Payam Javan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PAYAM JAVAN TV"
+   ]
+  },
+  {
+   "id": "PersianMovie.ir",
+   "nom": "Persian Movie",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA MOVIE"
+   ]
+  },
+  {
+   "id": "PersianOneTV.ir",
+   "nom": "Persian One TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA ONE TV"
+   ]
+  },
+  {
+   "id": "Persiana.ir",
+   "nom": "Persiana",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TURKIYE PERSIANA"
+   ]
+  },
+  {
+   "id": "PersianaOne.ir",
+   "nom": "Persiana One",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA 1",
+    "PERSIANA PLUS ONE"
+   ]
+  },
+  {
+   "id": "Persiana4.ir",
+   "nom": "Persiana 4",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaScience.ir",
+   "nom": "Persiana Science",
+   "categorie": "Iran › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaBillboard.ir",
+   "nom": "Persiana Billboard",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaRap.ir",
+   "nom": "Persiana Rap",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Persian RAP"
+   ]
+  },
+  {
+   "id": "ChannelOne.ir",
+   "nom": "Channel One",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "canal one"
+   ]
+  },
+  {
+   "id": "SetarehTV.ir",
+   "nom": "Setareh TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SL1.ir",
+   "nom": "SL 1",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL1 TV"
+   ]
+  },
+  {
+   "id": "SL2.ir",
+   "nom": "SL 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL2 TV"
+   ]
+  },
+  {
+   "id": "Tapesh2.ir",
+   "nom": "Tapesh 2",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "T2 TAPESH",
+    "T2"
+   ]
+  },
+  {
+   "id": "TakTV.ir",
+   "nom": "Tak TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TINTV.ir",
+   "nom": "TIN TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TIN TV TASVIR",
+    "GOLD TASVIR E IRAN RAW"
+   ]
+  },
+  {
+   "id": "TMTV.ir",
+   "nom": "TM TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TMTV (MOVIE 24)"
+   ]
+  },
+  {
+   "id": "Toonix.ir",
+   "nom": "Toonix",
+   "categorie": "Iran › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TOONIX TV"
+   ]
+  },
+  {
+   "id": "TVAzadi.ir",
+   "nom": "TV Azadi",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UToon.ir",
+   "nom": "U Toon",
+   "categorie": "Iran › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "U TOON TV"
+   ]
+  },
+  {
+   "id": "24TV.ir",
+   "nom": "24 TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlAlamEnglish.ir",
+   "nom": "Al Alam English",
+   "categorie": "Iran › Info",
+   "bouquet": "general",
+   "alias": [
+    "AL ALAM EN"
+   ]
+  },
+  {
+   "id": "ChekadTV.ir",
+   "nom": "Chekad TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DivanTV.ir",
+   "nom": "Divan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EcranTV.ir",
+   "nom": "Ecran TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ErfaneHalgheTV.ir",
+   "nom": "Erfane Halghe TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "FarsiTV.ir",
+   "nom": "Farsi TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GanjeHozour2.ir",
+   "nom": "Ganj e Hozour 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GANJ E HOZOUR TV 2"
+   ]
+  },
+  {
+   "id": "GanjeHozour3.ir",
+   "nom": "Ganj e Hozour 3",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GANJ E HOZOUR TV 3"
+   ]
+  },
+  {
+   "id": "GanjeHozour4.ir",
+   "nom": "Ganj e Hozour 4",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GANJ E HOZOUR TV 4"
+   ]
+  },
+  {
+   "id": "GanjeHozour5.ir",
+   "nom": "Ganj e Hozour 5",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GANJ E HOZOUR TV 5"
+   ]
+  },
+  {
+   "id": "GemSport.ir",
+   "nom": "Gem Sport",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "IranTrade.ir",
+   "nom": "Iran Trade",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IRIBKhorasanShomali.ir",
+   "nom": "IRIB Khorasan Shomali",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KHORASAN SHOAF-"
+   ]
+  },
+  {
+   "id": "PersianBazar.ir",
+   "nom": "Persian Bazar",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaSonnati.ir",
+   "nom": "Persiana Sonnati",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA SONATI"
+   ]
+  },
+  {
+   "id": "PersianaSports2.ir",
+   "nom": "Persiana Sports 2",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaSports3.ir",
+   "nom": "Persiana Sports 3",
+   "categorie": "Iran › Sport",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA SPORT 3"
+   ]
+  },
+  {
+   "id": "SaharBosnian.ir",
+   "nom": "Sahar Bosnian",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SunMusicTV.ir",
+   "nom": "Sun Music TV",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Sun Music"
+   ]
+  },
+  {
+   "id": "TalaKids.ir",
+   "nom": "Tala Kids",
+   "categorie": "Iran › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "WesalHaqTV.ir",
+   "nom": "Wesal Haq TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "WomanTV.ir",
+   "nom": "Woman TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClassicTV.ir",
+   "nom": "Classic TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLASSIC FHD"
+   ]
+  },
+  {
+   "id": "EBC1TV.ir",
+   "nom": "EBC1 TV",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "EBC1"
+   ]
+  },
+  {
+   "id": "AndishehTV.ir",
+   "nom": "Andisheh TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArdabilTV.ir",
+   "nom": "Ardabil TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARDABIL",
+    "IRIB SABALAN TV (ARDABIL)",
+    "IRIB SABALAN",
+    "IRIB SABALAN (ARDABIL)",
+    "IRIB Sablan"
+   ]
+  },
+  {
+   "id": "BravoTV.ir",
+   "nom": "Bravo TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CityTV.ir",
+   "nom": "City TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DXBTwo.ir",
+   "nom": "DXB Two",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FX1.ir",
+   "nom": "FX 1",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FX 1 TV"
+   ]
+  },
+  {
+   "id": "FX2.ir",
+   "nom": "FX 2",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FX 2 TV"
+   ]
+  },
+  {
+   "id": "GemMifaPlus.ir",
+   "nom": "Gem Mifa Plus",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GemPixel.ir",
+   "nom": "Gem Pixel",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolestanTV.ir",
+   "nom": "Golestan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLESTAN"
+   ]
+  },
+  {
+   "id": "GuilanTV.ir",
+   "nom": "Guilan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GUILAN",
+    "IRIB GUILAN",
+    "BARAN TV GUILAN"
+   ]
+  },
+  {
+   "id": "HadiTV4.ir",
+   "nom": "Hadi TV 4",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HADI TV 4 PERSIAN"
+   ]
+  },
+  {
+   "id": "ICnet.ir",
+   "nom": "ICnet",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImamHusseinTV3.ir",
+   "nom": "Imam Hussein TV 3",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IMAM HUSSEIN 3 TV",
+    "IMAM HUSSEIN 3 TV (ENGLISH)",
+    "IMAM HUSSEIN TV3 (ENGLISH)"
+   ]
+  },
+  {
+   "id": "IRIBAzarbayjan.ir",
+   "nom": "IRIB Azarbayjan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IRIBEshragh.ir",
+   "nom": "IRIB Eshragh",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB ESHRAGH TV (ZANJAN)",
+    "ESHRAGH"
+   ]
+  },
+  {
+   "id": "IRIBKhalij.ir",
+   "nom": "IRIB Khalij",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LorestanTV.ir",
+   "nom": "Lorestan TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LORESTAN"
+   ]
+  },
+  {
+   "id": "MarkaziTV.ir",
+   "nom": "Markazi TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MARKAZI"
+   ]
+  },
+  {
+   "id": "MazandaranTV.ir",
+   "nom": "Mazandaran TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAZANDARAN"
+   ]
+  },
+  {
+   "id": "MelligTV.ir",
+   "nom": "Mellig TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Melli TV"
+   ]
+  },
+  {
+   "id": "NahadAzadi.ir",
+   "nom": "Nahad Azadi",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NAHADE AZADI"
+   ]
+  },
+  {
+   "id": "YazdTV.ir",
+   "nom": "Yazd TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YAZD",
+    "IRIB YAZD"
+   ]
+  },
+  {
+   "id": "Persiana2.ir",
+   "nom": "Persiana 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaClassic.ir",
+   "nom": "Persiana Classic",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PERSIAN CLASSIC"
+   ]
+  },
+  {
+   "id": "PersianaEntertainment.ir",
+   "nom": "Persiana Entertainment",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RiverTV.ir",
+   "nom": "River TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RIVER"
+   ]
+  },
+  {
+   "id": "RoyalTimeTV.ir",
+   "nom": "Royal Time TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SalamatTube.ir",
+   "nom": "Salamat Tube",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShirazTV.ir",
+   "nom": "Shiraz TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHIRAZ"
+   ]
+  },
+  {
+   "id": "TFNTV.ir",
+   "nom": "TFN TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TFN HD"
+   ]
+  },
+  {
+   "id": "VarzeshTV1.ir",
+   "nom": "Varzesh TV 1",
+   "categorie": "Iran › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VARZESH 1"
+   ]
+  },
+  {
+   "id": "Varzish1.ir",
+   "nom": "Varzish 1",
+   "categorie": "Iran › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Varzish 1 tv"
+   ]
+  },
+  {
+   "id": "Varzish2.ir",
+   "nom": "Varzish 2",
+   "categorie": "Iran › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Varzosh 2 TV"
+   ]
+  },
+  {
+   "id": "Varzish3.ir",
+   "nom": "Varzish 3",
+   "categorie": "Iran › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Varzosh 3 TV"
+   ]
+  },
+  {
+   "id": "ProTurkiyePersiana.ir",
+   "nom": "Pro Türkiye Persiana",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOneUK.ir",
+   "nom": "TV One UK",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV One"
+   ]
+  },
+  {
+   "id": "TV24.ir",
+   "nom": "TV 24",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV.ir",
+   "nom": "A TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NetTV.ir",
+   "nom": "Net TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8.ir",
+   "nom": "TV8",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Prime.ir",
+   "nom": "Prime",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prime TV",
+    "SYRIA PRIME HD"
+   ]
+  },
+  {
+   "id": "MegaTV.ir",
+   "nom": "Mega TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4Music.ir",
+   "nom": "4 Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.ir",
+   "nom": "ABC TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC TV (AMHARA BROADCASTING CENTER)"
+   ]
+  },
+  {
+   "id": "PersianaSportArabia4.ir",
+   "nom": "Persiana Sport Arabia 4",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Salaam.ir",
+   "nom": "Salaam",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Salaam TV"
+   ]
+  },
+  {
+   "id": "ImamHussein2.ir",
+   "nom": "Imam Hussein 2",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMAM HUSSEIN 2 TV (ARABIC)"
+   ]
+  },
+  {
+   "id": "AvangTVMusic.ir",
+   "nom": "Avang TV Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "AVANG MUSIC FHD"
+   ]
+  },
+  {
+   "id": "IranTVIsraelLive.ir",
+   "nom": "Iran TV Israel Live",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Persiana2Cinema.ir",
+   "nom": "Persiana 2 Cinema",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPrima.ir",
+   "nom": "Canal Prima",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImamHusseinTV4.ir",
+   "nom": "Imam Hussein TV4",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMAM HUSSEIN TV4 (URDU)"
+   ]
+  },
+  {
+   "id": "VelayatTVUSA.ir",
+   "nom": "Velayat TV USA",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SLTV1.ir",
+   "nom": "SL TV 1",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovieHUB.ir",
+   "nom": "Movie HUB",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "IntvSimayeAzadi.ir",
+   "nom": "Intv Simaye Azadi",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HOMEPlus.ir",
+   "nom": "HOME+",
+   "categorie": "Iran › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel1.ir",
+   "nom": "Channel 1",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHANNEL 1 TV"
+   ]
+  },
+  {
+   "id": "TVPersia.ir",
+   "nom": "TV Persia",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Watan.ir",
+   "nom": "Watan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WATAN TV"
+   ]
+  },
+  {
+   "id": "AparatSport.ir",
+   "nom": "Aparat Sport",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8Farsi.ir",
+   "nom": "TV 8 Farsi",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FXTV1.ir",
+   "nom": "FX TV 1",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Persiana4Sport.ir",
+   "nom": "Persiana 4 Sport",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zarok.ir",
+   "nom": "Zarok",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSayohi.ir",
+   "nom": "TV Sayohi",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKhatlon.ir",
+   "nom": "TV Khatlon",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RJTV.ir",
+   "nom": "RJ TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PJTV.ir",
+   "nom": "PJ TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "METV.ir",
+   "nom": "ME TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Maawj.ir",
+   "nom": "Maawj",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAAWJ TV"
+   ]
+  },
+  {
+   "id": "Irtv.ir",
+   "nom": "Irtv",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IranTVIsrael.ir",
+   "nom": "Iran TV Israel",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Iran Israel TV",
+    "ISRAEL TV"
+   ]
+  },
+  {
+   "id": "GrandSport.ir",
+   "nom": "Grand Sport",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsFarsi.ir",
+   "nom": "Euronews Farsi",
+   "categorie": "Iran › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCPersianAfghanistan.ir",
+   "nom": "BBC Persian Afghanistan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ayaztv.ir",
+   "nom": "Ayaztv",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaSports4.ir",
+   "nom": "Persiana Sports 4",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "XOTV.ir",
+   "nom": "XO TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IRIB.ir",
+   "nom": "IRIB",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB TV HD"
+   ]
+  },
+  {
+   "id": "AzarbaijanGharbiTV.ir",
+   "nom": "Azarbaijan Gharbi TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB AZARBAJAN GHARBI TV IR",
+    "IRIB AZARBAIJAN GHARBI TV",
+    "AZARBAYJAN"
+   ]
+  },
+  {
+   "id": "NR1TV.ir",
+   "nom": "NR1 TV",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ValieAsrTV.ir",
+   "nom": "Vali-e Asr TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMMusic.ir",
+   "nom": "GEM Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "1TV.ir",
+   "nom": "1TV",
+   "categorie": "Iran › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "VarzeshAIO.ir",
+   "nom": "Varzesh AIO",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "IranBravo.ir",
+   "nom": "Iran Bravo",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkranKids.ir",
+   "nom": "Ekran Kids",
+   "categorie": "Iran › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "JewishTV.ir",
+   "nom": "Jewish TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GordAfaridTV.ir",
+   "nom": "Gord Afarid TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AEINJadeed.ir",
+   "nom": "AEIN Jadeed",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TilehTV.ir",
+   "nom": "Tileh TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RubyMusic.ir",
+   "nom": "Ruby Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SeePlus.ir",
+   "nom": "See Plus",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4Sports.ir",
+   "nom": "4 Sports",
+   "categorie": "Iran › Sport",
+   "bouquet": "general",
+   "alias": [
+    "4 SPORTS ᶠ"
+   ]
+  },
+  {
+   "id": "4UCartoon.ir",
+   "nom": "4U Cartoon",
+   "categorie": "Iran › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "4UFamily.ir",
+   "nom": "4U Family",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "GOLD 4U FAMILY RAW"
+   ]
+  },
+  {
+   "id": "4UPlusTV.ir",
+   "nom": "4U Plus TV",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMGTV.ir",
+   "nom": "AMG TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsreEmrooz.ir",
+   "nom": "Asre Emrooz",
+   "categorie": "Iran › Info",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ASRE EMROOZ RAW"
+   ]
+  },
+  {
+   "id": "AvaFilm.ir",
+   "nom": "Ava Film",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "GOLD AVA FILM RAW"
+   ]
+  },
+  {
+   "id": "IranBiMarz.ir",
+   "nom": "Iran Bi Marz",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "IRAN B MERZ"
+   ]
+  },
+  {
+   "id": "DerakhteZendegi.ir",
+   "nom": "Derakhte Zendegi",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GOLD DERAKHTE ZENDEGI RAW"
+   ]
+  },
+  {
+   "id": "DidanihaTV.ir",
+   "nom": "Didaniha TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD DIDANIHA TV RAW"
+   ]
+  },
+  {
+   "id": "DidarTV.ir",
+   "nom": "Didar TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "Didar"
+   ]
+  },
+  {
+   "id": "EsharehTV.ir",
+   "nom": "Eshareh TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ESHARE TV RAW"
+   ]
+  },
+  {
+   "id": "EshgheSerial.ir",
+   "nom": "Eshghe Serial",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FarehTV.ir",
+   "nom": "Fareh TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "FarhangeIranZamin.ir",
+   "nom": "Farhange Iran Zamin",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD FARHANGE IRAN ZAMIN RAW"
+   ]
+  },
+  {
+   "id": "FX22.ir",
+   "nom": "FX 22",
+   "categorie": "Iran › Info",
+   "bouquet": "general",
+   "alias": [
+    "GOLD FX 22 RAW"
+   ]
+  },
+  {
+   "id": "FX3TV.ir",
+   "nom": "FX 3 TV",
+   "categorie": "Iran › Info",
+   "bouquet": "general",
+   "alias": [
+    "FX 3 TV ᶠ"
+   ]
+  },
+  {
+   "id": "GEMCrypto.ir",
+   "nom": "GEM Crypto",
+   "categorie": "Iran › Info",
+   "bouquet": "general",
+   "alias": [
+    "PER GEM CRYPTO"
+   ]
+  },
+  {
+   "id": "GEMDocumentary.ir",
+   "nom": "GEM Documentary",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD GEM DOCUMENTARY RAW",
+    "GEM DOCUMENTARY ᶠ"
+   ]
+  },
+  {
+   "id": "GEMEducation.ir",
+   "nom": "GEM Education",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMKorea.ir",
+   "nom": "GEM Korea",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMTeen.ir",
+   "nom": "GEM Teen",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEMWorldCup.ir",
+   "nom": "GEM World Cup",
+   "categorie": "Iran › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GEM WORLD 2026"
+   ]
+  },
+  {
+   "id": "HadiTVFarsi.ir",
+   "nom": "Hadi TV Farsi",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Hadi fa TV"
+   ]
+  },
+  {
+   "id": "HadiTV1.ir",
+   "nom": "Hadi TV 1",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HADI TV 1 PERSIAN"
+   ]
+  },
+  {
+   "id": "HadiTV2.ir",
+   "nom": "Hadi TV 2",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HADI TV 2 PERSIAN"
+   ]
+  },
+  {
+   "id": "HadiTV5.ir",
+   "nom": "Hadi TV 5",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HADI TV 5 PERSIAN"
+   ]
+  },
+  {
+   "id": "HealthMedia.ir",
+   "nom": "Health Media",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD HEALTHMEDIA RAW"
+   ]
+  },
+  {
+   "id": "ICCTV.ir",
+   "nom": "ICC TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ICC RAW"
+   ]
+  },
+  {
+   "id": "ICnet3.ir",
+   "nom": "ICnet 3",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ICNET 3 RAW"
+   ]
+  },
+  {
+   "id": "ImamRezaTV.ir",
+   "nom": "Imam Reza TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IMAM REZA TV LIVE"
+   ]
+  },
+  {
+   "id": "ImanBeMasih.ir",
+   "nom": "Iman Be Masih",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GOLD IMAN BE MASIH RAW"
+   ]
+  },
+  {
+   "id": "IndependentTV.ir",
+   "nom": "Independent TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "IRAN INDEPENDENT HD",
+    "GOLD IRAN INDEPENDENT TV RAW"
+   ]
+  },
+  {
+   "id": "IRIBGolkhaneh.ir",
+   "nom": "IRIB Golkhaneh",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IRIBRoyaTV.ir",
+   "nom": "IRIB Roya TV",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IRIB Ruya TV"
+   ]
+  },
+  {
+   "id": "ITC.ir",
+   "nom": "ITC",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ITC RAW"
+   ]
+  },
+  {
+   "id": "JannatolBaghiTV.ir",
+   "nom": "Jannatol Baghi TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "JANATOL BAGHIE TV"
+   ]
+  },
+  {
+   "id": "KarbalaLive1.ir",
+   "nom": "Karbala Live 1",
+   "categorie": "Iran › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhalijMovie.ir",
+   "nom": "Khalij Movie",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KidsToon.ir",
+   "nom": "Kids Toon",
+   "categorie": "Iran › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "GOLD KIDS TOON 0-6 RAW"
+   ]
+  },
+  {
+   "id": "KlickSat.ir",
+   "nom": "Klick Sat",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPlus.ir",
+   "nom": "M Plus",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManotoPlus1.ir",
+   "nom": "Manoto +1",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "MANOTO +1 TV",
+    "MANOTO PLUS 1"
+   ]
+  },
+  {
+   "id": "ManotoPlus2.ir",
+   "nom": "Manoto +2",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "MANOTO PLUS 2"
+   ]
+  },
+  {
+   "id": "ManotoPlus.ir",
+   "nom": "Manoto Plus",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "MerajTV.ir",
+   "nom": "Meraj TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MonoTV.ir",
+   "nom": "Mono TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "NimaTV.ir",
+   "nom": "Nima TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD NIMA TV RAW"
+   ]
+  },
+  {
+   "id": "NVC.ir",
+   "nom": "NVC",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD NVC RAW"
+   ]
+  },
+  {
+   "id": "OmmatEWasat.ir",
+   "nom": "Ommat-e Wasat",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GOLD OMMAT E WASAT RAW"
+   ]
+  },
+  {
+   "id": "PFilm.ir",
+   "nom": "P Film",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParnianTV.ir",
+   "nom": "Parnian TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParsilandTV.ir",
+   "nom": "Parsiland TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "PARSILAND"
+   ]
+  },
+  {
+   "id": "PenTV.ir",
+   "nom": "Pen TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PEN TV RAW"
+   ]
+  },
+  {
+   "id": "PokerTV.ir",
+   "nom": "Poker TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "ValiasrTV.ir",
+   "nom": "Valiasr TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianBazaar.ir",
+   "nom": "Persian Bazaar",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianProcast.ir",
+   "nom": "Persian Procast",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PERSIAN PROCAST RAW"
+   ]
+  },
+  {
+   "id": "PersianSport.ir",
+   "nom": "Persian Sport",
+   "categorie": "Iran › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianTopToon.ir",
+   "nom": "Persian Top Toon",
+   "categorie": "Iran › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianTV.ir",
+   "nom": "Persian TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaFight.ir",
+   "nom": "Persiana Fight",
+   "categorie": "Iran › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PERSIANA FIGHT RAW",
+    "PERSIANA FIGHT ᶠ"
+   ]
+  },
+  {
+   "id": "PersianaFolk.ir",
+   "nom": "Persiana Folk",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PERSIANA FOLK RAW"
+   ]
+  },
+  {
+   "id": "PersianaLatino.ir",
+   "nom": "Persiana Latino",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaMedical.ir",
+   "nom": "Persiana Medical",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PERSIANA MEDICAL RAW"
+   ]
+  },
+  {
+   "id": "PersianaMovies.ir",
+   "nom": "Persiana Movies",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaReality.ir",
+   "nom": "Persiana Reality",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PERSIANA REALITY RAW"
+   ]
+  },
+  {
+   "id": "PersianaSeries.ir",
+   "nom": "Persiana Series",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PERSIANA SERIES RAW"
+   ]
+  },
+  {
+   "id": "PersianaTechnology.ir",
+   "nom": "Persiana Technology",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaTravel.ir",
+   "nom": "Persiana Travel",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PERSIANA TRAVEL RAW"
+   ]
+  },
+  {
+   "id": "PersianaTurkMusic.ir",
+   "nom": "Persiana Turk Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaTurkiye.ir",
+   "nom": "Persiana Türkiye",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PERSIANA TURKEY",
+    "GOLD PERSIANA TURKIYE RAW"
+   ]
+  },
+  {
+   "id": "ProjectLeon.ir",
+   "nom": "Project Leon",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PROJECT LEON RAW"
+   ]
+  },
+  {
+   "id": "ProudSeriesPlus.ir",
+   "nom": "Proud Series Plus",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "GOLD IRAN PROUD SERIES PLUS RAW"
+   ]
+  },
+  {
+   "id": "PSeriesTV.ir",
+   "nom": "PSeries TV",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PTV1.ir",
+   "nom": "PTV1",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PTV1 RAW"
+   ]
+  },
+  {
+   "id": "PulseTV.ir",
+   "nom": "Pulse TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD PULSE TV RAW"
+   ]
+  },
+  {
+   "id": "RaheNejatTV.ir",
+   "nom": "Rahe Nejat TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GOLD RAHE NEJAT RAW"
+   ]
+  },
+  {
+   "id": "RiRaTV.ir",
+   "nom": "RiRa TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "Romantico.ir",
+   "nom": "Romantico",
+   "categorie": "Iran › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ROMANTICO RAW"
+   ]
+  },
+  {
+   "id": "Ronix.ir",
+   "nom": "Ronix",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD RONIX RAW"
+   ]
+  },
+  {
+   "id": "RubyOne.ir",
+   "nom": "Ruby One",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharFrancophone.ir",
+   "nom": "Sahar Francophone",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonnatiMusic.ir",
+   "nom": "Sonnati Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general",
+   "alias": [
+    "GOLD SONATI MUSIC RAW"
+   ]
+  },
+  {
+   "id": "TahourTV.ir",
+   "nom": "Tahour TV",
+   "categorie": "Iran › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GOLD TAHOUR TV RAW"
+   ]
+  },
+  {
+   "id": "TalentTV.ir",
+   "nom": "Talent TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ART TALENT TV RAW"
+   ]
+  },
+  {
+   "id": "Today.ir",
+   "nom": "Today",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general",
+   "alias": [
+    "GOLD TODAY RAW"
+   ]
+  },
+  {
+   "id": "VLTTV.ir",
+   "nom": "VLT TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "IranWire.ir",
+   "nom": "IranWire",
+   "categorie": "Iran › Info",
+   "bouquet": "general",
+   "alias": [
+    "GOLD IRAN WIRE RAW"
+   ]
+  },
+  {
+   "id": "ZTV.ir",
+   "nom": "Z TV",
+   "categorie": "Iran › Diaspora",
+   "bouquet": "general"
+  },
+  {
+   "id": "AVAMusic.ir",
+   "nom": "AVA Music",
+   "categorie": "Iran › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BazmeAsheghan.ir",
+   "nom": "Bazme Asheghan",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Persiana6.ir",
+   "nom": "Persiana 6",
+   "categorie": "Iran › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PersianaDocumentary.ir",
+   "nom": "Persiana Documentary",
+   "categorie": "Iran › Découverte",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

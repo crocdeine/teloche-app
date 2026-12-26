@@ -1,0 +1,448 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "BO",
+ "nom": "Bolivie",
+ "mise_a_jour": "2026-12-22",
+ "sources": [
+  "Sites officiels des chaînes (Bolivie)"
+ ],
+ "explication": "Chaînes de Bolivie. Une ligne est cherchée ici quand sa liste porte « BO » ou « BOLIVIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "tigo",
+   "nom": "Tigo Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "ATB.bo",
+   "nom": "ATB",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATB La Paz (BO)",
+    "BO ATB LP"
+   ]
+  },
+  {
+   "id": "Bolivision.bo",
+   "nom": "Red Bolivisión",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bolivisión",
+    "BO BOLIVISION CBBA",
+    "Bolivision Santa Cruz (BO)",
+    "BO BOLIVISION SCZ"
+   ]
+  },
+  {
+   "id": "Unitel.bo",
+   "nom": "Unitel",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UNITEL SCZ",
+    "BO UNITEL CBBA",
+    "BO UNITEL LP"
+   ]
+  },
+  {
+   "id": "Gigavision.bo",
+   "nom": "Gigavision",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO GIGAVISION LP"
+   ]
+  },
+  {
+   "id": "BoliviaTV.bo",
+   "nom": "Bolivia TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BOLIVIA",
+    "LATIN BOLIVIA TV S"
+   ]
+  },
+  {
+   "id": "TVUniversitaria.bo",
+   "nom": "TV Universitaria",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV U (BO)"
+   ]
+  },
+  {
+   "id": "XTOTV.bo",
+   "nom": "XTOTV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedUno.bo",
+   "nom": "Red Uno",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RED UNO (CBBA)",
+    "BO RED UNO DE BOLIVIA",
+    "BO RED UNO LP",
+    "BO RED UNO SCZ"
+   ]
+  },
+  {
+   "id": "MegaTV.bo",
+   "nom": "MegaTV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal29TVA.bo",
+   "nom": "Canal 29 TVA",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoliviaTV72.bo",
+   "nom": "Bolivia TV 7.2",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AYNITV.bo",
+   "nom": "AYNI TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO AYNI TV LP HD"
+   ]
+  },
+  {
+   "id": "AbyaYalaTV.bo",
+   "nom": "Abya Yala TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO ABYA YAL4"
+   ]
+  },
+  {
+   "id": "TVCulturas.bo",
+   "nom": "TV Culturas",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VosTV.bo",
+   "nom": "Vos TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleFeBolivia.bo",
+   "nom": "Tele Fe Bolivia",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOFF.bo",
+   "nom": "TV OFF",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUSucre.bo",
+   "nom": "TVU Sucre",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUPando.bo",
+   "nom": "TVU Pando",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PoderdeDiosTV.bo",
+   "nom": "Poder de Dios TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PODER DE DIOS"
+   ]
+  },
+  {
+   "id": "FAPTV.bo",
+   "nom": "FAP TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CoralTV.bo",
+   "nom": "Coral TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PalenqueTV.bo",
+   "nom": "Palenque TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CadenaA.bo",
+   "nom": "Cadena A",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoliviaTVDeportes.bo",
+   "nom": "Bolivia TV Deportes",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BOLIVIA DEPORTES BO"
+   ]
+  },
+  {
+   "id": "CeacomTV.bo",
+   "nom": "Ceacom TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO CEACOM TV [FHD]",
+    "BO CEACOM OR HD"
+   ]
+  },
+  {
+   "id": "TVLatinaCanal42.bo",
+   "nom": "TV Latina Canal 42",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Latina Canal 42 (BO)"
+   ]
+  },
+  {
+   "id": "BoliviaTV71.bo",
+   "nom": "Bolivia TV 7.1",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bolivia TV 7.1 (BO)"
+   ]
+  },
+  {
+   "id": "LencaTelevision.bo",
+   "nom": "Lenca Television",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VidaTV.bo",
+   "nom": "Vida TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SEOTVKids.bo",
+   "nom": "SEO TV Kids",
+   "categorie": "Bolivie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedSigloXXITV.bo",
+   "nom": "Red Siglo XXI TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SEOTVNovelas.bo",
+   "nom": "SEO TV Novelas",
+   "categorie": "Bolivie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SEOTV.bo",
+   "nom": "SEO TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImperialTVPotosi.bo",
+   "nom": "Imperial TV Potosi",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UnivalleTVCbba.bo",
+   "nom": "Univalle TV Cbba",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeltaTVLP.bo",
+   "nom": "Delta TV LP",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVULP.bo",
+   "nom": "TVU LP",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CholutecaTV.bo",
+   "nom": "Choluteca TV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleEstrella.bo",
+   "nom": "Tele Estrella",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTP.bo",
+   "nom": "RTP",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TigoSports1.bo",
+   "nom": "Tigo Sports 1",
+   "categorie": "Bolivie › Sport",
+   "bouquet": "tigo",
+   "alias": [
+    "TIGO SPORTS 1 BO",
+    "LA TIGO SPORTS 1 BO"
+   ]
+  },
+  {
+   "id": "TigoSports3.bo",
+   "nom": "Tigo Sports 3",
+   "categorie": "Bolivie › Sport",
+   "bouquet": "tigo"
+  },
+  {
+   "id": "SEOPeliculas.bo",
+   "nom": "SEO Peliculas",
+   "categorie": "Bolivie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AgendaMineraPotosi.bo",
+   "nom": "Agenda Minera Potosi",
+   "categorie": "Bolivie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BolivisionLPZ.bo",
+   "nom": "Bolivision LPZ",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClasicasWatavision.bo",
+   "nom": "Clásicas Watavisión",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO CLASICAS WATAVISION"
+   ]
+  },
+  {
+   "id": "CVCElAlto.bo",
+   "nom": "CVC El Alto",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO CVC EL ALTO"
+   ]
+  },
+  {
+   "id": "DeporteTotal.bo",
+   "nom": "Deporte Total",
+   "categorie": "Bolivie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Deporte Total HD (BO)"
+   ]
+  },
+  {
+   "id": "DTV.bo",
+   "nom": "DTV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO DTV"
+   ]
+  },
+  {
+   "id": "F10.bo",
+   "nom": "F10",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO F 10"
+   ]
+  },
+  {
+   "id": "FTV.bo",
+   "nom": "FTV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FTV (BO)"
+   ]
+  },
+  {
+   "id": "PAT.bo",
+   "nom": "PAT",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO PAT LP"
+   ]
+  },
+  {
+   "id": "PlusTLTTarija.bo",
+   "nom": "Plus TLT Tarija",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO PLUS TLT TARIJA"
+   ]
+  },
+  {
+   "id": "PTV.bo",
+   "nom": "PTV",
+   "categorie": "Bolivie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BO PTV"
+   ]
+  },
+  {
+   "id": "TigoSports2.bo",
+   "nom": "Tigo Sports 2",
+   "categorie": "Bolivie › Sport",
+   "bouquet": "tigo",
+   "alias": [
+    "BO TIGO SPORTS 2",
+    "Tigo Sports 2 HD (BO)",
+    "LA TIGO SPORTS 2 BO"
+   ]
+  }
+ ]
+}

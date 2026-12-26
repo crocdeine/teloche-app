@@ -1,0 +1,463 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "NZ",
+ "nom": "Nouvelle-Zélande",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Nouvelle-Zélande, Wikipédia)"
+ ],
+ "explication": "Chaînes néo-zélandaises. Une ligne est cherchée ici quand sa liste porte « NZ ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "sky",
+   "nom": "Sky"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TVNZ1.nz",
+   "nom": "TVNZ 1",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVNZ1"
+   ]
+  },
+  {
+   "id": "TVNZ2.nz",
+   "nom": "TVNZ 2",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVNZ2"
+   ]
+  },
+  {
+   "id": "TVNZDuke.nz",
+   "nom": "TVNZ Duke",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Duke"
+   ]
+  },
+  {
+   "id": "WhakaataMaori.nz",
+   "nom": "Whakaata Māori",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Maori Television",
+    "Māori Television"
+   ]
+  },
+  {
+   "id": "TeReo.nz",
+   "nom": "Te Reo",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParliamentTV.nz",
+   "nom": "Parliament TV",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShineTV.nz",
+   "nom": "Shine TV",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Firstlight.nz",
+   "nom": "Firstlight",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Firstlight TV"
+   ]
+  },
+  {
+   "id": "WairarapaTV.nz",
+   "nom": "Wairarapa TV",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySport1.nz",
+   "nom": "Sky Sport 1",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 1",
+    "SKY SPORTS NZ 1"
+   ]
+  },
+  {
+   "id": "SkySport2.nz",
+   "nom": "Sky Sport 2",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 2",
+    "SKY SPORTS NZ 2"
+   ]
+  },
+  {
+   "id": "SkySport3.nz",
+   "nom": "Sky Sport 3",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 3",
+    "SKY SPORTS NZ 3"
+   ]
+  },
+  {
+   "id": "SkySport4.nz",
+   "nom": "Sky Sport 4",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 4",
+    "SKY SPORTS NZ 4"
+   ]
+  },
+  {
+   "id": "SkySport5.nz",
+   "nom": "Sky Sport 5",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 5",
+    "SKY SPORTS NZ 5"
+   ]
+  },
+  {
+   "id": "SkySport6.nz",
+   "nom": "Sky Sport 6",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 6",
+    "SKY SPORTS NZ 6"
+   ]
+  },
+  {
+   "id": "SkySport7.nz",
+   "nom": "Sky Sport 7",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 7",
+    "SKY SPORTS NZ 7",
+    "SKYSPORT77"
+   ]
+  },
+  {
+   "id": "SkySport8.nz",
+   "nom": "Sky Sport 8",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 8",
+    "SKY SPORT 8 PREMIER LEAGUE",
+    "SKY Sport 8 Premier League (D)"
+   ]
+  },
+  {
+   "id": "SkySport9.nz",
+   "nom": "Sky Sport 9",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 9",
+    "SKY SPORTS NZ 9"
+   ]
+  },
+  {
+   "id": "SkySportSelect.nz",
+   "nom": "Sky Sport Select",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Select",
+    "SKY SPORTS NZ SELECT",
+    "SKY SPORT 10 SELECT"
+   ]
+  },
+  {
+   "id": "Trackside1.nz",
+   "nom": "Trackside 1",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Track Side 1"
+   ]
+  },
+  {
+   "id": "Trackside2.nz",
+   "nom": "Trackside 2",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Track Side 2"
+   ]
+  },
+  {
+   "id": "SkySportPremierLeague.nz",
+   "nom": "Sky Sport Premier League",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Rush.nz",
+   "nom": "Rush",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "eden.nz",
+   "nom": "eden",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rialto.nz",
+   "nom": "Rialto",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Three.nz",
+   "nom": "Three",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TABTrackside2.nz",
+   "nom": "TAB Trackside 2",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TABTrackside1.nz",
+   "nom": "TAB Trackside 1",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJazeera.nz",
+   "nom": "Al Jazeera",
+   "categorie": "Nouvelle-Zélande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNN.nz",
+   "nom": "CNN",
+   "categorie": "Nouvelle-Zélande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCEarth.nz",
+   "nom": "BBC Earth",
+   "categorie": "Nouvelle-Zélande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNews.nz",
+   "nom": "Sky News",
+   "categorie": "Nouvelle-Zélande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EdgeSports.nz",
+   "nom": "Edge Sports",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HopeChannel.nz",
+   "nom": "Hope Channel",
+   "categorie": "Nouvelle-Zélande › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Prime.nz",
+   "nom": "Prime",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportPopup1.nz",
+   "nom": "Sky Sport Pop-up 1",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT POP UP 1 OFFLINE"
+   ]
+  },
+  {
+   "id": "TVSN.nz",
+   "nom": "TVSN",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVSN SHOPPING"
+   ]
+  },
+  {
+   "id": "ZooMoo.nz",
+   "nom": "ZooMoo",
+   "categorie": "Nouvelle-Zélande › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "PREMIERSPORTS2.nz",
+   "nom": "PREMIERSPORTS2",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTVD.nz",
+   "nom": "HGTVD",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportPopUp2.nz",
+   "nom": "Sky Sport Pop-Up 2",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportESPN2.nz",
+   "nom": "Sky Sport ESPN2",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportEspn.nz",
+   "nom": "Sky Sport Espn",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyEspn2.nz",
+   "nom": "Sky Espn 2",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyEspn.nz",
+   "nom": "Sky Espn",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "PremierSports1.nz",
+   "nom": "Premier Sports 1",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCUktv.nz",
+   "nom": "BBC Uktv",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNNFast.nz",
+   "nom": "CNN Fast",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CNNFASTD"
+   ]
+  },
+  {
+   "id": "WarnerBrosTVMotorheads.nz",
+   "nom": "Warner Bros TV Motorheads",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WARNERBROSTVMOTORHEADSD"
+   ]
+  },
+  {
+   "id": "WarnerBrosTVParanormal.nz",
+   "nom": "Warner Bros TV Paranormal",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WARNERBROSTVPARANORMALD"
+   ]
+  },
+  {
+   "id": "SkyNZEspn2.nz",
+   "nom": "Sky NZ Espn 2",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyNZEspn.nz",
+   "nom": "Sky NZ Espn",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportsNZPL.nz",
+   "nom": "Sky Sports NZ PL",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyEspn1.nz",
+   "nom": "Sky Espn 1",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "CH200.nz",
+   "nom": "CH200",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportsNZPopup1.nz",
+   "nom": "Sky Sports NZ Popup 1",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "PrimePlus1.nz",
+   "nom": "Prime +1",
+   "categorie": "Nouvelle-Zélande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportPopUp3.nz",
+   "nom": "Sky Sport Pop Up 3",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportPopUp4.nz",
+   "nom": "Sky Sport Pop Up 4",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportPopUp5.nz",
+   "nom": "Sky Sport Pop Up 5",
+   "categorie": "Nouvelle-Zélande › Sport",
+   "bouquet": "sky"
+  }
+ ]
+}

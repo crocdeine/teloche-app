@@ -1,0 +1,518 @@
+{
+  "format": "dictionnaire-chaines",
+  "version": 1,
+  "nom": "TNT France (base de test)",
+  "mise_a_jour": "2026-12-08",
+  "sources": [
+    "Base iptv-org/database (domaine public, Unlicense) pour les identifiants et noms alternatifs",
+    "Numérotation TNT publiée par l'Arcom (décembre 2026) ; numéros 23 et 24 à revérifier"
+  ],
+  "regles": {
+    "prefixes_pays_acceptes": [
+      "FR",
+      "FRA",
+      "FRANCE",
+      "VF"
+    ],
+    "prefixes_pays_refuses": [
+      "BE",
+      "CH",
+      "CA",
+      "QC",
+      "LU",
+      "MC",
+      "DE",
+      "UK",
+      "US",
+      "ES",
+      "IT",
+      "PT",
+      "AF",
+      "AR"
+    ],
+    "separateurs_de_prefixe": [
+      "|",
+      "/",
+      ":",
+      "-",
+      "•",
+      "]",
+      ")"
+    ],
+    "mentions_qualite": [
+      "SD",
+      "HD",
+      "FHD",
+      "UHD",
+      "4K",
+      "8K",
+      "HQ",
+      "LQ",
+      "720P",
+      "1080P",
+      "1080I",
+      "2160P",
+      "3840P",
+      "4320P",
+      "ULTRA",
+      "HDR"
+    ],
+    "mentions_numerotees": ["BACKUP", "SECOURS", "BKP", "BK"],
+    "mentions_techniques": [
+      "HEVC",
+      "H264",
+      "H265",
+      "AVC",
+      "RAW",
+      "50FPS",
+      "60FPS",
+      "25FPS",
+      "BACKUP",
+      "SECOURS",
+      "MULTI",
+      "AUDIO"
+    ],
+    "marqueurs_distinctifs": [
+      "+1",
+      "+2",
+      "+24"
+    ],
+    "note": "Les chiffres d'un nom sont significatifs : une ressemblance approximative ne doit jamais rapprocher deux noms dont les nombres diffèrent (France 2 / France 24)."
+  },
+  "chaines": [
+    {
+      "id": "TF1.fr",
+      "numero": 1,
+      "nom": "TF1",
+      "categorie": "Généraliste",
+      "alias": [
+        "TF 1",
+        "Télévision française 1"
+      ]
+    },
+    {
+      "id": "France2.fr",
+      "numero": 2,
+      "nom": "France 2",
+      "categorie": "Généraliste",
+      "alias": [
+        "FR2",
+        "France2"
+      ]
+    },
+    {
+      "id": "France3.fr",
+      "numero": 3,
+      "nom": "France 3",
+      "categorie": "Généraliste",
+      "alias": [
+        "FR3",
+        "France3"
+      ]
+    },
+    {
+      "id": "France4.fr",
+      "numero": 4,
+      "nom": "France 4",
+      "categorie": "Jeunesse et culture",
+      "alias": [
+        "FR4",
+        "France4"
+      ]
+    },
+    {
+      "id": "France5.fr",
+      "numero": 5,
+      "nom": "France 5",
+      "categorie": "Découverte",
+      "alias": [
+        "FR5",
+        "France5"
+      ]
+    },
+    {
+      "id": "M6.fr",
+      "numero": 6,
+      "nom": "M6",
+      "categorie": "Généraliste",
+      "alias": [
+        "M 6"
+      ]
+    },
+    {
+      "id": "arte.fr",
+      "numero": 7,
+      "nom": "Arte",
+      "categorie": "Culture",
+      "alias": [
+        "Arte France",
+        "arte"
+      ]
+    },
+    {
+      "id": "LCP.fr",
+      "numero": 8,
+      "nom": "LCP",
+      "categorie": "Parlementaire",
+      "alias": [
+        "LCP AN",
+        "LCP Assemblée nationale",
+        "La Chaîne parlementaire",
+        "Canal Assemblées",
+        "Canal Assemblée nationale"
+      ]
+    },
+    {
+      "id": "PublicSenat2424.fr",
+      "numero": 8,
+      "nom": "Public Sénat",
+      "categorie": "Parlementaire",
+      "alias": [
+        "Public Senat 24/24",
+        "Public Sénat 24/24"
+      ]
+    },
+    {
+      "id": "W9.fr",
+      "numero": 9,
+      "nom": "W9",
+      "categorie": "Divertissement",
+      "alias": [
+        "W 9"
+      ]
+    },
+    {
+      "id": "TMC.fr",
+      "numero": 10,
+      "nom": "TMC",
+      "categorie": "Généraliste",
+      "alias": []
+    },
+    {
+      "id": "TFX.fr",
+      "numero": 11,
+      "nom": "TFX",
+      "categorie": "Divertissement",
+      "alias": []
+    },
+    {
+      "id": "Gulli.fr",
+      "numero": 12,
+      "nom": "Gulli",
+      "categorie": "Jeunesse",
+      "alias": []
+    },
+    {
+      "id": "BFMTV.fr",
+      "numero": 13,
+      "nom": "BFM TV",
+      "categorie": "Information",
+      "alias": [
+        "BFMTV"
+      ]
+    },
+    {
+      "id": "CNews.fr",
+      "numero": 14,
+      "nom": "CNEWS",
+      "categorie": "Information",
+      "alias": [
+        "C News",
+        "CNews"
+      ]
+    },
+    {
+      "id": "LCI.fr",
+      "numero": 15,
+      "nom": "LCI",
+      "categorie": "Information",
+      "alias": [
+        "La Chaîne Info"
+      ]
+    },
+    {
+      "id": "Franceinfo.fr",
+      "numero": 16,
+      "nom": "Franceinfo",
+      "categorie": "Information",
+      "alias": [
+        "France Info"
+      ]
+    },
+    {
+      "id": "CStar.fr",
+      "numero": 17,
+      "nom": "CSTAR",
+      "categorie": "Musique et divertissement",
+      "alias": [
+        "CStar",
+        "C Star"
+      ]
+    },
+    {
+      "id": "T18.fr",
+      "numero": 18,
+      "nom": "T18",
+      "categorie": "Généraliste",
+      "alias": [
+        "T 18"
+      ]
+    },
+    {
+      "id": "NOVO19.fr",
+      "numero": 19,
+      "nom": "NOVO19",
+      "categorie": "Généraliste",
+      "alias": [
+        "Novo 19"
+      ]
+    },
+    {
+      "id": "TF1SeriesFilms.fr",
+      "numero": 20,
+      "nom": "TF1 Séries Films",
+      "categorie": "Fiction",
+      "alias": [
+        "TF1 Series Film",
+        "TF1 Series Films"
+      ]
+    },
+    {
+      "id": "LEquipe.fr",
+      "numero": 21,
+      "nom": "L'Équipe",
+      "categorie": "Sport",
+      "alias": [
+        "La Chaîne L'Équipe",
+        "L'Équipe TV",
+        "L'Equipe"
+      ]
+    },
+    {
+      "id": "6ter.fr",
+      "numero": 22,
+      "nom": "6ter",
+      "categorie": "Divertissement",
+      "alias": [
+        "6 ter"
+      ]
+    },
+    {
+      "id": "RMCStory.fr",
+      "numero": 23,
+      "nom": "RMC Story",
+      "categorie": "Documentaire et divertissement",
+      "alias": [],
+      "anciens_noms": [
+        "Numéro 23"
+      ]
+    },
+    {
+      "id": "RMCDecouverte.fr",
+      "numero": 24,
+      "nom": "RMC Découverte",
+      "categorie": "Documentaire",
+      "alias": [
+        "RMC Decouverte"
+      ]
+    },
+    {
+      "id": "RMCLife.fr",
+      "numero": 25,
+      "nom": "RMC Life",
+      "categorie": "Divertissement",
+      "alias": [],
+      "anciens_noms": [
+        "Chérie 25"
+      ]
+    },
+    {
+      "id": "ParisPremiere.fr",
+      "numero": 26,
+      "nom": "Paris Première",
+      "categorie": "Généraliste",
+      "alias": [
+        "Paris Premiere"
+      ],
+      "payante": true
+    }
+  ],
+  "editions": [
+    {
+      "id": "TF1.fr@Plus1",
+      "parent": "TF1.fr",
+      "nom": "TF1 +1",
+      "alias": []
+    },
+    {
+      "id": "M6.fr@Suisse",
+      "parent": "M6.fr",
+      "nom": "M6 Suisse",
+      "alias": [
+        "M6 CH"
+      ]
+    },
+    {
+      "id": "France3.fr@Alpes",
+      "parent": "France3.fr",
+      "nom": "France 3 Alpes",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@Alsace",
+      "parent": "France3.fr",
+      "nom": "France 3 Alsace",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@Aquitaine",
+      "parent": "France3.fr",
+      "nom": "France 3 Aquitaine",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@Auvergne",
+      "parent": "France3.fr",
+      "nom": "France 3 Auvergne",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@BasseNormandie",
+      "parent": "France3.fr",
+      "nom": "France 3 Basse-Normandie",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@Bourgogne",
+      "parent": "France3.fr",
+      "nom": "France 3 Bourgogne",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@Bretagne",
+      "parent": "France3.fr",
+      "nom": "France 3 Bretagne",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@CentreValdeLoire",
+      "parent": "France3.fr",
+      "nom": "France 3 Centre-Val de Loire",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@ChampagneArdenne",
+      "parent": "France3.fr",
+      "nom": "France 3 Champagne-Ardenne",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@CorseViaStella",
+      "parent": "France3.fr",
+      "nom": "France 3 Corse Via Stella",
+      "alias": [
+        "Via Stella"
+      ]
+    },
+    {
+      "id": "France3.fr@CotedAzur",
+      "parent": "France3.fr",
+      "nom": "France 3 Cote d'Azur",
+      "alias": [
+        "France 3 Côte d'Azur"
+      ]
+    },
+    {
+      "id": "France3.fr@FrancheComte",
+      "parent": "France3.fr",
+      "nom": "France 3 Franche-Comte",
+      "alias": [
+        "France 3 Franche-Comté"
+      ]
+    },
+    {
+      "id": "France3.fr@HauteNormandie",
+      "parent": "France3.fr",
+      "nom": "France 3 Haute-Normandie",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@LanguedocRoussillon",
+      "parent": "France3.fr",
+      "nom": "France 3 Languedoc-Roussillon",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@Limousin",
+      "parent": "France3.fr",
+      "nom": "France 3 Limousin",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@Lorraine",
+      "parent": "France3.fr",
+      "nom": "France 3 Lorraine",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@MidiPyrenees",
+      "parent": "France3.fr",
+      "nom": "France 3 Midi-Pyrenees",
+      "alias": [
+        "France 3 Midi-Pyrénées"
+      ]
+    },
+    {
+      "id": "France3.fr@NordPasdeCalais",
+      "parent": "France3.fr",
+      "nom": "France 3 Nord Pas-de-Calais",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@NouvelleAquitaineetNoA",
+      "parent": "France3.fr",
+      "nom": "France 3 Nouvelle-Aquitaine et NoA",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@ParisIledeFrance",
+      "parent": "France3.fr",
+      "nom": "France 3 Paris Ile-de-France",
+      "alias": [
+        "France 3 Paris Île-de-France"
+      ]
+    },
+    {
+      "id": "France3.fr@PaysdelaLoire",
+      "parent": "France3.fr",
+      "nom": "France 3 Pays de la Loire",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@Picardie",
+      "parent": "France3.fr",
+      "nom": "France 3 Picardie",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@PoitouCharentes",
+      "parent": "France3.fr",
+      "nom": "France 3 Poitou-Charentes",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@ProvenceAlpes",
+      "parent": "France3.fr",
+      "nom": "France 3 Provence-Alpes",
+      "alias": []
+    },
+    {
+      "id": "France3.fr@RhoneAlpes",
+      "parent": "France3.fr",
+      "nom": "France 3 Rhone-Alpes",
+      "alias": [
+        "France 3 Rhône-Alpes"
+      ]
+    }
+  ]
+}

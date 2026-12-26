@@ -1,0 +1,355 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "PR",
+ "nom": "Porto Rico",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Porto Rico. Une ligne est cherchée ici quand sa liste porte « PR » ou « PUERTO RICO ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "BuenaTV.pr",
+   "nom": "Buena TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSPuertoRico.pr",
+   "nom": "CBS Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN CBS PUERTO RICO"
+   ]
+  },
+  {
+   "id": "TheRetroChannel.pr",
+   "nom": "The Retro Channel",
+   "categorie": "Porto Rico › Musique",
+   "bouquet": "general",
+   "alias": [
+    "LATIN THE RETRO CHANNEL PUERTO RICO"
+   ]
+  },
+  {
+   "id": "TeleOnce.pr",
+   "nom": "TeleOnce",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELE ONCE TV",
+    "TELEONCE (CANAL 11)"
+   ]
+  },
+  {
+   "id": "Telenorte.pr",
+   "nom": "Telenorte",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telenorte Puerto Rico",
+    "Latin Telenorte Puerto Rico"
+   ]
+  },
+  {
+   "id": "SalvacionTV.pr",
+   "nom": "Salvacion TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Salvacion TV Puerto Rico",
+    "Latin Salvacion TV Puerto Rico"
+   ]
+  },
+  {
+   "id": "RadioIslaTV.pr",
+   "nom": "Radio Isla TV",
+   "categorie": "Porto Rico › Info",
+   "bouquet": "general",
+   "alias": [
+    "LATIN RADIO ISLA TV PUERTO RICO"
+   ]
+  },
+  {
+   "id": "NGRadioTV.pr",
+   "nom": "NG Radio TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN NG RADIO TV PUERTO RICO"
+   ]
+  },
+  {
+   "id": "MasterVideo.pr",
+   "nom": "Master Video",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN MASTER VIDEO PUERTO RICO"
+   ]
+  },
+  {
+   "id": "FarodeSantidadTV.pr",
+   "nom": "Faro de Santidad TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN FARO DE SANTIDAD TV PUERTO RICO"
+   ]
+  },
+  {
+   "id": "PuraPalabra.pr",
+   "nom": "Pura Palabra",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoricuaTV.pr",
+   "nom": "Boricua TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN BORICUA TV WWXY-DT1 PUERTO RICO"
+   ]
+  },
+  {
+   "id": "WKAQTV22.pr",
+   "nom": "WKAQ-TV 2.2",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PUNTO 2 TV",
+    "PUNTO 2",
+    "LATIN PUNTO 2 WKAQ-DT2 PUERTO RICO",
+    "PUNTO 2 WKAQ-DT SAN JUAN PR",
+    "PUNTO 2 (WKAQ-DT2)"
+   ]
+  },
+  {
+   "id": "WELU81.pr",
+   "nom": "WELU 8.1",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TIVA TV",
+    "CTNI",
+    "LATIN CTNI WELU-DT1 PUERTO RICO",
+    "PRI CTNI INTERNACIONAL ᴾᵁᴱᴿᵀᴼ ᴿⁱᶜᵒ",
+    "PR CANAL TIVA",
+    "PR CANAL TIVA HD #2",
+    "PR CTNI INTERNACIONAL",
+    "TIVA TV (WRUA-DT1)",
+    "CTNI (WELU-DT1)"
+   ]
+  },
+  {
+   "id": "RadioYaucanaTV.pr",
+   "nom": "Radio Yaucana TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN RADIO YAUCANA TV PUERTO RICO"
+   ]
+  },
+  {
+   "id": "ACSNetwork.pr",
+   "nom": "ACS Network",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN ACS NETWORK PUERTO RICO"
+   ]
+  },
+  {
+   "id": "WIPRTV61.pr",
+   "nom": "WIPR-TV 6.1",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WIPR",
+    "Wipr Canal 6"
+   ]
+  },
+  {
+   "id": "WAPATV42.pr",
+   "nom": "WAPA-TV 4.2",
+   "categorie": "Porto Rico › Sport",
+   "bouquet": "general",
+   "alias": [
+    "WAPA 2"
+   ]
+  },
+  {
+   "id": "Telemundo.pr",
+   "nom": "Telemundo",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telemundo Puerto Rico",
+    "WKAQ-TV (TELEMUNDO PUERTO RICO)",
+    "TELEMUNDO 2 (WKAQ)"
+   ]
+  },
+  {
+   "id": "MegaTV.pr",
+   "nom": "Mega TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mega TV Puerto Rico",
+    "MEGA TV PR"
+   ]
+  },
+  {
+   "id": "WapaDeportes.pr",
+   "nom": "Wapa Deportes",
+   "categorie": "Porto Rico › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalBuenaTV.pr",
+   "nom": "Canal Buena TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalLaX.pr",
+   "nom": "Canal La X",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN LA-X PUERTO RICO"
+   ]
+  },
+  {
+   "id": "AmericaTeVePuertoRico.pr",
+   "nom": "AméricaTeVé Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AMERICATEVE (WJPX-TV)",
+    "Latin AmÃ©ricaTevÃ© (WJPX-TV) Puerto Rico"
+   ]
+  },
+  {
+   "id": "EBNTelevision.pr",
+   "nom": "EBN Television",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN CDC EBN TELEVISION PUERTO RICO"
+   ]
+  },
+  {
+   "id": "EnlacePuertoRico.pr",
+   "nom": "Enlace Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN ICAV ENLACE PUERTO RICO",
+    "PR ENLACE INTERNACIONAL"
+   ]
+  },
+  {
+   "id": "LaGranCarpaCatedralTV.pr",
+   "nom": "La Gran Carpa Catedral TV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN LA GRAN CARPA CATEDRAL TV PUERTO RICO"
+   ]
+  },
+  {
+   "id": "MaranathaRadioMinistriesTV.pr",
+   "nom": "Maranatha Radio Ministries TV",
+   "categorie": "Porto Rico › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MARANATHA RADIO MINISTRIES TV (WWXY-DT3)",
+    "LATIN MARANATHA RADIO MINISTRIES TV WWXY-DT3 PUERTO RICO"
+   ]
+  },
+  {
+   "id": "MasTV.pr",
+   "nom": "MásTV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN MA STV WXWZ-LD1 PUERTO RICO"
+   ]
+  },
+  {
+   "id": "UnivisionPuertoRico.pr",
+   "nom": "Univision Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PUERTO RICO UNIVISION 11 HD"
+   ]
+  },
+  {
+   "id": "Canal13.pr",
+   "nom": "Canal 13 Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latin Canal 13 Puerto Rico",
+    "LA CANAL 13"
+   ]
+  },
+  {
+   "id": "Teleislas.pr",
+   "nom": "Teleislas Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latin Teleislas Puerto Rico",
+    "Teleislas"
+   ]
+  },
+  {
+   "id": "TeleuniversoTV.pr",
+   "nom": "Teleuniverso TV Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latin Teleuniverso TV Puerto Rico"
+   ]
+  },
+  {
+   "id": "PuntoTV.pr",
+   "nom": "Punto TV Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latin Punto TV Puerto Rico"
+   ]
+  },
+  {
+   "id": "DNJTV.pr",
+   "nom": "DNJ TV Puerto Rico",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latin DNJ TV Puerto Rico"
+   ]
+  },
+  {
+   "id": "MXE1STV.pr",
+   "nom": "MXE1 STV",
+   "categorie": "Porto Rico › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MXE1STV (WXWZ-LD1)"
+   ]
+  }
+ ]
+}

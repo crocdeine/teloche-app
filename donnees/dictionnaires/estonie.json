@@ -1,0 +1,158 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "EE",
+ "nom": "Estonie",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Estonie, Wikipédia)"
+ ],
+ "explication": "Chaînes estoniennes. Une ligne est cherchée ici quand sa liste porte « EE », « EST » ou « ESTONIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "ETV.ee",
+   "nom": "ETV",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ETV 1",
+    "ETV W"
+   ]
+  },
+  {
+   "id": "ETV2.ee",
+   "nom": "ETV2",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ETV 2",
+    "TV 2"
+   ]
+  },
+  {
+   "id": "ETVPlus.ee",
+   "nom": "ETV+",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ETV Plus",
+    "ETV Pluss"
+   ]
+  },
+  {
+   "id": "Kanal2.ee",
+   "nom": "Kanal 2",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal2"
+   ]
+  },
+  {
+   "id": "TV3.ee",
+   "nom": "TV3",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 3",
+    "TV3 Eesti"
+   ]
+  },
+  {
+   "id": "TV6.ee",
+   "nom": "TV6",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 6"
+   ]
+  },
+  {
+   "id": "TaevasTV7.ee",
+   "nom": "Taevas TV 7",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Taevas TV7"
+   ]
+  },
+  {
+   "id": "Riigikogu.ee",
+   "nom": "Riigikogu",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Duo3.ee",
+   "nom": "Duo 3",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Duo6.ee",
+   "nom": "Duo 6",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTVEDMMainstage.ee",
+   "nom": "DanceTV EDM Mainstage",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTVHouseFloor.ee",
+   "nom": "DanceTV House Floor",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTVMinimalTech.ee",
+   "nom": "DanceTV Minimal Tech",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifeTV.ee",
+   "nom": "Life TV",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBNBaltia.ee",
+   "nom": "TBN Baltia",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.ee",
+   "nom": "TLC",
+   "categorie": "Estonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7STIFI.ee",
+   "nom": "TV 7 STI FI",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV7STI"
+   ]
+  },
+  {
+   "id": "TV3Plus.ee",
+   "nom": "TV3+",
+   "categorie": "Estonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV3 PLUS FHD"
+   ]
+  }
+ ]
+}

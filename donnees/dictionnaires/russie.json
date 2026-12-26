@@ -1,0 +1,6199 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "RU",
+ "nom": "Russie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes russes (Wikipédia)"
+ ],
+ "explication": "Chaînes de Russie, noms transcrits en alphabet latin comme dans les listes : chaînes fédérales, Match, cinéma et thématiques. Une ligne est cherchée ici quand le pays de sa liste est la Russie (« RU| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "match",
+   "nom": "Match!"
+  },
+  {
+   "id": "viju",
+   "nom": "viju"
+  },
+  {
+   "id": "okko",
+   "nom": "Okko"
+  },
+  {
+   "id": "amedia",
+   "nom": "Amedia"
+  },
+  {
+   "id": "ntv-plus",
+   "nom": "NTV-Plus"
+  },
+  {
+   "id": "khl",
+   "nom": "KHL"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "setanta",
+   "nom": "Setanta Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Pervyykanal.ru",
+   "nom": "Pervyy kanal",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel One",
+    "Perviy Kanal",
+    "Pervyi Kanal",
+    "PERVYJ KANAL",
+    "ПЕРВЫЙ КАНАЛ",
+    "1",
+    "1 Kanal"
+   ]
+  },
+  {
+   "id": "Rossiya1.ru",
+   "nom": "Rossiya 1",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Russia 1",
+    "Rossia 1",
+    "Россия 1",
+    "ROSSIJA 1",
+    "2 B",
+    "2",
+    "ROSSIIA 1HD",
+    "РОССИЯ 1 HD DOUBLE"
+   ]
+  },
+  {
+   "id": "NTV.ru",
+   "nom": "NTV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HTB",
+    "НТВ"
+   ]
+  },
+  {
+   "id": "RenTV.ru",
+   "nom": "Ren TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RenTV",
+    "PEH TB",
+    "РЕН ТВ"
+   ]
+  },
+  {
+   "id": "Pyatyykanal.ru",
+   "nom": "Pyatyy kanal",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "5 Kanal",
+    "Pyatiy Kanal",
+    "PYATIT KANAL",
+    "5 CHANEL"
+   ]
+  },
+  {
+   "id": "STS.ru",
+   "nom": "STS",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CTC",
+    "СТС",
+    "STS HD (OTT)",
+    "СТС HD DOUBLE"
+   ]
+  },
+  {
+   "id": "TNT.ru",
+   "nom": "TNT",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "THT",
+    "ТНТ",
+    "ТНТ HD DOUBLE"
+   ]
+  },
+  {
+   "id": "TV3.ru",
+   "nom": "TV3",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 3",
+    "BEELINE ТВ 3",
+    "ТВ3"
+   ]
+  },
+  {
+   "id": "Zvezda.ru",
+   "nom": "Zvezda",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЗВЕЗДА",
+    "Zvezda TV"
+   ]
+  },
+  {
+   "id": "Mir.ru",
+   "nom": "Mir",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "МИР",
+    "World"
+   ]
+  },
+  {
+   "id": "Domashniy.ru",
+   "nom": "Domashniy",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ДОМАШНИЙ",
+    "Domashniy TV",
+    "DOMASHNY",
+    "Domashnii",
+    "Domashnii HD (OTT)"
+   ]
+  },
+  {
+   "id": "Rossiya24.ru",
+   "nom": "Rossiya 24",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Russia 24",
+    "РОССИЯ 24",
+    "ROSSIJA 24",
+    "ROSSIA 24",
+    "ROSSIIA 24"
+   ]
+  },
+  {
+   "id": "RT.ru",
+   "nom": "RT",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "RT NEWS",
+    "RUSSIA TODAY",
+    "RT HD B",
+    "RT (АНГЛИЙСКИЙ)",
+    "Jawy RT News",
+    "VIP RT RUSSIA TODAY",
+    "RT FHD RUSSIAN (Temp Off Air)"
+   ]
+  },
+  {
+   "id": "RTVI.ru",
+   "nom": "RTVI",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Rtvi Наше Кино"
+   ]
+  },
+  {
+   "id": "MatchTV.ru",
+   "nom": "Match TV",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "МАТЧ",
+    "Match"
+   ]
+  },
+  {
+   "id": "MatchArena.ru",
+   "nom": "Match Arena",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "МАТЧ АРЕНА",
+    "Match Arena TV",
+    "VIP RU MATCh Arena"
+   ]
+  },
+  {
+   "id": "MatchIgra.ru",
+   "nom": "Match Igra",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "МАТЧ ИГРА",
+    "MATCH! GAME"
+   ]
+  },
+  {
+   "id": "KHLTV.ru",
+   "nom": "KHL TV",
+   "categorie": "Russie › Sport",
+   "bouquet": "khl",
+   "alias": [
+    "KHL",
+    "KHL HOCKEY"
+   ]
+  },
+  {
+   "id": "BoksTV.ru",
+   "nom": "Boks TV",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "БОКС ТВ",
+    "БОКС TB"
+   ]
+  },
+  {
+   "id": "TV1000.ru",
+   "nom": "TV1000",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "viju"
+  },
+  {
+   "id": "TV1000Action.ru",
+   "nom": "TV1000 Action",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "viju",
+   "alias": [
+    "TV1000 ДЕЙСТВИЕ"
+   ]
+  },
+  {
+   "id": "TV1000RusskoeKino.ru",
+   "nom": "TV1000 Russkoe Kino",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "viju",
+   "alias": [
+    "TV1000 Русское кино",
+    "VIASAT TV1000 RUSSKOE KINO",
+    "TV1000 RUSSKOJE KINO",
+    "TV1000 RUSKOE KINO",
+    "TV 1000 RUSSIAN KINO",
+    "1000 TV Rus Kino"
+   ]
+  },
+  {
+   "id": "AmediaPremium.ru",
+   "nom": "Amedia Premium",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "amedia",
+   "alias": [
+    "AMEDIA NAME OF HBO HD"
+   ]
+  },
+  {
+   "id": "AmediaHit.ru",
+   "nom": "Amedia Hit",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "amedia",
+   "alias": [
+    "AMEDIA HIT АМЕДИА ХИТ FHD"
+   ]
+  },
+  {
+   "id": "Amedia1.ru",
+   "nom": "Amedia 1",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "amedia",
+   "alias": [
+    "AMEDIA 1 АМЕДИА 1 SD"
+   ]
+  },
+  {
+   "id": "Amedia2.ru",
+   "nom": "Amedia 2",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "amedia",
+   "alias": [
+    "AMEDIA 2 АМЕДИА 2 SD"
+   ]
+  },
+  {
+   "id": "DomKino.ru",
+   "nom": "Dom Kino",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ДОМ КИНО",
+    "TV YES DOM KINO"
+   ]
+  },
+  {
+   "id": "DomKinoPremium.ru",
+   "nom": "Dom Kino Premium",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ДОМ КИНО ПРЕМИУМ"
+   ]
+  },
+  {
+   "id": "Evrokino.ru",
+   "nom": "Evrokino",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ЕВРОКИНО"
+   ]
+  },
+  {
+   "id": "Kinohit.ru",
+   "nom": "Kinohit",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "КИНОХИТ",
+    "Kinohit TV",
+    "Kinokhit",
+    "KIONХИТ",
+    "Kinoxit"
+   ]
+  },
+  {
+   "id": "Kinopremiera.ru",
+   "nom": "Kinopremiera",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Kinopremyera",
+    "КИНОПРЕМЬЕРА",
+    "Kinoprem'era"
+   ]
+  },
+  {
+   "id": "Kinomix.ru",
+   "nom": "Kinomix",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "KINOMIKS",
+    "КИНОМИКС"
+   ]
+  },
+  {
+   "id": "RodnoeKino.ru",
+   "nom": "Rodnoe Kino",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "РОДНОЕ КИНО"
+   ]
+  },
+  {
+   "id": "NasheNovoeKino.ru",
+   "nom": "Nashe Novoe Kino",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "НАШЕ НОВОЕ КИНО",
+    "Nashe Noveo Kino",
+    "HAWE HOBEW"
+   ]
+  },
+  {
+   "id": "RusskiyDetektiv.ru",
+   "nom": "Russkiy Detektiv",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "РУССКИЙ ДЕТЕКТИВ",
+    "Russkii Detektiv",
+    "SSKIY DETEKTIV",
+    "RUSSIAN DETECTIVE"
+   ]
+  },
+  {
+   "id": "ParamountComedy.ru",
+   "nom": "Paramount Comedy",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountChannel.ru",
+   "nom": "Paramount Channel",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyTurbo.ru",
+   "nom": "Sony Turbo",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonySciFi.ru",
+   "nom": "Sony Sci-Fi",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sony SCI"
+   ]
+  },
+  {
+   "id": "VIPPremiere.ru",
+   "nom": "VIP Premiere",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "viju"
+  },
+  {
+   "id": "VIPComedy.ru",
+   "nom": "VIP Comedy",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "viju"
+  },
+  {
+   "id": "VIPSerial.ru",
+   "nom": "VIP Serial",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "viju"
+  },
+  {
+   "id": "Ani.ru",
+   "nom": "Ani",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sarafan.ru",
+   "nom": "Sarafan",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "САРАФАН"
+   ]
+  },
+  {
+   "id": "Bollywood.ru",
+   "nom": "Bollywood",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Karusel.ru",
+   "nom": "Karusel",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Karusel TV"
+   ]
+  },
+  {
+   "id": "DetskiyMir.ru",
+   "nom": "Detskiy Mir",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Detski mir",
+    "ДЕТСКИЙ МИР",
+    "CHILD'S WORLD",
+    "Detski Mir Teleklub",
+    "DETSKII MIR",
+    "Kids World"
+   ]
+  },
+  {
+   "id": "Gulli.ru",
+   "nom": "Gulli",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Gulli Girl"
+   ]
+  },
+  {
+   "id": "Tiji.ru",
+   "nom": "Tiji",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TiJi",
+    "(TO) Tiji Russie"
+   ]
+  },
+  {
+   "id": "JimJam.ru",
+   "nom": "JimJam",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam",
+    "JimJam TV",
+    "JIM JAM ТВ"
+   ]
+  },
+  {
+   "id": "Nickelodeon.ru",
+   "nom": "Nickelodeon",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nickelodeo"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.ru",
+   "nom": "Cartoon Network",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.ru",
+   "nom": "Disney Channel",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Kanal Disney"
+   ]
+  },
+  {
+   "id": "2x2.ru",
+   "nom": "2x2",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "2х2"
+   ]
+  },
+  {
+   "id": "OkhotaiRybalka.ru",
+   "nom": "Okhota i Rybalka",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Ohota i Rybalka",
+    "Ohotnik i Rybolov",
+    "ОХОТА И РЫБАЛКА",
+    "Охотник и Рыболов",
+    "Okhota i ribalka",
+    "HUNTER AND FISHER"
+   ]
+  },
+  {
+   "id": "DikayaOkhota.ru",
+   "nom": "Dikaya Okhota",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ДИКАЯ ОХОТА",
+    "WILD HUNT"
+   ]
+  },
+  {
+   "id": "DikayaRybalka.ru",
+   "nom": "Dikaya Rybalka",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ДИКАЯ РЫБАЛКА",
+    "WILD FISHING",
+    "ДИКАЯ RYBALKA"
+   ]
+  },
+  {
+   "id": "FoodNetwork.ru",
+   "nom": "Food Network",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.ru",
+   "nom": "TLC",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuropaPlusTV.ru",
+   "nom": "Europa Plus TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Europa Plus",
+    "EVROPA PLUS TV"
+   ]
+  },
+  {
+   "id": "BridgeTV.ru",
+   "nom": "Bridge TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Bridge"
+   ]
+  },
+  {
+   "id": "MusicBox.ru",
+   "nom": "Music Box",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Russian Music Box",
+    "Music Box TV",
+    "MUSIC BOX RUSSIAN",
+    "MG MUSIC BOX"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.ru",
+   "nom": "Discovery Channel",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.ru",
+   "nom": "Discovery Science",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.ru",
+   "nom": "Animal Planet",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.ru",
+   "nom": "National Geographic",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo"
+   ]
+  },
+  {
+   "id": "NatGeoWild.ru",
+   "nom": "Nat Geo Wild",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild"
+   ]
+  },
+  {
+   "id": "ViasatHistory.ru",
+   "nom": "Viasat History",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatNature.ru",
+   "nom": "Viasat Nature",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.ru",
+   "nom": "History",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "Nauka.ru",
+   "nom": "Nauka",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nauka 2.0"
+   ]
+  },
+  {
+   "id": "DaVinci.ru",
+   "nom": "Da Vinci",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning"
+   ]
+  },
+  {
+   "id": "TravelPlusAdventure.ru",
+   "nom": "Travel+Adventure",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Travel + Adventure",
+    "TRAVEL ADVENTURE",
+    "Travel and Adventure",
+    "AT&T TRAVEL + ADVENTURE RAW"
+   ]
+  },
+  {
+   "id": "HBO.ru",
+   "nom": "HBO",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.ru",
+   "nom": "HBO 2",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.ru",
+   "nom": "HBO 3",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.ru",
+   "nom": "Cinemax",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.ru",
+   "nom": "Cinemax 2",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.ru",
+   "nom": "AXN",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.ru",
+   "nom": "AXN Black",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.ru",
+   "nom": "AXN White",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.ru",
+   "nom": "AXN Spin",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.ru",
+   "nom": "AMC",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.ru",
+   "nom": "Epic Drama",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.ru",
+   "nom": "FilmBox",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.ru",
+   "nom": "FilmBox Premium",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.ru",
+   "nom": "FilmBox Extra",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.ru",
+   "nom": "FilmBox Family",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.ru",
+   "nom": "FilmBox Action",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.ru",
+   "nom": "FilmBox Stars",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatExplore.ru",
+   "nom": "Viasat Explore",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.ru",
+   "nom": "Investigation Discovery",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "DISCOVERY ID EXTRA",
+    "DISCOVERY ID XTRA",
+    "SLO DISCOVERY ID XTRA"
+   ]
+  },
+  {
+   "id": "History2.ru",
+   "nom": "History 2",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.ru",
+   "nom": "BBC Earth",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.ru",
+   "nom": "Travel Channel",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TRAVEL"
+   ]
+  },
+  {
+   "id": "24Kitchen.ru",
+   "nom": "24Kitchen",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "FishingandHunting.ru",
+   "nom": "Fishing & Hunting",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.ru",
+   "nom": "Auto Motor Sport",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.ru",
+   "nom": "Golf Channel",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.ru",
+   "nom": "Eurosport 1",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.ru",
+   "nom": "Eurosport 2",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Cartoonito.ru",
+   "nom": "Cartoonito",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.ru",
+   "nom": "Boomerang",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Boomerang TV"
+   ]
+  },
+  {
+   "id": "NickJr.ru",
+   "nom": "Nick Jr.",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.ru",
+   "nom": "Nicktoons",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.ru",
+   "nom": "Disney Junior",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.ru",
+   "nom": "Minimax",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.ru",
+   "nom": "Baby TV",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.ru",
+   "nom": "MTV",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.ru",
+   "nom": "Comedy Central",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.ru",
+   "nom": "CBS Reality",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.ru",
+   "nom": "E! Entertainment",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "E TV"
+   ]
+  },
+  {
+   "id": "CTCLove.ru",
+   "nom": "CTC Love",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STS Love",
+    "СТС LOVE"
+   ]
+  },
+  {
+   "id": "RTRPlaneta.ru",
+   "nom": "RTR Planeta",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTR-Planeta",
+    "PLANETA RTR",
+    "РТР ПЛАНЕТА",
+    "RTR PLANET"
+   ]
+  },
+  {
+   "id": "TVCentreInternational.ru",
+   "nom": "TV Centre International",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVCI",
+    "TV Centr International"
+   ]
+  },
+  {
+   "id": "Moskva24.ru",
+   "nom": "Moskva 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "МОСКВА 24",
+    "Moscow 24"
+   ]
+  },
+  {
+   "id": "Life.ru",
+   "nom": "Life",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Life TV"
+   ]
+  },
+  {
+   "id": "RBK.ru",
+   "nom": "RBK",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RBK TV",
+    "RBC",
+    "РБК ТВ",
+    "RBC TV",
+    "РБК",
+    "РБК НD"
+   ]
+  },
+  {
+   "id": "Dozhd.ru",
+   "nom": "Dozhd",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Rain",
+    "Dozhd TV",
+    "DOZD",
+    "Rain TV",
+    "RAIN"
+   ]
+  },
+  {
+   "id": "MnogoTV.ru",
+   "nom": "Mnogo TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mnogo"
+   ]
+  },
+  {
+   "id": "StartTV.ru",
+   "nom": "Start TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Start"
+   ]
+  },
+  {
+   "id": "Pobeda.ru",
+   "nom": "Pobeda",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПОБЕДА"
+   ]
+  },
+  {
+   "id": "Vremya.ru",
+   "nom": "Vremya",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ВРЕМЯ",
+    "VREMIA",
+    "TV YES VREMYA"
+   ]
+  },
+  {
+   "id": "SovershennoSekretno.ru",
+   "nom": "Sovershenno Sekretno",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVXXI.ru",
+   "nom": "TV XXI",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV-XXI",
+    "TV XXI (TV21)"
+   ]
+  },
+  {
+   "id": "RTDoc.ru",
+   "nom": "RT Doc",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTD",
+    "RT DOCUMENTARY",
+    "RT Documentary Channel",
+    "RT Documentry",
+    "RT Doc TV"
+   ]
+  },
+  {
+   "id": "RTGTV.ru",
+   "nom": "RTG TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTG"
+   ]
+  },
+  {
+   "id": "ZeeTVRussia.ru",
+   "nom": "Zee TV Russia",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zee TV"
+   ]
+  },
+  {
+   "id": "KinoTV.ru",
+   "nom": "Kino TV",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНО ТВ",
+    "KTNO TV",
+    "Kino",
+    "CINEMA ULTRA |RU|"
+   ]
+  },
+  {
+   "id": "KinoSvidanie.ru",
+   "nom": "Kino Svidanie",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНОСВИДАНИЕ"
+   ]
+  },
+  {
+   "id": "Kinoseriya.ru",
+   "nom": "Kinoseriya",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Kinoserija",
+    "КИНОСЕРИЯ",
+    "Kinoseriia"
+   ]
+  },
+  {
+   "id": "Nostalgiya.ru",
+   "nom": "Nostalgiya",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Nostalgija",
+    "Nostalgia",
+    "НОСТАЛЬГИЯ",
+    "NOSTALGIA TV"
+   ]
+  },
+  {
+   "id": "MuzhskoeKino.ru",
+   "nom": "Muzhskoe Kino",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Muzhskoe kino",
+    "МУЖСКОЕ КИНО",
+    "MUJSKOE KINO"
+   ]
+  },
+  {
+   "id": "RusskiyRoman.ru",
+   "nom": "Russkiy Roman",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Russkij Roman",
+    "РУССКИЙ РОМАН",
+    "SSKIY ROMAN HD",
+    "RUSSIA ROMAN",
+    "RUSSIAN NOVEL",
+    "RUSSKII ROMAN"
+   ]
+  },
+  {
+   "id": "TV1000Premium.ru",
+   "nom": "TV1000 Premium",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju"
+  },
+  {
+   "id": "TV1000Megahit.ru",
+   "nom": "TV1000 Megahit",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju"
+  },
+  {
+   "id": "TV1000Comedy.ru",
+   "nom": "TV1000 Comedy",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju"
+  },
+  {
+   "id": "VIPMegahit.ru",
+   "nom": "VIP Megahit",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju",
+   "alias": [
+    "MEGAHIT HD"
+   ]
+  },
+  {
+   "id": "SonyChannel.ru",
+   "nom": "Sony Channel",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Sony TV",
+    "SONY TB"
+   ]
+  },
+  {
+   "id": "SetantaSport1.ru",
+   "nom": "Setanta Sport 1",
+   "categorie": "Russie › Sport",
+   "bouquet": "setanta",
+   "alias": [
+    "Setanta Sport"
+   ]
+  },
+  {
+   "id": "SetantaSport2.ru",
+   "nom": "Setanta Sport 2",
+   "categorie": "Russie › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "KHLPrime.ru",
+   "nom": "KHL Prime",
+   "categorie": "Russie › Sport",
+   "bouquet": "khl"
+  },
+  {
+   "id": "Futbol.ru",
+   "nom": "Futbol",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Telekanal Futbol"
+   ]
+  },
+  {
+   "id": "RusskiyExtrim.ru",
+   "nom": "Russkiy Extrim",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Russkij Extrim",
+    "RUSSKIY EKSTRIM",
+    "Russkii Ekstrim",
+    "RUSSKIJ EKSTRIM"
+   ]
+  },
+  {
+   "id": "Avto24.ru",
+   "nom": "Avto 24",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Abto 24",
+    "Auto 24",
+    "АВТО 24"
+   ]
+  },
+  {
+   "id": "AutoPlus.ru",
+   "nom": "Auto Plus",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Avto Plus",
+    "AВТО ПЛЮС",
+    "Avto Plius"
+   ]
+  },
+  {
+   "id": "Mult.ru",
+   "nom": "Mult",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "МУЛЬТ",
+    "Mult TV",
+    "MULYT"
+   ]
+  },
+  {
+   "id": "AnimalFamily.ru",
+   "nom": "Animal Family",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShansonTV.ru",
+   "nom": "Shanson TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ШАНСОН ТВ"
+   ]
+  },
+  {
+   "id": "LaMinor.ru",
+   "nom": "La Minor",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "La Minor TV",
+    "Lia Minor",
+    "LYA MINOR"
+   ]
+  },
+  {
+   "id": "RUTV.ru",
+   "nom": "RU TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KVNTV.ru",
+   "nom": "KVN TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "КВН ТВ"
+   ]
+  },
+  {
+   "id": "iConcerts.ru",
+   "nom": "iConcerts",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "WorldFashion.ru",
+   "nom": "World Fashion",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "World Fashion Channel"
+   ]
+  },
+  {
+   "id": "BridgeTVRusskiyHit.ru",
+   "nom": "Bridge TV Russkiy Hit",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Bridge Russkiy Hit",
+    "BRIDGE RUSSKII KHIT"
+   ]
+  },
+  {
+   "id": "MTVRussia.ru",
+   "nom": "MTV Russia",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MatchPlaneta.ru",
+   "nom": "Match! Planeta",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "MATCH PLANET"
+   ]
+  },
+  {
+   "id": "StrashnoeHD.ru",
+   "nom": "Strashnoe",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "СТРАШНОЕ",
+    "СТРАШНОЕ КИНО",
+    "SCARY MOVIE"
+   ]
+  },
+  {
+   "id": "Detskiy.ru",
+   "nom": "Detskiy",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "ДЕТСКИЙ",
+    "DETSKIJ"
+   ]
+  },
+  {
+   "id": "Kinokomedija.ru",
+   "nom": "Kinokomedija",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KINO KOMEDIJA TV",
+    "КИНОКОМЕДИЯ",
+    "KINOKOMEDIA",
+    "KOMEDIJA TV",
+    "КИНОКОМЕДИЯ ТВ",
+    "Kinokomediia"
+   ]
+  },
+  {
+   "id": "MuzykaPervogo.ru",
+   "nom": "Muzyka Pervogo",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MUZIKA PERVOGO",
+    "МУЗЫКА ПЕРВОГО"
+   ]
+  },
+  {
+   "id": "IllusionPlus.ru",
+   "nom": "Illusion+",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ИЛЛЮЗИОН+",
+    "ILLUSION",
+    "RUSSIA ILLUSION",
+    "RUSSIANILLUSION",
+    "ILLUSION PLUS TV"
+   ]
+  },
+  {
+   "id": "Ktoestkto.ru",
+   "nom": "Kto est kto",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "КТО ЕСТЬ КТО",
+    "WHO IS WHO"
+   ]
+  },
+  {
+   "id": "MatchStrana.ru",
+   "nom": "Match! Strana",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "МАТЧ! СТРАНА"
+   ]
+  },
+  {
+   "id": "Mama.ru",
+   "nom": "Mama",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "МАМА",
+    "MAMA TV"
+   ]
+  },
+  {
+   "id": "ZhivayaPlaneta.ru",
+   "nom": "Zhivaya Planeta",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЖИВАЯ ПЛАНЕТА",
+    "ZIVAYA PLANETA",
+    "MY PLANETE HD"
+   ]
+  },
+  {
+   "id": "Bober.ru",
+   "nom": "Bober",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BOBER TV",
+    "БОБЕР"
+   ]
+  },
+  {
+   "id": "vijuPlusSport.ru",
+   "nom": "viju+ Sport",
+   "categorie": "Russie › Sport",
+   "bouquet": "viju",
+   "alias": [
+    "VIASAT SPORT",
+    "VIJU SPORT"
+   ]
+  },
+  {
+   "id": "Doctor.ru",
+   "nom": "Doctor",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Доктор",
+    "DOKTOR",
+    "DOCTOR TV"
+   ]
+  },
+  {
+   "id": "RussiaK.ru",
+   "nom": "Russia-K",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "РОССИЯ К",
+    "Russia К",
+    "ROSSIIA K",
+    "ROSSIYA KULTURA",
+    "РОССИЯ КУЛЬТУPA"
+   ]
+  },
+  {
+   "id": "KrikTV.ru",
+   "nom": "Krik-TV",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "КРИК ТВ"
+   ]
+  },
+  {
+   "id": "Kuhnya.ru",
+   "nom": "Kuhnya",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KUHNYA TV",
+    "KUCHNIA TV",
+    "Kukhnia TV",
+    "KUKHNYA TV",
+    "KUHINYA TV"
+   ]
+  },
+  {
+   "id": "MirSeriala.ru",
+   "nom": "Mir Seriala",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "MIR SERIALA TV",
+    "МИР СЕРИАЛА",
+    "WORLD OF THE SERIES"
+   ]
+  },
+  {
+   "id": "Oruzhie.ru",
+   "nom": "Oruzhie",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ОРУЖИЕ"
+   ]
+  },
+  {
+   "id": "Priklyucheniya.ru",
+   "nom": "Priklyucheniya",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПРИКЛЮЧЕНИЯ",
+    "ADVENTURES",
+    "PRIKLIUCHENIIA HD"
+   ]
+  },
+  {
+   "id": "Usadba.ru",
+   "nom": "Usadba",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "USADBA TV",
+    "УСАДЬБА"
+   ]
+  },
+  {
+   "id": "ZagorodnayaZhizn.ru",
+   "nom": "Zagorodnaya Zhizn",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЗАГОРОДНАЯ ЖИЗНЬ ТВ",
+    "ZAGORODNOJA JIZN",
+    "Zagorodnaia Zhizn",
+    "COUNTRY LIFE HD INT",
+    "ЗАГОРОДНАЯ ЖИЗНЬ HD INT"
+   ]
+  },
+  {
+   "id": "OceanTV.ru",
+   "nom": "Ocean-TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OCEAN"
+   ]
+  },
+  {
+   "id": "Kinosemja.ru",
+   "nom": "Kinosemja",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНОСЕМЬЯ",
+    "Kinosemya",
+    "Kinosemia"
+   ]
+  },
+  {
+   "id": "IndiyskoyeKino.ru",
+   "nom": "Indiyskoye Kino",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "INDIJSKOE KINO",
+    "ИНДИЙСКОЕ КИНО",
+    "Indiiskoe Kino",
+    "INDIAN FILM"
+   ]
+  },
+  {
+   "id": "RusskiyBestseller.ru",
+   "nom": "Russkiy Bestseller",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "РУССКИЙ БЕСТСЕЛЛЕР",
+    "RUSSKIJ BESTSELLER",
+    "SSKIY BESTSELLER",
+    "RUSSIAN BESTSELLER",
+    "RUSSKII BESTSELLER"
+   ]
+  },
+  {
+   "id": "Home4K.ru",
+   "nom": "Home 4K",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNT4.ru",
+   "nom": "TNT4",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ТНТ 4",
+    "THT 4"
+   ]
+  },
+  {
+   "id": "PeretzInternational.ru",
+   "nom": "Peretz International",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ПЕРЕЦ INTERNATIONAL",
+    "PERETS INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "Mir24.ru",
+   "nom": "Mir 24",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "МИР 24",
+    "World 24"
+   ]
+  },
+  {
+   "id": "Friday.ru",
+   "nom": "Friday!",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ПЯТНИЦА!",
+    "PYATNITSA!",
+    "FRIDAY! (ПЯТНИЦА)",
+    "Piatnitsa",
+    "PJATNICA",
+    "Pyatnica"
+   ]
+  },
+  {
+   "id": "Channel8.ru",
+   "nom": "Channel 8",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "8 КАНАЛ"
+   ]
+  },
+  {
+   "id": "PervyyKosmicheskiy.ru",
+   "nom": "Pervyy Kosmicheskiy",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПЕРВЫЙ КОСМИЧЕСКИЙ",
+    "PERVYI KOSMICHESKII HD"
+   ]
+  },
+  {
+   "id": "Teleputeshestviya.ru",
+   "nom": "Teleputeshestviya",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТЕЛЕПУТЕШЕСТВИЯ",
+    "Teleputeshestvya"
+   ]
+  },
+  {
+   "id": "Zhivi.ru",
+   "nom": "Zhivi!",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЖИВИ"
+   ]
+  },
+  {
+   "id": "VoprosyiOtvety.ru",
+   "nom": "Voprosy i Otvety",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ВОПРОСЫ И ОТВЕТЫ",
+    "QUESTIONS AND ANSWERS"
+   ]
+  },
+  {
+   "id": "Soyuz.ru",
+   "nom": "Soyuz",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "СОЮЗ",
+    "SOYUZ TV",
+    "Union"
+   ]
+  },
+  {
+   "id": "Retro.ru",
+   "nom": "Retro",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "РЕТРО",
+    "Retro TV"
+   ]
+  },
+  {
+   "id": "EGETV.ru",
+   "nom": "EGE TV",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "ЕГЭ ТВ"
+   ]
+  },
+  {
+   "id": "Drive.ru",
+   "nom": "Drive",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ДРАЙВ",
+    "Drive ТВ",
+    "DRAIV",
+    "DRAYV"
+   ]
+  },
+  {
+   "id": "MatchPremier.ru",
+   "nom": "Match! Premier",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "МАТЧ! ПРЕМЬЕР",
+    "MATCH PREMIERE",
+    "MATCH PREMYER",
+    "МАТЧ ПРЕМЬЕРА",
+    "MАТЧ! ПРЕМЬЕР",
+    "Match Premier Channel",
+    "RUSSIA MATCH PREMIER HD"
+   ]
+  },
+  {
+   "id": "MatchBoets.ru",
+   "nom": "Match! Boets",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "МАТЧ! БОЕЦ",
+    "MATCH BOEC",
+    "МАТЧ БОЕЦ ТВ",
+    "MATCH BOYETS",
+    "A warrior",
+    "Match! Box",
+    "Warrior"
+   ]
+  },
+  {
+   "id": "Vmirezhivotnykh.ru",
+   "nom": "V mire zhivotnykh",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "В МИРЕ ЖИВОТНЫХ"
+   ]
+  },
+  {
+   "id": "DomashnieZhivotnye.ru",
+   "nom": "Domashnie Zhivotnye",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ДОМАШНИЕ ЖИВОТНЫЕ",
+    "Domashniye Zhivotnyye",
+    "DOMASHNIE JIVOTNIE"
+   ]
+  },
+  {
+   "id": "MoyaPlaneta.ru",
+   "nom": "Moya Planeta",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "МОЯ ПЛАНЕТА",
+    "Moia Planeta",
+    "MOJA PLANETA",
+    "MYPLANETTV"
+   ]
+  },
+  {
+   "id": "Uspeh.ru",
+   "nom": "Uspeh",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "УСПЕХ"
+   ]
+  },
+  {
+   "id": "MuzTV.ru",
+   "nom": "Muz-TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "МУЗ ТВ",
+    "MUZ"
+   ]
+  },
+  {
+   "id": "Tayna.ru",
+   "nom": "Tayna",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТАЙНА"
+   ]
+  },
+  {
+   "id": "Kinopokaz.ru",
+   "nom": "Kinopokaz",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНОПОКАЗ"
+   ]
+  },
+  {
+   "id": "Komediynoe.ru",
+   "nom": "Komediynoe",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "КОМЕДИЙНОЕ"
+   ]
+  },
+  {
+   "id": "Ostrosyuzhetnoye.ru",
+   "nom": "Ostrosyuzhetnoye",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ОСТРОСЮЖЕТНОЕ",
+    "OSTROSYUZHETNOYE KINO",
+    "ОСТРОСЮЖЕТНОЕ КИНО"
+   ]
+  },
+  {
+   "id": "Dushevnoe.ru",
+   "nom": "Dushevnoe",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ДУШЕВНОЕ"
+   ]
+  },
+  {
+   "id": "Carousel.ru",
+   "nom": "Carousel",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "КАРУСЕЛЬ",
+    "BEELINE ДЕТСКО-ЮНОШЕСКИИ ТЕЛЕКАНАЛ ''КАРУСЕЛЬ''"
+   ]
+  },
+  {
+   "id": "Multilandia.ru",
+   "nom": "Multilandia",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "МУЛЬТИЛАНДИЯ",
+    "Multilandiia"
+   ]
+  },
+  {
+   "id": "RadostMoya.ru",
+   "nom": "Radost Moya",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "РАДОСТЬ МОЯ",
+    "Radost Moia"
+   ]
+  },
+  {
+   "id": "KapitanFantastika.ru",
+   "nom": "Kapitan Fantastika",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "КАПИТАН ФАНТАСТИКА"
+   ]
+  },
+  {
+   "id": "STSkids.ru",
+   "nom": "STS kids",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CTC KIDS",
+    "СТС KIDS",
+    "Kids TV",
+    "KIDS"
+   ]
+  },
+  {
+   "id": "Dorama.ru",
+   "nom": "Dorama",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Дорама"
+   ]
+  },
+  {
+   "id": "GlazamiTurista.ru",
+   "nom": "Glazami Turista",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ГЛАЗАМИ ТУРИСТА",
+    "GLASAMI TURISTA",
+    "THROUGH THE EYES OF A TOURIST TV",
+    "VIP THROUGH THE EYES OF A TOURIST UHD/4K"
+   ]
+  },
+  {
+   "id": "MCMTop.ru",
+   "nom": "MCM Top",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Multimania.ru",
+   "nom": "Multimania",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "МУЛЬТИМАНИЯ ТВ",
+    "MULTIMANIA TV",
+    "MULYTIMANIYA"
+   ]
+  },
+  {
+   "id": "SerialUHD.ru",
+   "nom": "Serial UHD",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShotTV.ru",
+   "nom": "Shot TV",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zoopark.ru",
+   "nom": "Zoopark",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZOO PARK TV"
+   ]
+  },
+  {
+   "id": "Chizhik.ru",
+   "nom": "Chizhik",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Чижик"
+   ]
+  },
+  {
+   "id": "TipTop.ru",
+   "nom": "TipTop",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Тип-Топ"
+   ]
+  },
+  {
+   "id": "Teatr.ru",
+   "nom": "Teatr",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Театр"
+   ]
+  },
+  {
+   "id": "SuperGeroi.ru",
+   "nom": "SuperGeroi",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "СуперГерои",
+    "SUPERHEROI"
+   ]
+  },
+  {
+   "id": "Ryzhiy.ru",
+   "nom": "Ryzhiy",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Рыжий",
+    "RIJIY"
+   ]
+  },
+  {
+   "id": "Prodvizhenie.ru",
+   "nom": "Prodvizhenie",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Продвижение",
+    "PRODVIJENIE",
+    "PRODVIZHENIYE"
+   ]
+  },
+  {
+   "id": "Multimuzyka.ru",
+   "nom": "Mult i muzyka",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Мультимузыка",
+    "MULT I MUZIKA",
+    "МУЛЬТИМУЗЫКА (МУЛЬТ И МУЗЫКА)"
+   ]
+  },
+  {
+   "id": "MuzykaLive.ru",
+   "nom": "Muzyka Live",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Музыка Live",
+    "Live TV"
+   ]
+  },
+  {
+   "id": "Leva.ru",
+   "nom": "Leva",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Лёва",
+    "Liova"
+   ]
+  },
+  {
+   "id": "LapkiLive.ru",
+   "nom": "Lapki Live",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Лапки Live"
+   ]
+  },
+  {
+   "id": "KinoMult.ru",
+   "nom": "KinoMult",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "КиноМульт"
+   ]
+  },
+  {
+   "id": "ZharPtitsa.ru",
+   "nom": "Zhar Ptitsa",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Жар птица"
+   ]
+  },
+  {
+   "id": "Vgostyakhuskazki.ru",
+   "nom": "V gostyakh u skazki",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "В гостях у сказки",
+    "GOSTIAH U SKAZKI",
+    "V Gostiakh u Skazki",
+    "В ГОСТЯХ У СКАЗКИ ТВ"
+   ]
+  },
+  {
+   "id": "Appetitniy.ru",
+   "nom": "Appetitniy",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Аппетитный"
+   ]
+  },
+  {
+   "id": "AnekdotTV.ru",
+   "nom": "Anekdot TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Анекдот ТВ"
+   ]
+  },
+  {
+   "id": "FoodTime.ru",
+   "nom": "FoodTime",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionLifeStyle.ru",
+   "nom": "Fashion&LifeStyle",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LIFESTYLE HD"
+   ]
+  },
+  {
+   "id": "Epic.ru",
+   "nom": "Epic",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClassicMusic.ru",
+   "nom": "Classic Music",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonClassics.ru",
+   "nom": "Cartoon Classics",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Yuvelirochka.ru",
+   "nom": "Yuvelirochka",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ювелирочка",
+    "Iuvelirochka",
+    "JEWELER"
+   ]
+  },
+  {
+   "id": "Tochkaotryva.ru",
+   "nom": "Tochka otryva",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Точка отрыва",
+    "Tochka Otriva",
+    "TOCKA OTRYVA"
+   ]
+  },
+  {
+   "id": "Tansuj.ru",
+   "nom": "Tansuj!",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Танцуй!",
+    "TANTSUI HD",
+    "TANTSUY"
+   ]
+  },
+  {
+   "id": "TaynyGalaktiki.ru",
+   "nom": "Tayny Galaktiki",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Тайны Галактики",
+    "Tainy Galaktiki"
+   ]
+  },
+  {
+   "id": "Subbota.ru",
+   "nom": "Subbota!",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Суббота!"
+   ]
+  },
+  {
+   "id": "Spas.ru",
+   "nom": "Spas",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "СПАС",
+    "СПАС ТВ",
+    "SPAS TV"
+   ]
+  },
+  {
+   "id": "Solnce.ru",
+   "nom": "Solnce",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "СОЛНЦЕ",
+    "SOLNTSE"
+   ]
+  },
+  {
+   "id": "Sovetskayakinoklassika.ru",
+   "nom": "Sovetskaya kinoklassika",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "СОВЕТСКАЯ КИНОКЛАССИКА"
+   ]
+  },
+  {
+   "id": "Ratnik.ru",
+   "nom": "Ratnik",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "РАТНИК"
+   ]
+  },
+  {
+   "id": "Channel5.ru",
+   "nom": "Channel 5",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПЯТЫЙ КАНАЛ"
+   ]
+  },
+  {
+   "id": "Poehali.ru",
+   "nom": "Poehali!",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Поехали!",
+    "Poekhali",
+    "POYEKHALI!"
+   ]
+  },
+  {
+   "id": "Patriot.ru",
+   "nom": "Patriot",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ПАТРИОТ"
+   ]
+  },
+  {
+   "id": "OTR.ru",
+   "nom": "OTR",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Общественное телевидение России"
+   ]
+  },
+  {
+   "id": "NTVHit.ru",
+   "nom": "NTV-Hit",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "НТВ Хит",
+    "NTV Khit"
+   ]
+  },
+  {
+   "id": "NTVSeries.ru",
+   "nom": "NTV Series",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "НТВ Сериал",
+    "NTV Serial"
+   ]
+  },
+  {
+   "id": "Moyastikhiya.ru",
+   "nom": "Moya stikhiya",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Моя Стихия",
+    "МОРСКОЙ",
+    "MOIA STIKHIIA",
+    "Morskoe TV"
+   ]
+  },
+  {
+   "id": "MosfilmGoldCollection.ru",
+   "nom": "Mosfilm Gold Collection",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Мосфильм.Золотая коллекция"
+   ]
+  },
+  {
+   "id": "KTOKUDA.ru",
+   "nom": "KTOKUDA",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Кто Куда"
+   ]
+  },
+  {
+   "id": "RedLine.ru",
+   "nom": "Red Line",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Красная линия",
+    "Krasnaia Liniia",
+    "KRASNAYA LINIYA"
+   ]
+  },
+  {
+   "id": "Komedia.ru",
+   "nom": "Komedia",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Комедия",
+    "Komediia"
+   ]
+  },
+  {
+   "id": "Kluch.ru",
+   "nom": "Kluch",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Ключ",
+    "KLIUCH HD"
+   ]
+  },
+  {
+   "id": "KaleidoscopeTV.ru",
+   "nom": "Kaleidoscope TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Калейдоскоп ТВ"
+   ]
+  },
+  {
+   "id": "Kinouzhas.ru",
+   "nom": "Kinouzhas",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНОУЖАС"
+   ]
+  },
+  {
+   "id": "Kineko.ru",
+   "nom": "Kineko",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНЕКО"
+   ]
+  },
+  {
+   "id": "Istoriya.ru",
+   "nom": "Istoriya",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "ИСТОРИЯ",
+    "ISTORIA",
+    "ISTORIIA",
+    "ISTORIJA"
+   ]
+  },
+  {
+   "id": "Izvestia.ru",
+   "nom": "Izvestia",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "ИЗВЕСТИЯ",
+    "IZVESTIYA",
+    "IZVESTIJA",
+    "Izvestiia"
+   ]
+  },
+  {
+   "id": "ZvezdaPlus.ru",
+   "nom": "Zvezda Plus",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЗВЕЗДА ПЛЮС",
+    "Zvezda Plius"
+   ]
+  },
+  {
+   "id": "Zhivayapriroda.ru",
+   "nom": "Zhivaya priroda",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Живая природа",
+    "ZIVAYA PRIRODA",
+    "Zhivaia Priroda",
+    "ЖИВАЯ PRIRODA"
+   ]
+  },
+  {
+   "id": "Dialogiorybalke.ru",
+   "nom": "Dialogi o rybalke",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ДИАЛОГИ О РЫБАЛКЕ",
+    "DialogiRybalke",
+    "DIALOGUES ABOUT FISHING"
+   ]
+  },
+  {
+   "id": "BigAsia.ru",
+   "nom": "Big Asia",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Большая Азия",
+    "BOLSHAIA AZIIA HD"
+   ]
+  },
+  {
+   "id": "Arsenal.ru",
+   "nom": "Arsenal",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "АРСЕНАЛ"
+   ]
+  },
+  {
+   "id": "WomensMagazine.ru",
+   "nom": "Women's Magazine",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "vijuTV1000novella.ru",
+   "nom": "viju TV1000 novella",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju",
+   "alias": [
+    "VIJU TV1000 НОВЕЛЛА"
+   ]
+  },
+  {
+   "id": "TERRA.ru",
+   "nom": "TERRA",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sumiko.ru",
+   "nom": "Sumiko",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "STARTWorld.ru",
+   "nom": "START World",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "STARTAir.ru",
+   "nom": "START Air",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShoppingLive.ru",
+   "nom": "Shopping Live",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SagaTV.ru",
+   "nom": "Saga TV",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "SAGA"
+   ]
+  },
+  {
+   "id": "Leomax24.ru",
+   "nom": "Leomax 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kinoliving.ru",
+   "nom": "Kinoliving",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНОЛИВИНГ"
+   ]
+  },
+  {
+   "id": "KinoJam1.ru",
+   "nom": "KinoJam 1",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "BigPlanet.ru",
+   "nom": "Big Planet",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "black.ru",
+   "nom": ".black",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "vijuTV1000russkoe.ru",
+   "nom": "viju TV1000 russkoe",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju",
+   "alias": [
+    "VIJU TV1000 РУССКОЕ",
+    "TV1000 РУССКОЕ"
+   ]
+  },
+  {
+   "id": "vijuTV1000.ru",
+   "nom": "viju TV1000",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju"
+  },
+  {
+   "id": "vijuTV1000action.ru",
+   "nom": "viju TV1000 action",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju"
+  },
+  {
+   "id": "vijuNature.ru",
+   "nom": "viju Nature",
+   "categorie": "Russie › Découverte",
+   "bouquet": "viju"
+  },
+  {
+   "id": "vijuHistory.ru",
+   "nom": "viju History",
+   "categorie": "Russie › Découverte",
+   "bouquet": "viju",
+   "alias": [
+    "VIJU+ HISTORY"
+   ]
+  },
+  {
+   "id": "vijuExplore.ru",
+   "nom": "viju Explore",
+   "categorie": "Russie › Découverte",
+   "bouquet": "viju"
+  },
+  {
+   "id": "vijuPlusSerial.ru",
+   "nom": "viju+ Serial",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju",
+   "alias": [
+    "VIJU SERIAL",
+    "VIJU PLUS SERIAL"
+   ]
+  },
+  {
+   "id": "vijuPlusPremiere.ru",
+   "nom": "viju+ Premiere",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju",
+   "alias": [
+    "VIJU PLUS PREMIERE"
+   ]
+  },
+  {
+   "id": "vijuPlusPlanet.ru",
+   "nom": "viju+ Planet",
+   "categorie": "Russie › Découverte",
+   "bouquet": "viju",
+   "alias": [
+    "VIASAT NATURE VIASAT HISTORY",
+    "VIASAT NATURE/HISTORY"
+   ]
+  },
+  {
+   "id": "vijuPlusMegahit.ru",
+   "nom": "viju+ Megahit",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju",
+   "alias": [
+    "VIJU PLUS MEGAHIT"
+   ]
+  },
+  {
+   "id": "vijuPlusComedy.ru",
+   "nom": "viju+ Comedy",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "viju"
+  },
+  {
+   "id": "BRIDGEHits.ru",
+   "nom": "BRIDGE Hits",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bridge TV Hits"
+   ]
+  },
+  {
+   "id": "BRIDGEClassic.ru",
+   "nom": "BRIDGE Classic",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bridge TV Classic"
+   ]
+  },
+  {
+   "id": "SochiLive.ru",
+   "nom": "Sochi Live",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OkkoPrajmSport.ru",
+   "nom": "Okko Prajm Sport",
+   "categorie": "Russie › Sport",
+   "bouquet": "okko",
+   "alias": [
+    "OKKO ПРАЙМ СПОРТ"
+   ]
+  },
+  {
+   "id": "OkkoSport.ru",
+   "nom": "Okko Sport",
+   "categorie": "Russie › Sport",
+   "bouquet": "okko",
+   "alias": [
+    "OKKO СПОРТ",
+    "OKOK SPORT"
+   ]
+  },
+  {
+   "id": "OkkoTV.ru",
+   "nom": "Okko TV",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "okko"
+  },
+  {
+   "id": "RusskiyIllusion.ru",
+   "nom": "Russkiy Illusion",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "РУССКИЙ ИЛЛЮЗИОН",
+    "RUSSKIJ ILLUZION",
+    "RUSSKIY ILLYUZION",
+    "RUSSKIJ ILLJUZION",
+    "SSKIY ILLYUZION",
+    "RUSSKII ILLIUZION"
+   ]
+  },
+  {
+   "id": "MuzSoyuz.ru",
+   "nom": "Muz Soyuz",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "МУЗСОЮЗ"
+   ]
+  },
+  {
+   "id": "FashionTV.ru",
+   "nom": "FashionTV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FASHION",
+    "Fashion Television"
+   ]
+  },
+  {
+   "id": "Nano.ru",
+   "nom": "Nano",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "NANO TV"
+   ]
+  },
+  {
+   "id": "Luxury.ru",
+   "nom": "Luxury",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RusskiySever.ru",
+   "nom": "Russkiy Sever",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "РУССКИЙ СЕВЕР"
+   ]
+  },
+  {
+   "id": "NikaTV.ru",
+   "nom": "Nika TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "3ABNRussia.ru",
+   "nom": "3ABN Russia",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Три Ангела"
+   ]
+  },
+  {
+   "id": "Vetta24.ru",
+   "nom": "Vetta 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ВЕТТА 24"
+   ]
+  },
+  {
+   "id": "UgraTV.ru",
+   "nom": "Ugra-TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ugra"
+   ]
+  },
+  {
+   "id": "Sever.ru",
+   "nom": "Sever",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sever TV"
+   ]
+  },
+  {
+   "id": "Nashe.ru",
+   "nom": "Nashe",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "НАШЕ"
+   ]
+  },
+  {
+   "id": "Eurasia.ru",
+   "nom": "Eurasia",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Arkhyz24.ru",
+   "nom": "Arkhyz 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aris24.ru",
+   "nom": "Aris 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVVolgograd.ru",
+   "nom": "MTV Volgograd",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "МТВ (Волгоград)"
+   ]
+  },
+  {
+   "id": "UniverTV.ru",
+   "nom": "Univer TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "365daysTV.ru",
+   "nom": "365 days TV",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "365 DAYS"
+   ]
+  },
+  {
+   "id": "Tolyatti24.ru",
+   "nom": "Tolyatti 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Тольятти 24"
+   ]
+  },
+  {
+   "id": "TuganTel.ru",
+   "nom": "Tugan Tel",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Туган Тел"
+   ]
+  },
+  {
+   "id": "HopeChannelRussia.ru",
+   "nom": "Hope Channel Russia",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Надежда"
+   ]
+  },
+  {
+   "id": "Telecafe.ru",
+   "nom": "Telecafe",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТЕЛЕКАФЕ",
+    "TELECAFE TV",
+    "TELEKAFE"
+   ]
+  },
+  {
+   "id": "TVCentr.ru",
+   "nom": "TV Centr",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТВ Центр"
+   ]
+  },
+  {
+   "id": "LDPRTV.ru",
+   "nom": "LDPR TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЛДПР ТВ"
+   ]
+  },
+  {
+   "id": "SmileTV.ru",
+   "nom": "Smile TV",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Смайлик ТВ"
+   ]
+  },
+  {
+   "id": "Volgograd1.ru",
+   "nom": "Volgograd 1",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Волгоград 1"
+   ]
+  },
+  {
+   "id": "GlobalStarTV.ru",
+   "nom": "Global Star TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Crimea24.ru",
+   "nom": "Crimea 24",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Крым 24",
+    "UAKRYM24",
+    "KRYM 24"
+   ]
+  },
+  {
+   "id": "TyumenskoeVremya.ru",
+   "nom": "Tyumenskoe Vremya",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Тюменское время"
+   ]
+  },
+  {
+   "id": "Lipeckoevremya.ru",
+   "nom": "Lipeckoe vremya",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Липецкое время"
+   ]
+  },
+  {
+   "id": "MosObrTV.ru",
+   "nom": "MosObrTV",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Московский образовательный"
+   ]
+  },
+  {
+   "id": "ZdorovoeTV.ru",
+   "nom": "Zdorovoe TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЗДОРОВОЕ ТВ"
+   ]
+  },
+  {
+   "id": "Premialnoe.ru",
+   "nom": "Premialnoe",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ПРЕМИАЛЬНОЕ"
+   ]
+  },
+  {
+   "id": "T24.ru",
+   "nom": "T24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТЕХНО 24",
+    "24 TECHNO"
+   ]
+  },
+  {
+   "id": "Quadro.ru",
+   "nom": "Quadro",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "8ᴋ QUADRO RU"
+   ]
+  },
+  {
+   "id": "BRIDGEDeluxe.ru",
+   "nom": "BRIDGE Deluxe",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Svoboda.ru",
+   "nom": "Svoboda",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SVOBODA+"
+   ]
+  },
+  {
+   "id": "Lavstori.ru",
+   "nom": "Lavstori",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ЛАВСТОРИ"
+   ]
+  },
+  {
+   "id": "Kino24.ru",
+   "nom": "Kino 24",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНО24"
+   ]
+  },
+  {
+   "id": "VHSkaserial.ru",
+   "nom": "VHS-ka serial",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "VHS-КА СЕРИАЛ",
+    "BEELINE VHS",
+    "BEELINE VHS-СЕРИАЛ"
+   ]
+  },
+  {
+   "id": "VHSka.ru",
+   "nom": "VHS-ka",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "VHS-КА"
+   ]
+  },
+  {
+   "id": "TrashTV.ru",
+   "nom": "Trash TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRASH"
+   ]
+  },
+  {
+   "id": "FlixSnip.ru",
+   "nom": "FlixSnip",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ProLyubov.ru",
+   "nom": "Pro Lyubov",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПРО ЛЮБОВЬ",
+    "PRO LUBOV"
+   ]
+  },
+  {
+   "id": "Kinoman.ru",
+   "nom": "Kinoman",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНОМАН"
+   ]
+  },
+  {
+   "id": "India.ru",
+   "nom": "India",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ИНДИЯ",
+    "Indiia TV",
+    "India TV"
+   ]
+  },
+  {
+   "id": "TV21.ru",
+   "nom": "TV 21",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinoKult.ru",
+   "nom": "KinoKult",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНОКУЛЬТ"
+   ]
+  },
+  {
+   "id": "Nashemuzhskoe.ru",
+   "nom": "Nashe muzhskoe",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "НАШЕ МУЖСКОЕ"
+   ]
+  },
+  {
+   "id": "NashKinopokaz.ru",
+   "nom": "Nash Kinopokaz",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "НАШ КИНОПОКАЗ"
+   ]
+  },
+  {
+   "id": "Kriminalnoe.ru",
+   "nom": "Kriminalnoe",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КРИМИНАЛЬНОЕ"
+   ]
+  },
+  {
+   "id": "NasheLubimoeKino.ru",
+   "nom": "Nashe Lubimoe Kino",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ЛЮБИМОЕ КИНО",
+    "НАШЕ ЛЮБИМОЕ КИНО",
+    "NASHE LIUBIMOJE KINO",
+    "LIUBIMOE KINO"
+   ]
+  },
+  {
+   "id": "Romantichnoe.ru",
+   "nom": "Romantichnoe",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "РОМАНТИЧНОЕ"
+   ]
+  },
+  {
+   "id": "vijuTV1000romantica.ru",
+   "nom": "viju TV1000 romantica",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "viju"
+  },
+  {
+   "id": "Kino1International.ru",
+   "nom": "Kino 1 International",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "КИНО 1 INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "Blokbaster.ru",
+   "nom": "Blokbaster",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarFamily.ru",
+   "nom": "Star Family",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "MEO STAR FAMILY"
+   ]
+  },
+  {
+   "id": "StarCinema.ru",
+   "nom": "Star Cinema",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "scifi.ru",
+   "nom": ".sci-fi",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP RU SCIFI"
+   ]
+  },
+  {
+   "id": "SanktPeterburg.ru",
+   "nom": "Sankt-Peterburg",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "САНКТ ПЕТЕРБУРГ",
+    "SAINT PETERBURG",
+    "SAINT PETERSBURG",
+    "Saint Petersbourg"
+   ]
+  },
+  {
+   "id": "PlanB.ru",
+   "nom": "Plan_B",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bolt.ru",
+   "nom": "Bolt",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNVTatarstan.ru",
+   "nom": "TNV-Tatarstan",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NVKSakha.ru",
+   "nom": "NVK Sakha",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "НВК САХА",
+    "NVK Saha",
+    "SAKHA YAKUTSK"
+   ]
+  },
+  {
+   "id": "KabbalaTV.ru",
+   "nom": "Kabbala TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "КАББАЛА ТВ",
+    "Kabbalah TV"
+   ]
+  },
+  {
+   "id": "STSInternational.ru",
+   "nom": "STS International",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "СТС INTERNATIONAL",
+    "TV YES CTC"
+   ]
+  },
+  {
+   "id": "DomashniyInternational.ru",
+   "nom": "Domashniy International",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVMir.ru",
+   "nom": "NTV Mir",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "НТВ МИР",
+    "NTV MIR RUSSIA",
+    "NTV MIR BALTIC"
+   ]
+  },
+  {
+   "id": "VIVARussia.ru",
+   "nom": "VIVA Russia",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FridayInternational.ru",
+   "nom": "Friday! International",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ПЯТНИЦА! INTERNATIONAL",
+    "PYATNICA! INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "TopSecret.ru",
+   "nom": "Top Secret",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "СОВЕРШЕННО СЕКРЕТНО"
+   ]
+  },
+  {
+   "id": "ZharaTV.ru",
+   "nom": "Zhara TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЖАРА ТВ",
+    "Zhara"
+   ]
+  },
+  {
+   "id": "Nasherodnoyekino.ru",
+   "nom": "Nashe rodnoye kino",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "НАШЕ РОДНОЕ КИНО",
+    "NASHE RODNOEKINO"
+   ]
+  },
+  {
+   "id": "FXLife.ru",
+   "nom": "FX Life",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "FOX LIFE"
+   ]
+  },
+  {
+   "id": "TVMChannel.ru",
+   "nom": "TVMChannel",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kino1.ru",
+   "nom": "Kino 1",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nashekrutoe.ru",
+   "nom": "Nashe krutoe",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "НАШЕ КРУТОЕ"
+   ]
+  },
+  {
+   "id": "Konniymir.ru",
+   "nom": "Konniy mir",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "КОННЫЙ МИР"
+   ]
+  },
+  {
+   "id": "Shokiruyushchee.ru",
+   "nom": "Shokiruyushchee",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SHOKIRUYUSCHEE",
+    "ШОКИРУЮЩЕЕ"
+   ]
+  },
+  {
+   "id": "STSBaltics.ru",
+   "nom": "STS Baltics",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STS BALTIC"
+   ]
+  },
+  {
+   "id": "24Doc.ru",
+   "nom": "24 Doc",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "24ДОК",
+    "24 Docu"
+   ]
+  },
+  {
+   "id": "Otkritiymir.ru",
+   "nom": "Otkritiy mir",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ОТКРЫТЫЙ МИР"
+   ]
+  },
+  {
+   "id": "Podmoskovye.ru",
+   "nom": "Podmoskovye",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПОДМОСКОВЬЕ"
+   ]
+  },
+  {
+   "id": "Evronovosti.ru",
+   "nom": "Evronovosti",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "ЕВРОНОВОСТИ"
+   ]
+  },
+  {
+   "id": "Unikum.ru",
+   "nom": "Unikum",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "УНИКУМ",
+    "UNIKOM"
+   ]
+  },
+  {
+   "id": "MirBasketbola.ru",
+   "nom": "Mir Basketbola",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MIR BASKETBALLA"
+   ]
+  },
+  {
+   "id": "EurekaHD.ru",
+   "nom": "Eureka",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "FineLiving.ru",
+   "nom": "Fine Living",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Hollywood.ru",
+   "nom": "Hollywood",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MotorsportTV.ru",
+   "nom": "Motorsport.TV",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Strana.ru",
+   "nom": "Strana",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TLUM.ru",
+   "nom": "TLUM",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TNTMusic.ru",
+   "nom": "TNT Music",
+   "categorie": "Russie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "THT MUSIC",
+    "ТНТ Music",
+    "TNT MUSIC TV"
+   ]
+  },
+  {
+   "id": "CuriosityStream.ru",
+   "nom": "CuriosityStream",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "OkkoFutbol.ru",
+   "nom": "Okko Futbol",
+   "categorie": "Russie › Sport",
+   "bouquet": "okko",
+   "alias": [
+    "OKKO ФУТБОЛ",
+    "ОККО ФУТБОЛ HD VIP"
+   ]
+  },
+  {
+   "id": "BRIDGETVDance.ru",
+   "nom": "BRIDGE TV Dance",
+   "categorie": "Russie › Musique",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MatchFutbol3.ru",
+   "nom": "Match! Futbol 3",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "МАТЧ! ФУТБОЛ 3",
+    "MATCH! FOOTBALL 3",
+    "MATCH FUTBOLL 3",
+    "Match Footboal 3",
+    "MATCH FUTBOL 3HD"
+   ]
+  },
+  {
+   "id": "MatchFutbol2.ru",
+   "nom": "Match! Futbol 2",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "МАТЧ! ФУТБОЛ 2",
+    "MATCH! FOOTBALL 2",
+    "MATCH FUTBOLL 2",
+    "Match Footbol 2",
+    "MATCH FUTBOL 2HD"
+   ]
+  },
+  {
+   "id": "MatchFutbol1.ru",
+   "nom": "Match! Futbol 1",
+   "categorie": "Russie › Sport",
+   "bouquet": "match",
+   "alias": [
+    "МАТЧ! ФУТБОЛ 1",
+    "MATCH! FOOTBALL 1",
+    "MATCH FUTBOLL 1",
+    "Match Footbol 1",
+    "MATCH FUTBOL 1HD"
+   ]
+  },
+  {
+   "id": "ZagorodnyyInt.ru",
+   "nom": "Zagorodnyy Int",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAGORODNIY INT"
+   ]
+  },
+  {
+   "id": "Zagorodnyy.ru",
+   "nom": "Zagorodnyy",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAGORODNIY",
+    "ZAGORODNYI"
+   ]
+  },
+  {
+   "id": "ACBTV.ru",
+   "nom": "ACB TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTVHits.ru",
+   "nom": "MTV Hits",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.ru",
+   "nom": "MTV Rocks",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.ru",
+   "nom": "MTV Dance",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTX.ru",
+   "nom": "DTX",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Turbo Xtra",
+    "Discovery DTX"
+   ]
+  },
+  {
+   "id": "DiscoveryShowcase.ru",
+   "nom": "Discovery Showcase",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "IDXtra.ru",
+   "nom": "ID Xtra",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "INVESTIGATION DISCOVERY XTRA"
+   ]
+  },
+  {
+   "id": "LoveNature.ru",
+   "nom": "Love Nature",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.ru",
+   "nom": "Euronews",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.ru",
+   "nom": "France 24",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.ru",
+   "nom": "TV5 Monde",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FX.ru",
+   "nom": "FX",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBN.ru",
+   "nom": "TBN",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "OutdoorChannel.ru",
+   "nom": "Outdoor Channel",
+   "categorie": "Russie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "365Dney.ru",
+   "nom": "365 Dney",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "365 DENI",
+    "365 DNEI",
+    "365 ДНЕЙ",
+    "365 DNEI TV"
+   ]
+  },
+  {
+   "id": "8Kanal.ru",
+   "nom": "8 Kanal",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "A1.ru",
+   "nom": "A1",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "A1 TV"
+   ]
+  },
+  {
+   "id": "A2.ru",
+   "nom": "A2",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "A2 TV"
+   ]
+  },
+  {
+   "id": "Che.ru",
+   "nom": "Che!",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ЧЕ!"
+   ]
+  },
+  {
+   "id": "CurrentTime.ru",
+   "nom": "Current Time",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Настоящее Время",
+    "Current Time TV",
+    "TOCURRENTTIME",
+    "NASTOYASHCHEYE VREMYA"
+   ]
+  },
+  {
+   "id": "DangeTV.ru",
+   "nom": "Dange TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DANGE"
+   ]
+  },
+  {
+   "id": "Eda.ru",
+   "nom": "Eda",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ЕДА"
+   ]
+  },
+  {
+   "id": "FeniksPlusKino.ru",
+   "nom": "Feniks+ Kino",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Feniks Kino",
+    "ФЕНИКС КИНО"
+   ]
+  },
+  {
+   "id": "FirstMusicChannel.ru",
+   "nom": "First Music Channel",
+   "categorie": "Russie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FIRST MUSIC CHANNEL 1BY",
+    "FIRST MUSIC CHANNEL (MUZIEK WIT-RUSLAND)"
+   ]
+  },
+  {
+   "id": "Glazella.ru",
+   "nom": "Glazella",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GroznyTV.ru",
+   "nom": "Grozny TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GROZNY"
+   ]
+  },
+  {
+   "id": "HitTV.ru",
+   "nom": "Hit TV",
+   "categorie": "Russie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HIT"
+   ]
+  },
+  {
+   "id": "IlluzionPlus.ru",
+   "nom": "Illuzion+",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ILLUZION PLUS",
+    "Illiuzion"
+   ]
+  },
+  {
+   "id": "JiviTV.ru",
+   "nom": "Jivi TV",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kinopokaz2.ru",
+   "nom": "Kinopokaz 2",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "FILM SHOWING 2",
+    "КИНОПОКАЗ 2"
+   ]
+  },
+  {
+   "id": "LyubimoeKino.ru",
+   "nom": "Lyubimoe Kino",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "LUBIMOE KINO",
+    "LYUBIMOYE KINO"
+   ]
+  },
+  {
+   "id": "M1Global.ru",
+   "nom": "M-1 Global",
+   "categorie": "Russie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MatchNashSport.ru",
+   "nom": "Match! Nash Sport",
+   "categorie": "Russie › Sport",
+   "bouquet": "match"
+  },
+  {
+   "id": "Morskoy.ru",
+   "nom": "Morskoy",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MORSKOI"
+   ]
+  },
+  {
+   "id": "Mosfilm.ru",
+   "nom": "Mosfilm",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "NST.ru",
+   "nom": "NST",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "НСТ",
+    "NST TV"
+   ]
+  },
+  {
+   "id": "TVTsentr.ru",
+   "nom": "TV Tsentr",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVC",
+    "ТВЦ"
+   ]
+  },
+  {
+   "id": "O.ru",
+   "nom": "O!",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BEELINE О!"
+   ]
+  },
+  {
+   "id": "OkeanTV.ru",
+   "nom": "Okean TV",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PervyyObrazovatelnyy.ru",
+   "nom": "Pervyy Obrazovatelnyy",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "PERVIY OBRAZOVATELNIY"
+   ]
+  },
+  {
+   "id": "RusskayaKomediya.ru",
+   "nom": "Russkaya Komediya",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "RUSSKAYA KOMEDIA",
+    "RUSSKAYA КОМЕДИЯ",
+    "РУССКАЯ КОМЕДИЯ"
+   ]
+  },
+  {
+   "id": "SonyEntertainmentTelevision.ru",
+   "nom": "Sony Entertainment Television",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SET"
+   ]
+  },
+  {
+   "id": "Style.ru",
+   "nom": "Style",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Super.ru",
+   "nom": "Super",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Yu.ru",
+   "nom": "Yu",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "U"
+   ]
+  },
+  {
+   "id": "BoxTV.ru",
+   "nom": "Box TV",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kamedi.ru",
+   "nom": "Kamedi",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kinopokaz1.ru",
+   "nom": "Kinopokaz 1",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kuban24Orbita.ru",
+   "nom": "Kuban 24 Orbita",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Magnat.ru",
+   "nom": "Magnat",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BEELINE МАГНАТ"
+   ]
+  },
+  {
+   "id": "Millet.ru",
+   "nom": "Millet",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mtv.ru",
+   "nom": "Mtv Россия",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicBoxGold.ru",
+   "nom": "MusicBox Gold",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NashKinoroman.ru",
+   "nom": "Nash Kinoroman",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "NASHE KINOROMAN"
+   ]
+  },
+  {
+   "id": "NTVStyle.ru",
+   "nom": "NTV Style",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Suspense.ru",
+   "nom": "Suspense",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "UDAR.ru",
+   "nom": "UDAR",
+   "categorie": "Russie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "VostokTV.ru",
+   "nom": "Vostok TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MIRBASKETBOLA.ru",
+   "nom": "Мир Баскетбола",
+   "categorie": "Russie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVSTIL.ru",
+   "nom": "НТВ Стиль",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTV Stil"
+   ]
+  },
+  {
+   "id": "START.ru",
+   "nom": "Старт",
+   "categorie": "Russie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FUTBOL.ru",
+   "nom": "Футбол",
+   "categorie": "Russie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "3603.ru",
+   "nom": "360°",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТЕЛЕКАНАЛ 360"
+   ]
+  },
+  {
+   "id": "360PODMOSKOVE.ru",
+   "nom": "360 Подмосковье",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "360 PODMOSKOVIE"
+   ]
+  },
+  {
+   "id": "C1.ru",
+   "nom": "C1 Сургут",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "C1 (Surgut)",
+    "С1 (Surgut)",
+    "С1 (СУРГУТ)"
+   ]
+  },
+  {
+   "id": "DOZhD.ru",
+   "nom": "Дождь",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "DOGHDY",
+    "DOJD"
+   ]
+  },
+  {
+   "id": "EgoistTV.ru",
+   "nom": "Egoist TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FenixPlus.ru",
+   "nom": "Fenix+ Кино",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "FENIX+ KINO"
+   ]
+  },
+  {
+   "id": "GameShow.ru",
+   "nom": "Game Show",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HDL.ru",
+   "nom": "HDL",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorseWorld.ru",
+   "nom": "Horse World",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IshmaelTV.ru",
+   "nom": "Ishmael TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JaraTV.ru",
+   "nom": "Jara TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JARA HD"
+   ]
+  },
+  {
+   "id": "KhUZURTV.ru",
+   "nom": "Хузур ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Khuzur TV"
+   ]
+  },
+  {
+   "id": "KITAITV.ru",
+   "nom": "Китай ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kitai TV"
+   ]
+  },
+  {
+   "id": "MooseUnion.ru",
+   "nom": "Moose Union",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "O2TV.ru",
+   "nom": "O2TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKKOChEMPIONAT.ru",
+   "nom": "Окко Чемпионат",
+   "categorie": "Russie › Sport",
+   "bouquet": "okko",
+   "alias": [
+    "OKKO ЧЕМПИОНАТ"
+   ]
+  },
+  {
+   "id": "PERVYIAVTOMOBILNYI.ru",
+   "nom": "Первый Автомобильный",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "PERVIY AVTOMOBILNIY",
+    "FIRST AUTOMOBILE UKR",
+    "ПЕРВЫЙ АВТОМОБИЛЬНЫЙ УКР",
+    "1 Auto",
+    "1авто UA"
+   ]
+  },
+  {
+   "id": "PERVYIKANALEVROPA.ru",
+   "nom": "Первый канал Европа",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PERVIY KANAL EUROPE",
+    "ПЕРВЫЙ КАНПЛ ЕВРОПА",
+    "ПЕРВЫЙ ЕВPОПA"
+   ]
+  },
+  {
+   "id": "PERVYIOBRAZOVATELNYI.ru",
+   "nom": "Первый образовательный",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "PERVYY OBRAZOVETELNYNYY",
+    "FIRST EDUCATIONAL"
+   ]
+  },
+  {
+   "id": "PRO.ru",
+   "nom": "PRO Бизнес",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "PRO Biznes"
+   ]
+  },
+  {
+   "id": "PSIKhOLOGIYa21.ru",
+   "nom": "Психология 21",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "PSIHOLOGIA 21",
+    "PSIKHOLOGIYA 21"
+   ]
+  },
+  {
+   "id": "SetantaSports1.ru",
+   "nom": "Setanta Sports 1",
+   "categorie": "Russie › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SchELKOVSKOETV.ru",
+   "nom": "Щёлковское ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Shchelkovo TV"
+   ]
+  },
+  {
+   "id": "TKRRYaZAN.ru",
+   "nom": "ТКР Рязань",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TKR Ryazan",
+    "TCR (Ryazan)"
+   ]
+  },
+  {
+   "id": "ThreeAngels.ru",
+   "nom": "Three Angels",
+   "categorie": "Russie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ULTO.ru",
+   "nom": "Ульто",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ULTO"
+   ]
+  },
+  {
+   "id": "ZooTV.ru",
+   "nom": "Zoo TV",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "KUKhNYaTV.ru",
+   "nom": "Кухня ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "КУХНЯ TB",
+    "KITCHEN TV"
+   ]
+  },
+  {
+   "id": "NANOTV.ru",
+   "nom": "Нано ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NAUKA20.ru",
+   "nom": "Наука 2.0",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "SCIENCE 2.0 (НАУКА 2.0)",
+    "THE SCIENCE 2.0"
+   ]
+  },
+  {
+   "id": "OTR2.ru",
+   "nom": "ОТР",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RUSSKIIKhIT.ru",
+   "nom": "Русский хит",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTM.ru",
+   "nom": "НТМ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NТМ"
+   ]
+  },
+  {
+   "id": "T242.ru",
+   "nom": "Т24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBN2.ru",
+   "nom": "ТБН",
+   "categorie": "Russie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TOChKATV.ru",
+   "nom": "Точка ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТОЧКА TB"
+   ]
+  },
+  {
+   "id": "YuTV.ru",
+   "nom": "Ю ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV2.ru",
+   "nom": "МТВ",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioHitTV.ru",
+   "nom": "Radio Hit TV",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CheTV.ru",
+   "nom": "Che TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BELARUS24.ru",
+   "nom": "Беларусь 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRO.ru",
+   "nom": "ТРО",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "1HD.ru",
+   "nom": "1HD",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.ru",
+   "nom": "CCTV-4",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OTV.ru",
+   "nom": "OTV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.ru",
+   "nom": "FOX",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTV.ru",
+   "nom": "UTV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARTE.ru",
+   "nom": "ARTE",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KissTV.ru",
+   "nom": "Kiss TV",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal5.ru",
+   "nom": "Kanal 5",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8.ru",
+   "nom": "TV8",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "8TV.ru",
+   "nom": "8 TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IuTV.ru",
+   "nom": "Iu TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IU"
+   ]
+  },
+  {
+   "id": "KaleidoskopTV.ru",
+   "nom": "Kaleidoskop TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMATV.ru",
+   "nom": "MMA TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PiatyiKanal.ru",
+   "nom": "Piatyi Kanal",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TimelessDiziChannel.ru",
+   "nom": "Timeless Dizi Channel",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tvts.ru",
+   "nom": "Tvts",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVFootball3.ru",
+   "nom": "NTV Football 3",
+   "categorie": "Russie › Sport",
+   "bouquet": "ntv-plus"
+  },
+  {
+   "id": "NTVFootball2.ru",
+   "nom": "NTV Football 2",
+   "categorie": "Russie › Sport",
+   "bouquet": "ntv-plus"
+  },
+  {
+   "id": "EuronewsRussian.ru",
+   "nom": "Euronews Russian",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "TOEURONEWSRUSSIAN"
+   ]
+  },
+  {
+   "id": "DanceTV.ru",
+   "nom": "Dance TV",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TELEKOMPANIYaNTV.ru",
+   "nom": "Телекомпания НТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTsENTRMOSKVA.ru",
+   "nom": "ТВ Центр - Москва",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MATChTV.ru",
+   "nom": "Матч ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV.ru",
+   "nom": "ММА-TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheExplorers.ru",
+   "nom": "The Explorers",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Romance.ru",
+   "nom": "Romance",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChinaTV.ru",
+   "nom": "China TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BY.ru",
+   "nom": "СТВ BY",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BluesTV.ru",
+   "nom": "BluesTV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaTV.ru",
+   "nom": "ArenaTV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VijuPlusSport.ru",
+   "nom": "Viju Plus Sport",
+   "categorie": "Russie › Sport",
+   "bouquet": "viju"
+  },
+  {
+   "id": "Hype2.ru",
+   "nom": "Hype 2",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HypeTV.ru",
+   "nom": "Hype TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KuraiTV.ru",
+   "nom": "Kurai TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTAmerica.ru",
+   "nom": "RT America",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleklub.ru",
+   "nom": "Teleklub",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVFootball1.ru",
+   "nom": "NTV Football 1",
+   "categorie": "Russie › Sport",
+   "bouquet": "ntv-plus"
+  },
+  {
+   "id": "NTVPlusSports.ru",
+   "nom": "NTV+ Sports",
+   "categorie": "Russie › Sport",
+   "bouquet": "ntv-plus"
+  },
+  {
+   "id": "NEWSTV.ru",
+   "nom": "NEWSTV",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NEWS.ru",
+   "nom": "NEWS",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewChannel.ru",
+   "nom": "New Channel",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KronehitTV.ru",
+   "nom": "Kronehit TV",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Info24.ru",
+   "nom": "Info 24",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CityTVchannel.ru",
+   "nom": "City TV channel",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "STVBaikal.ru",
+   "nom": "STV-Baikal",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STV-Baikal (Ulan-Ude)"
+   ]
+  },
+  {
+   "id": "NorthTV.ru",
+   "nom": "North TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HereisaTV.ru",
+   "nom": "Here is a TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Food.ru",
+   "nom": "Food",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DetektivTV.ru",
+   "nom": "Detektiv.TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTEnglish.ru",
+   "nom": "RT English",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KidsMiniTV.ru",
+   "nom": "Kids Mini TV",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CemodanTV.ru",
+   "nom": "Cemodan TV",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsharqNews.ru",
+   "nom": "Asharq News",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCWorldNewsEurope.ru",
+   "nom": "BBC World News Europe",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SvobodaNews.ru",
+   "nom": "Svoboda News",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DWRussian.ru",
+   "nom": "DW Russian",
+   "categorie": "Russie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KANAL78SANKTPETERBURG.ru",
+   "nom": "Канал 78 Санкт Петербург",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Double.ru",
+   "nom": "НТВ Double",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KaleydoskopTV.ru",
+   "nom": "Kaleydoskop TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColbTV.ru",
+   "nom": "Colb TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eqtv.ru",
+   "nom": "Eqtv",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BOGBlagtv.ru",
+   "nom": "BOG Blagtv",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTINT.ru",
+   "nom": "TNT INT",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneChannel.ru",
+   "nom": "One Channel",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVPravo.ru",
+   "nom": "NTV Pravo",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RtviNasheKino.ru",
+   "nom": "Rtvi Nashe Kino",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "VoprosiIOtveti.ru",
+   "nom": "Voprosi I Otveti",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TELEKAFETV.ru",
+   "nom": "Телекафе ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PSIKhOLOGIYaTV.ru",
+   "nom": "Психология ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PSIHOLOGIA",
+    "PSIKHOLOGIIA"
+   ]
+  },
+  {
+   "id": "PRODVIZhENIETV.ru",
+   "nom": "Продвижение ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EGOISTTV.ru",
+   "nom": "Эгоист ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DOZhDTV.ru",
+   "nom": "Дождь ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTMUZYKATV.ru",
+   "nom": "ТНТ Музыка ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MOYaPLANETATV.ru",
+   "nom": "МОЯ Планета ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DOMAShNIEZhIVOTNYETV.ru",
+   "nom": "Домашние Животные ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZOOPARKTV.ru",
+   "nom": "Зоопарк ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ORUZhIETV.ru",
+   "nom": "Оружие ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NSTTV.ru",
+   "nom": "НСТ ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZhIVITV.ru",
+   "nom": "Живи ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ILLYuZIONPLYuSTV.ru",
+   "nom": "Иллюзион Плюс ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GLAZAMITURISTATV.ru",
+   "nom": "Глазами Туриста ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKhOTAIRYBALKATV.ru",
+   "nom": "Охота И Рыбалка ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UNIKUMTV.ru",
+   "nom": "Уникум ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UNICUM TV",
+    "УНИКУМ MIR"
+   ]
+  },
+  {
+   "id": "STRANATV.ru",
+   "nom": "Страна ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KAPITANFANTASTIKATV.ru",
+   "nom": "Капитан Фантастика ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MULTIMUZYKATV.ru",
+   "nom": "Мульт И Музыка ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MIRBASKETBOLATV.ru",
+   "nom": "МИР Баскетбола ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KKhLTV.ru",
+   "nom": "КХЛ ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "КХЛ TB"
+   ]
+  },
+  {
+   "id": "tchTV.ru",
+   "nom": "Маtch TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MATChNAShSPORTTV.ru",
+   "nom": "Матч НАШ Спорт ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DOKTORTV.ru",
+   "nom": "Доктор ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BOBERTV.ru",
+   "nom": "Бобер ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOSTALGIYaTV.ru",
+   "nom": "Ностальгия ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhITTV.ru",
+   "nom": "ХИТ ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShOKIRUYuSchEETV.ru",
+   "nom": "Шокирующее ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SINEMATV.ru",
+   "nom": "Синема ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NAShEKRUTOETV.ru",
+   "nom": "Наше Крутое ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KOMEDIYaTV.ru",
+   "nom": "Комедия ТВ",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FreedomTV.ru",
+   "nom": "Freedom TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FREEDOM"
+   ]
+  },
+  {
+   "id": "WeaponsTV.ru",
+   "nom": "Weapons TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CricTV.ru",
+   "nom": "Cric TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CountryLifeTV.ru",
+   "nom": "Country Life TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PetsTV.ru",
+   "nom": "Pets TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PsychologyTV.ru",
+   "nom": "Psychology TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PromotionTV.ru",
+   "nom": "Promotion TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "5Channel.ru",
+   "nom": "5 Channel",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CountryTV.ru",
+   "nom": "Country TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonAndMusicTV.ru",
+   "nom": "Cartoon And Music TV",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaptainFantasticTV.ru",
+   "nom": "Captain Fantastic TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisitingSkazkaTV.ru",
+   "nom": "Visiting Skazka TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShockingTV.ru",
+   "nom": "Shocking TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PhoenixCinema.ru",
+   "nom": "Phoenix Cinema",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemaTV.ru",
+   "nom": "Cinema TV",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Cinema"
+   ]
+  },
+  {
+   "id": "ActionCinema.ru",
+   "nom": "Action Cinema",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "OURNativeCinema.ru",
+   "nom": "OUR Native Cinema",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "OURNewCinema.ru",
+   "nom": "OUR New Cinema",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "OURCoolTV.ru",
+   "nom": "OUR Cool TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MENSCinema.ru",
+   "nom": "MEN'S Cinema",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyTV.ru",
+   "nom": "Comedy TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmComedyTV.ru",
+   "nom": "Film Comedy TV",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dokubox.ru",
+   "nom": "Dokubox",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RtviOURFilm.ru",
+   "nom": "Rtvi OUR Film",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "MatchOURSportTV.ru",
+   "nom": "Match OUR Sport TV",
+   "categorie": "Russie › Sport",
+   "bouquet": "match"
+  },
+  {
+   "id": "MatchFighterTV.ru",
+   "nom": "Match Fighter TV",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "match"
+  },
+  {
+   "id": "FirstChannelEurope.ru",
+   "nom": "First Channel Europe",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Premiere.ru",
+   "nom": "Premiere",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "MOVIE PREMIERES"
+   ]
+  },
+  {
+   "id": "Amedia.ru",
+   "nom": "Amedia",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "amedia"
+  },
+  {
+   "id": "AmediaHomeofHBO1.ru",
+   "nom": "Amedia Home of HBO 1",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "amedia",
+   "alias": [
+    "A HOME OF HBO 1",
+    "Amedia Home Of HBO"
+   ]
+  },
+  {
+   "id": "AmediaHomeofHBO2.ru",
+   "nom": "Amedia Home of HBO 2",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "amedia",
+   "alias": [
+    "A HOME OF HBO 2"
+   ]
+  },
+  {
+   "id": "Pravo.ru",
+   "nom": "Pravo",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PRAVO TV",
+    "ПРАВО PRAVO"
+   ]
+  },
+  {
+   "id": "MGM.ru",
+   "nom": "MGM",
+   "categorie": "Russie › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fan.ru",
+   "nom": "Fan",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FAN TV"
+   ]
+  },
+  {
+   "id": "LuxuryWorld.ru",
+   "nom": "Luxury World",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "LUXURI WORLD"
+   ]
+  },
+  {
+   "id": "OurSiberia.ru",
+   "nom": "Our Siberia",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "OUR SIBERIA |RU|"
+   ]
+  },
+  {
+   "id": "BoxeTB.ru",
+   "nom": "Boxe TB",
+   "categorie": "Russie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BCU.ru",
+   "nom": "BCU",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Red.ru",
+   "nom": ".red",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BEELINE .RED"
+   ]
+  },
+  {
+   "id": "BrodiloTV.ru",
+   "nom": "Brodilo TV",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Brodilo"
+   ]
+  },
+  {
+   "id": "KidZoneMax.ru",
+   "nom": "KidZone Max",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "KIDZONE MAX TV"
+   ]
+  },
+  {
+   "id": "OneMusic.ru",
+   "nom": "One Music",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "OstWest24.ru",
+   "nom": "OstWest 24",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "OST/West 24 UA",
+    "OstWest UA"
+   ]
+  },
+  {
+   "id": "TV1000WorldKino.ru",
+   "nom": "TV1000 World Kino",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "viju",
+   "alias": [
+    "TV1000 World"
+   ]
+  },
+  {
+   "id": "Arktika24.ru",
+   "nom": "Арктика 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARCTIC 24"
+   ]
+  },
+  {
+   "id": "Futbol1.ru",
+   "nom": "Футбол 1",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FUTBOL 1 HD"
+   ]
+  },
+  {
+   "id": "Futbol2.ru",
+   "nom": "Футбол 2",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FUTBOL 2 HD"
+   ]
+  },
+  {
+   "id": "YugraTravel.ru",
+   "nom": "Югра Travel",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "UGRA TRAVEL"
+   ]
+  },
+  {
+   "id": "360Novosti.ru",
+   "nom": "360 Новости",
+   "categorie": "Russie › Info",
+   "bouquet": "general",
+   "alias": [
+    "360 NOVOSTI"
+   ]
+  },
+  {
+   "id": "PyatyyKanalInternational.ru",
+   "nom": "Пятый канал International",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "5 INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "7Kanal.ru",
+   "nom": "7 канал",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "7 KANAL"
+   ]
+  },
+  {
+   "id": "Astrakhan24.ru",
+   "nom": "Астрахань 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Astrakhan 24"
+   ]
+  },
+  {
+   "id": "BRIDGEShlyager.ru",
+   "nom": "BRIDGE Шлягер",
+   "categorie": "Russie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BRIDGE SLIAHIER"
+   ]
+  },
+  {
+   "id": "STSBaltic.ru",
+   "nom": "СТС Baltic",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CTC BALTIC"
+   ]
+  },
+  {
+   "id": "DomKinoInternational.ru",
+   "nom": "Дом кино International",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DOM KINO INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "PervyyMuzykalnyy.ru",
+   "nom": "Первый музыкальный",
+   "categorie": "Russie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FIRST MUSICAL",
+    "Music First"
+   ]
+  },
+  {
+   "id": "Kinoklub.ru",
+   "nom": "Киноклуб",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Kino Klub"
+   ]
+  },
+  {
+   "id": "KinoPlyus.ru",
+   "nom": "Кино Плюс",
+   "categorie": "Russie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Kino Plus"
+   ]
+  },
+  {
+   "id": "LenTV24.ru",
+   "nom": "ЛенТВ24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LEN 24"
+   ]
+  },
+  {
+   "id": "Muzhskoy.ru",
+   "nom": "Мужской",
+   "categorie": "Russie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MUZHSKOI"
+   ]
+  },
+  {
+   "id": "NashFutbol.ru",
+   "nom": "Наш Футбол",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Nashe Fotabal"
+   ]
+  },
+  {
+   "id": "NovyyMir.ru",
+   "nom": "Новый мир",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Noviy Mir"
+   ]
+  },
+  {
+   "id": "NTK.ru",
+   "nom": "НТК",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTK"
+   ]
+  },
+  {
+   "id": "PervyyMeteo.ru",
+   "nom": "Первый Метео",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Perviy Meteo"
+   ]
+  },
+  {
+   "id": "PervyyVegetarianskiy.ru",
+   "nom": "Первый вегетарианский",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Perviy Vegetarianskiy"
+   ]
+  },
+  {
+   "id": "PervyyKanalPlus1.ru",
+   "nom": "Первый канал +1",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PERVY +1"
+   ]
+  },
+  {
+   "id": "Guberniya33.ru",
+   "nom": "Губерния 33",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Province",
+    "Province 33"
+   ]
+  },
+  {
+   "id": "RENTVInternational.ru",
+   "nom": "РЕН ТВ International",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "REN INTERNATIONAL."
+   ]
+  },
+  {
+   "id": "RusskiyEkstrim.ru",
+   "nom": "Русский экстрим",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "RUSSKIY EXTREME"
+   ]
+  },
+  {
+   "id": "Sapfir.ru",
+   "nom": "Сапфир",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAPFIR HD"
+   ]
+  },
+  {
+   "id": "Istoriya2.ru",
+   "nom": "История 2",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "STORY 2"
+   ]
+  },
+  {
+   "id": "TVK.ru",
+   "nom": "ТВК",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TBK"
+   ]
+  },
+  {
+   "id": "TMVRU.ru",
+   "nom": "ТМВ RU",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BEELINE TMB RU ТВОИ МИР ВОСТОК"
+   ]
+  },
+  {
+   "id": "TNT2.ru",
+   "nom": "ТНТ 2",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TNT 2"
+   ]
+  },
+  {
+   "id": "TNTPlus7.ru",
+   "nom": "ТНТ +7",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TNT 7"
+   ]
+  },
+  {
+   "id": "DokuBoks.ru",
+   "nom": "ДокуБокс",
+   "categorie": "Russie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "LyaMinor.ru",
+   "nom": "Ля-минор",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MirBelogorya.ru",
+   "nom": "Мир Белогорья",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Мир белгородья"
+   ]
+  },
+  {
+   "id": "Muzyka1International.ru",
+   "nom": "Музыка 1 International",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "My.ru",
+   "nom": "Мы",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BEELINE МЫ"
+   ]
+  },
+  {
+   "id": "Nik.ru",
+   "nom": "Ник",
+   "categorie": "Russie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BEELINE НИК"
+   ]
+  },
+  {
+   "id": "PervyyKanalPlus2.ru",
+   "nom": "Первый канал +2",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПЕРВЫЙ +2"
+   ]
+  },
+  {
+   "id": "PervyyKanalPlus6.ru",
+   "nom": "Первый канал +6",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПЕРВЫЙ +6"
+   ]
+  },
+  {
+   "id": "PervyyKanalPlus4.ru",
+   "nom": "Первый канал +4",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ПЕРВЫЙ HD +4"
+   ]
+  },
+  {
+   "id": "TV3Plus2.ru",
+   "nom": "ТВ-3 +2",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Plus4.ru",
+   "nom": "ТВ-3 +4",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Plus7.ru",
+   "nom": "ТВ-3 +7",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVR24.ru",
+   "nom": "ТВР 24",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ТВР 24 (Сергиев Посад)"
+   ]
+  },
+  {
+   "id": "Udar.ru",
+   "nom": "Удар",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "BEELINE УДАР"
+   ]
+  },
+  {
+   "id": "AstrakhanRuSport.ru",
+   "nom": "Astrakhan Ru Sport",
+   "categorie": "Russie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "АСТРАХАНЬRUSPORT"
+   ]
+  },
+  {
+   "id": "MusicBoxDance.ru",
+   "nom": "Music Box Dance",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicBoxHits.ru",
+   "nom": "Music Box Hits",
+   "categorie": "Russie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MirPlus3.ru",
+   "nom": "Мир +3",
+   "categorie": "Russie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KZ PEACE +3",
+    "PEACE +3 KZ"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "TNTPlus7h.ru",
+   "parent": "TNT.ru",
+   "nom": "TNT (+7 h)",
+   "alias": [
+    "TNT +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVPlus2h.ru",
+   "parent": "NTV.ru",
+   "nom": "NTV (+2 h)",
+   "alias": [
+    "NTV+ 2 HD",
+    "НТВ +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel5Plus7h.ru",
+   "parent": "Channel5.ru",
+   "nom": "Channel 5 (+7 h)",
+   "alias": [
+    "ПЯТЫЙ КАНАЛ +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel5Plus4h.ru",
+   "parent": "Channel5.ru",
+   "nom": "Channel 5 (+4 h)",
+   "alias": [
+    "ПЯТЫЙ КАНАЛ +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel5Plus2h.ru",
+   "parent": "Channel5.ru",
+   "nom": "Channel 5 (+2 h)",
+   "alias": [
+    "ПЯТЫЙ КАНАЛ +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "DomashniyPlus7h.ru",
+   "parent": "Domashniy.ru",
+   "nom": "Domashniy (+7 h)",
+   "alias": [
+    "ДОМАШНИЙ +7",
+    "DOMASHNIY +7",
+    "HOME +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "DomashniyPlus4h.ru",
+   "parent": "Domashniy.ru",
+   "nom": "Domashniy (+4 h)",
+   "alias": [
+    "ДОМАШНИЙ +4",
+    "DOMASHNIY+ 4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "DomashniyPlus2h.ru",
+   "parent": "Domashniy.ru",
+   "nom": "Domashniy (+2 h)",
+   "alias": [
+    "ДОМАШНИЙ +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "MirPlus7h.ru",
+   "parent": "Mir.ru",
+   "nom": "Mir (+7 h)",
+   "alias": [
+    "МИР +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "MirPlus4h.ru",
+   "parent": "Mir.ru",
+   "nom": "Mir (+4 h)",
+   "alias": [
+    "МИР +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "MirPlus2h.ru",
+   "parent": "Mir.ru",
+   "nom": "Mir (+2 h)",
+   "alias": [
+    "МИР +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ZvezdaPlus7h.ru",
+   "parent": "Zvezda.ru",
+   "nom": "Zvezda (+7 h)",
+   "alias": [
+    "ЗВЕЗДА +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ZvezdaPlus4h.ru",
+   "parent": "Zvezda.ru",
+   "nom": "Zvezda (+4 h)",
+   "alias": [
+    "ЗВЕЗДА +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ZvezdaPlus2h.ru",
+   "parent": "Zvezda.ru",
+   "nom": "Zvezda (+2 h)",
+   "alias": [
+    "ЗВЕЗДА +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTsentrPlus7h.ru",
+   "parent": "TVTsentr.ru",
+   "nom": "TV Tsentr (+7 h)",
+   "alias": [
+    "ТВЦ +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTsentrPlus4h.ru",
+   "parent": "TVTsentr.ru",
+   "nom": "TV Tsentr (+4 h)",
+   "alias": [
+    "ТВЦ +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTsentrPlus2h.ru",
+   "parent": "TVTsentr.ru",
+   "nom": "TV Tsentr (+2 h)",
+   "alias": [
+    "ТВЦ +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TNT4Plus7h.ru",
+   "parent": "TNT4.ru",
+   "nom": "TNT4 (+7 h)",
+   "alias": [
+    "ТНТ4 +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TNT4Plus4h.ru",
+   "parent": "TNT4.ru",
+   "nom": "TNT4 (+4 h)",
+   "alias": [
+    "ТНТ4 +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TNT4Plus2h.ru",
+   "parent": "TNT4.ru",
+   "nom": "TNT4 (+2 h)",
+   "alias": [
+    "ТНТ4 +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTPlus4h.ru",
+   "parent": "TNT.ru",
+   "nom": "TNT (+4 h)",
+   "alias": [
+    "ТНТ +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTPlus2h.ru",
+   "parent": "TNT.ru",
+   "nom": "TNT (+2 h)",
+   "alias": [
+    "ТНТ +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "STSPlus7h.ru",
+   "parent": "STS.ru",
+   "nom": "STS (+7 h)",
+   "alias": [
+    "СТС +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "STSPlus4h.ru",
+   "parent": "STS.ru",
+   "nom": "STS (+4 h)",
+   "alias": [
+    "СТС +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "STSPlus2h.ru",
+   "parent": "STS.ru",
+   "nom": "STS (+2 h)",
+   "alias": [
+    "СТС +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVPlus7h.ru",
+   "parent": "NTV.ru",
+   "nom": "NTV (+7 h)",
+   "alias": [
+    "НТВ +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVPlus4h.ru",
+   "parent": "NTV.ru",
+   "nom": "NTV (+4 h)",
+   "alias": [
+    "НТВ +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "RenTVPlus7h.ru",
+   "parent": "RenTV.ru",
+   "nom": "Ren TV (+7 h)",
+   "alias": [
+    "РЕН ТВ +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "RenTVPlus2h.ru",
+   "parent": "RenTV.ru",
+   "nom": "Ren TV (+2 h)",
+   "alias": [
+    "РЕН ТВ +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "FridayPlus7h.ru",
+   "parent": "Friday.ru",
+   "nom": "Friday! (+7 h)",
+   "alias": [
+    "ПЯТНИЦА! +7"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "FridayPlus4h.ru",
+   "parent": "Friday.ru",
+   "nom": "Friday! (+4 h)",
+   "alias": [
+    "ПЯТНИЦА! +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "FridayPlus2h.ru",
+   "parent": "Friday.ru",
+   "nom": "Friday! (+2 h)",
+   "alias": [
+    "ПЯТНИЦА! +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Rossiya1Plus6h.ru",
+   "parent": "Rossiya1.ru",
+   "nom": "Rossiya 1 (+6 h)",
+   "alias": [
+    "РОССИЯ 1 +6"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Rossiya1Plus4h.ru",
+   "parent": "Rossiya1.ru",
+   "nom": "Rossiya 1 (+4 h)",
+   "alias": [
+    "РОССИЯ 1 +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Rossiya1Plus2h.ru",
+   "parent": "Rossiya1.ru",
+   "nom": "Rossiya 1 (+2 h)",
+   "alias": [
+    "РОССИЯ 1 +2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "RenTVPlus4h.ru",
+   "parent": "RenTV.ru",
+   "nom": "Ren TV (+4 h)",
+   "alias": [
+    "РЕН ТВ +4"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Home4KPlus7h.ru",
+   "parent": "Home4K.ru",
+   "nom": "Home 4K (+7 h)",
+   "alias": [],
+   "bouquet": "general"
+  }
+ ]
+}

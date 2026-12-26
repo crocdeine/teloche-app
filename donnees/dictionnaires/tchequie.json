@@ -1,0 +1,1909 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CZ",
+ "nom": "Tchéquie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Tchéquie, Wikipédia)"
+ ],
+ "explication": "Chaînes de Tchéquie (et chaînes slovaques reçues dans les mêmes listes) : ČT, Nova, Prima, Barrandov, JOJ, Markíza. Une ligne est cherchée ici quand le pays de sa liste est la Tchéquie (« CZ| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "oneplay",
+   "nom": "Oneplay Sport"
+  },
+  {
+   "id": "canalplus",
+   "nom": "Canal+"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "arena-sport",
+   "nom": "Arena Sport"
+  },
+  {
+   "id": "nova-sport",
+   "nom": "Nova Sport"
+  },
+  {
+   "id": "premier-sports",
+   "nom": "Premier Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "CT1.cz",
+   "nom": "ČT1",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CT1",
+    "CT 1",
+    "CT 1 PHA RAW SKY",
+    "SKY CT 1 PHA"
+   ]
+  },
+  {
+   "id": "CT2.cz",
+   "nom": "ČT2",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CT2",
+    "CT 2",
+    "CT 2 (Nova 2)"
+   ]
+  },
+  {
+   "id": "Nova.cz",
+   "nom": "Nova",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Nova"
+   ]
+  },
+  {
+   "id": "Nova2.cz",
+   "nom": "Nova 2",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Prima.cz",
+   "nom": "Prima",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Prima",
+    "Prima TV",
+    "PRIMA AD"
+   ]
+  },
+  {
+   "id": "PrimaCool.cz",
+   "nom": "Prima Cool",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prima COOL"
+   ]
+  },
+  {
+   "id": "PrimaLove.cz",
+   "nom": "Prima Love",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prima LOVE"
+   ]
+  },
+  {
+   "id": "PrimaZoom.cz",
+   "nom": "Prima Zoom",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prima ZOOM"
+   ]
+  },
+  {
+   "id": "PrimaMax.cz",
+   "nom": "Prima Max",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prima MAX"
+   ]
+  },
+  {
+   "id": "PrimaKrimi.cz",
+   "nom": "Prima Krimi",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaPlus.cz",
+   "nom": "Prima Plus",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prima+",
+    "PRIMA PLUS 1"
+   ]
+  },
+  {
+   "id": "Barrandov.cz",
+   "nom": "Barrandov",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Barrandov",
+    "BARRANDOV TV AD"
+   ]
+  },
+  {
+   "id": "BarrandovKrimi.cz",
+   "nom": "Barrandov Krimi",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinoBarrandov.cz",
+   "nom": "Kino Barrandov",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KINO BARRENDOV"
+   ]
+  },
+  {
+   "id": "JOJ.cz",
+   "nom": "JOJ",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV JOJ"
+   ]
+  },
+  {
+   "id": "JOJFamily.cz",
+   "nom": "JOJ Family",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOJPlus.cz",
+   "nom": "JOJ Plus",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV JOJ PLUS 1"
+   ]
+  },
+  {
+   "id": "JOJCinema.cz",
+   "nom": "JOJ Cinema",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Markiza.cz",
+   "nom": "Markíza",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Markiza",
+    "Markiza 1"
+   ]
+  },
+  {
+   "id": "Dajto.cz",
+   "nom": "Dajto",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Doma.cz",
+   "nom": "Doma",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Doma TV"
+   ]
+  },
+  {
+   "id": "TVNoe.cz",
+   "nom": "TV Noe",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CT24.cz",
+   "nom": "ČT24",
+   "categorie": "Tchéquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "CT24",
+    "CT 24",
+    "ČT 24 AD"
+   ]
+  },
+  {
+   "id": "CNNPrimaNews.cz",
+   "nom": "CNN Prima News",
+   "categorie": "Tchéquie › Info",
+   "bouquet": "general",
+   "alias": [
+    "NN PRIMA NEWS"
+   ]
+  },
+  {
+   "id": "CTSport.cz",
+   "nom": "ČT Sport",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "CT Sport",
+    "ČT SPORT AD",
+    "CT4 Sport",
+    "ČT SPORT LIVE"
+   ]
+  },
+  {
+   "id": "NovaSport1.cz",
+   "nom": "Nova Sport 1",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "nova-sport",
+   "alias": [
+    "NOVE SPORT 1"
+   ]
+  },
+  {
+   "id": "NovaSport2.cz",
+   "nom": "Nova Sport 2",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "nova-sport",
+   "alias": [
+    "NOVE SPORT 2"
+   ]
+  },
+  {
+   "id": "NovaSport3.cz",
+   "nom": "Nova Sport 3",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "nova-sport"
+  },
+  {
+   "id": "NovaSport4.cz",
+   "nom": "Nova Sport 4",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "nova-sport"
+  },
+  {
+   "id": "NovaSport5.cz",
+   "nom": "Nova Sport 5",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "nova-sport"
+  },
+  {
+   "id": "NovaSport6.cz",
+   "nom": "Nova Sport 6",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "nova-sport"
+  },
+  {
+   "id": "Sport1.cz",
+   "nom": "Sport1",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 1"
+   ]
+  },
+  {
+   "id": "Sport2.cz",
+   "nom": "Sport2",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 2"
+   ]
+  },
+  {
+   "id": "Sport5.cz",
+   "nom": "Sport5",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 5"
+   ]
+  },
+  {
+   "id": "ArenaSport1.cz",
+   "nom": "Arena Sport 1",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport2.cz",
+   "nom": "Arena Sport 2",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "NovaCinema.cz",
+   "nom": "Nova Cinema",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaAction.cz",
+   "nom": "Nova Action",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "NOVA ACTION AD"
+   ]
+  },
+  {
+   "id": "NovaGold.cz",
+   "nom": "Nova Gold",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CSFilm.cz",
+   "nom": "CS Film",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CSfilm",
+    "CS FILM+",
+    "CS FILM/CS MINI"
+   ]
+  },
+  {
+   "id": "CSMystery.cz",
+   "nom": "CS Mystery",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CSHistory.cz",
+   "nom": "CS History",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmEurope.cz",
+   "nom": "Film Europe",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmEuropePlus.cz",
+   "nom": "Film Europe+",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Film Europe Plus"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.cz",
+   "nom": "FilmBox Stars",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "CTDCTart.cz",
+   "nom": "ČT :D / ČT art",
+   "categorie": "Tchéquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CT D",
+    "CT Art",
+    "CT :D",
+    "CT D/ART",
+    "CT 1 D ART"
+   ]
+  },
+  {
+   "id": "Spektrum.cz",
+   "nom": "Spektrum",
+   "categorie": "Tchéquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Spekturm"
+   ]
+  },
+  {
+   "id": "TVPaprika.cz",
+   "nom": "TV Paprika",
+   "categorie": "Tchéquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Paprika"
+   ]
+  },
+  {
+   "id": "Senzi.cz",
+   "nom": "Senzi",
+   "categorie": "Tchéquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroMusicTV.cz",
+   "nom": "Retro Music TV",
+   "categorie": "Tchéquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Retro Music",
+    "Retro Music TV CZ"
+   ]
+  },
+  {
+   "id": "Ocko.cz",
+   "nom": "Óčko",
+   "categorie": "Tchéquie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Ocko",
+    "Óčko TV"
+   ]
+  },
+  {
+   "id": "HBO.cz",
+   "nom": "HBO",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1"
+   ]
+  },
+  {
+   "id": "HBO2.cz",
+   "nom": "HBO 2",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.cz",
+   "nom": "HBO 3",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.cz",
+   "nom": "Cinemax",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.cz",
+   "nom": "Cinemax 2",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.cz",
+   "nom": "AXN",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.cz",
+   "nom": "AXN Black",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.cz",
+   "nom": "AXN White",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.cz",
+   "nom": "AXN Spin",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.cz",
+   "nom": "AMC",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.cz",
+   "nom": "Epic Drama",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.cz",
+   "nom": "FilmBox",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.cz",
+   "nom": "FilmBox Premium",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.cz",
+   "nom": "FilmBox Extra",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.cz",
+   "nom": "FilmBox Family",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.cz",
+   "nom": "FilmBox Action",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "ViasatHistory.cz",
+   "nom": "Viasat History",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.cz",
+   "nom": "Viasat Explore",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.cz",
+   "nom": "Viasat Nature",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.cz",
+   "nom": "National Geographic",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.cz",
+   "nom": "Nat Geo Wild",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.cz",
+   "nom": "Discovery Channel",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.cz",
+   "nom": "Discovery Science",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.cz",
+   "nom": "Investigation Discovery",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "ID",
+    "ID FHD CZ"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.cz",
+   "nom": "Animal Planet",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.cz",
+   "nom": "TLC",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.cz",
+   "nom": "History",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.cz",
+   "nom": "History 2",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.cz",
+   "nom": "BBC Earth",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.cz",
+   "nom": "Travel Channel",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.cz",
+   "nom": "Food Network",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.cz",
+   "nom": "24Kitchen",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.cz",
+   "nom": "Da Vinci",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.cz",
+   "nom": "Fishing & Hunting",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting",
+    "Fishing And Huntig",
+    "Fishing And Hunting CZ"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.cz",
+   "nom": "Auto Motor Sport",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.cz",
+   "nom": "Golf Channel",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.cz",
+   "nom": "Eurosport 1",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.cz",
+   "nom": "Eurosport 2",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.cz",
+   "nom": "Cartoon Network",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CN HD"
+   ]
+  },
+  {
+   "id": "Cartoonito.cz",
+   "nom": "Cartoonito",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.cz",
+   "nom": "Boomerang",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BOMEERANG CZ"
+   ]
+  },
+  {
+   "id": "Nickelodeon.cz",
+   "nom": "Nickelodeon",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nickelodeon CZ"
+   ]
+  },
+  {
+   "id": "NickJr.cz",
+   "nom": "Nick Jr.",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.cz",
+   "nom": "Nicktoons",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.cz",
+   "nom": "Disney Channel",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY"
+   ]
+  },
+  {
+   "id": "DisneyJunior.cz",
+   "nom": "Disney Junior",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.cz",
+   "nom": "Minimax",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Minimax CZ"
+   ]
+  },
+  {
+   "id": "JimJam.cz",
+   "nom": "JimJam",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.cz",
+   "nom": "Baby TV",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.cz",
+   "nom": "MTV",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.cz",
+   "nom": "Comedy Central",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Prima Comedy Central"
+   ]
+  },
+  {
+   "id": "CBSReality.cz",
+   "nom": "CBS Reality",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.cz",
+   "nom": "E! Entertainment",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "Jednotka.cz",
+   "nom": "Jednotka",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STV1"
+   ]
+  },
+  {
+   "id": "Dvojka.cz",
+   "nom": "Dvojka",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STV2"
+   ]
+  },
+  {
+   "id": "TA3.cz",
+   "nom": "TA3",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarkizaInternational.cz",
+   "nom": "Markíza International",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Markiza International",
+    "Markiza Int",
+    "Marka International"
+   ]
+  },
+  {
+   "id": "MarkizaKrimi.cz",
+   "nom": "Markíza Krimi",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Markiza Krimi"
+   ]
+  },
+  {
+   "id": "NovaInternational.cz",
+   "nom": "Nova International",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOVA INT"
+   ]
+  },
+  {
+   "id": "NovaFun.cz",
+   "nom": "Nova Fun",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaLady.cz",
+   "nom": "Nova Lady",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOVA LADY AD"
+   ]
+  },
+  {
+   "id": "PrimaStar.cz",
+   "nom": "Prima Star",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaShow.cz",
+   "nom": "Prima Show",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WAU.cz",
+   "nom": "WAU",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Relax.cz",
+   "nom": "Relax",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Relax TV"
+   ]
+  },
+  {
+   "id": "Rebel.cz",
+   "nom": "Rebel",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rebel TV"
+   ]
+  },
+  {
+   "id": "RiK.cz",
+   "nom": "RiK",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RIK TV"
+   ]
+  },
+  {
+   "id": "LaLaTV.cz",
+   "nom": "LaLa TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOJko.cz",
+   "nom": "JOJko",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Jojko"
+   ]
+  },
+  {
+   "id": "JOJSport.cz",
+   "nom": "JOJ Sport",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8.cz",
+   "nom": "TV8",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MnamTV.cz",
+   "nom": "Mňam TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mnam TV"
+   ]
+  },
+  {
+   "id": "SlagrOriginal.cz",
+   "nom": "Šlágr Originál",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Slager Original",
+    "Šlágr TV",
+    "SLAGER TV"
+   ]
+  },
+  {
+   "id": "OckoExpres.cz",
+   "nom": "Óčko Expres",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ocko Expres"
+   ]
+  },
+  {
+   "id": "OckoStar.cz",
+   "nom": "Óčko Star",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ocko Star",
+    "Óčko Star TV"
+   ]
+  },
+  {
+   "id": "SpektrumHome.cz",
+   "nom": "Spektrum Home",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmPlus.cz",
+   "nom": "Film+",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusAction.cz",
+   "nom": "Canal+ Action",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport.cz",
+   "nom": "Canal+ Sport",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Sport 1"
+   ]
+  },
+  {
+   "id": "CanalPlusSport2.cz",
+   "nom": "Canal+ Sport 2",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport3.cz",
+   "nom": "Canal+ Sport 3",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport4.cz",
+   "nom": "Canal+ Sport 4",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport5.cz",
+   "nom": "Canal+ Sport 5",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport6.cz",
+   "nom": "Canal+ Sport 6",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport7.cz",
+   "nom": "Canal+ Sport 7",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport8.cz",
+   "nom": "Canal+ Sport 8",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "PremierSport1.cz",
+   "nom": "Premier Sport 1",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "premier-sports"
+  },
+  {
+   "id": "PremierSport2.cz",
+   "nom": "Premier Sport 2",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "premier-sports"
+  },
+  {
+   "id": "PremierSport3.cz",
+   "nom": "Premier Sport 3",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "premier-sports"
+  },
+  {
+   "id": "ParamountNetwork.cz",
+   "nom": "Paramount Network",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVEurope.cz",
+   "nom": "MTV Europe",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UpNetwork.cz",
+   "nom": "Up Network",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolarTV.cz",
+   "nom": "Polar TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "POLAR"
+   ]
+  },
+  {
+   "id": "PrahaTV.cz",
+   "nom": "Praha TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SlagerMuzika.cz",
+   "nom": "Slager Muzika",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevizeSeznam.cz",
+   "nom": "Televize Seznam",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportyTV.cz",
+   "nom": "Sporty TV",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HobbyTV.cz",
+   "nom": "Hobby TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HOBBY"
+   ]
+  },
+  {
+   "id": "SlagerPremium.cz",
+   "nom": "Slager Premium",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SLAGR PREMIUM"
+   ]
+  },
+  {
+   "id": "RTMPlus.cz",
+   "nom": "RTM+",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MnauTV.cz",
+   "nom": "Mnau TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MŇAU"
+   ]
+  },
+  {
+   "id": "DVTVExtra.cz",
+   "nom": "DVTV Extra",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OckoGold.cz",
+   "nom": "Ocko Gold",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZAK.cz",
+   "nom": "ZAK",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZAK TV"
+   ]
+  },
+  {
+   "id": "WarnerTV.cz",
+   "nom": "Warner TV",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "WARNET TV"
+   ]
+  },
+  {
+   "id": "TVMorava.cz",
+   "nom": "TV Morava",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBrno1.cz",
+   "nom": "TV Brno 1",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNLive.cz",
+   "nom": "TN Live",
+   "categorie": "Tchéquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "O2TVFotbal.cz",
+   "nom": "O2 TV Fotbal",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "oneplay",
+   "alias": [
+    "O2 Fotbal"
+   ]
+  },
+  {
+   "id": "HGTV.cz",
+   "nom": "HGTV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "OckoBlack.cz",
+   "nom": "Ocko Black",
+   "categorie": "Tchéquie › Musique",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTVHits.cz",
+   "nom": "MTV Hits",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.cz",
+   "nom": "Crime + Investigation",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CRIME AND INV."
+   ]
+  },
+  {
+   "id": "DTX.cz",
+   "nom": "DTX",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Turbo Xtra"
+   ]
+  },
+  {
+   "id": "ParamountChannel.cz",
+   "nom": "Paramount Channel",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Paramount"
+   ]
+  },
+  {
+   "id": "LoveNature.cz",
+   "nom": "Love Nature",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "LOVE NATURE 4K [EN-CZ]"
+   ]
+  },
+  {
+   "id": "BBCFirst.cz",
+   "nom": "BBC First",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNews.cz",
+   "nom": "BBC News",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.cz",
+   "nom": "Euronews",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.cz",
+   "nom": "France 24",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FRANCE 24 (IN ENGLISH)",
+    "FRANCE 24 (IN ENGLISH)  RAW [SKY]"
+   ]
+  },
+  {
+   "id": "DW.cz",
+   "nom": "DW",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoonbugKids.cz",
+   "nom": "Moonbug Kids",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Moonbug"
+   ]
+  },
+  {
+   "id": "FashionTV.cz",
+   "nom": "Fashion TV",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlus.cz",
+   "nom": "FilmBox Plus",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travelxp.cz",
+   "nom": "Travelxp",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StingrayBrava.cz",
+   "nom": "Stingray Brava",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorvisionTV.cz",
+   "nom": "Motorvision TV",
+   "categorie": "Tchéquie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Motorvision"
+   ]
+  },
+  {
+   "id": "CanalPlusDomo.cz",
+   "nom": "Canal+ Domo",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CT3.cz",
+   "nom": "ČT3",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FineLiving.cz",
+   "nom": "Fine Living",
+   "categorie": "Tchéquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Galaxy4.cz",
+   "nom": "Galaxy 4",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoeTV.cz",
+   "nom": "Noe TV",
+   "categorie": "Tchéquie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "NOE"
+   ]
+  },
+  {
+   "id": "OneplaySport1.cz",
+   "nom": "Oneplay Sport 1",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "oneplay"
+  },
+  {
+   "id": "OneplaySport2.cz",
+   "nom": "Oneplay Sport 2",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "oneplay"
+  },
+  {
+   "id": "OneplaySport3.cz",
+   "nom": "Oneplay Sport 3",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "oneplay"
+  },
+  {
+   "id": "OneplaySport4.cz",
+   "nom": "Oneplay Sport 4",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "oneplay"
+  },
+  {
+   "id": "Skylink7.cz",
+   "nom": "Skylink 7",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SKYLINK 7 OFFLINE"
+   ]
+  },
+  {
+   "id": "ARTE.cz",
+   "nom": "ARTE",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifeTV.cz",
+   "nom": "Life TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LIFE"
+   ]
+  },
+  {
+   "id": "StarMovies.cz",
+   "nom": "Star Movies",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2.cz",
+   "nom": "TV2",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4.cz",
+   "nom": "TV4",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV.cz",
+   "nom": "ATV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOJCinema1.cz",
+   "nom": "JOJ Cinema 1",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Viasat.cz",
+   "nom": "Viasat",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Brava.cz",
+   "nom": "Brava",
+   "categorie": "Tchéquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJRCzech.cz",
+   "nom": "Nick JR Czech",
+   "categorie": "Tchéquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVJOJ1.cz",
+   "nom": "TV JOJ 1",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JOJ 1 HD"
+   ]
+  },
+  {
+   "id": "TVRIK.cz",
+   "nom": "TV RIK",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal24Horas.cz",
+   "nom": "Canal 24 Horas",
+   "categorie": "Tchéquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rtvs24HDCZ.cz",
+   "nom": "Rtvs 24 ᴴᴰ CZ",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOJCinemaPlus1.cz",
+   "nom": "JOJ Cinema Plus 1",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaComedy.cz",
+   "nom": "Prima Comedy",
+   "categorie": "Tchéquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Retro.cz",
+   "nom": "Retro",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SeznamTV.cz",
+   "nom": "Seznam TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Family.cz",
+   "nom": "Family",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Comedy.cz",
+   "nom": "TV2 Comedy",
+   "categorie": "Tchéquie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLGold.cz",
+   "nom": "RTL Gold",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonHungary.cz",
+   "nom": "Nickelodeon Hungary",
+   "categorie": "Tchéquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJRHungary.cz",
+   "nom": "Nick JR Hungary",
+   "categorie": "Tchéquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CT1JizniCechy.cz",
+   "nom": "CT1 Jizni Cechy",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CT 1 JZC",
+    "CT 1 JIM"
+   ]
+  },
+  {
+   "id": "CT1SeverniCechy.cz",
+   "nom": "CT1 Severni Cechy",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CT 1 SVC"
+   ]
+  },
+  {
+   "id": "Film.cz",
+   "nom": "Film",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILM TV"
+   ]
+  },
+  {
+   "id": "Kinosvet.cz",
+   "nom": "Kinosvet",
+   "categorie": "Tchéquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dvojka2.cz",
+   "nom": "Dvojka 2",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Seznamcz.cz",
+   "nom": "Seznam.cz",
+   "categorie": "Tchéquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DunaWorldM4SportPlus.cz",
+   "nom": "Duna World M4 Sport+",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTDAD.cz",
+   "nom": "CT :D AD",
+   "categorie": "Tchéquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CT1AD.cz",
+   "nom": "CT1 AD",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CT2AD.cz",
+   "nom": "CT2 AD",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StrikeTV.cz",
+   "nom": "Strike TV",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlaySport3.cz",
+   "nom": "Play Sport 3",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlaySport4.cz",
+   "nom": "Play Sport 4",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaKrimi.cz",
+   "nom": "Nova Krimi",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaKrimiAD.cz",
+   "nom": "Nova Krimi AD",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaAD.cz",
+   "nom": "Nova AD",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonJunior.cz",
+   "nom": "Nickelodeon Junior",
+   "categorie": "Tchéquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KRB.cz",
+   "nom": "KRB",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmboxBasic.cz",
+   "nom": "Filmbox Basic",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DVTV.cz",
+   "nom": "DVTV",
+   "categorie": "Tchéquie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Akvarium.cz",
+   "nom": "Akvarium",
+   "categorie": "Tchéquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfrickeNebe.cz",
+   "nom": "Africke Nebe",
+   "categorie": "Tchéquie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmPlusHungary.cz",
+   "nom": "Film+ Hungary",
+   "categorie": "Tchéquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "A11.cz",
+   "nom": "A11",
+   "categorie": "Tchéquie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABCTV.cz",
+   "nom": "ABC TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC"
+   ]
+  },
+  {
+   "id": "CSHorror.cz",
+   "nom": "CS Horror",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CS Horor"
+   ]
+  },
+  {
+   "id": "MarkizaKlasik.cz",
+   "nom": "Markíza Klasik",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarkizaPlus1.cz",
+   "nom": "Markíza +1",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MARKIZA PLUS 1"
+   ]
+  },
+  {
+   "id": "NovaPlus1.cz",
+   "nom": "Nova +1",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOVA 1",
+    "NOVA PLUS 1"
+   ]
+  },
+  {
+   "id": "O2TV.cz",
+   "nom": "O2 TV",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "oneplay",
+   "alias": [
+    "O2"
+   ]
+  },
+  {
+   "id": "TrueCrime.cz",
+   "nom": "True Crime",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PLAY TRUE CRIME"
+   ]
+  },
+  {
+   "id": "PrimaPlus1.cz",
+   "nom": "Prima +1",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PRIMA 1"
+   ]
+  },
+  {
+   "id": "RegionyPlus.cz",
+   "nom": "Regiony+",
+   "categorie": "Tchéquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Slagr2.cz",
+   "nom": "Šlágr 2",
+   "categorie": "Tchéquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SK SLAGR 2"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "CT1.cz@JM",
+   "parent": "CT1.cz",
+   "nom": "ČT1 JM",
+   "alias": [
+    "CT1 JM",
+    "CT 1 JM"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "CT1.cz@SM",
+   "parent": "CT1.cz",
+   "nom": "ČT1 SM",
+   "alias": [
+    "CT1 SM",
+    "CT 1 SM"
+   ],
+   "bouquet": "general"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CU",
+ "nom": "Cuba",
+ "mise_a_jour": "2026-12-22",
+ "sources": [
+  "Sites officiels des chaînes (Cuba)"
+ ],
+ "explication": "Chaînes de Cuba. Une ligne est cherchée ici quand sa liste porte « CU » ou « CUBA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Cubavision.cu",
+   "nom": "Cubavisión",
+   "categorie": "Cuba › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PA CUBAVISION",
+    "PAN CUBAVISION",
+    "CUBA V"
+   ]
+  },
+  {
+   "id": "CubavisionInternacional.cu",
+   "nom": "Cubavisión Internacional",
+   "categorie": "Cuba › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cubavision Int.",
+    "PAN CUBAVISION INT",
+    "PA CUBAVISION INTERNACIONAL SD",
+    "CUB CUBAVISIONINTER ᵛᶦᵖ",
+    "CUBAVISIA3N INTERNACIONAL",
+    "EL SALVADOR CUBAVISION INTERNACIONAL",
+    "SV CUBAVISION INTERNACIONAL"
+   ]
+  },
+  {
+   "id": "TeleRebelde.cu",
+   "nom": "Tele Rebelde",
+   "categorie": "Cuba › Sport",
+   "bouquet": "general",
+   "alias": [
+    "LATELEREBELDE"
+   ]
+  },
+  {
+   "id": "CanalCaribe.cu",
+   "nom": "Canal Caribe",
+   "categorie": "Cuba › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMarti.cu",
+   "nom": "TV Marti",
+   "categorie": "Cuba › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegatvMiami.cu",
+   "nom": "Megatv Miami",
+   "categorie": "Cuba › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Play.cu",
+   "nom": "Play",
+   "categorie": "Cuba › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmericaTV.cu",
+   "nom": "America TV",
+   "categorie": "Cuba › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemarti.cu",
+   "nom": "Telemarti",
+   "categorie": "Cuba › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

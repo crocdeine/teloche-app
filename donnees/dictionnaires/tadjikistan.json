@@ -1,0 +1,106 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "TJ",
+ "nom": "Tadjikistan",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Tadjikistan. Une ligne est cherchée ici quand sa liste porte « TJ » ou « TAJIKISTAN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TVSinamo.tj",
+   "nom": "TV Sinamo",
+   "categorie": "Tadjikistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SINAMO"
+   ]
+  },
+  {
+   "id": "Futbol.tj",
+   "nom": "Futbol",
+   "categorie": "Tadjikistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FUTBOL TV",
+    "UZ Futbol TJ"
+   ]
+  },
+  {
+   "id": "DushanbeHD.tj",
+   "nom": "Dushanbe",
+   "categorie": "Tadjikistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSugd.tj",
+   "nom": "TV Sugd",
+   "categorie": "Tadjikistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSafina.tj",
+   "nom": "TV Safina",
+   "categorie": "Tadjikistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAFINA TV TGK",
+    "TGK SAFINA TV",
+    "UZ Safina TV",
+    "UZ Сафина HD TJ"
+   ]
+  },
+  {
+   "id": "Jahonnamo.tj",
+   "nom": "Jahonnamo",
+   "categorie": "Tadjikistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UZ Чахоннамо TJ"
+   ]
+  },
+  {
+   "id": "TVVarzish.tj",
+   "nom": "TV Varzish",
+   "categorie": "Tadjikistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VARZISH"
+   ]
+  },
+  {
+   "id": "TVBahoriston.tj",
+   "nom": "TV Bahoriston",
+   "categorie": "Tadjikistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BAHORISTON FHD TGK",
+    "TGK BAHORISTON",
+    "UZ Bahoriston",
+    "UZ Баҳористон TJ",
+    "TK TV BAKHORISTON"
+   ]
+  },
+  {
+   "id": "TVTojikiston.tj",
+   "nom": "TV Tojikiston",
+   "categorie": "Tadjikistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TGK TOJIKISTON",
+    "TOJIKISTON TGK",
+    "UZ TVT 1",
+    "UZ Тоҷикистон HD TJ",
+    "TK TAJIKISTAN"
+   ]
+  }
+ ]
+}

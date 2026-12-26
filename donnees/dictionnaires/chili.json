@@ -1,0 +1,1551 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CL",
+ "nom": "Chili",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Chili, Wikipédia)"
+ ],
+ "explication": "Chaînes chiliennes. Une ligne est cherchée ici quand sa liste porte « CL », « CHL » ou « CHILE ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "tnt-sports",
+   "nom": "TNT Sports"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TVN.cl",
+   "nom": "TVN",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVN Chile",
+    "Televisión Nacional de Chile"
+   ]
+  },
+  {
+   "id": "Canal13.cl",
+   "nom": "Canal 13",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 13 Chile",
+    "CANAL 13 I",
+    "CANAL 13 C",
+    "CHICANAL13HDVIP"
+   ]
+  },
+  {
+   "id": "Chilevision.cl",
+   "nom": "Chilevisión",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Chilevision",
+    "CHV"
+   ]
+  },
+  {
+   "id": "Mega.cl",
+   "nom": "Mega",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mega Chile",
+    "MEGA LD"
+   ]
+  },
+  {
+   "id": "LaRed.cl",
+   "nom": "La Red",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La Red Chile",
+    "LA RED TV",
+    "RED",
+    "CHILE RED FHD"
+   ]
+  },
+  {
+   "id": "TVPlus.cl",
+   "nom": "TV+",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Plus",
+    "ARGENTINA TV+"
+   ]
+  },
+  {
+   "id": "24Horas.cl",
+   "nom": "24 Horas",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "24 Horas Chile",
+    "24 HOURS"
+   ]
+  },
+  {
+   "id": "TVChile.cl",
+   "nom": "TV Chile",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN TV CHILE A",
+    "TVCHILEZTV"
+   ]
+  },
+  {
+   "id": "UCVTV.cl",
+   "nom": "UCV TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UCV"
+   ]
+  },
+  {
+   "id": "ETCTV.cl",
+   "nom": "ETC TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ETC"
+   ]
+  },
+  {
+   "id": "RecTV.cl",
+   "nom": "Rec TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "REC"
+   ]
+  },
+  {
+   "id": "TVEduca.cl",
+   "nom": "TV Educa",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Educa Chile"
+   ]
+  },
+  {
+   "id": "ZonaLatina.cl",
+   "nom": "Zona Latina",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Zona Latina"
+   ]
+  },
+  {
+   "id": "Teletrak.cl",
+   "nom": "Teletrak",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaX.cl",
+   "nom": "Vía X",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Via X",
+    "ViaX",
+    "Viax2"
+   ]
+  },
+  {
+   "id": "UESTV.cl",
+   "nom": "UES TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntofagastaTV.cl",
+   "nom": "Antofagasta TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Antofagasta TV",
+    "CHL Antofagasta TV (ATV)",
+    "ANTOFAGASTA TV (ATV)"
+   ]
+  },
+  {
+   "id": "Canal2SanAntonio.cl",
+   "nom": "Canal 2 San Antonio",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal 2 (San Antonio)",
+    "CANAL 2 TV SAN ANTON",
+    "CHL CANAL 2 TV SAN ANTONIO HD"
+   ]
+  },
+  {
+   "id": "Canal74SanAntonio.cl",
+   "nom": "Canal 74 San Antonio",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal 74 (San Antonio)"
+   ]
+  },
+  {
+   "id": "UniversidadAutonomaTV.cl",
+   "nom": "Universidad Autónoma TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Universidad Autonoma TV",
+    "GTD",
+    "UNIVERSIDAD AUTONOMA TEMUCO",
+    "UNIVERSIDAD AUTONOMA TEMUCO UATV FHD"
+   ]
+  },
+  {
+   "id": "CDF.cl",
+   "nom": "CDF",
+   "categorie": "Chili › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "CDF Chile",
+    "CDF Premium",
+    "CDF HD",
+    "CDF PREMIUN",
+    "CHI CDF ESTADIO",
+    "CDF ESTADIO CHI"
+   ]
+  },
+  {
+   "id": "CDFBasico.cl",
+   "nom": "CDF Básico",
+   "categorie": "Chili › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "CDF Basico"
+   ]
+  },
+  {
+   "id": "TNTSports.cl",
+   "nom": "TNT Sports",
+   "categorie": "Chili › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sports Chile",
+    "TNT Sport",
+    "TNT Sport Chile",
+    "TNT SPORTS (720)"
+   ]
+  },
+  {
+   "id": "TNTSports2.cl",
+   "nom": "TNT Sports 2",
+   "categorie": "Chili › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sports 2 Chile"
+   ]
+  },
+  {
+   "id": "TNTSports3.cl",
+   "nom": "TNT Sports 3",
+   "categorie": "Chili › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sports 3 Chile"
+   ]
+  },
+  {
+   "id": "FoxSportsChile.cl",
+   "nom": "Fox Sports Chile",
+   "categorie": "Chili › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports"
+   ]
+  },
+  {
+   "id": "TierraBrava.cl",
+   "nom": "Tierra Brava",
+   "categorie": "Chili › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CDOPremium.cl",
+   "nom": "CDO Premium",
+   "categorie": "Chili › Sport",
+   "bouquet": "general",
+   "alias": [
+    "CDO",
+    "CHL CDO Premium",
+    "CDO PREMIUM CHILE"
+   ]
+  },
+  {
+   "id": "TNTSportsPremium.cl",
+   "nom": "TNT Sports Premium",
+   "categorie": "Chili › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT Sport Premium",
+    "EX CDF PREMIUM CL TNT PREMIUM",
+    "TNT PREMIUM"
+   ]
+  },
+  {
+   "id": "CNNChile.cl",
+   "nom": "CNN Chile",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CNN"
+   ]
+  },
+  {
+   "id": "13C.cl",
+   "nom": "13C",
+   "categorie": "Chili › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "13 Cable"
+   ]
+  },
+  {
+   "id": "Canal9BioBio.cl",
+   "nom": "Canal 9 Bío Bío Televisión",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 9 BIO BIO"
+   ]
+  },
+  {
+   "id": "Contivision.cl",
+   "nom": "Contivisión",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaracolaTV.cl",
+   "nom": "Caracola TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Caracola TV (Peñalolén)"
+   ]
+  },
+  {
+   "id": "TV5Linares.cl",
+   "nom": "TV5 Linares",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL TV5 Linares"
+   ]
+  },
+  {
+   "id": "VTVAconcagua.cl",
+   "nom": "Valle Televisión",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VTV Valle de Aconcagua"
+   ]
+  },
+  {
+   "id": "ULagosTV.cl",
+   "nom": "ULagos TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "U Los Lagos",
+    "U Los Lagos TV"
+   ]
+  },
+  {
+   "id": "T13EnVivo.cl",
+   "nom": "T13 en Vivo",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "T13 Móvil",
+    "T13"
+   ]
+  },
+  {
+   "id": "CDOBasico.cl",
+   "nom": "CDO Básico",
+   "categorie": "Chili › Sport",
+   "bouquet": "general",
+   "alias": [
+    "CDO 2",
+    "CDO 2 BASICO CL"
+   ]
+  },
+  {
+   "id": "EsportsChileTV.cl",
+   "nom": "Esports Chile TV",
+   "categorie": "Chili › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Esports Chile"
+   ]
+  },
+  {
+   "id": "ElPinguinoTV.cl",
+   "nom": "El Pinguino TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ufrovision.cl",
+   "nom": "Ufrovision",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSenado.cl",
+   "nom": "TV Senado",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPlus2.cl",
+   "nom": "TV+ 2",
+   "categorie": "Chili › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV MAS 2"
+   ]
+  },
+  {
+   "id": "StarChannel.cl",
+   "nom": "Star Channel",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sextavision.cl",
+   "nom": "Sextavision",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RoccoTV.cl",
+   "nom": "Rocco TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimitivosTV.cl",
+   "nom": "Primitivos TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PRIMITIVOS"
+   ]
+  },
+  {
+   "id": "PatagoniaRadioTV.cl",
+   "nom": "Patagonia Radio TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mega2.cl",
+   "nom": "Mega 2",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BioBioTV.cl",
+   "nom": "Bio Bio TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARTV.cl",
+   "nom": "ARTV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AgriculturaTV.cl",
+   "nom": "Agricultura TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisionPlusTV.cl",
+   "nom": "Vision Plus TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VISIÓN PLUS TV (MELIPILLA)"
+   ]
+  },
+  {
+   "id": "VClassicTV.cl",
+   "nom": "V Classic TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTalcaTV.cl",
+   "nom": "UTalca TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UTALCA CL"
+   ]
+  },
+  {
+   "id": "VCOnline.cl",
+   "nom": "VC Online",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV VCONLINE.",
+    "CHL VC Online"
+   ]
+  },
+  {
+   "id": "TVUCT.cl",
+   "nom": "TV UCT",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UCT"
+   ]
+  },
+  {
+   "id": "ElCentroTV.cl",
+   "nom": "El Centro TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "El3deConce.cl",
+   "nom": "El 3 de Conce",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cooperativa.cl",
+   "nom": "Cooperativa",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChiloeRed25.cl",
+   "nom": "Chiloe Red 25",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nublevision.cl",
+   "nom": "Nublevision",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VidaTV.cl",
+   "nom": "Vida TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UChileTV.cl",
+   "nom": "UChile TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSalud.cl",
+   "nom": "TV Salud",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRCanal11.cl",
+   "nom": "TVR Canal 11",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOTocopilla.cl",
+   "nom": "TVO Tocopilla",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOSanVicente.cl",
+   "nom": "TVO San Vicente",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8Concepcion.cl",
+   "nom": "TV8 Concepcion",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tevex.cl",
+   "nom": "Tevex",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TEVEX SANTIAGO"
+   ]
+  },
+  {
+   "id": "LaClave.cl",
+   "nom": "La Clave",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LA CLAVE TV"
+   ]
+  },
+  {
+   "id": "MTNATV.cl",
+   "nom": "MTNA TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MTNA"
+   ]
+  },
+  {
+   "id": "MundodelaMusica.cl",
+   "nom": "Mundo de la Musica",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MUNDO DE LA MÚSICA (ROCK)"
+   ]
+  },
+  {
+   "id": "MargaMargaTV.cl",
+   "nom": "Marga Marga TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HiperconectadosTV.cl",
+   "nom": "Hiperconectados TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HIPER CONECTADOS TV (HUECHURABA)",
+    "Hiperconectados Televisión"
+   ]
+  },
+  {
+   "id": "Evavision.cl",
+   "nom": "Evavision",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EVA VISION TV",
+    "EVAVISIÓN PACHANGA (CORPORACIÓN EVA)"
+   ]
+  },
+  {
+   "id": "DecimaTV.cl",
+   "nom": "Decima TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DÉCIMA TV (ANCUD)"
+   ]
+  },
+  {
+   "id": "CulturaOnline.cl",
+   "nom": "Cultura Online",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNTVInfantil.cl",
+   "nom": "CNTV Infantil",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CarolinaTV.cl",
+   "nom": "Carolina TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CampusTV.cl",
+   "nom": "CampusTV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CAMPUS TV (TALCA)",
+    "CHL Campus TV (Talca)",
+    "CAMPUS TV (TALCA) HD #2"
+   ]
+  },
+  {
+   "id": "AysenTV.cl",
+   "nom": "Aysen TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtacamaTV.cl",
+   "nom": "Atacama TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATACAMA",
+    "ATACAMA TV (COPIAPÓ)"
+   ]
+  },
+  {
+   "id": "ArabTV.cl",
+   "nom": "ArabTV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlternativaTV.cl",
+   "nom": "Alternativa TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALTERNATIVA TV (SDT)",
+    "ALTERNATIVA TV (HUASCO)",
+    "CHL Alternativa TV (Huasco)"
+   ]
+  },
+  {
+   "id": "ChileChannel.cl",
+   "nom": "Chile Channel",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Chile Channel TV"
+   ]
+  },
+  {
+   "id": "Tooncast.cl",
+   "nom": "Tooncast",
+   "categorie": "Chili › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.cl",
+   "nom": "TCM",
+   "categorie": "Chili › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTV.cl",
+   "nom": "NTV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.cl",
+   "nom": "HGTV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOMundi.cl",
+   "nom": "HBO Mundi",
+   "categorie": "Chili › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOPop.cl",
+   "nom": "HBO Pop",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOPlus.cl",
+   "nom": "HBO Plus",
+   "categorie": "Chili › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "DiscoveryKids.cl",
+   "nom": "Discovery Kids",
+   "categorie": "Chili › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CHL Discovery Kids"
+   ]
+  },
+  {
+   "id": "FoxSports1.cl",
+   "nom": "Fox Sports 1",
+   "categorie": "Chili › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "CHL Fox Sports 1"
+   ]
+  },
+  {
+   "id": "LifeTV.cl",
+   "nom": "Life TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CableNoticias.cl",
+   "nom": "Cable Noticias",
+   "categorie": "Chili › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZIZATV.cl",
+   "nom": "ZIZATV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VALPARAISOSPORTING.cl",
+   "nom": "VALPARAISOSPORTING",
+   "categorie": "Chili › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PINTANATV.cl",
+   "nom": "PINTANATV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Pintana TV"
+   ]
+  },
+  {
+   "id": "PAUTAB.cl",
+   "nom": "PAUTAB",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PAUTA.cl",
+   "nom": "PAUTA",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FANPOPTV.cl",
+   "nom": "FANPOPTV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESTADIOTNTSPORTS.cl",
+   "nom": "ESTADIOTNTSPORTS",
+   "categorie": "Chili › Sport",
+   "bouquet": "tnt-sports"
+  },
+  {
+   "id": "CANAL57MELIPILLA.cl",
+   "nom": "CANAL57MELIPILLA",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal 57 Melipilla"
+   ]
+  },
+  {
+   "id": "14CHILEVISION.cl",
+   "nom": "14CHILEVISION",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CHL13Teleseries.cl",
+   "nom": "CHL 13 Teleseries",
+   "categorie": "Chili › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "T13Teletrece.cl",
+   "nom": "T13 Teletrece",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL T13 Teletrece"
+   ]
+  },
+  {
+   "id": "Canal9.cl",
+   "nom": "Canal 9",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal 9"
+   ]
+  },
+  {
+   "id": "CHLLaChilenaTV.cl",
+   "nom": "CHL La Chilena TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ADNTV.cl",
+   "nom": "ADN TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL ADN TV HD CL"
+   ]
+  },
+  {
+   "id": "Canal8LosSauces.cl",
+   "nom": "Canal 8 Los Sauces",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal 8 Los Sauces"
+   ]
+  },
+  {
+   "id": "Canal13E.cl",
+   "nom": "Canal 13E",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal 13E"
+   ]
+  },
+  {
+   "id": "CanalISB.cl",
+   "nom": "Canal ISB",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal ISB (Iglesia San Bernardo)"
+   ]
+  },
+  {
+   "id": "CanalRural.cl",
+   "nom": "Canal Rural",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal Rural"
+   ]
+  },
+  {
+   "id": "ClickTV.cl",
+   "nom": "Click TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Click TV"
+   ]
+  },
+  {
+   "id": "CHLH2History.cl",
+   "nom": "CHL H2 History",
+   "categorie": "Chili › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "HolvoetTV.cl",
+   "nom": "Holvoet TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Holvoet TV (Copiapó)",
+    "CHL Holvoet TV"
+   ]
+  },
+  {
+   "id": "ITVPatagonia.cl",
+   "nom": "ITV Patagonia",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL ITV Patagonia",
+    "ITV"
+   ]
+  },
+  {
+   "id": "MASPlusTV.cl",
+   "nom": "MÁS+.TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL MÁS+.TV Chile"
+   ]
+  },
+  {
+   "id": "Nctv.cl",
+   "nom": "Nctv",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL NCTV"
+   ]
+  },
+  {
+   "id": "PasionesTV.cl",
+   "nom": "Pasiones TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Pasiones TV"
+   ]
+  },
+  {
+   "id": "PiChilemuTV.cl",
+   "nom": "PiChilemu TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL PiChilemu TV"
+   ]
+  },
+  {
+   "id": "PlatziTV.cl",
+   "nom": "Platzi TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Platzi TV"
+   ]
+  },
+  {
+   "id": "PunconTV.cl",
+   "nom": "Puncón TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Puncón TV"
+   ]
+  },
+  {
+   "id": "PuranoticiaTV.cl",
+   "nom": "Puranoticia TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Puranoticia TV"
+   ]
+  },
+  {
+   "id": "Telehit.cl",
+   "nom": "Telehit",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Telehit"
+   ]
+  },
+  {
+   "id": "Telemundo.cl",
+   "nom": "Telemundo",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Telemundo"
+   ]
+  },
+  {
+   "id": "Televida.cl",
+   "nom": "Televida",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Televida"
+   ]
+  },
+  {
+   "id": "TropicalMusicTV.cl",
+   "nom": "Tropical Music TV",
+   "categorie": "Chili › Musique",
+   "bouquet": "general",
+   "alias": [
+    "CHL Tropical Music TV"
+   ]
+  },
+  {
+   "id": "UTVVINETTV.cl",
+   "nom": "UTV-VINET TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL UTV-VINET TV"
+   ]
+  },
+  {
+   "id": "Canal1Nuble.cl",
+   "nom": "Canal 1 Nuble",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL Canal 1 Nuble"
+   ]
+  },
+  {
+   "id": "TVDiputados.cl",
+   "nom": "TV Diputados",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CAMARA DE DIPUTADOS HD",
+    "CDTV"
+   ]
+  },
+  {
+   "id": "ThemaTV.cl",
+   "nom": "Thema TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Thema Televisión",
+    "THEMA TELEVISIÓN (LA SERENA)",
+    "CHL THEMA HD",
+    "THEMA"
+   ]
+  },
+  {
+   "id": "OsornoTVPlus.cl",
+   "nom": "Osorno TV+",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Megavision.cl",
+   "nom": "Megavision",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryTravelAndLiving.cl",
+   "nom": "Discovery Travel And Living",
+   "categorie": "Chili › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHomeAndHealth.cl",
+   "nom": "Discovery Home And Health",
+   "categorie": "Chili › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "CLARO DISCOVERY HOME AND HEALTH HD"
+   ]
+  },
+  {
+   "id": "CanalTendenciasPrime.cl",
+   "nom": "Canal Tendencias Prime",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "24HorasTVN.cl",
+   "nom": "24 Horas TVN",
+   "categorie": "Chili › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVN24Play.cl",
+   "nom": "TVN 24 Play",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVN 24 Play HD CL"
+   ]
+  },
+  {
+   "id": "TVUConcepcion.cl",
+   "nom": "TVU Concepcion",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVU",
+    "TVU HD CL"
+   ]
+  },
+  {
+   "id": "ChileTVR.cl",
+   "nom": "Chile TVR",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVR"
+   ]
+  },
+  {
+   "id": "VclassictvTropical.cl",
+   "nom": "Vclassictv Tropical",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTVSANClemente.cl",
+   "nom": "UTV SAN Clemente",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DodoTV.cl",
+   "nom": "Dodo TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeletrakDirecto.cl",
+   "nom": "Teletrak Directo",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTVN3.cl",
+   "nom": "Canal TVN 3",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UmagtvTelevision.cl",
+   "nom": "Umagtv Televisión",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UMAGTV TELEVISIÓN (PUNTA ARENAS)"
+   ]
+  },
+  {
+   "id": "UCV3TV.cl",
+   "nom": "UCV3 TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UCV3"
+   ]
+  },
+  {
+   "id": "UCTTV.cl",
+   "nom": "UCT TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NctvSANJoaquin.cl",
+   "nom": "Nctv SAN Joaquín",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMTV.cl",
+   "nom": "TVM TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElCentroTVEducacion.cl",
+   "nom": "El Centro TV Educación",
+   "categorie": "Chili › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SoberaniaTVPuntaArenas.cl",
+   "nom": "Soberanía TV Punta Arenas",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SANCarlosTV.cl",
+   "nom": "SAN Carlos TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAN CARLOS TV (ÑUBLE)"
+   ]
+  },
+  {
+   "id": "SanataMariaTV.cl",
+   "nom": "Sanata María TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVFamilia.cl",
+   "nom": "NTV Familia",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalInfantil.cl",
+   "nom": "Canal Infantil",
+   "categorie": "Chili › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalUCT.cl",
+   "nom": "Canal UCT",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPuraNoticias.cl",
+   "nom": "Canal Pura Noticias",
+   "categorie": "Chili › Info",
+   "bouquet": "general",
+   "alias": [
+    "PURA NOTICIAS"
+   ]
+  },
+  {
+   "id": "CanalEnfoqueDigitalTV.cl",
+   "nom": "Canal Enfoque Digital TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalDeportes13D.cl",
+   "nom": "Canal Deportes 13D",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleangol.cl",
+   "nom": "Teleangol",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEANGOL (SANTIAGO)"
+   ]
+  },
+  {
+   "id": "LINTELLIGENTTV.cl",
+   "nom": "L’INTELLIGENT.TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rtvc.cl",
+   "nom": "Rtvc",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESPN1.cl",
+   "nom": "ESPN 1",
+   "categorie": "Chili › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NCT.cl",
+   "nom": "NCT",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NCT TV"
+   ]
+  },
+  {
+   "id": "Meganoticias.cl",
+   "nom": "Meganoticias",
+   "categorie": "Chili › Info",
+   "bouquet": "general",
+   "alias": [
+    "LATIN MEGA NOTICIAS",
+    "LATIN MEGA NOTICIAS A"
+   ]
+  },
+  {
+   "id": "13Festival.cl",
+   "nom": "13 Festival",
+   "categorie": "Chili › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "13Kids.cl",
+   "nom": "13 Kids",
+   "categorie": "Chili › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalGTD.cl",
+   "nom": "Canal GTD",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChilevisionContigo.cl",
+   "nom": "Chilevision Contigo",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaPlus.cl",
+   "nom": "Mega Plus",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHILI MEGA+",
+    "MEGA +"
+   ]
+  },
+  {
+   "id": "CHVNoticias.cl",
+   "nom": "CHV Noticias",
+   "categorie": "Chili › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClassicChannel.cl",
+   "nom": "Classic Channel",
+   "categorie": "Chili › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Energee1.cl",
+   "nom": "Energee 1",
+   "categorie": "Chili › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ENERGEE 1 CSTV HD"
+   ]
+  },
+  {
+   "id": "GeovisionIquique.cl",
+   "nom": "Geovisión Iquique",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GEOVISION IQUIQUE SDT"
+   ]
+  },
+  {
+   "id": "Kanade.cl",
+   "nom": "Kanade",
+   "categorie": "Chili › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OpinionSurNinos.cl",
+   "nom": "Opinión Sur Niños",
+   "categorie": "Chili › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "OPINIÓN SUR NIÑOS (SDT)"
+   ]
+  },
+  {
+   "id": "RDOTV.cl",
+   "nom": "RDO TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RDO"
+   ]
+  },
+  {
+   "id": "RestaurandoVidasInternacional.cl",
+   "nom": "Restaurando Vidas Internacional",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SantaMariaTV.cl",
+   "nom": "Santa Maria TV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SANTA MARIA"
+   ]
+  },
+  {
+   "id": "Sporting.cl",
+   "nom": "Sporting",
+   "categorie": "Chili › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sporting SD CL"
+   ]
+  },
+  {
+   "id": "TeatroMunicipalDeSantiago.cl",
+   "nom": "Teatro Municipal de Santiago",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TEATRO MUNICIPAL SANTIAGO"
+   ]
+  },
+  {
+   "id": "TNTSportsPremium2.cl",
+   "nom": "TNT Sports Premium 2",
+   "categorie": "Chili › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT SPORTS PREMIUM 2 HD CL"
+   ]
+  },
+  {
+   "id": "TurfChile.cl",
+   "nom": "Turf Chile",
+   "categorie": "Chili › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "UCVTV2.cl",
+   "nom": "UCV TV 2",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UCV 2"
+   ]
+  },
+  {
+   "id": "UMAGTV2.cl",
+   "nom": "UMAG TV 2",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UMAG 2"
+   ]
+  },
+  {
+   "id": "VozDePoder.cl",
+   "nom": "Voz de Poder",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV.cl",
+   "nom": "VTV",
+   "categorie": "Chili › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHILE VTV"
+   ]
+  }
+ ]
+}

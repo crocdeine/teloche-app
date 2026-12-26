@@ -1,87 +1,87 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/logo-sombre.svg">
-    <img src="images/logo-clair.svg" alt="Téloche, lecteur TV" width="420">
+    <img src="images/logo-clair.svg" alt="Téloche" width="420">
   </picture>
 </p>
 
 <p align="center">
-  Lecteur IPTV pour Mac et iPhone. Téloche réunit les flux de vos sources pour n'afficher chaque chaîne qu'une fois, mesure leur vraie qualité et passe à un autre flux quand l'image tombe en panne. Il n'y a pas de serveur Téloche : tout se passe sur votre appareil.
+  An IPTV player for Mac and iPhone. Téloche merges the streams from your sources so each channel appears only once, measures their real quality, and switches to another stream when the picture fails. There is no Téloche server: everything happens on your device.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-0.1%20en%20d%C3%A9veloppement-FF9F0A" alt="Version 0.1, en développement">
-  <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14 ou plus récent">
-  <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17 ou plus récent">
-  <img src="https://img.shields.io/badge/app-SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
-  <img src="https://img.shields.io/badge/c%C5%93ur-Rust-B7410E?logo=rust&amp;logoColor=white" alt="Rust">
-  <img src="https://img.shields.io/badge/licence-MPL--2.0-30D158" alt="Licence MPL-2.0">
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.1-FF9F0A" alt="version 0.1"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
+  <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
+  <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
+  <img src="https://img.shields.io/badge/Rust-B7410E?logo=rust&amp;logoColor=white" alt="Rust">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/MPL--2.0-30D158" alt="MPL-2.0"></a>
 </p>
 
-<p align="center"><b>Français</b> · <a href="README.en.md">English</a></p>
+<p align="center"><b>English</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.es.md">Español</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
 <p align="center">
-  <a href="#comment-ça-marche">Comment ça marche</a> •
-  <a href="#fonctions">Fonctions</a> •
+  <a href="#how-it-works">How it works</a> •
+  <a href="#features">Features</a> •
   <a href="#installation">Installation</a> •
-  <a href="#premiers-réglages">Premiers réglages</a> •
-  <a href="#questions-fréquentes">Questions fréquentes</a>
+  <a href="#first-setup">First setup</a> •
+  <a href="#faq">FAQ</a>
 </p>
 
 <p align="center">
-  <img src="images/apercu.svg" alt="Aperçu de Téloche sur Mac et iPhone" width="100%">
-  <br><sub>Illustration de l'écran d'accueil. Les chaînes et les programmes sont inventés.</sub>
+  <img src="images/apercu-en.svg" alt="Téloche on Mac and iPhone" width="100%">
+  <br><sub>Illustration of the home screen. Channels and programs are made up.</sub>
 </p>
 
-> **Téloche ne fournit aucune chaîne, aucun film et aucune liste.** Vous ajoutez vos propres sources, que vous devez avoir le droit d'utiliser.
+> **Téloche does not provide any channels, movies or playlists.** You add your own sources, which you must be entitled to use.
 
-> **Version 0.1, en développement.** Certaines fonctions n'ont pas encore été essayées sur de vrais appareils, voir [État du projet](#état-du-projet). L'interface est en français uniquement.
+> **Version 0.1, first public version.** Some features have been tried on few devices so far, see [Project status](#project-status). The app is available in English, French, German, Spanish and Simplified Chinese.
 
-## Comment ça marche
+## How it works
 
-<p align="center"><img src="images/etapes-fr.svg" alt="Ajouter, reconnaître, mesurer, regarder" width="100%"></p>
+<p align="center"><img src="images/etapes-en.svg" alt="Add, recognize, measure, watch" width="100%"></p>
 
-1. **Ajouter** : vous entrez un compte Xtream ou une liste M3U (adresse ou fichier). Vous pouvez en ajouter plusieurs.
-2. **Reconnaître** : Téloche nettoie les noms et les compare à ses dictionnaires, un par pays. « FR | Exemple 1 FHD » et « Exemple 1 HD » deviennent une seule chaîne, « Exemple 1 ». En cas de doute, il vous demande au lieu de deviner.
-3. **Mesurer** : il ouvre les flux un par un, sans image ni son, pour relever leur vraie définition. Un flux nommé « 4K » mais mesuré en 1080 est affiché FHD.
-4. **Regarder** : il lance le meilleur flux. Si l'image devient noire, se fige ou se coupe, il passe à un autre flux de la même chaîne.
+1. **Add**: enter an Xtream account or an M3U playlist (address or file). You can add several.
+2. **Recognize**: Téloche cleans up the names and compares them with its dictionaries, one per country. "FR | Example 1 FHD" and "Example 1 HD" become a single channel, "Example 1". When in doubt, it asks you instead of guessing.
+3. **Measure**: it opens streams one at a time, without picture or sound, to read their real resolution. A stream named "4K" but measured at 1080 is shown as FHD.
+4. **Watch**: it plays the best stream. If the picture goes black, freezes or cuts out, it switches to another stream of the same channel.
 
-## Fonctions
+## Features
 
 <table>
 <tr>
 <td valign="top" width="50%">
 
-### 📺 Télévision
+### 📺 Television
 
-- Choix de la qualité, du fournisseur, de la piste audio et des sous-titres
-- Bouton « Autre flux » quand le son ou le chargement pose problème
-- Guide TV (XMLTV) : programme en cours, grille par chaîne, « Ce soir », rappels
-- « Revoir » un programme passé, si votre source Xtream l'archive
-- Enregistrement de la chaîne regardée, sans réencodage
-- Favoris, chaînes récentes, chaînes à renommer, masquer ou réordonner
-- Événements en direct regroupés par thème
+- Choice of quality, provider, audio track and subtitles
+- "Another stream" button for sound or buffering problems
+- TV guide (XMLTV): current program, per-channel schedule, tonight's programs, reminders
+- Catch-up on past programs, if your Xtream source archives them
+- Recording of the channel you are watching, without re-encoding
+- Favorites, recent channels, and channels you can rename, hide or reorder
+- Live events grouped by theme
 
 </td>
 <td valign="top" width="50%">
 
-### 🎬 Films et séries (sources Xtream)
+### 🎬 Movies and series (Xtream sources)
 
-- Les versions d'un même titre réunies dans une seule fiche, avec choix de la langue et de la qualité
-- Reprise de la lecture, titres vus, liste personnelle
-- Épisode suivant automatique, « Où en étais-je ? », épisodes manquants signalés
-- Avec vos propres clés gratuites : fiches et notes (TMDB), sous-titres (OpenSubtitles)
+- All versions of a title on a single page, with a choice of language and quality
+- Resume playback, watched titles, personal list
+- Automatic next episode, a "where was I?" reminder, missing episodes flagged
+- With your own free keys: details and ratings (TMDB), subtitles (OpenSubtitles)
 
 </td>
 </tr>
 <tr>
 <td valign="top" colspan="2">
 
-### 💻 Mac et iPhone
+### 💻 Mac and iPhone
 
-- **Mac** : petite fenêtre toujours visible, recherche rapide avec ⌘K, liste des chaînes avec ⌘L
-- **iPhone** : télécommande du Mac sur le réseau local, radio écran verrouillé
-- Chaînes favorites dans Spotlight, sauvegarde automatique de vos réglages et corrections
+- **Mac**: small always-visible window, quick search with ⌘K, channel list with ⌘L
+- **iPhone**: remote control for the Mac over the local network, radio with the screen locked
+- Favorite channels in Spotlight, automatic backup of your settings and corrections
 
 </td>
 </tr>
@@ -89,120 +89,126 @@
 
 ## Installation
 
-Il n'y a pas encore d'application prête à télécharger : il faut la compiler avec Xcode.
+Download the latest version from the [Releases page](https://github.com/crocdeine/teloche-app/releases/latest). Téloche is not on the App Store and is not signed with a paid Apple developer account, so your Mac and iPhone ask for one extra step.
 
-**Il vous faut :**
+### Mac (.dmg)
 
-| | |
-|---|---|
-| Mac | Puce Apple (les Mac Intel ne sont pas pris en charge), macOS 14 ou plus récent |
-| iPhone | iOS 17 ou plus récent |
-| Outils | Xcode (développé avec la version 27.3) et [Rust](https://rustup.rs) stable (développé avec la version 1.99) |
-| Compte Apple | Un compte gratuit suffit ; sur iPhone, l'app doit alors être réinstallée tous les 7 jours |
+Requires a Mac with Apple silicon (Intel Macs are not supported) and macOS 14 or later.
 
-**1. Récupérer le code et le moteur vidéo** (environ 340 Mo à télécharger) :
+1. Open the `.dmg` and drag **Téloche** into **Applications**.
+2. Open Téloche. macOS says that it could not verify the app: click **Done**.
+3. Go to **System Settings → Privacy & Security**, scroll down, then click **Open Anyway** next to Téloche. You only do this once per version.
+
+### iPhone (.ipa)
+
+Requires iOS 17 or later. Apple only lets an iPhone run signed apps, so the `.ipa` has to be signed with your own Apple account by a sideloading tool such as [AltStore](https://altstore.io), [SideStore](https://sidestore.io) or [Sideloadly](https://sideloadly.io). With a free Apple account, the app must be renewed every 7 days; these tools can do it for you.
+
+You can also build it yourself with Xcode, as described below.
+
+### Build from source
+
+You need Xcode (developed with version 27.3), stable [Rust](https://rustup.rs) (developed with version 1.99) and an Apple account; a free one is enough.
 
 ```bash
 git clone https://github.com/crocdeine/teloche-app.git
 cd teloche-app
 rustup target add aarch64-apple-darwin aarch64-apple-ios
-bash outils/recuperer-vlckit.sh
+bash outils/recuperer-vlckit.sh   # VLCKit, ~340 MB
 open apple/Teloche.xcodeproj
 ```
 
-**2. Dans Xcode** : cible **Teloche** → **Signing & Capabilities**, choisissez votre équipe et remplacez l'identifiant de l'app par le vôtre.
+In Xcode, select the **Teloche** target → **Signing & Capabilities**, choose your team and replace the bundle identifier with your own. Select your Mac or iPhone, then run with ⌘R. The Rust core builds automatically; the first build takes longer.
 
-**3.** Choisissez votre Mac ou votre iPhone, puis lancez avec ⌘R. Le cœur en Rust se compile tout seul ; la première fois est plus longue.
+## First setup
 
-## Premiers réglages
+On first launch, choose your country, then open **Settings → Sources → Add a source…** The app follows the language of your device; you can change it in **Settings → Language**.
 
-Au premier lancement, choisissez votre pays, puis ouvrez **Réglages → Sources → Ajouter une source…**
-
-| Type | À renseigner |
+| Type | What to enter |
 |---|---|
-| Compte Xtream | Serveur, utilisateur, mot de passe |
-| Playlist (adresse) | Adresse de la liste M3U |
-| Playlist (fichier) | Fichier M3U sur l'appareil |
+| Xtream account | Server, username, password |
+| Playlist (address) | Address of the M3U playlist |
+| Playlist (file) | M3U file on the device |
 
-Tout le reste est facultatif :
+Everything else is optional:
 
-| Réglage | À quoi ça sert |
+| Setting | What it does |
 |---|---|
-| Guides TV | Ajouter un guide XMLTV externe ou corriger son décalage horaire |
-| Lecture | Limiter la qualité pour économiser des données |
-| Notes des films | Clé [TMDB](https://www.themoviedb.org/settings/api) : fiches, notes et plateformes |
-| Sous-titres | Clé [OpenSubtitles](https://www.opensubtitles.com/consumers) et langue recherchée |
-| Logos | Importer vos propres logos de chaînes ; aucun n'est fourni avec l'app |
+| TV guides | Add an external XMLTV guide or correct its time offset |
+| Playback | Cap the quality to save data |
+| Movies and series (TMDB) | [TMDB](https://www.themoviedb.org/settings/api) key: details, ratings and streaming services |
+| Subtitles | [OpenSubtitles](https://www.opensubtitles.com/consumers) key and search language |
+| Logos | Import your own channel logos; none are included with the app |
 
-## ⚠️ Sécurité et vie privée
+## ⚠️ Security and privacy
 
-**Vos identifiants.** Les noms d'utilisateur, mots de passe et clés sont rangés dans le Trousseau de l'appareil. Ils ne figurent ni dans la sauvegarde, ni dans le journal de l'app.
+**Your credentials.** Usernames, passwords and keys are stored in the device's Keychain. They are not included in the backup or in the app's log.
 
-**Une limite du protocole Xtream.** Il place le nom d'utilisateur et le mot de passe dans l'adresse de chaque flux. Si votre source utilise `http://` et non `https://`, ils circulent en clair sur le réseau. Prenez un mot de passe qui ne sert nulle part ailleurs, et ne publiez jamais une adresse de flux, même pour signaler un problème.
+**A limitation of the Xtream protocol.** It puts the username and password in the address of every stream. If your source uses `http://` rather than `https://`, they travel unencrypted over the network. Use a password you use nowhere else, and **never post a stream address**, even to report a problem.
 
-**Ce que l'app contacte.** Téloche n'a ni compte ni serveur, mais il se connecte à :
+**What the app contacts.** Téloche has no accounts, no server and no tracking, but it connects to:
 
-| Service | Quand |
+| Service | When |
 |---|---|
-| Vos sources et vos guides | Listes, lecture, guide TV, images |
-| TMDB | Si vous avez entré une clé : recherche des titres de vos films et séries, images |
-| IMDb | Téléchargement du fichier public des notes, une fois par semaine au plus |
-| TheIntroDB | Pendant un épisode reconnu, pour proposer de passer l'intro (se coupe dans les réglages) |
-| OpenSubtitles | Quand vous cherchez des sous-titres, avec votre clé |
+| Your sources and guides | Playlists, playback, TV guide, images |
+| TMDB | If you entered a key: looks up the titles of your movies and series, images |
+| IMDb | Downloads the public ratings file, once a week at most |
+| TheIntroDB | During a recognized episode, to offer to skip the intro (can be turned off in settings) |
+| OpenSubtitles | When you search for subtitles, with your key |
 
-## Questions fréquentes
+## FAQ
 
 <details>
-<summary><b>Pourquoi un message dit-il que la connexion est occupée ?</b></summary>
+<summary><b>Why does a message say the connection is busy?</b></summary>
 
-Beaucoup de sources n'autorisent qu'une connexion à la fois. Téloche respecte cette limite, qui se règle dans **Réglages → Sources**.
+Many sources allow only one connection at a time. Téloche respects that limit, which you can adjust in **Settings → Sources**.
 
 </details>
 
 <details>
-<summary><b>Pourquoi une chaîne est-elle rangée dans « Autre » ?</b></summary>
+<summary><b>Why is a channel listed under "Other"?</b></summary>
 
-Son nom n'a pas été reconnu. Vous pouvez l'associer vous-même avec le bouton **Édition** de la source ; votre correction est gardée.
+Its name was not recognized. You can match it yourself with the source's **Matching** button; your correction is kept.
 
 </details>
 
 <details>
-<summary><b>Et sur Android ou sur un téléviseur ?</b></summary>
+<summary><b>What about Android, Windows or TVs?</b></summary>
 
-Pas pour l'instant. Des versions TV sont envisagées, sans date.
+Not for now. TV versions are being considered, with no date.
+
+</details>
+
+<details>
+<summary><b>How do I report a problem?</b></summary>
+
+Open an [issue](https://github.com/crocdeine/teloche-app/issues), in English or French, with your macOS or iOS version and what you did. Never include a stream address, a username or a playlist.
 
 </details>
 
 ## Architecture
 
 ```
-coeur/      Cœur en Rust : sources, reconnaissance, mesures, guide, base SQLite
-apple/      App SwiftUI pour Mac et iPhone, lecture avec VLCKit
-donnees/    Dictionnaires de chaînes, un fichier par pays
-outils/     Les deux scripts nécessaires à la compilation
-images/     Logo et illustrations de cette page
+coeur/      Rust core: sources, recognition, measurements, guide, SQLite database
+apple/      SwiftUI app for Mac and iPhone, playback with VLCKit
+donnees/    Channel dictionaries, one file per country
+outils/     The two scripts needed to build the app
+images/     Logo and illustrations used on this page
 ```
 
-Le cœur contient toute la logique ; l'app s'occupe de l'affichage et de la lecture. [UniFFI](https://github.com/mozilla/uniffi-rs) relie les deux.
+The core holds all the logic; the app handles display and playback. [UniFFI](https://github.com/mozilla/uniffi-rs) connects the two. Names and comments in the code are in French. To run the core tests: `cd coeur && cargo test`.
 
-Pour lancer les tests du cœur :
+## Project status
 
-```bash
-cd coeur && cargo test
-```
+Téloche is a personal project. Television is the most mature part. Movies and series are newer. Moving a channel from Mac to iPhone (Handoff) and OpenSubtitles subtitles are written but have not been tried in real conditions yet. The translations have not been reviewed by native speakers: corrections are welcome.
 
-## État du projet
+## License and credits
 
-Téloche est un projet personnel. La télévision est la partie la plus aboutie. Les films et les séries sont plus récents. Le passage d'une chaîne du Mac à l'iPhone (Handoff) et les sous-titres OpenSubtitles sont écrits, mais pas encore essayés en conditions réelles.
+Code licensed under [MPL-2.0](LICENSE). Components used and their licenses: [THIRD-PARTY.md](THIRD-PARTY.md).
 
-## Licence et crédits
+- Video playback: [VLCKit](https://code.videolan.org/videolan/VLCKit), by VideoLAN (LGPL-2.1)
+- Channel data: [iptv-org](https://github.com/iptv-org/database)
+- This product uses the TMDB API but is not endorsed or certified by TMDB.
+- Streaming availability: JustWatch data.
+- IMDb ratings: public [IMDb](https://developer.imdb.com/non-commercial-datasets/) files, for personal and non-commercial use only.
 
-Code sous licence [MPL-2.0](LICENSE). Composants utilisés et licences : [COMPOSANTS.md](COMPOSANTS.md).
-
-- Lecture vidéo : [VLCKit](https://code.videolan.org/videolan/VLCKit), de VideoLAN (LGPL-2.1)
-- Données de chaînes : [iptv-org](https://github.com/iptv-org/database)
-- Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.
-- Plateformes de diffusion : données JustWatch.
-- Notes IMDb : fichiers publics d'[IMDb](https://developer.imdb.com/non-commercial-datasets/), réservés à un usage personnel et non commercial.
-
-Les noms de chaînes et de services appartiennent à leurs propriétaires. Téloche n'est affilié à aucun d'eux.
+Channel and service names belong to their owners. Téloche is not affiliated with any of them.

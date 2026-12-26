@@ -1,0 +1,264 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "UZ",
+ "nom": "Ouzbékistan",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Ouzbékistan. Une ligne est cherchée ici quand sa liste porte « UZ » ou « UZBEKISTAN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Milliy.uz",
+   "nom": "Milliy",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MILLIY TV"
+   ]
+  },
+  {
+   "id": "UzReportTV.uz",
+   "nom": "UzReport TV",
+   "categorie": "Ouzbékistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "UZREPORT"
+   ]
+  },
+  {
+   "id": "Kinoteatr.uz",
+   "nom": "Kinoteatr",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Navo.uz",
+   "nom": "Navo",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bolajon.uz",
+   "nom": "Bolajon",
+   "categorie": "Ouzbékistan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Toshkent.uz",
+   "nom": "Toshkent",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Yoshlar.uz",
+   "nom": "Yoshlar",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ozbekiston.uz",
+   "nom": "O'zbekiston",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FutbolTV.uz",
+   "nom": "Futbol TV",
+   "categorie": "Ouzbékistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NurafshonTV.uz",
+   "nom": "Nurafshon TV",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Madaniyatvamarifat.uz",
+   "nom": "Madaniyat va ma'rifat",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mahalla.uz",
+   "nom": "Mahalla",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAHHALA"
+   ]
+  },
+  {
+   "id": "Dunyoboylab.uz",
+   "nom": "Dunyo bo'ylab",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DUNYO BOLAB",
+    "UZ DUNYO"
+   ]
+  },
+  {
+   "id": "Ozbekiston24.uz",
+   "nom": "O'zbekiston 24",
+   "categorie": "Ouzbékistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "OZBEKOISTON 24",
+    "UZ UZBEKISTAN 24"
+   ]
+  },
+  {
+   "id": "AqlvoyTVUZ.uz",
+   "nom": "Aqlvoy TV UZ",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BizCinemaUZ.uz",
+   "nom": "Biz Cinema UZ",
+   "categorie": "Ouzbékistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DasturxonTVUZ.uz",
+   "nom": "Dasturxon TV UZ",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RenessansTVUZ.uz",
+   "nom": "Renessans TV UZ",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RuxsorTVUZ.uz",
+   "nom": "Ruxsor TV UZ",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportUZ.uz",
+   "nom": "Sport UZ",
+   "categorie": "Ouzbékistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TaraqqiyotTVUZ.uz",
+   "nom": "Taraqqiyot TV UZ",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZorTVUZ.uz",
+   "nom": "Zo'r TV UZ",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UZ ZOR"
+   ]
+  },
+  {
+   "id": "TJ.uz",
+   "nom": "ТВ Синамо TJ",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemaxKG.uz",
+   "nom": "Cinemax KG",
+   "categorie": "Ouzbékistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KyrgyzSportKG.uz",
+   "nom": "KyrgyzSport KG",
+   "categorie": "Ouzbékistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NURTVKG.uz",
+   "nom": "NUR TV KG",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QSportKG.uz",
+   "nom": "Q Sport KG",
+   "categorie": "Ouzbékistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegionTVKG.uz",
+   "nom": "RegionTV KG",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVMediaKG.uz",
+   "nom": "RTV Media KG",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV15KG.uz",
+   "nom": "TV 15 KG",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VostokTVKG.uz",
+   "nom": "Vostok TV KG",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KG.uz",
+   "nom": "НТВ Кыргызстан KG",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Uzsport.uz",
+   "nom": "Uzsport",
+   "categorie": "Ouzbékistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BizMusic.uz",
+   "nom": "Biz Music",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UZ Biz Music HD UZ"
+   ]
+  },
+  {
+   "id": "My5.uz",
+   "nom": "My5",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UZ My5 HD UZ"
+   ]
+  },
+  {
+   "id": "OzbekistonTarixi.uz",
+   "nom": "O'zbekiston Tarixi",
+   "categorie": "Ouzbékistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UZ O'zbekiston Tarixi HD UZ"
+   ]
+  }
+ ]
+}

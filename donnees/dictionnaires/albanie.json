@@ -1,0 +1,5302 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "AL",
+ "nom": "Albanie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Albanie, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Albanie et du Kosovo : RTSH, RTK, chaînes privées, SuperSport, Tring. Une ligne est cherchée ici quand le pays de sa liste est l'Albanie (« AL| », « ALB| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "digitalb",
+   "nom": "DigitAlb"
+  },
+  {
+   "id": "tring",
+   "nom": "Tring"
+  },
+  {
+   "id": "artmotion",
+   "nom": "ArtMotion"
+  },
+  {
+   "id": "tibo",
+   "nom": "Tibo"
+  },
+  {
+   "id": "kujtesa",
+   "nom": "Kujtesa"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "RTSH1.al",
+   "nom": "RTSH 1",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTSH1",
+    "RTSH"
+   ]
+  },
+  {
+   "id": "RTSH2.al",
+   "nom": "RTSH 2",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTSH2"
+   ]
+  },
+  {
+   "id": "RTSH3.al",
+   "nom": "RTSH 3",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTSH3"
+   ]
+  },
+  {
+   "id": "RTSHShqip.al",
+   "nom": "RTSH Shqip",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSH24.al",
+   "nom": "RTSH 24",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHPlus.al",
+   "nom": "RTSH Plus",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHMuzike.al",
+   "nom": "RTSH Muzikë",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTSH Muzike",
+    "RTSH Muzikë TV"
+   ]
+  },
+  {
+   "id": "RTSHGjirokastra.al",
+   "nom": "RTSH Gjirokastra",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopChannel.al",
+   "nom": "Top Channel",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TOPCHANEL"
+   ]
+  },
+  {
+   "id": "Klan.al",
+   "nom": "Klan",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Klan",
+    "Klan TV"
+   ]
+  },
+  {
+   "id": "KlanPlus.al",
+   "nom": "Klan Plus",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlanKosova.al",
+   "nom": "Klan Kosova",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KLAN KOSOVA TOKSOR"
+   ]
+  },
+  {
+   "id": "VizionPlus.al",
+   "nom": "Vizion Plus",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP: VIZION + ᴿᴬᵂ",
+    "VIZION PLUS TOKSOR"
+   ]
+  },
+  {
+   "id": "A2CNN.al",
+   "nom": "A2 CNN",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "A2"
+   ]
+  },
+  {
+   "id": "ATV.al",
+   "nom": "ATV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV KOSOVA"
+   ]
+  },
+  {
+   "id": "Alsat.al",
+   "nom": "Alsat",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alsat M",
+    "ALSAT TV",
+    "ALSAT HD TOKSORE"
+   ]
+  },
+  {
+   "id": "RTV21.al",
+   "nom": "RTV21",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV 21",
+    "RTV 21 KS"
+   ]
+  },
+  {
+   "id": "RTK1.al",
+   "nom": "RTK 1",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTK1"
+   ]
+  },
+  {
+   "id": "RTK2.al",
+   "nom": "RTK 2",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTK2"
+   ]
+  },
+  {
+   "id": "RTK3.al",
+   "nom": "RTK 3",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTK3"
+   ]
+  },
+  {
+   "id": "RTK4.al",
+   "nom": "RTK 4",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTK4"
+   ]
+  },
+  {
+   "id": "T7.al",
+   "nom": "T7",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal7.al",
+   "nom": "Kanal 7",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanali 7"
+   ]
+  },
+  {
+   "id": "TVKoha.al",
+   "nom": "TV Koha",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKopliku.al",
+   "nom": "TV Kopliku",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KOPLIKU"
+   ]
+  },
+  {
+   "id": "Cufo.al",
+   "nom": "Cufo",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Çufo",
+    "Cufo TV"
+   ]
+  },
+  {
+   "id": "News24.al",
+   "nom": "News 24",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopNews.al",
+   "nom": "Top News",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "OraNews.al",
+   "nom": "Ora News",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Ora News TV",
+    "RTV ORA"
+   ]
+  },
+  {
+   "id": "ABCNewsAlbania.al",
+   "nom": "ABC News Albania",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "ABC News"
+   ]
+  },
+  {
+   "id": "EuronewsAlbania.al",
+   "nom": "Euronews Albania",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReportTV.al",
+   "nom": "Report TV",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Report"
+   ]
+  },
+  {
+   "id": "SuperSport1.al",
+   "nom": "SuperSport 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Super Sport 1",
+    "SUPERSPORT 1 HD SP",
+    "SUPERSPORTS 1",
+    "SUPERSPORT ALBANIA",
+    "SS-1"
+   ]
+  },
+  {
+   "id": "SuperSport2.al",
+   "nom": "SuperSport 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Super Sport 2",
+    "SUPERSPORT 2 HD SP",
+    "AFRICA SUPERSPORT 2 HD",
+    "SUPERSPORTS 2",
+    "SS-2"
+   ]
+  },
+  {
+   "id": "SuperSport3.al",
+   "nom": "SuperSport 3",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Super Sport 3",
+    "SUPERSPORT 3 HD SP",
+    "AFRICA SUPERSPORT 3 HD",
+    "SUPERSPORTS 3",
+    "SS-3",
+    "UPER SPORT 3 RAW SAT"
+   ]
+  },
+  {
+   "id": "SuperSport4.al",
+   "nom": "SuperSport 4",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Super Sport 4",
+    "SUPERSPORT 4 HD SP",
+    "AFRICA SUPERSPORT 4 HD",
+    "SUPERSPORTS 4",
+    "SS-4"
+   ]
+  },
+  {
+   "id": "SuperSport5.al",
+   "nom": "SuperSport 5",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Super Sport 5",
+    "SS-5"
+   ]
+  },
+  {
+   "id": "SuperSport6.al",
+   "nom": "SuperSport 6",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Super Sport 6",
+    "SS-6"
+   ]
+  },
+  {
+   "id": "SuperSport7.al",
+   "nom": "SuperSport 7",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Super Sport 7",
+    "AFRICA SUPERSPORT 7 HD",
+    "SS-7"
+   ]
+  },
+  {
+   "id": "RTSHSport.al",
+   "nom": "RTSH Sport",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TringSport1.al",
+   "nom": "Tring Sport 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring",
+   "alias": [
+    "TRING SPORTS 1 ʀᴀᴡ"
+   ]
+  },
+  {
+   "id": "TringSport2.al",
+   "nom": "Tring Sport 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring",
+   "alias": [
+    "TRING SPORTS 2 ʀᴀᴡ"
+   ]
+  },
+  {
+   "id": "TringSport3.al",
+   "nom": "Tring Sport 3",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringSportNews.al",
+   "nom": "Tring Sport News",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring"
+  },
+  {
+   "id": "KSport1.al",
+   "nom": "K Sport 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa",
+   "alias": [
+    "KSport 1"
+   ]
+  },
+  {
+   "id": "KSport2.al",
+   "nom": "K Sport 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa",
+   "alias": [
+    "KSport 2"
+   ]
+  },
+  {
+   "id": "KSport3.al",
+   "nom": "K Sport 3",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa",
+   "alias": [
+    "KSport 3"
+   ]
+  },
+  {
+   "id": "ArtSport1.al",
+   "nom": "Art Sport 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "artmotion",
+   "alias": [
+    "SAT A Sport 1"
+   ]
+  },
+  {
+   "id": "ArtSport2.al",
+   "nom": "Art Sport 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "artmotion",
+   "alias": [
+    "SAT A Sport 2"
+   ]
+  },
+  {
+   "id": "ArtSport3.al",
+   "nom": "Art Sport 3",
+   "categorie": "Albanie › Sport",
+   "bouquet": "artmotion",
+   "alias": [
+    "SAT A Sport 3"
+   ]
+  },
+  {
+   "id": "FilmAksion.al",
+   "nom": "Film Aksion",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "FilmHits.al",
+   "nom": "Film Hits",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "FilmKomedi.al",
+   "nom": "Film Komedi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "FilmThriller.al",
+   "nom": "Film Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "FilmAutor.al",
+   "nom": "Film Autor",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "Eurofilm.al",
+   "nom": "Eurofilm",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "TringTring.al",
+   "nom": "Tring Tring",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "Tring Tring TV"
+   ]
+  },
+  {
+   "id": "TringShqip.al",
+   "nom": "Tring Shqip",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringSuper.al",
+   "nom": "Tring Super",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringLife.al",
+   "nom": "Tring Life",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringKids.al",
+   "nom": "Tring Kids",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "HBO.al",
+   "nom": "HBO",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.al",
+   "nom": "HBO 2",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.al",
+   "nom": "HBO 3",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.al",
+   "nom": "Cinemax",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.al",
+   "nom": "Cinemax 2",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.al",
+   "nom": "AXN",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.al",
+   "nom": "AXN Black",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.al",
+   "nom": "AXN White",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.al",
+   "nom": "AXN Spin",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.al",
+   "nom": "AMC",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.al",
+   "nom": "Epic Drama",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.al",
+   "nom": "FilmBox",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.al",
+   "nom": "FilmBox Premium",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.al",
+   "nom": "FilmBox Extra",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.al",
+   "nom": "FilmBox Family",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.al",
+   "nom": "FilmBox Action",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.al",
+   "nom": "FilmBox Stars",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.al",
+   "nom": "Viasat History",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.al",
+   "nom": "Viasat Explore",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.al",
+   "nom": "Viasat Nature",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.al",
+   "nom": "National Geographic",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.al",
+   "nom": "Nat Geo Wild",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.al",
+   "nom": "Discovery Channel",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.al",
+   "nom": "Discovery Science",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.al",
+   "nom": "Investigation Discovery",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.al",
+   "nom": "Animal Planet",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.al",
+   "nom": "TLC",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.al",
+   "nom": "History",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.al",
+   "nom": "History 2",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2",
+    "HISTORY2 CHANNEL"
+   ]
+  },
+  {
+   "id": "BBCEarth.al",
+   "nom": "BBC Earth",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.al",
+   "nom": "Travel Channel",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.al",
+   "nom": "Food Network",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.al",
+   "nom": "24Kitchen",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.al",
+   "nom": "Da Vinci",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.al",
+   "nom": "Fishing & Hunting",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.al",
+   "nom": "Auto Motor Sport",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.al",
+   "nom": "Golf Channel",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.al",
+   "nom": "Eurosport 1",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.al",
+   "nom": "Eurosport 2",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.al",
+   "nom": "Cartoon Network",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CARTON NETWORK"
+   ]
+  },
+  {
+   "id": "Cartoonito.al",
+   "nom": "Cartoonito",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.al",
+   "nom": "Boomerang",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.al",
+   "nom": "Nickelodeon",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NICKELODON"
+   ]
+  },
+  {
+   "id": "NickJr.al",
+   "nom": "Nick Jr.",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.al",
+   "nom": "Nicktoons",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.al",
+   "nom": "Disney Channel",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DISNEP CHANNEL"
+   ]
+  },
+  {
+   "id": "DisneyJunior.al",
+   "nom": "Disney Junior",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.al",
+   "nom": "Minimax",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.al",
+   "nom": "JimJam",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.al",
+   "nom": "Baby TV",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.al",
+   "nom": "MTV",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.al",
+   "nom": "Comedy Central",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.al",
+   "nom": "CBS Reality",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.al",
+   "nom": "E! Entertainment",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "TringSport4.al",
+   "nom": "Tring Sport 4",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring"
+  },
+  {
+   "id": "KSport4.al",
+   "nom": "K Sport 4",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa"
+  },
+  {
+   "id": "ArtSport4.al",
+   "nom": "Art Sport 4",
+   "categorie": "Albanie › Sport",
+   "bouquet": "artmotion",
+   "alias": [
+    "SAT A Sport 4"
+   ]
+  },
+  {
+   "id": "ArtSport5.al",
+   "nom": "Art Sport 5",
+   "categorie": "Albanie › Sport",
+   "bouquet": "artmotion",
+   "alias": [
+    "SAT A Sport 5"
+   ]
+  },
+  {
+   "id": "ArtSport6.al",
+   "nom": "Art Sport 6",
+   "categorie": "Albanie › Sport",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "TringAction.al",
+   "nom": "Tring Action",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "TRING AKSION"
+   ]
+  },
+  {
+   "id": "TringPlanet.al",
+   "nom": "Tring Planet",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringWorld.al",
+   "nom": "Tring World",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringFantasy.al",
+   "nom": "Tring Fantasy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringComedy.al",
+   "nom": "Tring Comedy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringSmile.al",
+   "nom": "Tring Smile",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringNovelas.al",
+   "nom": "Tring Novelas",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringFamily.al",
+   "nom": "Tring Family",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringSeries.al",
+   "nom": "Tring Series",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "GOLD TRING SERIES RAW"
+   ]
+  },
+  {
+   "id": "TringClassic.al",
+   "nom": "Tring Classic",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "TRING CLASSICS"
+   ]
+  },
+  {
+   "id": "TringCollection.al",
+   "nom": "Tring Collection",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringTurkishStories.al",
+   "nom": "Tring Turkish Stories",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "TURKISH STORIES"
+   ]
+  },
+  {
+   "id": "TringHistory.al",
+   "nom": "Tring History",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "TRING HISTORI"
+   ]
+  },
+  {
+   "id": "TringMuse.al",
+   "nom": "Tring Muse",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring"
+  },
+  {
+   "id": "Tring3Plus.al",
+   "nom": "Tring 3+",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "Tring 3",
+    "Tring 3 PLUS"
+   ]
+  },
+  {
+   "id": "FilmDrame.al",
+   "nom": "Film Drame",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb",
+   "alias": [
+    "Film Dramë",
+    "FILM DRAMA"
+   ]
+  },
+  {
+   "id": "FilmStinet.al",
+   "nom": "Film Stinet",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb",
+   "alias": [
+    "Film Stinët",
+    "Film Stinet TV"
+   ]
+  },
+  {
+   "id": "DigiGold1.al",
+   "nom": "Digi Gold 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb",
+   "alias": [
+    "Digi Gold"
+   ]
+  },
+  {
+   "id": "DigiGold2.al",
+   "nom": "Digi Gold 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "DigiGold3.al",
+   "nom": "Digi Gold 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "DigiGold4.al",
+   "nom": "Digi Gold 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "ArtKino1.al",
+   "nom": "Art Kino 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtKino2.al",
+   "nom": "Art Kino 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtKino3.al",
+   "nom": "Art Kino 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtDoku1.al",
+   "nom": "Art Doku 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtDoku2.al",
+   "nom": "Art Doku 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "KanalDDrama.al",
+   "nom": "Kanal D Drama",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHFilm.al",
+   "nom": "RTSH Film",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHFemije.al",
+   "nom": "RTSH Fëmijë",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RTSH Femije",
+    "RTSH Femiji TV"
+   ]
+  },
+  {
+   "id": "KTV.al",
+   "nom": "KTV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KTV Kohavision",
+    "Kohavision"
+   ]
+  },
+  {
+   "id": "ArtaNews.al",
+   "nom": "Arta News",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal10.al",
+   "nom": "Kanal 10",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANALI 10"
+   ]
+  },
+  {
+   "id": "FaxNews.al",
+   "nom": "Fax News",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlanNews.al",
+   "nom": "Klan News",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teve1.al",
+   "nom": "Teve 1",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ScanTV.al",
+   "nom": "Scan TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Scan"
+   ]
+  },
+  {
+   "id": "TipTV.al",
+   "nom": "Tip TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SyriTV.al",
+   "nom": "Syri TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Syri",
+    "SYRI TELEVIZION",
+    "TV Syri",
+    "SYRI NEWS",
+    "SYRI NEWS TV"
+   ]
+  },
+  {
+   "id": "TVDukagjini.al",
+   "nom": "TV Dukagjini",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dukagjini"
+   ]
+  },
+  {
+   "id": "KlanMacedonia.al",
+   "nom": "Klan Macedonia",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Klan Maqedonia"
+   ]
+  },
+  {
+   "id": "RTV21Popullore.al",
+   "nom": "RTV 21 Popullore",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV21Plus.al",
+   "nom": "RTV 21 Plus",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAK R21 PLUS"
+   ]
+  },
+  {
+   "id": "RTV21Junior.al",
+   "nom": "RTV 21 Junior",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV21Maqedonia.al",
+   "nom": "RTV 21 Maqedonia",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV 21 Macedonia",
+    "RTV 21 MAQEDONI",
+    "RTV21 MAKEDONI"
+   ]
+  },
+  {
+   "id": "RTV21Mix.al",
+   "nom": "RTV 21 Mix",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVIslam.al",
+   "nom": "RTV Islam",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV 1 ISLAM"
+   ]
+  },
+  {
+   "id": "RTVFontana.al",
+   "nom": "RTV Fontana",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVIlirida.al",
+   "nom": "RTV Ilirida",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV ILIRIDA : RTV ILIRIDA",
+    "RTV ILIRIDA MEMDI",
+    "GOLD TV LIRIA - RTV ILIRIDA"
+   ]
+  },
+  {
+   "id": "RTVPendimi.al",
+   "nom": "RTV Pendimi",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV Pendimi TV"
+   ]
+  },
+  {
+   "id": "RTSHKorca.al",
+   "nom": "RTSH Korça",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTSH Korca"
+   ]
+  },
+  {
+   "id": "RTSHKuvend.al",
+   "nom": "RTSH Kuvend",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IstoguChannel.al",
+   "nom": "Istogu Channel",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALBUK.al",
+   "nom": "ALB UK",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALB UK TV"
+   ]
+  },
+  {
+   "id": "AmolTV.al",
+   "nom": "Amol TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUskana.al",
+   "nom": "TV Uskana",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "USKANA TV HD"
+   ]
+  },
+  {
+   "id": "ZicoTV.al",
+   "nom": "Zico TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Zico"
+   ]
+  },
+  {
+   "id": "TVMitrovica.al",
+   "nom": "TV Mitrovica",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Mitrovica TV"
+   ]
+  },
+  {
+   "id": "TVOpoja.al",
+   "nom": "TV Opoja",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Opoja TV",
+    "GOLD TV OPOJA"
+   ]
+  },
+  {
+   "id": "TVGlobi.al",
+   "nom": "TV Globi",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TemaTV.al",
+   "nom": "Tema TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tema",
+    "TV TEMA"
+   ]
+  },
+  {
+   "id": "StarPlusShkoder.al",
+   "nom": "Star Plus Shkodër",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Star Plus Shkoder",
+    "STAR PLUS Shkodra"
+   ]
+  },
+  {
+   "id": "MyMusic.al",
+   "nom": "My Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "My Music TV"
+   ]
+  },
+  {
+   "id": "MCNTV.al",
+   "nom": "MCN TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MCN"
+   ]
+  },
+  {
+   "id": "BBFMusic.al",
+   "nom": "BBF Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BBF Music TV",
+    "BBF",
+    "8OVA BBF"
+   ]
+  },
+  {
+   "id": "TopEstradaMusic.al",
+   "nom": "Top Estrada Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Top Estrada",
+    "Top Estrada TV"
+   ]
+  },
+  {
+   "id": "STVFolk.al",
+   "nom": "STV Folk",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "STV"
+   ]
+  },
+  {
+   "id": "FolkPlus.al",
+   "nom": "Folk Plus",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FOLK PLUS TV",
+    "FOLK +"
+   ]
+  },
+  {
+   "id": "Stinet.al",
+   "nom": "Stinet",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "Info24.al",
+   "nom": "Info24",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "21Mix.al",
+   "nom": "21 Mix",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZjarrTV.al",
+   "nom": "Zjarr TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV ZJARR"
+   ]
+  },
+  {
+   "id": "SuperSonicTV.al",
+   "nom": "Super Sonic TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SUPER SONIC"
+   ]
+  },
+  {
+   "id": "SyriVision.al",
+   "nom": "Syri Vision",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SYRI VISION TV",
+    "TV SYRI VISION",
+    "Syri Vizion"
+   ]
+  },
+  {
+   "id": "LivingTV.al",
+   "nom": "Living TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LIVING",
+    "TRING LIVING"
+   ]
+  },
+  {
+   "id": "FolkloritTV.al",
+   "nom": "Folklorit TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FOLKLORIT"
+   ]
+  },
+  {
+   "id": "ExplorerShkence.al",
+   "nom": "Explorer Shkence",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EXP SHKENCË",
+    "Explorer Shkenc",
+    "EXP SHKENCA"
+   ]
+  },
+  {
+   "id": "ExplorerNatyra.al",
+   "nom": "Explorer Natyra",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EXP Natyra",
+    "EXPLORER NATYRE"
+   ]
+  },
+  {
+   "id": "ElrodiTV.al",
+   "nom": "Elrodi TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ELRODI"
+   ]
+  },
+  {
+   "id": "ClubTV.al",
+   "nom": "Club TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanoramaTV.al",
+   "nom": "Panorama TV",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "PANORAMA NEWS"
+   ]
+  },
+  {
+   "id": "MelodyTV.al",
+   "nom": "Melody TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangBang.al",
+   "nom": "Bang Bang",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BANG BANG ALB"
+   ]
+  },
+  {
+   "id": "SuperSportKosova2.al",
+   "nom": "SuperSport Kosova 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Sport Kosova 2"
+   ]
+  },
+  {
+   "id": "SuperSportKosova1.al",
+   "nom": "SuperSport Kosova 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb",
+   "alias": [
+    "Sport Kosova 1"
+   ]
+  },
+  {
+   "id": "RTSHKukesi.al",
+   "nom": "RTSH Kukesi",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHAgro.al",
+   "nom": "RTSH Agro",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdriaNetTV.al",
+   "nom": "AdriaNet TV",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "ADRIA NET"
+   ]
+  },
+  {
+   "id": "TVLlapi.al",
+   "nom": "TV Llapi",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDielli.al",
+   "nom": "TV Dielli",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DIELLI TV",
+    "DIELLI"
+   ]
+  },
+  {
+   "id": "TVRozafa.al",
+   "nom": "TV Rozafa",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rozafa TV",
+    "TV ROZAFA SHKODËR"
+   ]
+  },
+  {
+   "id": "RTSHShkolle.al",
+   "nom": "RTSH Shkolle",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTSH Shkoll"
+   ]
+  },
+  {
+   "id": "ExplorerHistori.al",
+   "nom": "Explorer Histori",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EXP HISTORI",
+    "Explorer History",
+    "EXP HISTORY"
+   ]
+  },
+  {
+   "id": "PRO1TV.al",
+   "nom": "PRO1 TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PRO 1"
+   ]
+  },
+  {
+   "id": "AlbKanaleMusicTV.al",
+   "nom": "AlbKanale Music TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ALBKANALE MUSIC",
+    "AL BKANAL MUSIC"
+   ]
+  },
+  {
+   "id": "RTK1Sat.al",
+   "nom": "RTK 1 Sat",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlanMusic.al",
+   "nom": "Klan Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KLAN TV Music"
+   ]
+  },
+  {
+   "id": "FluturaTV.al",
+   "nom": "Flutura TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV FLUTURA"
+   ]
+  },
+  {
+   "id": "KSport5.al",
+   "nom": "K Sport 5",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa"
+  },
+  {
+   "id": "TringSport7.al",
+   "nom": "Tring Sport 7",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringSport6.al",
+   "nom": "Tring Sport 6",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringSport5.al",
+   "nom": "Tring Sport 5",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TringJolly.al",
+   "nom": "Tring Jolly",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "Jolly"
+   ]
+  },
+  {
+   "id": "TVPrizreni.al",
+   "nom": "TV Prizreni",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVArberiaShpresaePerendise.al",
+   "nom": "TV Arberia Shpresa e Perendise",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARBERIA SHPRESA E  PERENDISE"
+   ]
+  },
+  {
+   "id": "RTVUlpiana.al",
+   "nom": "RTV Ulpiana",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antena1Vushtrri.al",
+   "nom": "Antena 1 Vushtrri",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlpoTV.al",
+   "nom": "Alpo TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShijakTV.al",
+   "nom": "Shijak TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TringInternational.al",
+   "nom": "Tring International",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "tring"
+  },
+  {
+   "id": "TVOpinion.al",
+   "nom": "TV Opinion",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV OPINIONI"
+   ]
+  },
+  {
+   "id": "TVMalisheva.al",
+   "nom": "TV Malisheva",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVDukagjini.al",
+   "nom": "RTV Dukagjini",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "21Plus.al",
+   "nom": "21 Plus",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Doku2.al",
+   "nom": "Doku 2",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BubbleTV.al",
+   "nom": "Bubble TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BUBBLE"
+   ]
+  },
+  {
+   "id": "KorcaPlus.al",
+   "nom": "Korca Plus",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimeTV.al",
+   "nom": "Prime TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prime"
+   ]
+  },
+  {
+   "id": "TVFestina.al",
+   "nom": "TV Festina",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FESTINA TV"
+   ]
+  },
+  {
+   "id": "ZeriTV.al",
+   "nom": "Zeri TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHsatelit.al",
+   "nom": "RTSH satelit",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Doku1.al",
+   "nom": "Doku 1",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "3Plus.al",
+   "nom": "3 Plus",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarPlus.al",
+   "nom": "Star Plus",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "STAR PLUS TV"
+   ]
+  },
+  {
+   "id": "Muse.al",
+   "nom": "Muse",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "FirstChannel.al",
+   "nom": "First Channel",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "First TV",
+    "FIRST CHANEL",
+    "FIRST"
+   ]
+  },
+  {
+   "id": "DTV.al",
+   "nom": "Dasma TV",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Click.al",
+   "nom": "Click",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Click TV",
+    "CLIK",
+    "GOLD CLIK"
+   ]
+  },
+  {
+   "id": "JuniorTV.al",
+   "nom": "Junior TV",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "JUNIOR"
+   ]
+  },
+  {
+   "id": "FrameTV.al",
+   "nom": "Frame TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Episode.al",
+   "nom": "Episode",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TVApollon.al",
+   "nom": "TV Apollon",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "APOLLON TV"
+   ]
+  },
+  {
+   "id": "Smile.al",
+   "nom": "Smile",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTVHits.al",
+   "nom": "MTV Hits",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.al",
+   "nom": "MTV Rocks",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MTV Rock"
+   ]
+  },
+  {
+   "id": "MTVDance.al",
+   "nom": "MTV Dance",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.al",
+   "nom": "VH1",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTX.al",
+   "nom": "DTX",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Turbo Xtra",
+    "DISCOVERY TURBO EXTRA"
+   ]
+  },
+  {
+   "id": "IDXtra.al",
+   "nom": "ID Xtra",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.al",
+   "nom": "Disney XD",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.al",
+   "nom": "Fashion TV",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlus.al",
+   "nom": "FilmBox Plus",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannel.al",
+   "nom": "Star Channel",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX",
+    "FOX Channel"
+   ],
+   "alias": [
+    "STAR"
+   ]
+  },
+  {
+   "id": "CineStarTV1.al",
+   "nom": "CineStar TV 1",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTV2.al",
+   "nom": "CineStar TV 2",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTVComedy.al",
+   "nom": "CineStar TV Comedy",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CineStar Comedy"
+   ]
+  },
+  {
+   "id": "StarLife.al",
+   "nom": "Star Life",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Life"
+   ]
+  },
+  {
+   "id": "StarCrime.al",
+   "nom": "Star Crime",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Crime"
+   ]
+  },
+  {
+   "id": "StarMovies.al",
+   "nom": "Star Movies",
+   "categorie": "Albanie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Movies"
+   ],
+   "alias": [
+    "FOX MOVIE"
+   ]
+  },
+  {
+   "id": "7TV.al",
+   "nom": "7 TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "A1Report.al",
+   "nom": "A1 Report",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlbanianTVChicago.al",
+   "nom": "Albanian TV Chicago",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArtEpisode.al",
+   "nom": "Art Episode",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtGurmania.al",
+   "nom": "Art Gurmania",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "artmotion",
+   "alias": [
+    "VIP: GURMANIA ᴿᴬᵂ"
+   ]
+  },
+  {
+   "id": "ArtKinoPremium1.al",
+   "nom": "Art Kino Premium 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtKinoPremium2.al",
+   "nom": "Art Kino Premium 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtPrime.al",
+   "nom": "Art Prime",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtPrinceKids.al",
+   "nom": "Art Prince Kids",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "artmotion"
+  },
+  {
+   "id": "ArtiTV.al",
+   "nom": "Arti TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARTI"
+   ]
+  },
+  {
+   "id": "AshkTV1.al",
+   "nom": "Ashk TV 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshkTV2.al",
+   "nom": "Ashk TV 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshkTV3.al",
+   "nom": "Ashk TV 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlbMusic.al",
+   "nom": "Alb Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalkanikaMusic.al",
+   "nom": "Balkanika Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BesaTV.al",
+   "nom": "Besa TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV BESA",
+    "BESA"
+   ]
+  },
+  {
+   "id": "TVBesaPrizren.al",
+   "nom": "TV Besa Prizren",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlueSkyTV.al",
+   "nom": "Blue Sky TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelOne.al",
+   "nom": "Channel One",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cine1.al",
+   "nom": "Cine 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cine2.al",
+   "nom": "Cine 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cine3.al",
+   "nom": "Cine 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cine4.al",
+   "nom": "Cine 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinema1.al",
+   "nom": "Cinema 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "INDIAN TAMIL CINEMA 1 HD",
+    "EGY- CINEMA 1"
+   ]
+  },
+  {
+   "id": "Cinema2.al",
+   "nom": "Cinema 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "KRD CINEMA 2",
+    "EGYPT CINEMA 2",
+    "EGY- CINEMA 2"
+   ]
+  },
+  {
+   "id": "CNA.al",
+   "nom": "CNA",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "CNA TV"
+   ]
+  },
+  {
+   "id": "DTV2.al",
+   "nom": "D TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DTV TV"
+   ]
+  },
+  {
+   "id": "DiasporaTV.al",
+   "nom": "Diaspora TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV DIASPORA"
+   ]
+  },
+  {
+   "id": "DiscoveryPlus1.al",
+   "nom": "Discovery+ 1",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiziTDC.al",
+   "nom": "Dizi TDC",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILM DIZI TDC"
+   ]
+  },
+  {
+   "id": "DritaTV.al",
+   "nom": "Drita TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Drita"
+   ]
+  },
+  {
+   "id": "E2XL.al",
+   "nom": "E 2XL",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EAction.al",
+   "nom": "E Action",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EComedy.al",
+   "nom": "E Comedy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EDrama.al",
+   "nom": "E Drama",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "EXTREME DRAMA"
+   ]
+  },
+  {
+   "id": "EFamily.al",
+   "nom": "E Family",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "EXTREME FAMILY"
+   ]
+  },
+  {
+   "id": "EFilma24.al",
+   "nom": "E Filma 24",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "EXTREME FILMA24"
+   ]
+  },
+  {
+   "id": "EHistori.al",
+   "nom": "E Histori",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "EXTREME HISTORI"
+   ]
+  },
+  {
+   "id": "EHumor.al",
+   "nom": "E Humor",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EKids.al",
+   "nom": "E Kids",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "EMusicHits.al",
+   "nom": "E Music Hits",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "E HITS"
+   ]
+  },
+  {
+   "id": "ENatyra.al",
+   "nom": "E Natyra",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "EXTREME NATYRA"
+   ]
+  },
+  {
+   "id": "EPopullore.al",
+   "nom": "E Popullore",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "EB POPULLORE"
+   ]
+  },
+  {
+   "id": "EPremiere1.al",
+   "nom": "E Premiere 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EPremiere2.al",
+   "nom": "E Premiere 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "E PRMIERE 2"
+   ]
+  },
+  {
+   "id": "EPremiere3.al",
+   "nom": "E Premiere 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EPremiere4.al",
+   "nom": "E Premiere 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "E PRMIERE 4"
+   ]
+  },
+  {
+   "id": "ERomance.al",
+   "nom": "E Romance",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EShkenca.al",
+   "nom": "E Shkenca",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "EXTREME SHKENCA"
+   ]
+  },
+  {
+   "id": "EStupcat.al",
+   "nom": "E Stupcat",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EThriller.al",
+   "nom": "E Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EWestern.al",
+   "nom": "E Western",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FamilyHD.al",
+   "nom": "Family HD",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmFamily.al",
+   "nom": "Film Family",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmGold.al",
+   "nom": "Film Gold",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmNje.al",
+   "nom": "Film Nje",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmT.al",
+   "nom": "Film T",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filma24Action.al",
+   "nom": "Filma24 Action",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 ACTION"
+   ]
+  },
+  {
+   "id": "Filma24Animuar.al",
+   "nom": "Filma24 Animuar",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 ANIMAUR"
+   ]
+  },
+  {
+   "id": "Filma24Aventur.al",
+   "nom": "Filma24 Aventur",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 AVENTUR"
+   ]
+  },
+  {
+   "id": "Filma24Drame.al",
+   "nom": "Filma24 Drame",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 DRAME",
+    "FILMA24 DRAMA"
+   ]
+  },
+  {
+   "id": "Filma24Familjar.al",
+   "nom": "Filma24 Familjar",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 FAMILY",
+    "KS FILMA24 FAMILY HD"
+   ]
+  },
+  {
+   "id": "Filma24Fantasy.al",
+   "nom": "Filma24 Fantasy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 FANTAZI"
+   ]
+  },
+  {
+   "id": "Filma24Histori.al",
+   "nom": "Filma24 Histori",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filma24Krim.al",
+   "nom": "Filma24 Krim",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 KRIM",
+    "KS FILMA24 KRIM"
+   ]
+  },
+  {
+   "id": "Filma24Mister.al",
+   "nom": "Filma24 Mister",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 MISTER",
+    "KS FILMA24 MISTER"
+   ]
+  },
+  {
+   "id": "Filma24Romance.al",
+   "nom": "Filma24 Romance",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 ROMANCE",
+    "KS FILMA24 ROMANCE"
+   ]
+  },
+  {
+   "id": "Filma24Thriller.al",
+   "nom": "Filma24 Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 THRILLER",
+    "KS FILMA24 TRILLER"
+   ]
+  },
+  {
+   "id": "FilmMax.al",
+   "nom": "Film Max",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Galaxy.al",
+   "nom": "Galaxy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobeTV.al",
+   "nom": "Globe TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HiMusicTV.al",
+   "nom": "Hi Music TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "IceIslam.al",
+   "nom": "Ice Islam",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanalD.al",
+   "nom": "Kanal D",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanali20.al",
+   "nom": "Kanali 20",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaMilenium1.al",
+   "nom": "Kinema Milenium 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaMilenium2.al",
+   "nom": "Kinema Milenium 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaMilenium3.al",
+   "nom": "Kinema Milenium 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaMilenium4.al",
+   "nom": "Kinema Milenium 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaFantasy.al",
+   "nom": "Kinema Fantasy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaGold.al",
+   "nom": "Kinema Gold",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kino3.al",
+   "nom": "Kino 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlanNostalgji.al",
+   "nom": "Klan Nostalgji",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlanSport1.al",
+   "nom": "Klan Sport 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlanSport2.al",
+   "nom": "Klan Sport 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "KudoTV.al",
+   "nom": "Kudo TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KujtesaSport1.al",
+   "nom": "Kujtesa Sport 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa"
+  },
+  {
+   "id": "KujtesaSport2.al",
+   "nom": "Kujtesa Sport 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa"
+  },
+  {
+   "id": "KujtesaSport3.al",
+   "nom": "Kujtesa Sport 3",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa"
+  },
+  {
+   "id": "KujtesaSport4.al",
+   "nom": "Kujtesa Sport 4",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa"
+  },
+  {
+   "id": "KujtesaSport5.al",
+   "nom": "Kujtesa Sport 5",
+   "categorie": "Albanie › Sport",
+   "bouquet": "kujtesa"
+  },
+  {
+   "id": "Kanali7News.al",
+   "nom": "Kanali 7 News",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MCN24.al",
+   "nom": "MCN 24",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MCNTV 24"
+   ]
+  },
+  {
+   "id": "MedinaLive.al",
+   "nom": "Medina Live",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MEDINE LIVE"
+   ]
+  },
+  {
+   "id": "MekkaLive.al",
+   "nom": "Mekka Live",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MEKKE LIVE"
+   ]
+  },
+  {
+   "id": "MRT2.al",
+   "nom": "MRT 2",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVKosova.al",
+   "nom": "MTV Kosova",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSharri.al",
+   "nom": "TV Sharri",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MUSIC: TV SHARRI",
+    "RTV Sharri"
+   ]
+  },
+  {
+   "id": "OnTV.al",
+   "nom": "On TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Oversport3.al",
+   "nom": "Oversport 3",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeaceTV.al",
+   "nom": "Peace TV",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Premiere1.al",
+   "nom": "Premiere 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Premiere2.al",
+   "nom": "Premiere 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Premiere3.al",
+   "nom": "Premiere 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Premiere4.al",
+   "nom": "Premiere 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Premiere5.al",
+   "nom": "Premiere 5",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiumChannel.al",
+   "nom": "Premium Channel",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PREMUM CHANNEL"
+   ]
+  },
+  {
+   "id": "PrinceKids.al",
+   "nom": "Prince Kids",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Prince kids TV"
+   ]
+  },
+  {
+   "id": "PrivatChannel.al",
+   "nom": "Privat Channel",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QAction.al",
+   "nom": "Q Action",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "QPopullore.al",
+   "nom": "Q Popullore",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "QPremium1.al",
+   "nom": "Q Premium 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "QStupcat.al",
+   "nom": "Q Stupcat",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "QThriller.al",
+   "nom": "Q Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "QWestern.al",
+   "nom": "Q Western",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTI.al",
+   "nom": "RTI",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHShkodra.al",
+   "nom": "RTSH Shkodra",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV21Newsbiz.al",
+   "nom": "RTV 21 Newsbiz",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVIliridaDokumentar.al",
+   "nom": "RTV Ilirida Dokumentar",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVIliridaFilm.al",
+   "nom": "RTV Ilirida Film",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RTV ILIRIDA FILMA"
+   ]
+  },
+  {
+   "id": "RTVIliridaMusic.al",
+   "nom": "RTV Ilirida Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RTV ILIRIDA TV MUSIC HD"
+   ]
+  },
+  {
+   "id": "SarandaTV.al",
+   "nom": "Saranda TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShenjaTV.al",
+   "nom": "Shenja TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHENJA"
+   ]
+  },
+  {
+   "id": "ShotaTV.al",
+   "nom": "Shota TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShqiponjaTV.al",
+   "nom": "Shqiponja TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyAksion.al",
+   "nom": "Sky Aksion",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sky AL Aksion"
+   ]
+  },
+  {
+   "id": "SkyDrame.al",
+   "nom": "Sky Drame",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sky AL Drame",
+    "SKY DRAMA"
+   ]
+  },
+  {
+   "id": "SkyHistori.al",
+   "nom": "Sky Histori",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "SKY History"
+   ]
+  },
+  {
+   "id": "SkyKomedi.al",
+   "nom": "Sky Komedi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sky AL Komedi"
+   ]
+  },
+  {
+   "id": "SkyMax.al",
+   "nom": "Sky Max",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNovela.al",
+   "nom": "Sky Novela",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SKY NOVEAL"
+   ]
+  },
+  {
+   "id": "SkyPlanet.al",
+   "nom": "Sky Planet",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "GOLD SKY PLANET"
+   ]
+  },
+  {
+   "id": "SkyShkence.al",
+   "nom": "Sky Shkence",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShqip.al",
+   "nom": "Sky Shqip",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpinTV.al",
+   "nom": "Spin TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Stupcat.al",
+   "nom": "Stupcat",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "STUPCAT TV",
+    "KS STUPCAT FHD"
+   ]
+  },
+  {
+   "id": "SwissTV.al",
+   "nom": "Swiss TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SyriBluMusic.al",
+   "nom": "Syri Blu Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SYRI BLUE MUSIC"
+   ]
+  },
+  {
+   "id": "SuperSportNews.al",
+   "nom": "SuperSport News",
+   "categorie": "Albanie › Sport",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "TDC.al",
+   "nom": "TDC",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne1.al",
+   "nom": "Tele One 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne2.al",
+   "nom": "Tele One 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne3.al",
+   "nom": "Tele One 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne4.al",
+   "nom": "Tele One 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne5.al",
+   "nom": "Tele One 5",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne6.al",
+   "nom": "Tele One 6",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOneAksion.al",
+   "nom": "Tele One Aksion",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOneCrime.al",
+   "nom": "Tele One Crime",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOneDrama.al",
+   "nom": "Tele One Drama",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOneEpik.al",
+   "nom": "Tele One Epik",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOneFantazi.al",
+   "nom": "Tele One Fantazi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOneGags.al",
+   "nom": "Tele One Gags",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOneGoldCollection.al",
+   "nom": "Tele One Gold Collection",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Terra.al",
+   "nom": "Terra",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveAksion.al",
+   "nom": "Teve Aksion",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveComedy.al",
+   "nom": "Teve Comedy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveDoku1.al",
+   "nom": "Teve Doku 1",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveDoku2.al",
+   "nom": "Teve Doku 2",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveDrame.al",
+   "nom": "Teve Drame",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveFantasy.al",
+   "nom": "Teve Fantasy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveKids1.al",
+   "nom": "Teve Kids 1",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveKids2.al",
+   "nom": "Teve Kids 2",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveNovela.al",
+   "nom": "Teve Novela",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TiboAction.al",
+   "nom": "Tibo Action",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tibo"
+  },
+  {
+   "id": "TiboComedy.al",
+   "nom": "Tibo Comedy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tibo"
+  },
+  {
+   "id": "TiboDrama.al",
+   "nom": "Tibo Drama",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tibo"
+  },
+  {
+   "id": "TiboThriller.al",
+   "nom": "Tibo Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tibo",
+   "alias": [
+    "TIBO THRILER"
+   ]
+  },
+  {
+   "id": "TringOriginal.al",
+   "nom": "Tring Original",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tring",
+   "alias": [
+    "TRING ORIGINALS"
+   ]
+  },
+  {
+   "id": "TurboChannel.al",
+   "nom": "Turbo Channel",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TURBO TV",
+    "TURBO CHANNEL TV",
+    "TURBO HD"
+   ]
+  },
+  {
+   "id": "TV1Shkoder.al",
+   "nom": "TV 1 Shkodër",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV CHANNEL SHKODER",
+    "TV CHANNEL SHOKDER",
+    "TV 1 Channel Shkoder"
+   ]
+  },
+  {
+   "id": "TVAri.al",
+   "nom": "TV Ari",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLiria.al",
+   "nom": "TV Liria",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNews.al",
+   "nom": "TV News",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTetova.al",
+   "nom": "TV Tetova",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TiranaTV.al",
+   "nom": "Tirana TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UlqiniTV.al",
+   "nom": "Ulqini TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Ulqini",
+    "ULQINITV TEUTATV"
+   ]
+  },
+  {
+   "id": "WebstarPopullore.al",
+   "nom": "Webstar Popullore",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "WebstarKomedi.al",
+   "nom": "Webstar Komedi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XCifteli.al",
+   "nom": "X Cifteli",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ECifteli.al",
+   "nom": "E Cifteli",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XComedy.al",
+   "nom": "X Comedy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XDrama.al",
+   "nom": "X Drama",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XFamily.al",
+   "nom": "X Family",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XFilma24.al",
+   "nom": "X Filma 24",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHumor.al",
+   "nom": "X Humor",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHistori.al",
+   "nom": "X Histori",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "XMusicHits.al",
+   "nom": "X Music Hits",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XNatyra.al",
+   "nom": "X Natyra",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "XThriller.al",
+   "nom": "X Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "A1Islam.al",
+   "nom": "A1 Islam",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AANewYorkTV.al",
+   "nom": "AA NewYork TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AA NEWYORK HD"
+   ]
+  },
+  {
+   "id": "ALBAction.al",
+   "nom": "ALB Action",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALBThriller.al",
+   "nom": "ALB Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALBUSA.al",
+   "nom": "ALB USA",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntenaShkoder.al",
+   "nom": "Antena Shkoder",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Antena TV Shkoder"
+   ]
+  },
+  {
+   "id": "Apartmenti2XL.al",
+   "nom": "Apartmenti 2XL",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ApollonNewsTV.al",
+   "nom": "Apollon News TV",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArberiaRTV1.al",
+   "nom": "Arberia RTV 1",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV ARBERIA 1"
+   ]
+  },
+  {
+   "id": "AshkaliIslam.al",
+   "nom": "Ashkali Islam",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVKosovo.al",
+   "nom": "ATV Kosovo",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BeatTV.al",
+   "nom": "Beat TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BubrreciTV.al",
+   "nom": "Bubrreci TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cifteli.al",
+   "nom": "Çifteli",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DituriIslame.al",
+   "nom": "Dituri Islame",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurofilm1.al",
+   "nom": "Eurofilm 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "Eurofilm2.al",
+   "nom": "Eurofilm 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "Eurofilm4.al",
+   "nom": "Eurofilm 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "digitalb"
+  },
+  {
+   "id": "FilmDy.al",
+   "nom": "Film Dy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filma24Aksion1.al",
+   "nom": "Filma 24 Aksion 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filma24Aksion2.al",
+   "nom": "Filma 24 Aksion 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filma24Aksion3.al",
+   "nom": "Filma 24 Aksion 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filma24Cine.al",
+   "nom": "Filma 24 Cine",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filma24Fantashkence.al",
+   "nom": "Filma 24 Fantashkencë",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMA 24 FANTASHKEENC",
+    "D FILMA24 FANTASHKENCE"
+   ]
+  },
+  {
+   "id": "Filma24Biografi.al",
+   "nom": "Filma 24 Biografi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filma24Komedi.al",
+   "nom": "Filma 24 Komedi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "D FILMA24 KOMEDI"
+   ]
+  },
+  {
+   "id": "FirstDrame.al",
+   "nom": "First Drame",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FSHFTV.al",
+   "nom": "FSHF TV",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSHoreInternational.al",
+   "nom": "HS Hore International",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSShqipCinema4.al",
+   "nom": "HS Shqip Cinema 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSShqipCinema5.al",
+   "nom": "HS Shqip Cinema 5",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSShqipCinema6.al",
+   "nom": "HS Shqip Cinema 6",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSShqipCinema7.al",
+   "nom": "HS Shqip Cinema 7",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSShqipCinema8.al",
+   "nom": "HS Shqip Cinema 8",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSShqipCinema9.al",
+   "nom": "HS Shqip Cinema 9",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSShqipCinema10.al",
+   "nom": "HS Shqip Cinema 10",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaAksion.al",
+   "nom": "Kinema Aksion",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaAksionMax.al",
+   "nom": "Kinema Aksion Max",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaClassics.al",
+   "nom": "Kinema Classics",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaFamily.al",
+   "nom": "Kinema Family",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaSuper.al",
+   "nom": "Kinema Super",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinoShqip.al",
+   "nom": "Kino Shqip",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinoStupcat.al",
+   "nom": "Kino Stupcat",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinoThriller.al",
+   "nom": "Kino Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Oversport1.al",
+   "nom": "Oversport 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Oversport2.al",
+   "nom": "Oversport 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Oversport4.al",
+   "nom": "Oversport 4",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PodujevaTV.al",
+   "nom": "Podujeva TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PollogTV.al",
+   "nom": "Pollog TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Pollogu",
+    "POLLOGU TV",
+    "POLLOGU"
+   ]
+  },
+  {
+   "id": "Popullore.al",
+   "nom": "Popullore",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereAction.al",
+   "nom": "Premiere Action",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereComedy.al",
+   "nom": "Premiere Comedy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereDrama.al",
+   "nom": "Premiere Drama",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereFamily.al",
+   "nom": "Premiere Family",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereHumor.al",
+   "nom": "Premiere Humor",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereHumor2.al",
+   "nom": "Premiere Humor 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereKids.al",
+   "nom": "Premiere Kids",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereKids2.al",
+   "nom": "Premiere Kids 2",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereKids3.al",
+   "nom": "Premiere Kids 3",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremierePrank.al",
+   "nom": "Premiere Prank",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereRomance.al",
+   "nom": "Premiere Romance",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereThriller.al",
+   "nom": "Premiere Thriller",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PREMIERE THRILER"
+   ]
+  },
+  {
+   "id": "PremiumTravel.al",
+   "nom": "Premium Travel",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "QDrama.al",
+   "nom": "Q Drama",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "QKomedi.al",
+   "nom": "Q Komedi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "QMuzikeShqip.al",
+   "nom": "Q Muzike Shqip",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "QPremium2.al",
+   "nom": "Q Premium 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTIIslam.al",
+   "nom": "RTI Islam",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHMusic.al",
+   "nom": "RTSH Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSHSat.al",
+   "nom": "RTSH Sat",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV1Albania.al",
+   "nom": "RTV 1 Albania",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVAldi.al",
+   "nom": "RTV Aldi",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVElkalem.al",
+   "nom": "RTV Elkalem",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVIliridaFemije.al",
+   "nom": "RTV Ilirida Femije",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "RTV ILIRIDA FEMIJ"
+   ]
+  },
+  {
+   "id": "SkyBlueTV.al",
+   "nom": "Sky Blue TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyGalaxy.al",
+   "nom": "Sky Galaxy",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyStar.al",
+   "nom": "Sky Star",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarMovie.al",
+   "nom": "Star Movie",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm1.al",
+   "nom": "Starfilm 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm2.al",
+   "nom": "Starfilm 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm3.al",
+   "nom": "Starfilm 3",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm4.al",
+   "nom": "Starfilm 4",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm5.al",
+   "nom": "Starfilm 5",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm6.al",
+   "nom": "Starfilm 6",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm7.al",
+   "nom": "Starfilm 7",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm8.al",
+   "nom": "Starfilm 8",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm9.al",
+   "nom": "Starfilm 9",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starfilm10.al",
+   "nom": "Starfilm 10",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SyriBlue.al",
+   "nom": "Syri Blue",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne7.al",
+   "nom": "TeleOne 7",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne8.al",
+   "nom": "TeleOne 8",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne9.al",
+   "nom": "TeleOne 9",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne10.al",
+   "nom": "TeleOne 10",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne11.al",
+   "nom": "TeleOne 11",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne12.al",
+   "nom": "TeleOne 12",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne13.al",
+   "nom": "TeleOne 13",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne14.al",
+   "nom": "TeleOne 14",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne15.al",
+   "nom": "TeleOne 15",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne16.al",
+   "nom": "TeleOne 16",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne17.al",
+   "nom": "TeleOne 17",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne18.al",
+   "nom": "TeleOne 18",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne19.al",
+   "nom": "TeleOne 19",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleOne20.al",
+   "nom": "TeleOne 20",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TropojaTV.al",
+   "nom": "Tropoja TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TROPOJA 4K"
+   ]
+  },
+  {
+   "id": "TVJug.al",
+   "nom": "TV Jug",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPlisi.al",
+   "nom": "TV Plisi",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPresheva.al",
+   "nom": "TV Presheva",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV PRESHEVA"
+   ]
+  },
+  {
+   "id": "TVRed.al",
+   "nom": "TV Red",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVVali.al",
+   "nom": "TV Vali",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VivaMusic.al",
+   "nom": "Viva Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "WebStarAksion.al",
+   "nom": "WebStar Aksion",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "WebStarCinema.al",
+   "nom": "WebStar Cinema",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "WebStarDrame.al",
+   "nom": "WebStar Drame",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "WebStarQifteli.al",
+   "nom": "WebStar Qifteli",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XAction.al",
+   "nom": "X Action",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XPremium.al",
+   "nom": "X Premium",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "X Premium 1",
+    "X Premium 2",
+    "XPREMIUM3"
+   ]
+  },
+  {
+   "id": "ZeriiDrinitTV.al",
+   "nom": "Zëri i Drinit TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "21Junior.al",
+   "nom": "21 Junior",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "21Popullore.al",
+   "nom": "21 Popullore",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kino2.al",
+   "nom": "Kino 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVArta.al",
+   "nom": "TV Arta",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelingoTV.al",
+   "nom": "Travelingo TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRAVEL INGO"
+   ]
+  },
+  {
+   "id": "FilmEurofilm.al",
+   "nom": "Film Eurofilm",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlaymeComedy3.al",
+   "nom": "Playme Comedy 3",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sky7.al",
+   "nom": "Sky 7",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tirana1.al",
+   "nom": "Tirana 1",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKukesi.al",
+   "nom": "TV Kukesi",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PitoHumor.al",
+   "nom": "Pito Humor",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PitoLOL.al",
+   "nom": "Pito LOL",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kitchen24.al",
+   "nom": "Kitchen 24",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OdaeStupcave.al",
+   "nom": "Oda e Stupcave",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroAL.al",
+   "nom": "Euro AL",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EURO"
+   ]
+  },
+  {
+   "id": "TV.al",
+   "nom": "TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HitTV.al",
+   "nom": "Hit TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifeTV.al",
+   "nom": "Life TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LIFE"
+   ]
+  },
+  {
+   "id": "MAX.al",
+   "nom": "MAX",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTV.al",
+   "nom": "NTV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD NTV ALBANIA"
+   ]
+  },
+  {
+   "id": "PlayTV.al",
+   "nom": "Play TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizi.al",
+   "nom": "Dizi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DIZI TV"
+   ]
+  },
+  {
+   "id": "SPORT2.al",
+   "nom": "SPORT 2",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SPORT1.al",
+   "nom": "SPORT 1",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomaTV.al",
+   "nom": "Roma TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FineLiving.al",
+   "nom": "Fine Living",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4.al",
+   "nom": "TV 4",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovelasTV.al",
+   "nom": "Novelas TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOVELAS"
+   ]
+  },
+  {
+   "id": "skyComedy.al",
+   "nom": "sky Comedy",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPlisiAction.al",
+   "nom": "TV Plisi Action",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HumorTV.al",
+   "nom": "Humor TV",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Humor"
+   ]
+  },
+  {
+   "id": "Antena.al",
+   "nom": "Antena",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HudaTV.al",
+   "nom": "Huda TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTVEurope.al",
+   "nom": "Fashion TV Europe",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArshiIAllahutTV.al",
+   "nom": "Arshi I Allahut TV",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShqipTVFantasy.al",
+   "nom": "Shqip TV Fantasy",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVArberiaRetro.al",
+   "nom": "RTV Arberia Retro",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARBERI RETRO HITS"
+   ]
+  },
+  {
+   "id": "TVBulevard.al",
+   "nom": "TV Bulevard",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVIslamElkalem.al",
+   "nom": "RTV Islam Elkalem",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVViciana.al",
+   "nom": "RTV Viciana",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSAshkaliTV.al",
+   "nom": "HS Ashkali TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSTallavaTV.al",
+   "nom": "HS Tallava TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EmracomTV.al",
+   "nom": "Emracom TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolifoniaTV.al",
+   "nom": "Polifonia TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlbseTV.al",
+   "nom": "Albse TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ALBSE HD"
+   ]
+  },
+  {
+   "id": "AlsatTVCati.al",
+   "nom": "Alsat TV Cati",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicTV.al",
+   "nom": "Music TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlueSkyTVMusic.al",
+   "nom": "Blue Sky TV Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATCTV.al",
+   "nom": "ATC TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyMusic.al",
+   "nom": "Sky Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SofiaTV.al",
+   "nom": "Sofia TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sofia",
+    "TRING SOFIA"
+   ]
+  },
+  {
+   "id": "TVGlobiGostivar.al",
+   "nom": "TV Globi Gostivar",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV21Toksor.al",
+   "nom": "RTV21 Toksor",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RrokumTV.al",
+   "nom": "Rrokum TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BurimiTv.al",
+   "nom": "Burimi Tv",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVIstoguFolk.al",
+   "nom": "TV Istogu Folk",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShqipTVFolk.al",
+   "nom": "Shqip TV Folk",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPlisiComedy.al",
+   "nom": "TV Plisi Comedy",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVShahirat.al",
+   "nom": "TV Shahirat",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IslamChannel3.al",
+   "nom": "Islam Channel 3",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntenaChannel1.al",
+   "nom": "Antena Channel 1",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShqipTVJeta.al",
+   "nom": "Shqip TV Jeta",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MetitvFestive2.al",
+   "nom": "Metitv Festive 2",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "URATV.al",
+   "nom": "URA TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshkaliTV3.al",
+   "nom": "Ashkali TV 3",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshkaliTV2.al",
+   "nom": "Ashkali TV 2",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshkaliTV1.al",
+   "nom": "Ashkali TV 1",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AshkaliTV.al",
+   "nom": "Ashkali TV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EsatTVIlahi.al",
+   "nom": "Esat TV Ilahi",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeutscheWelleEnglish.al",
+   "nom": "Deutsche Welle English",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGoldJohaniter.al",
+   "nom": "TV Gold Johaniter",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ActvMichigan.al",
+   "nom": "Actv Michigan",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVChicago.al",
+   "nom": "TV Chicago",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Chicago TV"
+   ]
+  },
+  {
+   "id": "NewsTVMK.al",
+   "nom": "News TV MK",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "NEWSTV"
+   ]
+  },
+  {
+   "id": "SKYGEO.al",
+   "nom": "SKY GEO",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "EMireTVMuzike.al",
+   "nom": "E Mirë TV Muzikë",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVZiko.al",
+   "nom": "TV Ziko",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVAhireti.al",
+   "nom": "RTV Ahireti",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "PendimiRTV.al",
+   "nom": "Pendimi RTV",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVPuls.al",
+   "nom": "RTV Puls",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTVToksor.al",
+   "nom": "KTV Toksor",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Balkanika.al",
+   "nom": "Balkanika",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MekkaTV.al",
+   "nom": "Mekka TV",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TV MEKKA LIVE HD"
+   ]
+  },
+  {
+   "id": "MedinaTV.al",
+   "nom": "Medina TV",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV MEDINA HD"
+   ]
+  },
+  {
+   "id": "PeaceTVShqip.al",
+   "nom": "Peace TV Shqip",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "A2CNNNews.al",
+   "nom": "A2 CNN News",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MKTV2.al",
+   "nom": "MKTV2",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGjirokastra.al",
+   "nom": "TV Gjirokastra",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVLlirid.al",
+   "nom": "RTV Llirid",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPuls.al",
+   "nom": "TV Puls",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATDTV.al",
+   "nom": "ATD TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTTurk.al",
+   "nom": "TRT Turk",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kino1.al",
+   "nom": "Kino 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSole.al",
+   "nom": "TV Sole",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeutscheWelleDeutsch.al",
+   "nom": "Deutsche Welle Deutsch",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTEnglish.al",
+   "nom": "RT English",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsDeutsch.al",
+   "nom": "Euronews Deutsch",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "EarthTV.al",
+   "nom": "Earth TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LezhaTV.al",
+   "nom": "Lezha TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7Channel.al",
+   "nom": "TV 7 Channel",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel7.al",
+   "nom": "Channel 7",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mrtv2.al",
+   "nom": "Mrtv 2",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mrtv2Sat.al",
+   "nom": "Mrtv 2 Sat",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2MK.al",
+   "nom": "TV2 MK",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVSHQIPElkalem.al",
+   "nom": "RTV-SHQIP Elkalem",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IslamChannel2.al",
+   "nom": "Islam Channel 2",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinoHistory.al",
+   "nom": "Kino History",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESciFi.al",
+   "nom": "E Sci-Fi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EGjurmetShqiptare.al",
+   "nom": "E Gjurmet Shqiptare",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "GJURMET SHQIPTARE",
+    "E GJURME SHQIPTARE",
+    "EXTREME GJURMET SHQIPTARE"
+   ]
+  },
+  {
+   "id": "KafenejaJone.al",
+   "nom": "Kafeneja Jone",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E KAFENEJA JONE",
+    "B KAFENEJA JON"
+   ]
+  },
+  {
+   "id": "ECAKASHPIJA.al",
+   "nom": "E CA KA SHPIJA",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CKA KA SHPIJA"
+   ]
+  },
+  {
+   "id": "OSaMire.al",
+   "nom": "O Sa Mire",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E OSA MIRE"
+   ]
+  },
+  {
+   "id": "XhamiaeTabakeve.al",
+   "nom": "Xhamia e Tabakeve",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "E XHAMIA E TABAKEVE"
+   ]
+  },
+  {
+   "id": "T.al",
+   "nom": "T",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SAT T"
+   ]
+  },
+  {
+   "id": "TaoTao.al",
+   "nom": "Tao Tao",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "20Digitalb.al",
+   "nom": "20 Digitalb",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NASALive.al",
+   "nom": "NASA Live",
+   "categorie": "Albanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBVK1.al",
+   "nom": "BBVK 1",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBVK1F.al",
+   "nom": "BBVK 1 F",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBVK2.al",
+   "nom": "BBVK 2",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBVK2F.al",
+   "nom": "BBVK 2 F",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremiereSciFi.al",
+   "nom": "Premiere Sci-Fi",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FaraeFlliqt.al",
+   "nom": "Fara e Flliqt",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HutbeIslame.al",
+   "nom": "Hutbe Islame",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HutbeIslame2.al",
+   "nom": "Hutbe Islame 2",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveShqip.al",
+   "nom": "Teve Shqip",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PerallaFemije.al",
+   "nom": "Peralla Femije",
+   "categorie": "Albanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24Francais.al",
+   "nom": "France 24 Francais",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "MAGENTA FRANCE 24 FRANCAIS",
+    "CG FRANCE24 FRANCAIS RAW",
+    "FRANCE24 FRANCAIS MNG"
+   ]
+  },
+  {
+   "id": "Geo.al",
+   "nom": "Geo",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GEO TV"
+   ]
+  },
+  {
+   "id": "24TV.al",
+   "nom": "24 TV",
+   "categorie": "Albanie › Info",
+   "bouquet": "general",
+   "alias": [
+    "VIP: 24 TV ᴿᴬᵂ"
+   ]
+  },
+  {
+   "id": "ETV.al",
+   "nom": "E TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP: E - TV ᴿᴬᵂ"
+   ]
+  },
+  {
+   "id": "KBPeja.al",
+   "nom": "KB Peja",
+   "categorie": "Albanie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIP: KB PEJA ᴿᴬᵂ"
+   ]
+  },
+  {
+   "id": "PositiveGold.al",
+   "nom": "Positive Gold",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VIP: POSITIVE GOLD ᴿᴬᵂ"
+   ]
+  },
+  {
+   "id": "ShowMaxx.al",
+   "nom": "Show Maxx",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP: SHOW MAXX ᴿᴬᵂ"
+   ]
+  },
+  {
+   "id": "Sky360.al",
+   "nom": "Sky 360",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP: SKY 360 ᴿᴬᵂ"
+   ]
+  },
+  {
+   "id": "Suite.al",
+   "nom": "Suite",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP: SUITE ᴿᴬᵂ"
+   ]
+  },
+  {
+   "id": "AlbSwissTV.al",
+   "nom": "AlbSwiss TV",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlbTVUSA.al",
+   "nom": "AlbTV USA",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ALBTV USA"
+   ]
+  },
+  {
+   "id": "ArberiaRTV2.al",
+   "nom": "Arberia RTV 2",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "RTV ARBERIA 2"
+   ]
+  },
+  {
+   "id": "ArberiaRTV3.al",
+   "nom": "Arberia RTV 3",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "RTV ARBERIA 3"
+   ]
+  },
+  {
+   "id": "ArberiaRTV4.al",
+   "nom": "Arberia RTV 4",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "RTV ARBERIA 4"
+   ]
+  },
+  {
+   "id": "ArberiaRTV5.al",
+   "nom": "Arberia RTV 5",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "RTV ARBERIA 5"
+   ]
+  },
+  {
+   "id": "BluMusic.al",
+   "nom": "Blu Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChillAlbania.al",
+   "nom": "Chill Albania",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNTV24.al",
+   "nom": "CNTV 24",
+   "categorie": "Albanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmGold2.al",
+   "nom": "Film Gold 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTV.al",
+   "nom": "HTV",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinemaOne.al",
+   "nom": "Kinema One",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MFMMusik.al",
+   "nom": "MFM Musik",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MHMMusic.al",
+   "nom": "MHM Music",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVIliridaHumor.al",
+   "nom": "RTV Ilirida Humor",
+   "categorie": "Albanie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTV ILIRIDA HUMOR SHQIP",
+    "RTV ILIRIDA HUMOUR"
+   ]
+  },
+  {
+   "id": "RTVIliridaFetare.al",
+   "nom": "RTV Ilirida Fetare",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "RTV ILIRIDA ILIRIDA FETARE"
+   ]
+  },
+  {
+   "id": "SharriMuzik.al",
+   "nom": "Sharri Muzik",
+   "categorie": "Albanie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShqipTVDrama.al",
+   "nom": "ShqipTV Drama",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShqipTVIlahi.al",
+   "nom": "ShqipTV Ilahi",
+   "categorie": "Albanie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TiboPrime1.al",
+   "nom": "Tibo Prime 1",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tibo"
+  },
+  {
+   "id": "TiboPrime2.al",
+   "nom": "Tibo Prime 2",
+   "categorie": "Albanie › Cinéma et séries",
+   "bouquet": "tibo"
+  },
+  {
+   "id": "TringSport8.al",
+   "nom": "Tring Sport 8",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring",
+   "alias": [
+    "TRING SPORT 8 HD (ONLY MATCH TIME)"
+   ]
+  },
+  {
+   "id": "TringSport9.al",
+   "nom": "Tring Sport 9",
+   "categorie": "Albanie › Sport",
+   "bouquet": "tring",
+   "alias": [
+    "TRING SPORT 9 HD (ONLY MATCH TIME)"
+   ]
+  },
+  {
+   "id": "TV7.al",
+   "nom": "TV 7",
+   "categorie": "Albanie › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

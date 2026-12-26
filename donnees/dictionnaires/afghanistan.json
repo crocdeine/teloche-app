@@ -1,0 +1,903 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "AFG",
+ "nom": "Afghanistan",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Afghanistan, Wikipédia)"
+ ],
+ "explication": "Chaînes afghanes (pays et diaspora). Une ligne est cherchée ici quand sa liste porte « AFG » ; « AF » désigne l'Afrique.",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "RTA.afg",
+   "nom": "RTA",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTA TV",
+    "Milli TV",
+    "RTA Afghanistan",
+    "RTA AFGANISTAN",
+    "GOLD RTA RAW"
+   ]
+  },
+  {
+   "id": "RTASport.afg",
+   "nom": "RTA Sport",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTA Sports"
+   ]
+  },
+  {
+   "id": "Tolo.afg",
+   "nom": "Tolo",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tolo TV",
+    "Tolo ᴴᴰ AFG"
+   ]
+  },
+  {
+   "id": "ToloNews.afg",
+   "nom": "Tolo News",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TOLOnews",
+    "Tolo News ᴴᴰ AFG"
+   ]
+  },
+  {
+   "id": "Lemar.afg",
+   "nom": "Lemar",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lemar TV",
+    "Lemar ᴴᴰ AFG"
+   ]
+  },
+  {
+   "id": "1TV.afg",
+   "nom": "1TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "1 TV",
+    "One TV",
+    "1TV Afghan",
+    "1TV AFGHANISTAN",
+    "One TV AFG",
+    "1TV Afghanistan AFG"
+   ]
+  },
+  {
+   "id": "ShamshadTV.afg",
+   "nom": "Shamshad TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Shamshad",
+    "Shamshed TV",
+    "Shamshad AFG"
+   ]
+  },
+  {
+   "id": "ArianaTV.afg",
+   "nom": "Ariana TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ariana TV AFG",
+    "Ariana Television"
+   ]
+  },
+  {
+   "id": "ArianaNews.afg",
+   "nom": "Ariana News",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ariana News TV",
+    "Ariana News AFG"
+   ]
+  },
+  {
+   "id": "KayhanTV.afg",
+   "nom": "Kayhan TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kayhan TV ᴴᴰ AFG",
+    "GOLD KAYHAN RAW"
+   ]
+  },
+  {
+   "id": "TamadonTV.afg",
+   "nom": "Tamadon TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tamadon",
+    "TAMADON AFGHAN AFG",
+    "TAMDON"
+   ]
+  },
+  {
+   "id": "PamirTV.afg",
+   "nom": "Pamir TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EslahTV.afg",
+   "nom": "Eslah TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BaharTV.afg",
+   "nom": "Bahar TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bahar TV ᴴᴰ AFG"
+   ]
+  },
+  {
+   "id": "ATN.afg",
+   "nom": "ATN",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ariana Television Network",
+    "ATN TV"
+   ]
+  },
+  {
+   "id": "ATNNews.afg",
+   "nom": "ATN News",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATN News AFG"
+   ]
+  },
+  {
+   "id": "ArezoTV.afg",
+   "nom": "Arezo TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Arezo",
+    "Arezu TV",
+    "Arezu TV AFG",
+    "Arezo TV ᴴᴰ AFG"
+   ]
+  },
+  {
+   "id": "AfghanistanInternational.afg",
+   "nom": "Afghanistan International",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Afghan International"
+   ]
+  },
+  {
+   "id": "NoorTV.afg",
+   "nom": "Noor TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nour TV",
+    "Noor TV AFG"
+   ]
+  },
+  {
+   "id": "ZhwandoonTV.afg",
+   "nom": "Zhwandoon TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zhwandoon"
+   ]
+  },
+  {
+   "id": "ImanTV.afg",
+   "nom": "Iman TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Iman TV AFG",
+    "IMAN"
+   ]
+  },
+  {
+   "id": "DunyaNawTV.afg",
+   "nom": "Dunya Naw TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dunya Naw"
+   ]
+  },
+  {
+   "id": "HewadTV.afg",
+   "nom": "Hewad TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhurshidTV.afg",
+   "nom": "Khurshid TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Khurshid TV AFG",
+    "KURSHID TV"
+   ]
+  },
+  {
+   "id": "AmuTV.afg",
+   "nom": "Amu TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD AMU RAW"
+   ]
+  },
+  {
+   "id": "BaryaTV.afg",
+   "nom": "Barya TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZarinTV.afg",
+   "nom": "Zarin TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zarin TV AFG"
+   ]
+  },
+  {
+   "id": "BarbudMusic.afg",
+   "nom": "Barbud Music",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PayamEAfghan.afg",
+   "nom": "Payam-e-Afghan TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Payam Afghan",
+    "Payam-e-Afghan",
+    "Payame Afghan AFG",
+    "Payam Aghan Ariana Afghanistan",
+    "Payam E Afghanistan AFG",
+    "PAYAME"
+   ]
+  },
+  {
+   "id": "SolhTV.afg",
+   "nom": "Solh TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HastiTV.afg",
+   "nom": "Hasti TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TutiTV.afg",
+   "nom": "Tuti TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tuti TV AFG"
+   ]
+  },
+  {
+   "id": "RTANews.afg",
+   "nom": "RTA News",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTA NEWS AFG"
+   ]
+  },
+  {
+   "id": "RTAEducation.afg",
+   "nom": "RTA Education",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTA EDUCATION RADIO TV"
+   ]
+  },
+  {
+   "id": "VOAAfghanistan.afg",
+   "nom": "VOA Afghanistan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VOA TV Afghanistan",
+    "VOA"
+   ]
+  },
+  {
+   "id": "AMC.afg",
+   "nom": "AMC",
+   "categorie": "Afghanistan › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfghanJavan.afg",
+   "nom": "Afghan Javan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Afghan Javan AFG"
+   ]
+  },
+  {
+   "id": "AMCTV.afg",
+   "nom": "AMC TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AMC TV AFG"
+   ]
+  },
+  {
+   "id": "AriaNews.afg",
+   "nom": "Aria News",
+   "categorie": "Afghanistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArianaUSA.afg",
+   "nom": "Ariana USA",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ariana USA AFG"
+   ]
+  },
+  {
+   "id": "ATNAfghanistan.afg",
+   "nom": "ATN Afghanistan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATN AFGHAN"
+   ]
+  },
+  {
+   "id": "ATNEurope.afg",
+   "nom": "ATN Europe",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNUSA.afg",
+   "nom": "ATN USA",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNWorld.afg",
+   "nom": "ATN World",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BaturTV.afg",
+   "nom": "Batur TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BATUR",
+    "Batur AFG"
+   ]
+  },
+  {
+   "id": "BBCPersian.afg",
+   "nom": "BBC Persian",
+   "categorie": "Afghanistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "BBC FARSI"
+   ]
+  },
+  {
+   "id": "FazaTV.afg",
+   "nom": "Faza TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD FAZA RAW"
+   ]
+  },
+  {
+   "id": "KabulTV.afg",
+   "nom": "Kabul TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCPersia.afg",
+   "nom": "MBC Persia",
+   "categorie": "Afghanistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SadaeAfghanistan.afg",
+   "nom": "Sada-e-Afghanistan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SohailTV.afg",
+   "nom": "Sohail TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WataneMaaTV.afg",
+   "nom": "Watan-e-Maa TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Watan e Maa"
+   ]
+  },
+  {
+   "id": "Watan2.afg",
+   "nom": "Watan 2",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfghanNobelTV.afg",
+   "nom": "Afghan Nobel TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsiaMusic.afg",
+   "nom": "Asia Music",
+   "categorie": "Afghanistan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNNational.afg",
+   "nom": "ATN National",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DonyaiNew.afg",
+   "nom": "Donyai New",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MuqamTV.afg",
+   "nom": "Muqam TV",
+   "categorie": "Afghanistan › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTANational.afg",
+   "nom": "RTA National",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTA NATIONAL RADIO TV"
+   ]
+  },
+  {
+   "id": "RTAShariat.afg",
+   "nom": "RTA Shariat",
+   "categorie": "Afghanistan › Religion",
+   "bouquet": "general",
+   "alias": [
+    "RTA SHARIAT RADIO TV"
+   ]
+  },
+  {
+   "id": "RTATaranum.afg",
+   "nom": "RTA Taranum",
+   "categorie": "Afghanistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RTA TARANUM RADIO TV"
+   ]
+  },
+  {
+   "id": "AfghanTV.afg",
+   "nom": "Afghan TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaarifTV.afg",
+   "nom": "Maarif TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaawjTV.afg",
+   "nom": "Maawj TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RaheFardaTV.afg",
+   "nom": "Rah-e-Farda TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RAH E FARDA HD"
+   ]
+  },
+  {
+   "id": "BBCNews.afg",
+   "nom": "BBC News",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BBC NEWS AFGHANISTAN"
+   ]
+  },
+  {
+   "id": "ATV.afg",
+   "nom": "ATV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NobelTV.afg",
+   "nom": "Nobel TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VOAPashtoTV.afg",
+   "nom": "VOA Pashto TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VOA PASHTO"
+   ]
+  },
+  {
+   "id": "WatanTv.afg",
+   "nom": "Watan Tv",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Watan Tv AFG"
+   ]
+  },
+  {
+   "id": "PashtoTV.afg",
+   "nom": "Pashto TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pashto TV AFG"
+   ]
+  },
+  {
+   "id": "KanaTV.afg",
+   "nom": "Kana TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kana TV ᴴᴰ AFG"
+   ]
+  },
+  {
+   "id": "HazaraWorldTV.afg",
+   "nom": "Hazara World TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hazara World TV AFG"
+   ]
+  },
+  {
+   "id": "AfghanTimeTV.afg",
+   "nom": "Afghan Time TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Afghan Time TV AFG",
+    "AFGHAN TIME"
+   ]
+  },
+  {
+   "id": "AfghanistanTV.afg",
+   "nom": "Afghanistan TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheatreTV.afg",
+   "nom": "Theatre TV",
+   "categorie": "Afghanistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShuraTV.afg",
+   "nom": "Shura TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SadaEHaqTV.afg",
+   "nom": "Sada-E-Haq TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD SADA E HAQ RAW"
+   ]
+  },
+  {
+   "id": "FXTV2.afg",
+   "nom": "FX TV2",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FXTV1.afg",
+   "nom": "FX TV1",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HambastegiTV.afg",
+   "nom": "Hambastegi TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD HAMBASTEGI RAW"
+   ]
+  },
+  {
+   "id": "BBCNewsPastho.afg",
+   "nom": "BBC News Pastho",
+   "categorie": "Afghanistan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CookingLiveTV.afg",
+   "nom": "Cooking Live TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfghanistanTVLive.afg",
+   "nom": "Afghanistan TV Live",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FazaTV1.afg",
+   "nom": "Faza TV 1",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaiwandTV.afg",
+   "nom": "Maiwand TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImamHusainTV4.afg",
+   "nom": "Imam Husain TV 4",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoorTVAfghan.afg",
+   "nom": "Noor TV Afghan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANTAfganNobelTV.afg",
+   "nom": "ANT Afgan Nobel TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VarzeshTV.afg",
+   "nom": "Varzesh TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnikassTV.afg",
+   "nom": "Enikass TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShamsTV.afg",
+   "nom": "Shams TV",
+   "categorie": "Afghanistan › Info",
+   "bouquet": "general",
+   "alias": [
+    "GOLD SHAMS RAW"
+   ]
+  },
+  {
+   "id": "TVSinamo.afg",
+   "nom": "TV Sinamo",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV SINAMO [TGK]"
+   ]
+  },
+  {
+   "id": "Jahonnamo.afg",
+   "nom": "Jahonnamo",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JAHONNAMO [TGK]"
+   ]
+  },
+  {
+   "id": "AfghanistanUSAInternationalTV.afg",
+   "nom": "Afghanistan USA International TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD AFGHANISTAN USA INTERNATIONAL TV RAW"
+   ]
+  },
+  {
+   "id": "ArianaInternational.afg",
+   "nom": "Ariana International",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD ARIANA INT RAW"
+   ]
+  },
+  {
+   "id": "BegumTV.afg",
+   "nom": "Begum TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD BEGUM RAW"
+   ]
+  },
+  {
+   "id": "11TV.afg",
+   "nom": "11 TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4Afghanistan.afg",
+   "nom": "4 Afghanistan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABNAfghanistan.afg",
+   "nom": "ABN Afghanistan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfghanDaily.afg",
+   "nom": "Afghan Daily",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfghanTheatre.afg",
+   "nom": "Afghan Theatre",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfghanistanCommunity.afg",
+   "nom": "Afghanistan Community",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AriaMusic.afg",
+   "nom": "Aria Music",
+   "categorie": "Afghanistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Aria Music AFG"
+   ]
+  },
+  {
+   "id": "ArianaAfghanistan.afg",
+   "nom": "Ariana Afghanistan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARIANA AFGHAN"
+   ]
+  },
+  {
+   "id": "ATNInternational.afg",
+   "nom": "ATN International",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATN INT",
+    "ATN INT ᴴᴰ AFG"
+   ]
+  },
+  {
+   "id": "DaryaTV.afg",
+   "nom": "Darya TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DARYA AFG AF SPORTS"
+   ]
+  },
+  {
+   "id": "NobelMovie.afg",
+   "nom": "Nobel Movie",
+   "categorie": "Afghanistan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharTV.afg",
+   "nom": "Sahar TV",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sahar Afghanistan"
+   ]
+  },
+  {
+   "id": "SalaamAfghanistan.afg",
+   "nom": "Salaam Afghanistan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SimaEWatan.afg",
+   "nom": "Sima-e Watan",
+   "categorie": "Afghanistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SIMA-E WATAN سیمای وطن"
+   ]
+  }
+ ]
+}

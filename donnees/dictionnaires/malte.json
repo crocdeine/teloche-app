@@ -1,0 +1,828 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "MT",
+ "nom": "Malte",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Malte, Wikipédia)"
+ ],
+ "explication": "Chaînes maltaises. Une ligne est cherchée ici quand sa liste porte « MT », « MLT » ou « MALTA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "tsn",
+   "nom": "TSN"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TVM.mt",
+   "nom": "TVM",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVM 1",
+    "TVM +1",
+    "VIP: TVM +1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "TVMNewsPlus.mt",
+   "nom": "TVM News+",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVM News Plus",
+    "TVM News"
+   ]
+  },
+  {
+   "id": "TVMSportPlus.mt",
+   "nom": "TVM Sport+",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVM Sport Plus",
+    "TVM Sport",
+    "TVM SPORTS+",
+    "VIP: TVM SPORTS+ +1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "One.mt",
+   "nom": "One",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "One TV",
+    "ONE +1",
+    "VIP: ONE TV +1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "NETTelevision.mt",
+   "nom": "NET Television",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NET TV",
+    "NET",
+    "NET TV +1",
+    "VIP: NET TV +1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "SmashTelevision.mt",
+   "nom": "Smash Television",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Smash TV",
+    "Smash",
+    "VIP: SMASH TV +1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "FLiving.mt",
+   "nom": "F Living",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "F-Living",
+    "VIP: F-LIVING+1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "Xejk.mt",
+   "nom": "Xejk",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP: XEJK +1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "ParliamentTV.mt",
+   "nom": "Parliament TV",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Parlament TV Malta",
+    "PARLEMENT LA MALTA",
+    "PARLIAMENT",
+    "VIP: PARLIAMENT +1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "TSN1.mt",
+   "nom": "TSN 1",
+   "categorie": "Malte › Sport",
+   "bouquet": "tsn"
+  },
+  {
+   "id": "TSN2.mt",
+   "nom": "TSN 2",
+   "categorie": "Malte › Sport",
+   "bouquet": "tsn"
+  },
+  {
+   "id": "TSN3.mt",
+   "nom": "TSN 3",
+   "categorie": "Malte › Sport",
+   "bouquet": "tsn"
+  },
+  {
+   "id": "TSN4.mt",
+   "nom": "TSN 4",
+   "categorie": "Malte › Sport",
+   "bouquet": "tsn"
+  },
+  {
+   "id": "TSN5.mt",
+   "nom": "TSN 5",
+   "categorie": "Malte › Sport",
+   "bouquet": "tsn"
+  },
+  {
+   "id": "TSN6.mt",
+   "nom": "TSN 6",
+   "categorie": "Malte › Sport",
+   "bouquet": "tsn"
+  },
+  {
+   "id": "TSN7.mt",
+   "nom": "TSN 7",
+   "categorie": "Malte › Sport",
+   "bouquet": "tsn"
+  },
+  {
+   "id": "TSN8.mt",
+   "nom": "TSN 8",
+   "categorie": "Malte › Sport",
+   "bouquet": "tsn"
+  },
+  {
+   "id": "NationalGeographic.mt",
+   "nom": "National Geographic",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NGC"
+   ]
+  },
+  {
+   "id": "ParliamentofMalta.mt",
+   "nom": "Parliament of Malta",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PARLIAMENT LA MALTA"
+   ]
+  },
+  {
+   "id": "Nickelodeon.mt",
+   "nom": "Nickelodeon",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.mt",
+   "nom": "Nick Jr.",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.mt",
+   "nom": "Eurosport 1",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.mt",
+   "nom": "Eurosport 2",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "History.mt",
+   "nom": "History",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.mt",
+   "nom": "Cartoon Network",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.mt",
+   "nom": "Cartoonito",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.mt",
+   "nom": "Boomerang",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.mt",
+   "nom": "Baby TV",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV.mt",
+   "nom": "MTV",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVHits.mt",
+   "nom": "MTV Hits",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.mt",
+   "nom": "Crime + Investigation",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.mt",
+   "nom": "Animal Planet",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.mt",
+   "nom": "Discovery Channel",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DTX.mt",
+   "nom": "DTX",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.mt",
+   "nom": "Investigation Discovery",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID"
+   ]
+  },
+  {
+   "id": "TLC.mt",
+   "nom": "TLC",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.mt",
+   "nom": "HGTV",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.mt",
+   "nom": "Food Network",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.mt",
+   "nom": "Travel Channel",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.mt",
+   "nom": "E! Entertainment",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "DisneyChannel.mt",
+   "nom": "Disney Channel",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.mt",
+   "nom": "Disney Junior",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoWild.mt",
+   "nom": "Nat Geo Wild",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NGC Wild"
+   ]
+  },
+  {
+   "id": "CBeebies.mt",
+   "nom": "CBeebies",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceUrban.mt",
+   "nom": "Trace Urban",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceLatina.mt",
+   "nom": "Trace Latina",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.mt",
+   "nom": "Euronews",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.mt",
+   "nom": "France 24",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.mt",
+   "nom": "Fashion TV",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FTV"
+   ]
+  },
+  {
+   "id": "CBSReality.mt",
+   "nom": "CBS Reality",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.mt",
+   "nom": "AMC",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EWTN.mt",
+   "nom": "EWTN",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MCMTop.mt",
+   "nom": "MCM Top",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RFMTV.mt",
+   "nom": "RFM TV",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTArabi.mt",
+   "nom": "TRT Arabi",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarLife.mt",
+   "nom": "Star Life",
+   "categorie": "Malte › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Life"
+   ]
+  },
+  {
+   "id": "FishingTV.mt",
+   "nom": "Fishing TV",
+   "categorie": "Malte › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24Arabic.mt",
+   "nom": "France 24 Arabic",
+   "categorie": "Malte › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.mt",
+   "nom": "JimJam",
+   "categorie": "Malte › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "JIMJAM TV"
+   ]
+  },
+  {
+   "id": "La5.mt",
+   "nom": "La5",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MediasetRete4.mt",
+   "nom": "Mediaset Rete 4",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEDIASET 4"
+   ]
+  },
+  {
+   "id": "MediasetItalia1.mt",
+   "nom": "Mediaset Italia 1",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEDIASET 1"
+   ]
+  },
+  {
+   "id": "MediasetCanale5.mt",
+   "nom": "Mediaset Canale 5",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEDIASET 5"
+   ]
+  },
+  {
+   "id": "NickJrGlobal.mt",
+   "nom": "Nick Jr. Global",
+   "categorie": "Malte › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICK JUNIOR GLOBAL"
+   ]
+  },
+  {
+   "id": "RTLZwei.mt",
+   "nom": "RTL Zwei",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL II"
+   ]
+  },
+  {
+   "id": "SmashEntertainment.mt",
+   "nom": "Smash Entertainment",
+   "categorie": "Malte › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashFood.mt",
+   "nom": "Smash Food",
+   "categorie": "Malte › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashJazz.mt",
+   "nom": "Smash Jazz",
+   "categorie": "Malte › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Smash TV Jazz"
+   ]
+  },
+  {
+   "id": "TRTTurk.mt",
+   "nom": "TRT Türk",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizi.mt",
+   "nom": "Dizi",
+   "categorie": "Malte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL.mt",
+   "nom": "RTL",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTV.mt",
+   "nom": "UTV",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTMFD2Fox24.mt",
+   "nom": "KTMF-D2 Fox 24",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MediasetItaliaDUE.mt",
+   "nom": "Mediaset Italia DUE",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJazeeraArabic.mt",
+   "nom": "Al Jazeera Arabic",
+   "categorie": "Malte › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxKTMFD2.mt",
+   "nom": "Fox KTMF-D2",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxKFBBD2.mt",
+   "nom": "Fox KFBB-D2",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxKWYBDT.mt",
+   "nom": "Fox KWYB-DT",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVEurope.mt",
+   "nom": "MTV Europe",
+   "categorie": "Malte › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashTV2Music.mt",
+   "nom": "Smash TV 2 Music",
+   "categorie": "Malte › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SMASH MUSIC"
+   ]
+  },
+  {
+   "id": "SmashTV7News.mt",
+   "nom": "Smash TV 7 News",
+   "categorie": "Malte › Info",
+   "bouquet": "general",
+   "alias": [
+    "Smash 7NEWS"
+   ]
+  },
+  {
+   "id": "SmashTV3Retro.mt",
+   "nom": "Smash TV 3 Retro",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashTvshop.mt",
+   "nom": "Smash Tvshop",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmazingFactsTV.mt",
+   "nom": "Amazing Facts TV",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "7News.mt",
+   "nom": "7 News",
+   "categorie": "Malte › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalamitaTV.mt",
+   "nom": "Kalamita TV",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVM2NEWSPlus.mt",
+   "nom": "TVM2 NEWS+",
+   "categorie": "Malte › Info",
+   "bouquet": "general",
+   "alias": [
+    "TVM 2",
+    "TVM+",
+    "VIP: TVM+ ʰᵉᵛᶜ",
+    "VIP: TVM+ +1 ᴴᴰ"
+   ]
+  },
+  {
+   "id": "Kids1.mt",
+   "nom": "Kids 1",
+   "categorie": "Malte › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kids2.mt",
+   "nom": "Kids 2",
+   "categorie": "Malte › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Drama1.mt",
+   "nom": "Drama 1",
+   "categorie": "Malte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Documentaries1.mt",
+   "nom": "Documentaries 1",
+   "categorie": "Malte › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CandidCamera1.mt",
+   "nom": "Candid Camera 1",
+   "categorie": "Malte › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReggaeMusic1.mt",
+   "nom": "Reggae Music 1",
+   "categorie": "Malte › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RockMusic1.mt",
+   "nom": "Rock Music 1",
+   "categorie": "Malte › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopofthePops1.mt",
+   "nom": "Top of the Pops 1",
+   "categorie": "Malte › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Clubbing1.mt",
+   "nom": "Clubbing 1",
+   "categorie": "Malte › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Clubbing2.mt",
+   "nom": "Clubbing 2",
+   "categorie": "Malte › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fishing1.mt",
+   "nom": "Fishing 1",
+   "categorie": "Malte › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cooking1.mt",
+   "nom": "Cooking 1",
+   "categorie": "Malte › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cooking2.mt",
+   "nom": "Cooking 2",
+   "categorie": "Malte › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Movies1.mt",
+   "nom": "Movies 1",
+   "categorie": "Malte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashExplore.mt",
+   "nom": "Smash Explore",
+   "categorie": "Malte › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashPolitika.mt",
+   "nom": "Smash Politika",
+   "categorie": "Malte › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashArabija.mt",
+   "nom": "Smash Arabija",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashTalk.mt",
+   "nom": "Smash Talk",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoverMalta.mt",
+   "nom": "Discover Malta",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ErgaLura.mt",
+   "nom": "Erga' Lura",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashArabia.mt",
+   "nom": "Smash Arabia",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashCam.mt",
+   "nom": "Smash Cam",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashCountry.mt",
+   "nom": "Smash Country",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmashFitHealth.mt",
+   "nom": "Smash FitHealth",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FITHEALTH"
+   ]
+  },
+  {
+   "id": "SmashHouseOfRock.mt",
+   "nom": "Smash House of Rock",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HOUSE OF ROCK",
+    "SMASH HOUSE ROCK"
+   ]
+  },
+  {
+   "id": "MaltaTrotRacing.mt",
+   "nom": "Malta Trot Racing",
+   "categorie": "Malte › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIP: MALTA TROT RACING ᴴᴰ"
+   ]
+  },
+  {
+   "id": "Zizimalti.mt",
+   "nom": "Zizimalti",
+   "categorie": "Malte › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP: ZIZIMALTI ᴴᴰ"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "HN",
+ "nom": "Honduras",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Honduras. Une ligne est cherchée ici quand sa liste porte « HN » ou « HONDURAS ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Canal6.hn",
+   "nom": "Canal 6",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HONDURAS CANAL 6",
+    "HN 6 HD"
+   ]
+  },
+  {
+   "id": "Canal11.hn",
+   "nom": "Canal 11",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HONDURAS CANAL 11",
+    "HN 11 FHD"
+   ]
+  },
+  {
+   "id": "CampusTV.hn",
+   "nom": "Campus TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HONDURAS CAMPUS TV"
+   ]
+  },
+  {
+   "id": "TENCanal10.hn",
+   "nom": "TEN Canal 10",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TEN TV Canal 10",
+    "HN TEN HD"
+   ]
+  },
+  {
+   "id": "UNETV.hn",
+   "nom": "UNE TV",
+   "categorie": "Honduras › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeportesTVC.hn",
+   "nom": "Deportes TVC",
+   "categorie": "Honduras › Sport",
+   "bouquet": "general",
+   "alias": [
+    "70WDEPORTESTVCHONSTARONE"
+   ]
+  },
+  {
+   "id": "MetroTV.hn",
+   "nom": "Metro TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleProgreso.hn",
+   "nom": "TeleProgreso",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleceiba.hn",
+   "nom": "Teleceiba",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiTV.hn",
+   "nom": "SiTV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCopan.hn",
+   "nom": "TV Copan",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemas.hn",
+   "nom": "Telemas",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SulaTV.hn",
+   "nom": "Sula TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParadiseTV.hn",
+   "nom": "Paradise TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telavision.hn",
+   "nom": "Telavision",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuyapaTV.hn",
+   "nom": "Suyapa TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WSUYAPATVSTARONE"
+   ]
+  },
+  {
+   "id": "CholuvisionCanal27.hn",
+   "nom": "Choluvision Canal 27",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hondured13.hn",
+   "nom": "Hondured 13",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CholutecaTV.hn",
+   "nom": "Choluteca TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EbenezerTV.hn",
+   "nom": "Ebenezer TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EBENEZER"
+   ]
+  },
+  {
+   "id": "AztecaHonduras.hn",
+   "nom": "Azteca Honduras",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HN AZTECA"
+   ]
+  },
+  {
+   "id": "TodoDeportesTV.hn",
+   "nom": "Todo Deportes TV",
+   "categorie": "Honduras › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TODO DEPORTE"
+   ]
+  },
+  {
+   "id": "Canal10.hn",
+   "nom": "Canal 10",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVC.hn",
+   "nom": "TVC",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaTV.hn",
+   "nom": "Mega TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telecadena.hn",
+   "nom": "Telecadena",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HN TELECADENA [FHD]",
+    "TELECADENA [HO]"
+   ]
+  },
+  {
+   "id": "Canal5.hn",
+   "nom": "Canal 5",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HONDURAS CANAL 5",
+    "HN 5 EL LIDER HD",
+    "Canal 5 HN"
+   ]
+  },
+  {
+   "id": "HCHTV.hn",
+   "nom": "HCH TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HCH TV [HO]",
+    "HN HCH HD",
+    "70WHCHHONSTARONE",
+    "HN HCH TV 2"
+   ]
+  },
+  {
+   "id": "TelesistemaHN.hn",
+   "nom": "Telesistema HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELESISTEMA HD HN [HO]"
+   ]
+  },
+  {
+   "id": "Canal7Teleceiba.hn",
+   "nom": "Canal 7 Teleceiba",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaTVHN.hn",
+   "nom": "Mega TV HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEGA TV HD HN [HO]"
+   ]
+  },
+  {
+   "id": "AME47TV.hn",
+   "nom": "AME 47 TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tdtv.hn",
+   "nom": "Tdtv",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HN TDTV [HD]"
+   ]
+  },
+  {
+   "id": "Canal20CongresoTVHN.hn",
+   "nom": "Canal 20 CongresoTV HN",
+   "categorie": "Honduras › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "LTVHN.hn",
+   "nom": "LTV HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MayaTVHN.hn",
+   "nom": "Maya TV HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleCadenaHN.hn",
+   "nom": "TeleCadena HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telered21HN.hn",
+   "nom": "Telered 21 HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaClasicosTVHN.hn",
+   "nom": "Mega Clásicos TV HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTVHN.hn",
+   "nom": "VTV HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WCANALVTVHNDSTARONE"
+   ]
+  },
+  {
+   "id": "MasNoticiasTVHN.hn",
+   "nom": "Mas Noticias TV HN",
+   "categorie": "Honduras › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleceiba7HN.hn",
+   "nom": "Teleceiba 7 HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GirazolTVHN.hn",
+   "nom": "Girazol TV HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChtvHN.hn",
+   "nom": "Chtv HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal13HonduredHN.hn",
+   "nom": "Canal 13 Hondured HN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOlanchana.hn",
+   "nom": "TV Olanchana",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCDeportes.hn",
+   "nom": "TVC Deportes",
+   "categorie": "Honduras › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "OlanchitoTV.hn",
+   "nom": "Olanchito TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTVUnah.hn",
+   "nom": "UTV Unah",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlsaciasTV.hn",
+   "nom": "Alsacias TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTVCopanRuinas.hn",
+   "nom": "CTV Copan Ruinas",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HN CTV"
+   ]
+  },
+  {
+   "id": "CanalJBN.hn",
+   "nom": "Canal JBN",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vicatv.hn",
+   "nom": "Vicatv",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KerrusoTV.hn",
+   "nom": "Kerruso TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNHTV.hn",
+   "nom": "TNH TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TNH TV [HO]",
+    "HN TNH"
+   ]
+  },
+  {
+   "id": "TVCElLider.hn",
+   "nom": "TVC El Lider",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MetroTVCanal39.hn",
+   "nom": "Metro TV Canal 39",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GOTV.hn",
+   "nom": "GO TV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN GO TV HD HON",
+    "HN GO",
+    "GO TV HN"
+   ]
+  },
+  {
+   "id": "CholusatSur.hn",
+   "nom": "Cholusat Sur",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cholusat Sur HN"
+   ]
+  },
+  {
+   "id": "ElVaqueroCopanRuinas.hn",
+   "nom": "El Vaquero Copán Ruinas",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HN EL VAQUERO COPAN RUINAS"
+   ]
+  },
+  {
+   "id": "EnlaceJuvenil.hn",
+   "nom": "Enlace Juvenil",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Enlace Juvenil HN"
+   ]
+  },
+  {
+   "id": "TSI.hn",
+   "nom": "TSI",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HONDURAS TSI",
+    "HN TSI HD",
+    "TSI HN"
+   ]
+  },
+  {
+   "id": "RCNTVCanal45.hn",
+   "nom": "RCN TV Canal 45",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCN TV Canal 45 HN"
+   ]
+  },
+  {
+   "id": "RSV.hn",
+   "nom": "RSV",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuyapaEducativa.hn",
+   "nom": "Suyapa Educativa",
+   "categorie": "Honduras › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HN SUYAPA EDUCATIVA"
+   ]
+  }
+ ]
+}

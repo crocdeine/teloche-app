@@ -1,0 +1,1761 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "UA",
+ "nom": "Ukraine",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Ukraine, Wikipédia)"
+ ],
+ "explication": "Chaînes ukrainiennes. Une ligne est cherchée ici quand sa liste porte « UA », « UKR » ou « UKRAINE ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "setanta",
+   "nom": "Setanta Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "1Plus1.ua",
+   "nom": "1+1",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "1 Plus 1",
+    "TTV 1+1",
+    "1 +1 UKRAINE",
+    "1 1",
+    "1+1 UKR",
+    "1plus1 Sat2 UA"
+   ]
+  },
+  {
+   "id": "2Plus2.ua",
+   "nom": "2+2",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "2 Plus 2",
+    "2 2",
+    "2plus2 Sat",
+    "2 +2 MARAFON",
+    "2plus 2HD",
+    "2plus2 Sat2 UA"
+   ]
+  },
+  {
+   "id": "ICTV.ua",
+   "nom": "ICTV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ICTV Sat"
+   ]
+  },
+  {
+   "id": "STB.ua",
+   "nom": "STB",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KIEV STB",
+    "стб HD UA",
+    "стб Sat UA"
+   ]
+  },
+  {
+   "id": "Inter.ua",
+   "nom": "Inter",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "интер HD UA"
+   ]
+  },
+  {
+   "id": "TET.ua",
+   "nom": "TET",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "тет HD UA"
+   ]
+  },
+  {
+   "id": "K1.ua",
+   "nom": "K1",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "к1 HD UA"
+   ]
+  },
+  {
+   "id": "K2.ua",
+   "nom": "K2",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "к2 HD UA"
+   ]
+  },
+  {
+   "id": "M1.ua",
+   "nom": "M1",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "м1 HD Sat UA",
+    "м1 HD UA"
+   ]
+  },
+  {
+   "id": "M2.ua",
+   "nom": "M2",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "м2 HD Sat UA",
+    "м2 HD UA"
+   ]
+  },
+  {
+   "id": "Mega.ua",
+   "nom": "Mega",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTN.ua",
+   "nom": "NTN",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HTH",
+    "нтн HD UA"
+   ]
+  },
+  {
+   "id": "NovyiKanal.ua",
+   "nom": "Novyi Kanal",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Novy Kanal",
+    "Novyi"
+   ]
+  },
+  {
+   "id": "Rada.ua",
+   "nom": "Rada",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rada TV",
+    "рада UA"
+   ]
+  },
+  {
+   "id": "ATR.ua",
+   "nom": "ATR",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tonis.ua",
+   "nom": "Tonis",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MiladyTelevision.ua",
+   "nom": "Milady Television",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Milady TV",
+    "Melady UA"
+   ]
+  },
+  {
+   "id": "KvartalTV.ua",
+   "nom": "Kvartal TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bigudi.ua",
+   "nom": "Bigudi",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlusPlus.ua",
+   "nom": "PlusPlus",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Plus Plus"
+   ]
+  },
+  {
+   "id": "NikiKids.ua",
+   "nom": "Niki Kids",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnterFilm.ua",
+   "nom": "Enter-Film",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Enter Film",
+    "Enterfilm"
+   ]
+  },
+  {
+   "id": "Zoom.ua",
+   "nom": "Zoom",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tysa1.ua",
+   "nom": "Tysa 1",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UATV.ua",
+   "nom": "UA TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UATV"
+   ]
+  },
+  {
+   "id": "EspresoTV.ua",
+   "nom": "Espreso TV",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "Espresotv",
+    "Espreso",
+    "еспресо Sat UA"
+   ]
+  },
+  {
+   "id": "UNIANTV.ua",
+   "nom": "UNIAN TV",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "Unian HD UA"
+   ]
+  },
+  {
+   "id": "XSport.ua",
+   "nom": "XSport",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "X Sport",
+    "XSport HD Sat"
+   ]
+  },
+  {
+   "id": "1Plus1International.ua",
+   "nom": "1+1 International",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "1+1 Internacional",
+    "1PLUS1 INTERNATIONAL",
+    "1 1 INTERNATIONAL",
+    "1PLUS1 INT",
+    "1plus1 Int Sat UA",
+    "TV YES 1+1"
+   ]
+  },
+  {
+   "id": "24Kanal.ua",
+   "nom": "24 Kanal",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "новини24 HD UA"
+   ]
+  },
+  {
+   "id": "NLOTV.ua",
+   "nom": "NLO TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sonce.ua",
+   "nom": "Sonce",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SONCE TV",
+    "сонце UA"
+   ]
+  },
+  {
+   "id": "Sport1.ua",
+   "nom": "Sport 1",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport2.ua",
+   "nom": "Sport 2",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKinoMegahit.ua",
+   "nom": "Viasat Kino Megahit",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKino.ua",
+   "nom": "Viasat Kino",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKinoComedy.ua",
+   "nom": "Viasat Kino Comedy",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKinoAction.ua",
+   "nom": "Viasat Kino Action",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kinowood.ua",
+   "nom": "Kinowood",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kinoliving.ua",
+   "nom": "Kinoliving",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmUADrama.ua",
+   "nom": "FilmUADrama",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Muzvar.ua",
+   "nom": "Muzvar",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TO MUZVAR TV"
+   ]
+  },
+  {
+   "id": "EUMusic.ua",
+   "nom": "EU Music",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4everMusic.ua",
+   "nom": "4ever Music",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatNature.ua",
+   "nom": "Viasat Nature",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.ua",
+   "nom": "Viasat Explore",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "UTravel.ua",
+   "nom": "U Travel",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NikiJunior.ua",
+   "nom": "Niki Junior",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Terra.ua",
+   "nom": "Terra",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuspilneNovyny.ua",
+   "nom": "Suspilne. Novyny",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonataTV.ua",
+   "nom": "Sonata TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rybalka.ua",
+   "nom": "Rybalka",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Provence.ua",
+   "nom": "Provence",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Priamyi.ua",
+   "nom": "Priamyi",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pershyi.ua",
+   "nom": "Pershyi",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PESHIY",
+    "(TO) First National"
+   ]
+  },
+  {
+   "id": "ObozrevatelTV.ua",
+   "nom": "Obozrevatel TV",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "OBOZ TV"
+   ]
+  },
+  {
+   "id": "Nauka.ua",
+   "nom": "Nauka",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Natali.ua",
+   "nom": "Natali",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Lale.ua",
+   "nom": "Lale",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kyiv.ua",
+   "nom": "Kyiv",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "KYIV TV",
+    "TRK Kiev",
+    "TRT KIEV",
+    "TOKYIVTV",
+    "трк київ HD UA"
+   ]
+  },
+  {
+   "id": "KusKus.ua",
+   "nom": "Kus-Kus",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KaravanTV.ua",
+   "nom": "Karavan TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Karavan",
+    "KARAVAN UA"
+   ]
+  },
+  {
+   "id": "Islandia.ua",
+   "nom": "Islandia",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InRatingTV.ua",
+   "nom": "InRating TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "InRating"
+   ]
+  },
+  {
+   "id": "GenuineTV.ua",
+   "nom": "Genuine TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ECOTV.ua",
+   "nom": "ECO TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bolt.ua",
+   "nom": "Bolt",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "болт HD UA"
+   ]
+  },
+  {
+   "id": "Black.ua",
+   "nom": "Black",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "6sotok.ua",
+   "nom": "6 sotok",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlackSeaTV.ua",
+   "nom": "Black Sea TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PixelTV.ua",
+   "nom": "Pixel TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PIXEL"
+   ]
+  },
+  {
+   "id": "100NEWS.ua",
+   "nom": "100% NEWS",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "PravdaTUT.ua",
+   "nom": "PravdaTUT",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pravda TUT Kyiv",
+    "RavdaTUT TV"
+   ]
+  },
+  {
+   "id": "Televsesvit.ua",
+   "nom": "Televsesvit",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Svarozhychy.ua",
+   "nom": "Svarozhychy",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Сварожичи"
+   ]
+  },
+  {
+   "id": "Ternopil1.ua",
+   "nom": "Ternopil 1",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "BamBarBiaTV.ua",
+   "nom": "BamBarBia.TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Avers.ua",
+   "nom": "Avers",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GalychynaTV.ua",
+   "nom": "Galychyna TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GALYCHYNA"
+   ]
+  },
+  {
+   "id": "ArmyTV.ua",
+   "nom": "Army TV",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SvitPlus.ua",
+   "nom": "Svit+",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TUSO.ua",
+   "nom": "TUSO",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tviyserial.ua",
+   "nom": "Tviy serial",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ICTV2.ua",
+   "nom": "ICTV2",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkoTV.ua",
+   "nom": "Eko TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.ua",
+   "nom": "Fashion TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NovyiChannel.ua",
+   "nom": "Novyi Channel",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NOVY CHANNEL",
+    "новий_канал HD UA"
+   ]
+  },
+  {
+   "id": "Nickelodeon.ua",
+   "nom": "Nickelodeon",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.ua",
+   "nom": "Nick Jr.",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nicktoons.ua",
+   "nom": "Nicktoons",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.ua",
+   "nom": "History",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.ua",
+   "nom": "Cartoon Network",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.ua",
+   "nom": "Boomerang",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.ua",
+   "nom": "Baby TV",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVHits.ua",
+   "nom": "MTV Hits",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.ua",
+   "nom": "MTV Rocks",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.ua",
+   "nom": "MTV Dance",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.ua",
+   "nom": "VH1 Classic",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.ua",
+   "nom": "Animal Planet",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.ua",
+   "nom": "Discovery Channel",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryScience.ua",
+   "nom": "Discovery Science",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.ua",
+   "nom": "Investigation Discovery",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.ua",
+   "nom": "TLC",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.ua",
+   "nom": "National Geographic",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo"
+   ]
+  },
+  {
+   "id": "NatGeoWild.ua",
+   "nom": "Nat Geo Wild",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNN.ua",
+   "nom": "CNN",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.ua",
+   "nom": "France 24",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "France-24",
+    "France 24 HD Sat"
+   ]
+  },
+  {
+   "id": "DW.ua",
+   "nom": "DW",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.ua",
+   "nom": "Epic Drama",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.ua",
+   "nom": "JimJam",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaVinci.ua",
+   "nom": "Da Vinci",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.ua",
+   "nom": "FilmBox",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.ua",
+   "nom": "AMC",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EWTN.ua",
+   "nom": "EWTN",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "5Kanal.ua",
+   "nom": "5 Kanal",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "5 KANAL UKRAINA",
+    "TO5KANAL",
+    "5 CHANEL"
+   ]
+  },
+  {
+   "id": "8Kanal.ua",
+   "nom": "8 Kanal",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "8 TV"
+   ]
+  },
+  {
+   "id": "SuspilneKultura.ua",
+   "nom": "Suspilne Kultura",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CULTURE!"
+   ]
+  },
+  {
+   "id": "Horizont.ua",
+   "nom": "Horizont",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndigoTV.ua",
+   "nom": "Indigo TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INDIGO"
+   ]
+  },
+  {
+   "id": "InterPlus.ua",
+   "nom": "Inter+",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INTER PLUS"
+   ]
+  },
+  {
+   "id": "MaxxiTV.ua",
+   "nom": "Maxxi TV",
+   "categorie": "Ukraine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsNetwork.ua",
+   "nom": "News Network",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "QTV.ua",
+   "nom": "QTV",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSportsPlus.ua",
+   "nom": "Setanta Sports+",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "setanta",
+   "alias": [
+    "SETANTA SPORT PLUS",
+    "Setanta Sports Plus"
+   ]
+  },
+  {
+   "id": "SetantaSports.ua",
+   "nom": "Setanta Sports",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "Ukraina.ua",
+   "nom": "Ukraina",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VintageTV.ua",
+   "nom": "Vintage TV",
+   "categorie": "Ukraine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pryamiy.ua",
+   "nom": "Pryamiy",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zahidniy.ua",
+   "nom": "Zahidniy",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gorizont.ua",
+   "nom": "Gorizont",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "5KANAL.ua",
+   "nom": "5 канал",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperPlus.ua",
+   "nom": "Super+",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuspilneKrym.ua",
+   "nom": "Suspilne. Krym",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuspilneSport.ua",
+   "nom": "Suspilne. Sport",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "KULTURA.ua",
+   "nom": "культура",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kultura",
+    "культура Sat UA"
+   ]
+  },
+  {
+   "id": "MIUKRAINA.ua",
+   "nom": "Ми-Україна",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NAUKA.ua",
+   "nom": "наука",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PERShII.ua",
+   "nom": "перший",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PRYaMII.ua",
+   "nom": "прямий",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "прямий Sat UA"
+   ]
+  },
+  {
+   "id": "TVIISERIAL.ua",
+   "nom": "твій серіал",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TELEVSESVIT.ua",
+   "nom": "Телевсесвіт",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Телевсесвіт HD Sat UA"
+   ]
+  },
+  {
+   "id": "TROFEI.ua",
+   "nom": "трофей",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Trofey"
+   ]
+  },
+  {
+   "id": "UKRAINA24.ua",
+   "nom": "Україна 24",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hollywood.ua",
+   "nom": "Hollywood",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxLife.ua",
+   "nom": "Fox Life",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fox.ua",
+   "nom": "Fox",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "News24.ua",
+   "nom": "News24",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.ua",
+   "nom": "Travel Channel",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8.ua",
+   "nom": "TV8",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatHistory.ua",
+   "nom": "Viasat History",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSports1.ua",
+   "nom": "Setanta Sports 1",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "OTV.ua",
+   "nom": "OTV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel24.ua",
+   "nom": "Channel 24",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKinoWorldKino.ua",
+   "nom": "Viasat Kino World Kino",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineTrailers.ua",
+   "nom": "CineTrailers",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineLegend.ua",
+   "nom": "CineLegend",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Cine + LEGEND"
+   ]
+  },
+  {
+   "id": "CineHIT.ua",
+   "nom": "CineHIT",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineHDUKEN.ua",
+   "nom": "CineHD UK EN",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVEuropean.ua",
+   "nom": "MTV European",
+   "categorie": "Ukraine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineKids.ua",
+   "nom": "CineKids",
+   "categorie": "Ukraine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "FCDynamoKyivTV.ua",
+   "nom": "FC Dynamo Kyiv TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPWorld.ua",
+   "nom": "TVP World",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RozpakuyTV.ua",
+   "nom": "Rozpakuy TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rozpakuy UA"
+   ]
+  },
+  {
+   "id": "Ictv2HD.ua",
+   "nom": "Ictv 2HD",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ApostrophTV.ua",
+   "nom": "Apostroph TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "24News.ua",
+   "nom": "24 News",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "FreedomTV.ua",
+   "nom": "Freedom TV",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TOFREEDOMTV",
+    "FREE MNG",
+    "CG FREEДОМ RAW",
+    "MO FREEДОМ",
+    "GOLD FREEДОМ RAW"
+   ]
+  },
+  {
+   "id": "TheTrophyChannel.ua",
+   "nom": "The Trophy Channel",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TOTHETROPHYCHANNEL"
+   ]
+  },
+  {
+   "id": "24TVChannel.ua",
+   "nom": "24 TV Channel",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TO24TVCHANNEL"
+   ]
+  },
+  {
+   "id": "ActionTVOEKino.ua",
+   "nom": "Action TVOE Kino",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EQTV.ua",
+   "nom": "EQ TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsRU.ua",
+   "nom": "Euronews RU",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "EURONEWS RU UA"
+   ]
+  },
+  {
+   "id": "SVObodaNews.ua",
+   "nom": "SV Oboda News",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "XITTvoe.ua",
+   "nom": "XIT Tvoe",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NASTOYaSchEEVREMYa.ua",
+   "nom": "настоящее время",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "Nastoyashcheye Vremya UA"
+   ]
+  },
+  {
+   "id": "SetantaSports2.ua",
+   "nom": "Setanta Sports 2",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "PikselTV.ua",
+   "nom": "Piksel TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PIKSEL HD"
+   ]
+  },
+  {
+   "id": "TELEKANALREPORTERODESSA.ua",
+   "nom": "Телеканал Репортер Одесса",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLACiebieTV.ua",
+   "nom": "DLA Ciebie TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIMTV.ua",
+   "nom": "DIM TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Plus.ua",
+   "nom": "Plus",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "8KANAL.ua",
+   "nom": "8 Канал",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HodhodTV.ua",
+   "nom": "Hodhod TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Baynounah.ua",
+   "nom": "Baynounah",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OCE.ua",
+   "nom": "OCE",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "оце"
+   ]
+  },
+  {
+   "id": "PershyiDilovyi.ua",
+   "nom": "Pershyi Dilovyi",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "PERVY DELOVOY"
+   ]
+  },
+  {
+   "id": "PershyiNatsionalnyi.ua",
+   "nom": "Pershyi Natsionalnyi",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PERSHIY NATIONALNY",
+    "PERSHIY UKRAINE"
+   ]
+  },
+  {
+   "id": "1Plus1Sport.ua",
+   "nom": "1+1 Спорт",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "1Plus1Marafon.ua",
+   "nom": "1+1 Марафон",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "1plus1 Marathon HD UA",
+    "1plus1 Marathon Sat UA"
+   ]
+  },
+  {
+   "id": "366TV.ua",
+   "nom": "36.6 TV",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "36 6"
+   ]
+  },
+  {
+   "id": "4Kanal.ua",
+   "nom": "4 канал",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "4-kanal"
+   ]
+  },
+  {
+   "id": "7Kanal.ua",
+   "nom": "7 канал",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "7 KANAL"
+   ]
+  },
+  {
+   "id": "BelarusTomorrow.ua",
+   "nom": "Belarus Tomorrow",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "Belarus Tomorrow UA"
+   ]
+  },
+  {
+   "id": "TRKChornomorsk.ua",
+   "nom": "ТРК Чорноморськ",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Chernomorsk TRK"
+   ]
+  },
+  {
+   "id": "CNL.ua",
+   "nom": "CNL",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DachaTV.ua",
+   "nom": "Дача TV",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Dachia",
+    "дачаSD UA"
+   ]
+  },
+  {
+   "id": "Epokha.ua",
+   "nom": "Эпоха",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Epoha"
+   ]
+  },
+  {
+   "id": "Eurosport1.ua",
+   "nom": "Eurosport 1",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport 1HD"
+   ]
+  },
+  {
+   "id": "Eurosport2.ua",
+   "nom": "Eurosport 2",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport 2HD"
+   ]
+  },
+  {
+   "id": "FlixNSnip.ua",
+   "nom": "Flix-n-Snip",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Flix-n-Snip HD UA"
+   ]
+  },
+  {
+   "id": "Fauna.ua",
+   "nom": "Фауна",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FOUNA"
+   ]
+  },
+  {
+   "id": "Gordon.ua",
+   "nom": "Гордон",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "Gordon UA",
+    "GORDON"
+   ]
+  },
+  {
+   "id": "History2.ua",
+   "nom": "History 2",
+   "categorie": "Ukraine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2 HD UA",
+    "HISTORY 2HD"
+   ]
+  },
+  {
+   "id": "IRT.ua",
+   "nom": "ІРТ",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IPT UA"
+   ]
+  },
+  {
+   "id": "ITV.ua",
+   "nom": "ITV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KinoKazka.ua",
+   "nom": "КіноКазка",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "KinoKazka",
+    "Kinokazka HD UA"
+   ]
+  },
+  {
+   "id": "KRT.ua",
+   "nom": "КРТ",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KRT"
+   ]
+  },
+  {
+   "id": "Krym.ua",
+   "nom": "Крым",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KRYM",
+    "UAKRYM"
+   ]
+  },
+  {
+   "id": "Kiyiv24.ua",
+   "nom": "Київ 24",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "KYIV24"
+   ]
+  },
+  {
+   "id": "M2Estrada.ua",
+   "nom": "М2 Естрада",
+   "categorie": "Ukraine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "M2 ESTRADA"
+   ]
+  },
+  {
+   "id": "MEGOGO.ua",
+   "nom": "MEGOGO",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MEGOGO LIVE HD"
+   ]
+  },
+  {
+   "id": "NadiyaTB.ua",
+   "nom": "Надія ТБ",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nadiya"
+   ]
+  },
+  {
+   "id": "Nataly.ua",
+   "nom": "Nataly",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NowSeries.ua",
+   "nom": "Now Series",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTK.ua",
+   "nom": "НТК",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTK"
+   ]
+  },
+  {
+   "id": "OdesaTV.ua",
+   "nom": "Одеса TV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Odessa TV"
+   ]
+  },
+  {
+   "id": "PTV.ua",
+   "nom": "PTV",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SontsePlyus.ua",
+   "nom": "Сонце плюс",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Sonce Plus UA"
+   ]
+  },
+  {
+   "id": "SuspilneUzhgorod.ua",
+   "nom": "Суспільне Ужгород",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Suspilne Ujgorod"
+   ]
+  },
+  {
+   "id": "TBNUkrayina.ua",
+   "nom": "TBN Україна",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVA.ua",
+   "nom": "ТВА",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVA"
+   ]
+  },
+  {
+   "id": "UNIANSerial.ua",
+   "nom": "УНІАН Серіал",
+   "categorie": "Ukraine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "UNIAN SERIES"
+   ]
+  },
+  {
+   "id": "VH1European.ua",
+   "nom": "VH1 European",
+   "categorie": "Ukraine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "WeUkraine.ua",
+   "nom": "We Ukraine",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "We Ukraine UA",
+    "WE UKRAINE+"
+   ]
+  },
+  {
+   "id": "XSportPlus.ua",
+   "nom": "XSport+",
+   "categorie": "Ukraine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Xsportplus"
+   ]
+  },
+  {
+   "id": "ApostrofTV.ua",
+   "nom": "Апостроф TV",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "апостроф HD UA"
+   ]
+  },
+  {
+   "id": "ArmiyaTV.ua",
+   "nom": "Армія TV",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "армія UA"
+   ]
+  },
+  {
+   "id": "Vizit.ua",
+   "nom": "Візіт",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Візит HD UA"
+   ]
+  },
+  {
+   "id": "Indigo.ua",
+   "nom": "Індиго",
+   "categorie": "Ukraine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "индиго UA"
+   ]
+  },
+  {
+   "id": "SuspilneKropivnitskiy.ua",
+   "nom": "Суспільне Кропивницький",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Кропивницький UA"
+   ]
+  },
+  {
+   "id": "Poltava.ua",
+   "nom": "Полтава",
+   "categorie": "Ukraine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Полтава UA"
+   ]
+  },
+  {
+   "id": "FrontTV.ua",
+   "nom": "Фронт TV",
+   "categorie": "Ukraine › Information",
+   "bouquet": "general",
+   "alias": [
+    "фронт HD UA"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,7139 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "nom": "France",
+ "mise_a_jour": "2026-12-11",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense) pour les identifiants et noms alternatifs",
+  "Numérotation TNT publiée par l'Arcom (décembre 2026) ; numéros 23 et 24 à revérifier",
+  "Noms et bouquets établis d'après les offres publiques des diffuseurs (décembre 2026) et la fréquence des noms chez plusieurs fournisseurs (repère de développement, aucun nom de fournisseur ici)"
+ ],
+ "explication": "Dictionnaire des chaînes françaises. Chaque chaîne a un bouquet. Les payantes hors bouquet vont dans « general ». Les flux en continu et les événements PPV ne sont pas des chaînes du dictionnaire : ils sont reconnus par les motifs de « regles ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "canalplus",
+   "nom": "Canal+"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "rmc-sport",
+   "nom": "RMC Sport"
+  },
+  {
+   "id": "dazn",
+   "nom": "DAZN"
+  },
+  {
+   "id": "ligue1plus",
+   "nom": "Ligue 1+"
+  },
+  {
+   "id": "regions",
+   "nom": "Régions"
+  },
+  {
+   "id": "outre-mer",
+   "nom": "Outre-mer"
+  },
+  {
+   "id": "flux-continu",
+   "nom": "Flux en continu",
+   "a_part": true
+  },
+  {
+   "id": "evenements",
+   "nom": "Événements PPV",
+   "a_part": true
+  }
+ ],
+ "regles": {
+  "prefixes_pays_acceptes": [
+   "FR",
+   "FRA",
+   "FRANCE",
+   "VF"
+  ],
+  "prefixes_pays_refuses": [
+   "BE",
+   "CH",
+   "CA",
+   "QC",
+   "LU",
+   "MC",
+   "DE",
+   "UK",
+   "US",
+   "ES",
+   "IT",
+   "PT",
+   "AF",
+   "AR",
+   "SW",
+   "SH",
+   "NL",
+   "SE",
+   "TR",
+   "MX",
+   "PL",
+   "DK",
+   "GR",
+   "RU",
+   "BR",
+   "FI",
+   "SWE",
+   "NO",
+   "IS",
+   "AT",
+   "RO",
+   "RS",
+   "HR",
+   "BG",
+   "CZ",
+   "HU",
+   "IL",
+   "IR",
+   "PK",
+   "AU",
+   "ZA",
+   "AL",
+   "ALB",
+   "AUS",
+   "NOR",
+   "DEN",
+   "FIN",
+   "SRB",
+   "CRO",
+   "HRV",
+   "ROU",
+   "BUL",
+   "HUN",
+   "CZE",
+   "GRE",
+   "TUR",
+   "POL",
+   "RUS",
+   "POR",
+   "ITA",
+   "GER",
+   "NED",
+   "MEX",
+   "BRA",
+   "IND",
+   "PAK",
+   "IRN",
+   "ISR",
+   "KUR",
+   "EXYU",
+   "IN",
+   "QA",
+   "TH",
+   "PH",
+   "VN",
+   "EG",
+   "KU",
+   "KURD",
+   "KRD",
+   "ARG",
+   "MK",
+   "MY",
+   "ID",
+   "CAR",
+   "CARIB",
+   "LAT",
+   "LATIN",
+   "LATINO",
+   "LAM",
+   "AFG",
+   "CL",
+   "CHL",
+   "CO",
+   "COL",
+   "IE",
+   "IRL",
+   "MT",
+   "MLT",
+   "UA",
+   "UKR",
+   "PE",
+   "PER",
+   "AM",
+   "ARM",
+   "IQ",
+   "UY",
+   "URU",
+   "CR",
+   "SI",
+   "LT",
+   "LV",
+   "EE",
+   "EST",
+   "KSA",
+   "AE",
+   "UAE",
+   "SA",
+   "NZ",
+   "EC",
+   "ECU",
+   "AZ",
+   "AZE",
+   "CY",
+   "LB",
+   "LBN",
+   "SG"
+  ],
+  "prefixes_outre_mer": {
+   "Caraïbes": [
+    "FR-CAR",
+    "C+ CAR",
+    "FR-ANT",
+    "FR-GP",
+    "FR-MQ"
+   ],
+   "Guyane": [
+    "FR-GUY",
+    "FR-GF"
+   ],
+   "Réunion": [
+    "FR-REU",
+    "C+ REU",
+    "REU",
+    "FR-RE"
+   ],
+   "Mayotte": [
+    "FR-YT"
+   ],
+   "Nouvelle-Calédonie": [
+    "FR-NC",
+    "C+ CAL"
+   ],
+   "Polynésie": [
+    "FR-PF",
+    "C+ POLY"
+   ]
+  },
+  "radios": {
+   "explication": "Flux de radios, de tous les pays : catégorie « Radio ». Mots entiers, puis motifs du nom ou du groupe ; une fréquence FM en fin de nom suffit (« RYTHMOS 94.9 »). « motifs_partout » : pays par pays, cherchés dans « GROUPE > NOM ».",
+   "mots": [
+    "RADIO",
+    "FM",
+    "FIP",
+    "MOUV",
+    "RÀDIO",
+    "РАДИО"
+   ],
+   "motifs_nom": [
+    "FRANCE BLEU",
+    "FRANCE CULTURE",
+    "FRANCE MUSIQUE",
+    "FRANCE INTER",
+    "SKYROCK",
+    "NOSTALGIE",
+    "RFI ",
+    "RIRE CHANSONS",
+    "RIRE ET CHANSONS",
+    "JAZZ RADIO",
+    "FUNX",
+    "Q-MUSIC",
+    "RIJNSTREEKFM",
+    "VRT MNM",
+    "LUGNA FAVORITER",
+    "ROCK KLASSIKER",
+    "PIRATE ROCK",
+    "GULDKANALEN",
+    "LATVIJAS RADIO",
+    "BANDIT ROCK"
+   ],
+   "motifs_groupe": [
+    "RADIO",
+    "ΡΑΔΙΟΦΩΝΟ"
+   ],
+   "motifs_partout": [
+    "UNCATEGORIZED > .",
+    "UNCATEGORIZED > NL ▎ ",
+    "UNCATEGORIZED > BE ▎ ",
+    "UNCATEGORIZED > TR ▎ ",
+    "UNCATEGORIZED > PL ▎ ",
+    "UNCATEGORIZED > ES ▎ ",
+    "UNCATEGORIZED > DE ▎ ",
+    "UNCATEGORIZED > PT ▎ ",
+    "UNCATEGORIZED > MA ▎ ",
+    "UNCATEGORIZED > IT ▎ ",
+    "UNCATEGORIZED > UK ▎ ",
+    "UNCATEGORIZED > FR ▎ ",
+    "UNCATEGORIZED > |DZ| CHAINE ",
+    "UNCATEGORIZED > |SU| ",
+    "UNCATEGORIZED > |IN| ",
+    "|EU| FRANCE GÉNÉRAL > ",
+    "GR| ΓΕΝΙΚΆ/GENERAL > ",
+    "NL| REGIONAAL > ",
+    "NPO 3FM",
+    "NPO FUNX",
+    "FUNX",
+    "NPO KLASSIEK",
+    "NPO STERREN",
+    "KLARA",
+    "STUDIO BRUSSEL",
+    "VRT MNM",
+    "Q-MUSIC",
+    "4EVER49",
+    "ALLEEN KLASSIEK",
+    "ARROW CLASSIC",
+    "CONCERTZENDER",
+    "DELTA PIRAAT",
+    "DELTAFM",
+    "DEUTSCHLANDFUNK",
+    "GLOWFM",
+    "NDR 1 (",
+    "NDR 2 (",
+    "REGIO90FM",
+    "RIJNSTREEKFM",
+    "WDR 2",
+    "WDR 3",
+    "WDR 4",
+    "WORLD OF JAZZ",
+    "1LIVE",
+    "T2: KINK",
+    "T2| KINK",
+    "T2: JOE",
+    "T2| JOE",
+    "T2: SUBLIME",
+    "T2| SUBLIME",
+    "SE: BANDIT",
+    "SW| BANDIT",
+    "GULDKANALEN",
+    "LUGNA FAVORITER",
+    "GAMLA FAVORITER",
+    "SVENSKA FAVORITER",
+    "MIX MEGAPOL",
+    "PIRATE ROCK",
+    "ROCK KLASSIKER",
+    "SOUL CLASSICS",
+    "COUNTRY CLASSICS",
+    "ONE HIT WONDERS",
+    "POWER CLUB",
+    "POWER MILLENIUM",
+    "POWER STREET",
+    "ELECTRO LOUNGE",
+    "STAR 70",
+    "STAR 80",
+    "STAR 90S",
+    "SE: NRJ",
+    "SW| NRJ"
+   ]
+  },
+  "groupes_canada": [
+   "QUEBEC",
+   "QUÉBEC"
+  ],
+  "groupes_caraibes": [
+   "CARAIB",
+   "CARRIB",
+   "CARIBB",
+   "CARIBBIEAN",
+   "ANTILLES"
+  ],
+  "groupes_afrique": [
+   "AFRICA",
+   "AFRIQUE",
+   "AFRIQ",
+   "AFR| CANAL+",
+   "AF- C+"
+  ],
+  "separateurs_de_prefixe": [
+   "|",
+   "/",
+   ":",
+   "-",
+   "•",
+   "]",
+   ")"
+  ],
+  "mentions_qualite": [
+   "SD",
+   "HD",
+   "FHD",
+   "UHD",
+   "4K",
+   "8K",
+   "HQ",
+   "LQ",
+   "720P",
+   "1080P",
+   "1080I",
+   "2160P",
+   "3840P",
+   "4320P",
+   "ULTRA",
+   "HDR"
+  ],
+  "mentions_numerotees": [
+   "BACKUP",
+   "SECOURS",
+   "BKP",
+   "BK"
+  ],
+  "mentions_techniques": [
+   "HEVC",
+   "H264",
+   "H265",
+   "AVC",
+   "RAW",
+   "50FPS",
+   "60FPS",
+   "25FPS",
+   "BACKUP",
+   "SECOURS",
+   "MULTI",
+   "AUDIO",
+   "BK",
+   "CHAINE"
+  ],
+  "marqueurs_distinctifs": [
+   "+1",
+   "+2",
+   "+24"
+  ],
+  "note": "Les chiffres d'un nom sont significatifs : une ressemblance approximative ne doit jamais rapprocher deux noms dont les nombres diffèrent (France 2 / France 24).",
+  "groupes_adultes": [
+   "FOR ADULTS",
+   "FORADULTS",
+   "XXX | ADULTS",
+   "XXX | INDIAN ADULTS"
+  ],
+  "flux_continu": {
+   "motifs_groupe": [
+    "24/7",
+    "24 - 7",
+    "24-7",
+    "24 / 7",
+    "24H/7",
+    "PLUTO",
+    "RAKUTEN",
+    "SAMSUNG",
+    "TF1+",
+    "FAST",
+    "LUXPLAY",
+    "NETFLIX",
+    "CANALPLAY",
+    "BOX OFFICE",
+    "PREMIUM PLAY",
+    "PRIME TV",
+    "MOLOTO",
+    "SONY+",
+    "MYCANAL",
+    "MEILLEUR DES FILMS",
+    "CINEMANIA",
+    "CINEMA TV SHOWS",
+    "SHAHID",
+    "SHOOF",
+    "WATCH IT",
+    "ITUNES",
+    "ACTORS",
+    "ATTORI",
+    "CHEF OMAR",
+    "VIDEOLAND",
+    "ZONE+",
+    "ISLAM PLAY",
+    "QURAN TV",
+    "MAGENTA FILME",
+    "LOCA MOVIE",
+    "DIZILER",
+    "MUSIC CONCERTS",
+    "RELAX",
+    "INDIA PREMIUM",
+    "PAKISTAN PREMIUM",
+    "PREMIUN AR",
+    "WATCHBOX",
+    "MAJESTIC",
+    "| PRIME",
+    "PRIME RAW",
+    "PRIME VIDEO",
+    "VIX",
+    "ROKU",
+    "PLEAX",
+    "TUBI",
+    "NL| FILMS",
+    "DUTCH | FILMS",
+    "FILM UND SERIE",
+    "IT| CINEMA",
+    "ITALY | CINEMA",
+    "[IT] CINEMA",
+    "▎OD ",
+    "┃ OD ",
+    "❖ OD ",
+    "ON DEMAND 4K",
+    "COMEDY PLAY",
+    "STARZ PLAY 4K",
+    "WEYYAK 4K",
+    "ANGHAMI 4K",
+    "WORLD OF COOKING 4K",
+    "TOD 4K",
+    "HBO 4K",
+    "PRIME MOVIES",
+    "DISNEY+ CINEMA",
+    "DISNEY+ MOVIES",
+    "HBO CINEMA",
+    "3840P SERIES",
+    "ENJOYTV",
+    "FILMS EN SERIES",
+    "DRAMA PLAY",
+    "COOKING WORLD",
+    "XMAS",
+    "CHRISTMAS",
+    "SKY KIDS",
+    "КИНО И СЕРИАЛЫ",
+    "TIBO CINEMA",
+    "QURAN 4K",
+    "ATRES PLAYER",
+    "FR EXCLUSIVES",
+    "SWEDEN CINEMA",
+    "DISNEY+ ORIGI",
+    "M+ CINE",
+    "PREMIUM DRAMA",
+    "PREMIUM KINO",
+    "PREMIUM ACTION",
+    "PRIME LIVE",
+    "US MUSIC",
+    "SPOTIFY",
+    "PORTUGAL | EXCLUSIVO",
+    "AR| ISLAMIC",
+    "AR | ISLAMIC",
+    "AR ❖ ISLAMIC",
+    "ARAB | ISLAMIC",
+    "AR- QURAN",
+    "SURINAM",
+    "MUSLIM TV",
+    "| ROYA",
+    "| WEYYAK",
+    "| STARZ PLAY",
+    "| ANGHAMI",
+    "] ROYA+",
+    "] WEYYAK+",
+    "✪ ROYA",
+    "✪ RTL+",
+    "| RTL+",
+    "| JOYN",
+    "AR | MUSIC",
+    "AR| MUSIC 4K",
+    "[AR] ISLAMIC",
+    "PUNJABI RELIGIOUS",
+    "MBC PREMIUM",
+    "ΚΙΝΗΜΑΤΟΓΡΑΦΟ",
+    "ALBANIA FEMIJET",
+    "ARAB| CINEMA",
+    "AR| KIDS 4K"
+   ],
+   "motifs_nom": [
+    "ORANGE CINEMA",
+    "OCS GO",
+    "24/7",
+    "24 - 7",
+    "24-7",
+    "24 / 7",
+    "24H/7",
+    "[TF1+]",
+    "TF1+ ",
+    "PLUTO TV",
+    "NETFLIX",
+    "CANAL PLAY",
+    "CANALPLAY",
+    "A LA CARTE",
+    "MYCANAL",
+    "LUXPLAY",
+    "SIMPSONS",
+    "PEPPA PIG",
+    "TCHOUPI",
+    "T'CHOUPI",
+    "SUPER WINGS",
+    "KARAOKE",
+    "STAND UP",
+    "BEST DISNEY",
+    "BEIN ACTION",
+    "BEIN ANIME",
+    "MUSEUM TV FAST",
+    "SKY STORE",
+    "HULU ORIGINALS",
+    "HBO MAX ON-DEMAND",
+    "HBO MAX ORIGINAL",
+    "HBOMAX ORIGINAL",
+    "PARAMOUNT+ ON-DEMAND",
+    "PARAMOUNT+ ORIGINAL",
+    "PEACOCK ORIGINAL",
+    "PEACOCK SERIES",
+    "APPLE TV+ SERIES",
+    "DISNEY+ ORIGINAL",
+    "DISNEY+ SERIES",
+    "DISNEY+ FILM",
+    "DISNEY+ BARN",
+    "NETFLIX ",
+    "CINEMANIA",
+    "PRIME: ",
+    "PRIME| ",
+    "[PRIME]",
+    "PRIMEVIDEO SERIE",
+    "PRIME VIDEO SERIE",
+    "WATCHBOX",
+    "AKWAM",
+    "ITUNES ",
+    "CHEF OMAR",
+    "MAJESTIC ",
+    "VIDEOLAND ",
+    "ZONE+ ",
+    "SKY GO ",
+    "MAX SELECT",
+    "SKY POPCORN",
+    "CINETIME",
+    "ELIT SINEMA",
+    "ELIT MOVIES",
+    "ELIT SMART",
+    "ELIT YESILCAM",
+    "ELIT KEMAL",
+    "METROPOL ",
+    "BCU ",
+    "HULU ",
+    "AMAZON ",
+    "DISCOVERY+ MAX",
+    "DARK PRIME",
+    "DARK GOLD",
+    "PRIMAFILA",
+    "BEIN OD",
+    "SKY MIX SERIES",
+    "IPLAYER SERIES",
+    "M+ SERIES",
+    "COCOMELON",
+    "TOM & JERRY",
+    "TOM AND JERRY",
+    "SPONGEBOB",
+    "MR BEAN",
+    "TELETUBBIES",
+    "CAILLOU",
+    "CHU CHU",
+    "VODAFONE GO",
+    "NOVA PREMIERE",
+    "REALITY SHOW",
+    "SKY MIX DOCS",
+    "SKYMIX SERIES",
+    "VANDE GUJARATI",
+    "ESTRENOS M+",
+    "FLIX TV",
+    "PLAY KIDZ",
+    "TUBI",
+    "(RK) ",
+    "(PX) ",
+    "PLEX BOX",
+    "PLEX CINE",
+    "PLEX KINDER",
+    "PLEX FILME",
+    "LIONBOX",
+    "PROTURK",
+    "REDBOX",
+    "FIXCINEMA",
+    "ELIT ",
+    "PREMIUM+ ",
+    "MOVISTAR 202",
+    "TAQUILLA",
+    "PLAY SELECT",
+    "PLAY SERIES",
+    "PLAY COLLECTION",
+    "PLAY HORROR",
+    "SKY SUPER SELECT",
+    "ZADRUGA",
+    "RAMADAN",
+    "TAFSSIR",
+    "BALANCE QURAN",
+    "RAKUTEN",
+    "DARK ",
+    "MAXCRO SELECT",
+    "VOD 2",
+    "GREEKFLIX",
+    "ON DEMAND",
+    "EPISODES COMPLETS",
+    "OD DISNEY",
+    "KEMAL SUNAL",
+    "YESILCAM",
+    "SINEVIZYON",
+    "VIAPLAY HORROR",
+    "VIAPLAY KOMEDIE",
+    "(VIX)",
+    "CINEMA HORROR",
+    "CINEMA RELIGION",
+    "CINEMA AVVENTURA",
+    "SUPER PIGIAMINI",
+    "SCOOBY-DOO",
+    "STAR WARS CHANNEL",
+    "LIVECAM",
+    "CAMERAS PRAIAS",
+    "BOX OFFICE ",
+    "KIDS ONEPLAY",
+    "KIDSONEPLAY",
+    "MC MUSIC",
+    "MUSIC CHOICE:",
+    "SERIEAX",
+    "PLAYLIST",
+    "APPLE - MUSIC",
+    "SPOTIFY - ",
+    "NAPSTER",
+    "FIX - ",
+    "XMAS ",
+    "LEZINGEN",
+    "SKYMIX DOCS",
+    "POKEMON",
+    "POKÉMON",
+    "FLIX ARABIC SERIES",
+    "ANIME PLAY",
+    "LA CASA DE LOS FAMOSOS",
+    "TELEONE COLLECTION",
+    "STINGRAY",
+    "POWER AFLAM",
+    "POWER AVANGERS",
+    "POWER DISNEY",
+    "POWER MARVEL",
+    "POWER SPIDER",
+    "POWER THOR",
+    "POWER FITNESS",
+    "POWER D-BOX",
+    "POWER CLIPS",
+    "POWER INDIAN",
+    "POWER ZAMAN",
+    "POWER FOX MOVIES",
+    "VIVO WAR TIME",
+    "VIVO WIPEOUT",
+    "VIVO PEOPLE ARE",
+    "VIVO SHOWTIME",
+    "VIVO OSCAR",
+    "VIVO CRYSTAL",
+    "HOLIDAY YULE LOG",
+    "KIDS MASHA",
+    "KIDS PAW PATROL",
+    "KIDS PJ MASKS",
+    "KUNG FU PANDA",
+    "MARVEL A",
+    "MARVEL C",
+    "MARVEL DEADPOOL",
+    "MARVEL IRON",
+    "MARVEL SPIDER",
+    "MARVEL THOR",
+    "MARVEL X",
+    "EAGLE CINEMA",
+    "VIP GREEK CINEMA",
+    "BASSIE",
+    "B&A ",
+    "BUMBA",
+    "MTV CRIBS",
+    "MTV DATING",
+    "MTV RIDICULOUSNESS",
+    "MTV THE HILLS",
+    "MTV TV SHOW",
+    "MR.BEAN KIDS",
+    "MARAYA 1",
+    "MARAYA 2",
+    "قصص",
+    "مرايا",
+    "PLAY KIDS",
+    "SOLO TMNT",
+    "AGATHA ALL ALONG",
+    "AGENTS OF S.H.I.E.L.D",
+    "AMERICAN BORN CHINESE",
+    "AMERICAN DAD",
+    "AMERICAN HORROR",
+    "BUFFY THE VAMPIRE",
+    "GREYS ANATOMY",
+    "THE MANDALORIAN",
+    "THE KARDASHIANS",
+    "ONLY MURDERS IN",
+    "PERCY JACKSON",
+    "CLONE WARS",
+    "VANDERPUMP",
+    "WHITE COLLAR",
+    "CRIMINAL MINDS",
+    "THE X-FILES",
+    "GODFATHER OF HARLEM",
+    "DOCTOR ODYSSEY",
+    "SLEEPY HOLLOW",
+    "UNDER THE BANNER",
+    "UNDER THE BRIDGE",
+    "BROOKLYN NINE NINE",
+    "HOW I MET YOUR MOTHER",
+    "TWO AND A HALF MEN",
+    "MODERN FAMILY",
+    "AVATAR: THE LAST",
+    "LEGEND OF KORRA",
+    "FUNNIEST HOME VIDEOS",
+    "GOT TALENT",
+    "ANGER MANAGEMENT",
+    "ARE WE THERE YET",
+    "AX MEN",
+    "BIZARRE FOODS",
+    "CLASSIC DOCTOR WHO",
+    "COLD CASE FILES",
+    "DANCE MOMS",
+    "DOG WHISPERER",
+    "DOG THE BOUNTY",
+    "DUCK DYNASTY",
+    "FAMILY FEUD",
+    "FORENSIC FILES",
+    "HELL'S KITCHEN",
+    "GOT AWAY WITH IT",
+    "ICE ROAD TRUCKERS",
+    "LET'S MAKE A DEAL",
+    "WYATT EARP",
+    "LOVE AFTER LOCKUP",
+    "MEATEATER",
+    "MILLION DOLLAR LISTING",
+    "MODERN MARVELS",
+    "MYSTERY SCIENCE THEATER",
+    "MYTHBUSTERS",
+    "NBC DATELINE",
+    "OPERATION REPO",
+    "SAY YES TO THE DRESS",
+    "SUPERMARKET SWEEP",
+    "THE FIRST 48",
+    "MASKED SINGER",
+    "PRICE IS RIGHT",
+    "THE REPAIR SHOP",
+    "THREE STOOGES",
+    "TINY HOUSE NATION",
+    "TRAILER PARK BOYS",
+    "ANTIQUES ROAD",
+    "BEYOND BELIEF",
+    "CELEBRITY NAME GAME",
+    "US CHEATERS",
+    "DEAL OR NO DEAL",
+    "DEATH VALLEY DAYS",
+    "DEGRASSI",
+    "DR. G MEDICAL",
+    "FARSCAPE",
+    "FEAR FACTOR",
+    "GHOST HUNTERS",
+    "GROWING UP HIP HOP",
+    "IRON CHEF",
+    "SILENT WITNESS",
+    "STRAWBERRY SHORTCAKE",
+    "THE CONNERS",
+    "REAL MCCOYS",
+    "THE RIFLEMAN",
+    "UNTOLD STORIES OF",
+    "WILDEST POLICE",
+    "YU-GI-OH",
+    "Z NATION",
+    "THE FBI FILES",
+    "ROSA DE GUADALUPE",
+    "HIGHWAY TO HEAVEN",
+    "UNSOLVED MYSTERIES",
+    "MOST EVIL KILLERS",
+    "THIS OLD HOUSE",
+    "RUPAUL",
+    "BEST OF DR. PHIL",
+    "MIDSOMER MURDERS",
+    "MATCHED MARRIED MEET",
+    "PORTLANDIA",
+    "SNL VAULT",
+    "POP HITS - DIRECT",
+    "R&B - DIRECT",
+    "HIT LIST - DIRECT",
+    "COUNTRY - DIRECT",
+    "COUNTRY HITS - DIRECT",
+    "ALTERNATIVE - DIRECT",
+    "EDM - DIRECT",
+    "KIDZ BOP - DIRECT",
+    "KIDZ ONLY! - DIRECT",
+    "MAX - DIRECT",
+    "URBANA - DIRECT",
+    "LATINO - DIRECT",
+    "SOUL - DIRECT",
+    "RAP - DIRECT",
+    "RAP 2K - DIRECT",
+    "ROCK - DIRECT",
+    "BEATS - DIRECT",
+    "JAMZ - DIRECT",
+    "TUNES - DIRECT",
+    "TROPICALES - DIRECT",
+    "Y2K - DIRECT",
+    "80'S - DIRECT",
+    "90'S - DIRECT",
+    "MOVIES CLASSIC ",
+    "NENASA TV GRADE",
+    "ALQUILER",
+    "SERIES ESTRENOS",
+    "CINE+ SELECT",
+    "SHOWMAX ",
+    "PLAY TV2 MOVIE",
+    "DANSKE KLASSIKKER",
+    "CINE SKY ",
+    "BALANCE MUSIC",
+    "BALANCE SERIES",
+    "BALANCE MASRAHIYAT",
+    "DISNEY+ PREMIERE",
+    "DISNEY+ SEREIS",
+    "MOVISTAR NINOS",
+    "M PELICULAS",
+    "MOVISTAR PELICULAS",
+    "MOVISTAR SERIES",
+    "PREMIUM HORROR",
+    "PREMIUM DRAMA",
+    "PREMIUM THRILLER",
+    "PREMIUM ACTION",
+    "PREMIUM KINO",
+    "GERMANY KIDS FILME",
+    "HBOMAX PREMIERE",
+    "CINEFLIX ",
+    "LIVING CINEMAX",
+    "DIAMOND MOVIE",
+    "FIX-TV ",
+    "ENJOYTV",
+    "HOME CINEMA",
+    "TV GORA SELECT",
+    "TV SELECT ",
+    "MOVIE NIGHT",
+    "Q-DANCE",
+    "SFR PLAY",
+    "PLAY SUPER",
+    "CINE PIPOCA",
+    "SKY MAX SELCT",
+    "HBO MOVIES",
+    "AHL ALGHARAM",
+    "BAB AL HARA",
+    "CLASSIC CINEMA",
+    "EXTREME CINE ",
+    "EXTREME GOLD",
+    "PLAYME ",
+    "CARRAC ",
+    "DISCOVERY+ OD",
+    "MAX VIZYON",
+    "CINEBOX ",
+    "EXYU FILM",
+    "FILM SELECT",
+    "TURKEY MOVIES",
+    "TOP CLASSIC ",
+    "PLAY CINEMA ",
+    "PLAY MOVIES ",
+    "MANAL ALEALAM",
+    "EATAR ALSHAM",
+    "EITR ALSHAAM",
+    "FIREPLACE",
+    "PULSE CINEMA",
+    "CINE OFFICE",
+    "MOLOTOV CHANNELS",
+    "FILMES DE ",
+    "DIRECTO ATRESPLAYER",
+    "LIVE MR. BEAN",
+    "FULL THUYET MINH",
+    "CANA KIDS",
+    "❄",
+    "CHRISTMAS",
+    "BIGG BOSS",
+    "MASHA AND THE BEAR",
+    "MASHA & THE BEAR",
+    "PAW PATROL",
+    "PJ MASQUE",
+    "SAM LE POMPIER",
+    "LA CASA DE PAPEL",
+    "BARBIE",
+    "FLINTSTONES",
+    "TOP GEAR",
+    "BEST OF",
+    "DOPAMIN",
+    "PROTIME SERIE",
+    "HBO BOLLYWOOD",
+    "HBO TOP TEN",
+    "HBO NOW MOVIES",
+    "HBO ANIMATION",
+    "HBO HISTORY",
+    "HBO CRIME",
+    "HBO ARABIC",
+    "HBO ASIAN",
+    "EXITOS ",
+    "MOSAICO ",
+    "MARIACHI",
+    "ROCK EN ESPANOL",
+    "ROCK DE BRASIL",
+    "MAESTROS DEL",
+    "RITMOS DEL",
+    "COCKTAIL LOUNGE",
+    "JAMMIN",
+    "SAMBA Y ",
+    "MUSICA POPULAR",
+    "SURINAMSE",
+    "SURINAAMSE",
+    "JUKEBOX",
+    "AL AFASY",
+    "ALAFASY",
+    "ALAFASI",
+    "AL AFASI",
+    "MUAIQLY QURAN",
+    "SUDAIS QURAN",
+    "SHURAIM",
+    "ALAJMI QURAN",
+    "GIBRIL QURAN",
+    "BUKHATIR QURAN",
+    "ALKURDI QURAN",
+    "ALMANCHAWI",
+    "FARES ABAD",
+    "ABD ELBASET",
+    "TOD UNA",
+    "TOD DOS",
+    "TOD TRES",
+    "TOD CUATRO",
+    "TOD CINCO",
+    "TOD SEIS",
+    "TOD SIETE",
+    "TOD OCHO",
+    "TOD NUEVE",
+    "TOD DIEZ",
+    "TOD TRECE",
+    "TOD CATORCE",
+    "TOD QUINCE",
+    "TOD DIECI",
+    "TDO ONCE",
+    "MASTER CHEF",
+    "MASTERCHEF",
+    "SALAMAT ABU",
+    "NSIBTI LA3ZIZA",
+    "CHOUFLI 7ALL",
+    "QISAS AL",
+    "IEN DOROS",
+    "STORIES OF THE",
+    "STORY OF PROPHET",
+    "(MX) (PRIME) ",
+    "PROPHET STORIES",
+    "SALWA ET ZOUBIR",
+    "CASA STREET",
+    "OUM KALTHOUM",
+    "OUM KALTOUM",
+    "UMM KULTHUM",
+    "ABDEL HALIM",
+    "SHAUN THE SHEEP",
+    "LEARN QURAN",
+    "ABDELBASSET",
+    "AL GHAMDI",
+    "AL GHAMIDI",
+    "MARRAKEDH",
+    "ISLAMIC CARTOON",
+    "ENF| ",
+    "|MUSIC| ",
+    "ONEPLAY",
+    "HS TALLAVA",
+    "EB FESTIVE",
+    "ONE P ",
+    "24/24",
+    "BARBAPAPA",
+    "BARBA PAPA",
+    "DENVER LE DERNIER",
+    "DRAGON BALL",
+    "GO DIEGO",
+    "HUNTER X HUNTER",
+    "UNE FOIS LA VIE",
+    "INAZUMA",
+    "INSPECTEUR GADGET",
+    "KEN LE SURVIVANT",
+    "GARDE DU ROI LION",
+    "CHEVALIERS DU ZODIAQUE",
+    "LAPINS CRÉTINS",
+    "CITES D'OR",
+    "PYJAMASQUES",
+    "SCHTROUMPFS",
+    "LIVE FRANKLIN",
+    "LIVE HARRY POTTER",
+    "MAISON DE MICKEY",
+    "SKYLANDERS",
+    "TEX AVERY",
+    "LIVE TINTIN",
+    "LOONEY",
+    "MASHA",
+    "MINUS ET CORTEX",
+    "MINUSCULE",
+    "MIRACULOUS",
+    "NARUTO",
+    "NICKY LARSON",
+    "OGGY",
+    "OLIVE ET TOM",
+    "PAT' PATROUILLE",
+    "PAT PATROUILLE",
+    "PETIT OURS BRUN",
+    "TALIA - AMIS",
+    "TOMSAWYER",
+    "TROTRO",
+    "ZIG ET SHARKO",
+    "DWAYNE JOHNSON",
+    "TOY STORY",
+    "BEYBLADE",
+    "TORTUES NINJA",
+    "THOMAS ET SES AMIS",
+    "STAR BUTTERFLY",
+    "BILLY BAM",
+    "DISNEY MUSIQUE",
+    "TROLLS HD",
+    "DONALD HD",
+    "CALIMERO",
+    "FABELTJESKRANT",
+    "DOMMEL & SEM",
+    "DR. PANDA",
+    "EERVIDEO",
+    "KIKKER & VR",
+    "LELLOBEE",
+    "LEREN TELLEN",
+    "LITTLE BABY BUM",
+    "MAYA DE BIJ",
+    "MINNIE'S",
+    "PEUTERS",
+    "SMURFEN",
+    "WOORDJES LEREN",
+    "BLUEY",
+    "BRANDWEERMAN",
+    "KLEINE ZEEMEERMIN",
+    "JUF HAJAR",
+    "NL| BING",
+    "NL: BING",
+    "NL| BOES",
+    "NL| BOBO",
+    "FILM BOX PREMUIM",
+    "FILM BOX  AFGHAN",
+    "FILM BOX FAZA",
+    "AFGHAN NOBEL",
+    "CUISINE CHOUMICHA",
+    "KHARAZ POLICIER",
+    "SOUAD HOSNY",
+    "KHALIJYAT",
+    "REGGADA MUSIC",
+    "AFLAM DADDAS",
+    "AMOUDDOU",
+    "SOU7LIFA",
+    "OMAR PECHE",
+    "ROMANCE LATINO",
+    "GRANDES ORQUESTAS",
+    "ROMPEPISTAS",
+    "VIEJITAS PERO",
+    "SALSA Y MERENGUE",
+    "LATINO TROPICAL",
+    "POP LATINO ACTUAL",
+    "POP ADULTO",
+    "MUSICA LIGERA",
+    "HIMNOS DEL ROCK",
+    "FIESTA CONTINUA",
+    "EL SALON CHILL",
+    "CLUB DE BAILE",
+    "CLASICOS PARA TODOS",
+    "CLASICOS INDIE",
+    "CLASICOS DEL DANCE",
+    "ROCK PESADO",
+    "ROCK ALTERNATIVO",
+    "R&B CLASICO",
+    "JAZZ LATINO",
+    "LATIN LOUNGE",
+    "ESTANDARES",
+    "REGGAETON",
+    "OTT_1",
+    "OTT_2",
+    "(IZ) BLUES",
+    "(IZ) TANGO",
+    "(IZ) NEW AGE",
+    "MXC| BLUES",
+    "MXC| TANGO",
+    "MXC| NEW AGE",
+    "VIP: BLUES",
+    "VIP: TANGO",
+    "VIP: NEW AGE",
+    "MX| BLUES",
+    "MX| TANGO",
+    "MX| NEW AGE"
+   ],
+   "passe_partout": [
+    "MOVIES",
+    "MOVIE",
+    "FILM",
+    "FILMS",
+    "CINEMA",
+    "CINE",
+    "SERIES",
+    "SERIE",
+    "AFLAM",
+    "KIDS",
+    "MUSIC",
+    "SONGS",
+    "HITS",
+    "CARTOON",
+    "CARTOONS",
+    "TOONS",
+    "ENFANT",
+    "ENFANTS",
+    "JEUNESSE",
+    "NOVELAS",
+    "NOVELA",
+    "DRAMA",
+    "DOCUMENTARY",
+    "SHOWS",
+    "RELAX",
+    "GAMING",
+    "VOD",
+    "HORROR",
+    "HORREUR",
+    "THRILLER",
+    "COMEDY",
+    "COMEDIE",
+    "ACTION",
+    "ROMANCE",
+    "ROMANTIC",
+    "SCIFI",
+    "WESTERN",
+    "COWBOY",
+    "FANTASY",
+    "FANTASTIC",
+    "BOLLYWOOD",
+    "HOLLYWOOD",
+    "ANIMATION",
+    "HISTORICAL",
+    "CRIME",
+    "SUPERHERO",
+    "MASRAH",
+    "MASRAHIYAT",
+    "KHALEEJI",
+    "MARVEL",
+    "ZOMBIE",
+    "ANIME",
+    "SITCOM",
+    "SITCOMS",
+    "CLASSIC",
+    "CLASSICS",
+    "DOCS",
+    "DOCUMENTARIES",
+    "LOVE",
+    "MYSTERY",
+    "ADVENTURE",
+    "AVENTURE",
+    "FAMILY",
+    "EMOTION",
+    "WAR",
+    "SUSPENSE",
+    "70S",
+    "80S",
+    "90S",
+    "2000S",
+    "STANDUP"
+   ],
+   "genres": [
+    "HORROR",
+    "HORREUR",
+    "THRILLER",
+    "COMEDY",
+    "COMEDIE",
+    "ACTION",
+    "ROMANCE",
+    "ROMANTIC",
+    "SCIFI",
+    "WESTERN",
+    "COWBOY",
+    "FANTASY",
+    "BOLLYWOOD",
+    "ANIMATION",
+    "HISTORICAL",
+    "SUPERHERO",
+    "MASRAH",
+    "MASRAHIYAT",
+    "KHALEEJI",
+    "MARVEL",
+    "ZOMBIE",
+    "ANIME",
+    "SITCOM",
+    "SITCOMS",
+    "DOCS",
+    "DOCUMENTARIES",
+    "SUSPENSE",
+    "STANDUP"
+   ],
+   "catalogues": [
+    "MOVIES",
+    "MOVIE",
+    "FILM",
+    "FILMS",
+    "SERIES",
+    "SERIE",
+    "AFLAM",
+    "KIDS",
+    "CARTOON",
+    "CARTOONS",
+    "NOVELAS"
+   ]
+  },
+  "evenements": {
+   "motifs_groupe": [
+    "PPV",
+    "PAY PER VIEW",
+    "EVENT",
+    "LIGUE1+",
+    "LIGUE 1+",
+    "LIGUE +",
+    "NCAA",
+    "SOCCER",
+    "FLOSPORTS",
+    "HOCKEY LEAGUE",
+    "TELIA PLAY",
+    "VIAPLAY",
+    "SERIE A",
+    "SERIE B",
+    "LALIGA",
+    "DAZN",
+    "ESPN PLAY",
+    "ESPN+",
+    "STAN SPORT",
+    "EFL",
+    "SPFL",
+    "EPL",
+    "NATIONAL LEAGUE",
+    "BASKET",
+    "LNP",
+    "WORLD CUP",
+    "WC 20",
+    "FORMULA 1",
+    "MOTOGP",
+    "CUP GAMES",
+    "UEFA",
+    "CHAMPIONS LEAGUE",
+    "EUROPA LEAGUE",
+    "UFC",
+    "NFL",
+    "GAME PASS",
+    "LEAGUE ONE",
+    "LEAGUE TWO",
+    "UK| CHAMPIONSHIP",
+    "UK┃ CHAMPIONSHIP",
+    "UK | CHAMPIONSHIP",
+    "UK| ✪ CHAMPIONSHIP",
+    "TENNIS CHANNEL PLUS",
+    "SPORTS | TENNIS CHANNEL",
+    "USA | TENNIS",
+    "SPORTS | PARAMOUNT+",
+    "FLO SPORTS",
+    "F1 TV PRO",
+    "LA LIGA HUB",
+    "ENGLISH UK | LA LIGA",
+    "UK | PREMIER LEAGUE",
+    "UK ▎PREMIER LEAGUE",
+    "PREMIER LEAGUE+",
+    "MATCHROOM",
+    "DISNEY+ LIGA",
+    "OUR LEAGUE",
+    "SUPER LEAGUE+",
+    "SUPERLEAGUE+",
+    "SAUDI PRO LEAGUE",
+    "LIGA PROFESIONAL FOT",
+    "A-LEAGUE",
+    "ATP TENNIS PASS",
+    "VIP | EUROLEAGUE",
+    "FITE ",
+    "TRILLER",
+    "LIGUE PLUS",
+    "PREMIERSHIP RUGBY",
+    "NJCAA",
+    "PRIME SPORT",
+    "DISNEY SPORTS",
+    "AU ❖ NRL",
+    "▎NRL",
+    "▎AFL",
+    "▎BBL",
+    "TSN+",
+    "GAAGO",
+    "SNOOKER",
+    "MAX SPORT",
+    "DYN SPORT",
+    "▎WORLD SPORTS",
+    "EXPRESSEN",
+    "▎NIFL",
+    "TV4 PLAY",
+    "TV2 PLAY",
+    "LIGUE+ SPORTS",
+    "MOVISTAR CAMPEONES",
+    "COUPANG",
+    "ROLAND GARROS",
+    "IT SPORT SPECIAL",
+    "MOTORSPORTS",
+    "ECHL",
+    "ESPN WATCH",
+    "EISHOCKEY",
+    "PDC BOARD",
+    "BUNDESLIGA",
+    "AM| AUSTRALIA",
+    "USA | AHL",
+    "VIP | OLYMPICS",
+    "▎CHAMPIONSHIP",
+    "❖ FORMULE 1"
+   ],
+   "motifs_nom": [
+    "PPV",
+    "PAY PER VIEW",
+    "EVENT",
+    "MULTISPORTS",
+    "SAMEDI MATCH",
+    "VENDREDI MATCH",
+    "DIMANCHE 1ER MATCH",
+    "EME MATCH",
+    "MULTIPLEX LIVE",
+    ":MAX ",
+    ":VIAPLAY ",
+    "ESPN+",
+    "PEACOCK ",
+    "LEAGUE PASS",
+    "HUBPREMIER",
+    "NO MATCH",
+    "TELIAPLAY",
+    "ESPN PLAY",
+    "ESPN PLUS",
+    "ONBOARD",
+    "GIRONE ",
+    "REALITY CAMERA",
+    "GRANDE FRATELLO",
+    "BIG BROTHER",
+    "TOD EV",
+    "LNP PASS",
+    "CHAMPIONS LEAGUE",
+    "EUROPA LEAGUE",
+    "FIXTURES",
+    "+ REPLICA",
+    "LIVE REPLICA",
+    "EUROSPORT PLAYER",
+    "EUROSPORT EXTRA",
+    "EUROSPORT PLUSS",
+    "HELBIZ",
+    "INFINITY CHAMPIONS",
+    "LIVE FOOTBALL",
+    "SCOTTISH PREM",
+    "SPFL ",
+    "MYTEAM",
+    "DYN SPORT",
+    "EXXEN SPOR",
+    "CLUBBER",
+    "GAAGO",
+    "LOI TV",
+    "FAZENDA",
+    "SKY SPORTS+",
+    "C MORE LIVE",
+    "TV4 LIVE",
+    "OHL ",
+    "IPL 20",
+    "ONLY DURING",
+    "DURING GAMES",
+    "MAGENTA SPORT LEAGUE",
+    "EPC RUGBY",
+    "SUPERCOPA",
+    "VIAPLAY XTRA",
+    "SHAHID BUNDESLIGA",
+    "BUNDESLIGA SHAHID",
+    "DAZN WEB",
+    "SKY DAZN",
+    "CYMRU FOOTBALL",
+    "DISNEY+ 0",
+    "DAZN AR ",
+    "NOWTV EVENT",
+    "RED BUTTON",
+    "LA LIGA - ",
+    "SCOTTISH CUP",
+    "PDC DARTS",
+    "TT RACES",
+    "SPORTS EUROPE ",
+    "SPORTTOTAAL.TV",
+    " 2026-",
+    " 2027-",
+    "QMJHL",
+    "WHL 0",
+    "WHL 1",
+    "AHL 0",
+    "AHL 1",
+    "WTA 0",
+    "WTA 1",
+    "TENNIS 0",
+    "TENNIS 1",
+    "TENNIS 2",
+    "NLL 0",
+    "FA PLAYER",
+    "ASIAN GAMES",
+    "SPORT 15 - MY TEAM",
+    "CHAMP ★",
+    "L1 ★",
+    "L2 ★",
+    "DISCOVERY+ ",
+    "M L CAMPEONES",
+    "M+LCAMPEON",
+    "M.LCAMPEONES",
+    "M+ L.CAMPEONES",
+    "M L HYPERMOTION",
+    "TV2PLAY DK",
+    "TV2 PLAY ",
+    "EXPRESSEN ",
+    "TV4 PLAY",
+    "LIGUE 1+",
+    "DISNEY+ SPORT",
+    "PREMIERSHIP RUGBY",
+    "SPORTTOTAL",
+    "FIFA+ ",
+    "HBO MAX SPORT",
+    "FFF TV",
+    "OFB TV",
+    "PARAMOUNT+ ",
+    "STAN SPORT ",
+    "SKY CALCIO",
+    "COUPANG",
+    "SKWEEK",
+    "ESPN WATCH",
+    "BBC STREAM",
+    "BEIN CONNECT",
+    "BEOSPORT",
+    "GAATV",
+    "GAA GO",
+    "GAA+",
+    "ONEFOOTBALL",
+    "SKY SPORT CH ",
+    "EUROLEAGUE TV",
+    "COUPE DU MONDE",
+    "TC+ ",
+    "INFINITY +",
+    "INFINITY+ ",
+    "NFL MULTI",
+    "NFL GAME ",
+    "AFL 0",
+    "BBL 0",
+    "NRL 0",
+    "PDC BOARD",
+    "TYRONE GAA",
+    "LNB TV",
+    "TELEKOM EISHOCKEY",
+    "TELEKOM FUSSBALL",
+    "PREMIER LEAGUE RUGBY",
+    "ULSTER GAA",
+    "VOLENDAM VIP",
+    "FEYENOORD ONE",
+    "FEYNOORD ONE",
+    "LIGA DE CAMPEONES",
+    "DIRTVISION",
+    "FLORUGBY",
+    "MOLA TV",
+    "ECB 0",
+    "BASKET BETCLIC",
+    "FRANCE TV SPORT",
+    "THAI LEAGUE",
+    "TRUE PREMIERE LEAGUE",
+    "ROLAND-GARROS",
+    "ROLAND GARROS",
+    "ATP TENNIS",
+    "ECHL",
+    "MAC SAATI",
+    "YAYIN ZAMANI",
+    "MAC ZAMANI",
+    "MULTIDEPORTES",
+    "NIFL",
+    "MGP TV",
+    "STAR ON DAZN",
+    "STAR ON FIFA",
+    "NATIONAL LEAGUE",
+    "THMANYAH SUPER CUP",
+    "MATCH LIVE ONLY",
+    "FIFA WC",
+    "PRIME FR 0",
+    "PRIME DE 0",
+    "PRIME MX 0",
+    "LPC ",
+    "LA GRANJA VIP",
+    "GRAN HERMANO",
+    "TVI REALITY",
+    "ELITA ",
+    "CHAMPIONS LEAUGE",
+    "HYPERMOTION",
+    "SHAHID 2 EVNET",
+    "HUB PREMIER ",
+    "F1 ON BOARD",
+    "M+ LALIGA TV ",
+    "MULTI SPORTS ",
+    "SPORTS XTRA MATCH",
+    "(D/A)",
+    "GROUP STAGE",
+    "ROUND OF ",
+    "CHANNEL 563",
+    "CHANNEL 564",
+    "CHANNEL 565",
+    "F1 TV PRO",
+    "CHAMP SC ",
+    "F1TV PRO",
+    "MY TEAM TV",
+    "EUROSPORT 360",
+    "PM ET",
+    "US: NFL ",
+    "LA LIGA 1001",
+    "1001 LA LIGA"
+   ],
+   "mots": [
+    "NBA",
+    "NHL",
+    "MLB",
+    "NCAA",
+    "MLS",
+    "WNBA",
+    "EFL",
+    "REPLAY",
+    "VS",
+    "NCAAB",
+    "NCAAF",
+    "NCAAW"
+   ],
+   "explication": "Événements et emplacements PPV, de tous les pays : motifs du nom ou du groupe, puis mots entiers (« NBA », « REPLAY »).",
+   "passe_partout": [
+    "LIVE",
+    "EVENT",
+    "EVENTS",
+    "EVENEMENT",
+    "EVENEMENTS",
+    "MATCH",
+    "MATCHES",
+    "SPORT",
+    "SPORTS",
+    "STREAM",
+    "STREAMS",
+    "FEED",
+    "FEEDS",
+    "BACKUP",
+    "STADIUM",
+    "COURT",
+    "TRACK",
+    "CAM",
+    "CAMERA",
+    "RACE",
+    "GAME",
+    "GAMES",
+    "TX",
+    "DIRECT",
+    "FOOTBALL",
+    "SOCCER",
+    "TENNIS",
+    "GOLF",
+    "CRICKET",
+    "RUGBY",
+    "BOXING",
+    "FIGHT",
+    "BASKET",
+    "BASKETBALL",
+    "HOCKEY",
+    "BASEBALL",
+    "CYCLING",
+    "DARTS",
+    "SNOOKER",
+    "HANDBALL",
+    "VOLLEYBALL",
+    "F1",
+    "MOTOGP",
+    "ONLY",
+    "XTRA",
+    "EXTRA",
+    "PREMIUM",
+    "VIP",
+    "ALT",
+    "OPTION",
+    "SPECIAL",
+    "TIME",
+    "TIMING",
+    "DRIVER",
+    "TRACKER",
+    "SCREEN",
+    "ONBOARD",
+    "PITLANE",
+    "SOON",
+    "OFFLINE",
+    "LEAGUE",
+    "LIGA",
+    "CUP",
+    "TOP",
+    "POPUP"
+   ]
+  },
+  "ignores": {
+   "explication": "Noms à ne ranger nulle part : lignes de décor, chaînes étrangères que les fournisseurs classent en France, chaînes fermées.",
+   "motifs_nom": [
+    "###"
+   ],
+   "noms": [
+    "AB3",
+    "C8",
+    "NRJ 12"
+   ]
+  }
+ },
+ "chaines": [
+  {
+   "id": "TF1.fr",
+   "numero": 1,
+   "nom": "TF1",
+   "categorie": "Généraliste",
+   "alias": [
+    "TF 1",
+    "Télévision française 1",
+    "TELESAT TF1 HD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "France2.fr",
+   "numero": 2,
+   "nom": "France 2",
+   "categorie": "Généraliste",
+   "alias": [
+    "FR2",
+    "France2",
+    "MAGENTA FRANCE 2",
+    "TV YES FRANCE 2"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "France3.fr",
+   "numero": 3,
+   "nom": "France 3",
+   "categorie": "Généraliste",
+   "alias": [
+    "FR3",
+    "France3",
+    "TELESAT FRANCE 3 HD",
+    "MAGENTA FRANCE 3"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "France4.fr",
+   "numero": 4,
+   "nom": "France 4",
+   "categorie": "Jeunesse et culture",
+   "alias": [
+    "FR4",
+    "France4",
+    "MEO FRANCE 4",
+    "TELESAT FRANCE 4 HD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "France5.fr",
+   "numero": 5,
+   "nom": "France 5",
+   "categorie": "Découverte",
+   "alias": [
+    "FR5",
+    "France5",
+    "France 5 TV",
+    "TELESAT FRANCE 5 HD",
+    "MAGENTA FRANCE 5"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "M6.fr",
+   "numero": 6,
+   "nom": "M6",
+   "categorie": "Généraliste",
+   "alias": [
+    "M 6"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "arte.fr",
+   "numero": 7,
+   "nom": "Arte",
+   "categorie": "Culture",
+   "alias": [
+    "Arte France",
+    "arte"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LCP.fr",
+   "numero": 8,
+   "nom": "LCP",
+   "categorie": "Parlementaire",
+   "alias": [
+    "LCP AN",
+    "LCP Assemblée nationale",
+    "La Chaîne parlementaire",
+    "Canal Assemblées",
+    "Canal Assemblée nationale"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "PublicSenat2424.fr",
+   "numero": 8,
+   "nom": "Public Sénat",
+   "categorie": "Parlementaire",
+   "alias": [
+    "Public Senat 24/24",
+    "Public Sénat 24/24"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "W9.fr",
+   "numero": 9,
+   "nom": "W9",
+   "categorie": "Divertissement",
+   "alias": [
+    "W 9"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TMC.fr",
+   "numero": 10,
+   "nom": "TMC",
+   "categorie": "Généraliste",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TFX.fr",
+   "numero": 11,
+   "nom": "TFX",
+   "categorie": "Divertissement",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "Gulli.fr",
+   "numero": 12,
+   "nom": "Gulli",
+   "categorie": "Jeunesse",
+   "alias": [
+    "MYHD GULLI H265"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BFMTV.fr",
+   "numero": 13,
+   "nom": "BFM TV",
+   "categorie": "Information",
+   "alias": [
+    "BFMTV",
+    "HT BFM TV",
+    "BFM FHD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "CNews.fr",
+   "numero": 14,
+   "nom": "CNEWS",
+   "categorie": "Information",
+   "alias": [
+    "C News",
+    "CNews"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "LCI.fr",
+   "numero": 15,
+   "nom": "LCI",
+   "categorie": "Information",
+   "alias": [
+    "La Chaîne Info",
+    "LCI La Chaîne Info"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "Franceinfo.fr",
+   "numero": 16,
+   "nom": "Franceinfo",
+   "categorie": "Information",
+   "alias": [
+    "France Info",
+    "TELESAT FRANCEINFO"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "CStar.fr",
+   "numero": 17,
+   "nom": "CSTAR",
+   "categorie": "Musique et divertissement",
+   "alias": [
+    "CStar",
+    "C Star",
+    "TELESAT C STAR"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "T18.fr",
+   "numero": 18,
+   "nom": "T18",
+   "categorie": "Généraliste",
+   "alias": [
+    "T 18"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NOVO19.fr",
+   "numero": 19,
+   "nom": "NOVO19",
+   "categorie": "Généraliste",
+   "alias": [
+    "Novo 19"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1SeriesFilms.fr",
+   "numero": 20,
+   "nom": "TF1 Séries Films",
+   "categorie": "Fiction",
+   "alias": [
+    "TF1 Series Film",
+    "TF1 Series Films",
+    "TF1 SERIES"
+   ],
+   "bouquet": "general",
+   "anciens_noms": [
+    "HD1"
+   ]
+  },
+  {
+   "id": "LEquipe.fr",
+   "numero": 21,
+   "nom": "L'Équipe",
+   "categorie": "Sport",
+   "alias": [
+    "La Chaîne L'Équipe",
+    "L'Équipe TV",
+    "L'Equipe",
+    "L'ÉQUIPE LIVE"
+   ],
+   "bouquet": "general",
+   "anciens_noms": [
+    "L'Équipe 21",
+    "Équipe 21"
+   ]
+  },
+  {
+   "id": "6ter.fr",
+   "numero": 22,
+   "nom": "6ter",
+   "categorie": "Divertissement",
+   "alias": [
+    "6 ter"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCStory.fr",
+   "numero": 23,
+   "nom": "RMC Story",
+   "categorie": "Documentaire et divertissement",
+   "alias": [],
+   "anciens_noms": [
+    "Numéro 23"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCDecouverte.fr",
+   "numero": 24,
+   "nom": "RMC Découverte",
+   "categorie": "Documentaire",
+   "alias": [
+    "RMC Decouverte"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCLife.fr",
+   "numero": 25,
+   "nom": "RMC Life",
+   "categorie": "Divertissement",
+   "alias": [],
+   "anciens_noms": [
+    "Chérie 25"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ParisPremiere.fr",
+   "numero": 26,
+   "nom": "Paris Première",
+   "categorie": "Généraliste",
+   "alias": [
+    "Paris Premiere"
+   ],
+   "payante": true,
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlus.fr",
+   "nom": "Canal+",
+   "categorie": "Généraliste",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal Plus",
+    "C+"
+   ]
+  },
+  {
+   "id": "CanalPlusCinemas.fr",
+   "nom": "Canal+ Cinéma(s)",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Cinéma",
+    "Canal+ Cinémas",
+    "Canal Plus Cinéma"
+   ]
+  },
+  {
+   "id": "CanalPlusSport.fr",
+   "nom": "Canal+ Sport",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal Plus Sport"
+   ]
+  },
+  {
+   "id": "CanalPlusFoot.fr",
+   "nom": "Canal+ Foot",
+   "categorie": "Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport360.fr",
+   "nom": "Canal+ Sport 360",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ 360"
+   ]
+  },
+  {
+   "id": "CanalPlusPremierLeague.fr",
+   "nom": "Canal+ Premier League",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ PL",
+    "Canal+ Premiere League"
+   ]
+  },
+  {
+   "id": "CanalPlusSeries.fr",
+   "nom": "Canal+ Séries",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Série"
+   ]
+  },
+  {
+   "id": "CanalPlusDocs.fr",
+   "nom": "Canal+ Docs",
+   "categorie": "Documentaire",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusKids.fr",
+   "nom": "Canal+ Kids",
+   "categorie": "Jeunesse",
+   "bouquet": "canalplus",
+   "anciens_noms": [
+    "Canal+ Family"
+   ]
+  },
+  {
+   "id": "CanalPlusGrandEcran.fr",
+   "nom": "Canal+ Grand Écran",
+   "categorie": "Fiction",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusBoxOffice.fr",
+   "nom": "Canal+ Box Office",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ BoxOffice"
+   ]
+  },
+  {
+   "id": "CanalPlus4K.fr",
+   "nom": "Canal+ 4K Ultra HD",
+   "categorie": "Généraliste",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ 4K"
+   ]
+  },
+  {
+   "id": "InfosportPlus.fr",
+   "nom": "Infosport+",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "Infosports+",
+    "Infosport",
+    "TELESAT INFOSPORT+"
+   ]
+  },
+  {
+   "id": "PlanetePlus.fr",
+   "nom": "Planète+",
+   "categorie": "Documentaire",
+   "bouquet": "canalplus",
+   "alias": [
+    "Planète"
+   ]
+  },
+  {
+   "id": "PlanetePlusCrime.fr",
+   "nom": "Planète+ Crime",
+   "categorie": "Documentaire",
+   "bouquet": "canalplus",
+   "alias": [
+    "Planète Crime",
+    "TELESAT PLANETE+CRIME"
+   ],
+   "anciens_noms": [
+    "Planète+ CI",
+    "Planète CI"
+   ]
+  },
+  {
+   "id": "PlanetePlusAventure.fr",
+   "nom": "Planète+ Aventure",
+   "categorie": "Documentaire",
+   "bouquet": "canalplus",
+   "alias": [
+    "Planète Aventure",
+    "TELESAT PLANETE+AVENTURE",
+    "PLANET AVENTURE"
+   ],
+   "anciens_noms": [
+    "Planète+ A&E",
+    "Planète A&E",
+    "Planète+ AE",
+    "Planète AE"
+   ]
+  },
+  {
+   "id": "ComediePlus.fr",
+   "nom": "Comédie+",
+   "categorie": "Divertissement",
+   "bouquet": "canalplus",
+   "alias": [
+    "Comédie",
+    "Comédie+ 4K",
+    "TELESAT COMEDIE+ HD"
+   ]
+  },
+  {
+   "id": "PolarPlus.fr",
+   "nom": "Polar+",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Polar",
+    "Polar+ 4K"
+   ]
+  },
+  {
+   "id": "PiwiPlus.fr",
+   "nom": "Piwi+",
+   "categorie": "Jeunesse",
+   "bouquet": "canalplus",
+   "alias": [
+    "Piwi",
+    "Piwi+ 4K"
+   ]
+  },
+  {
+   "id": "TeletoonPlus.fr",
+   "nom": "Télétoon+",
+   "categorie": "Jeunesse",
+   "bouquet": "canalplus",
+   "alias": [
+    "Télétoon"
+   ]
+  },
+  {
+   "id": "Seasons.fr",
+   "nom": "Seasons",
+   "categorie": "Découverte",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CliqueTV.fr",
+   "nom": "Clique TV",
+   "categorie": "Divertissement",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusLive1.fr",
+   "nom": "Canal+ Live 1",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "My Canal 1"
+   ]
+  },
+  {
+   "id": "CanalPlusLive2.fr",
+   "nom": "Canal+ Live 2",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "My Canal 2"
+   ]
+  },
+  {
+   "id": "CanalPlusLive3.fr",
+   "nom": "Canal+ Live 3",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "My Canal 3"
+   ]
+  },
+  {
+   "id": "CanalPlusLive4.fr",
+   "nom": "Canal+ Live 4",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "My Canal 4"
+   ]
+  },
+  {
+   "id": "CanalPlusLive5.fr",
+   "nom": "Canal+ Live 5",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "My Canal 5"
+   ]
+  },
+  {
+   "id": "CanalPlusLive6.fr",
+   "nom": "Canal+ Live 6",
+   "categorie": "Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusLive7.fr",
+   "nom": "Canal+ Live 7",
+   "categorie": "Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusLive8.fr",
+   "nom": "Canal+ Live 8",
+   "categorie": "Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusLive9.fr",
+   "nom": "Canal+ Live 9",
+   "categorie": "Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusLive10.fr",
+   "nom": "Canal+ Live 10",
+   "categorie": "Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusLive11.fr",
+   "nom": "Canal+ Live 11",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 11"
+   ]
+  },
+  {
+   "id": "CanalPlusLive12.fr",
+   "nom": "Canal+ Live 12",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 12"
+   ]
+  },
+  {
+   "id": "CanalPlusLive13.fr",
+   "nom": "Canal+ Live 13",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 13"
+   ]
+  },
+  {
+   "id": "CanalPlusLive14.fr",
+   "nom": "Canal+ Live 14",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 14"
+   ]
+  },
+  {
+   "id": "CanalPlusLive15.fr",
+   "nom": "Canal+ Live 15",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 15"
+   ]
+  },
+  {
+   "id": "CanalPlusLive16.fr",
+   "nom": "Canal+ Live 16",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 16"
+   ]
+  },
+  {
+   "id": "CanalPlusLive17.fr",
+   "nom": "Canal+ Live 17",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 17"
+   ]
+  },
+  {
+   "id": "CanalPlusLive18.fr",
+   "nom": "Canal+ Live 18",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 18"
+   ]
+  },
+  {
+   "id": "CanalPlusLive19.fr",
+   "nom": "Canal+ Live 19",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "FR (C+FR) CANAL+LIVE 19"
+   ]
+  },
+  {
+   "id": "CinePlusOCS.fr",
+   "nom": "Ciné+ OCS",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "anciens_noms": [
+    "OCS",
+    "OCS Max",
+    "OCS City",
+    "OCS Géants",
+    "OCS Choc",
+    "OCS Pulp",
+    "OCS US+24"
+   ],
+   "alias": [
+    "VIP OCS US +24"
+   ]
+  },
+  {
+   "id": "CinePlusPremier.fr",
+   "nom": "Ciné+ Premier",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Ciné Premier",
+    "Ciné+ Première",
+    "CINE+ P"
+   ]
+  },
+  {
+   "id": "CinePlusFrisson.fr",
+   "nom": "Ciné+ Frisson",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Ciné Frisson"
+   ]
+  },
+  {
+   "id": "CinePlusEmotion.fr",
+   "nom": "Ciné+ Émotion",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Ciné Émotion"
+   ]
+  },
+  {
+   "id": "CinePlusFamily.fr",
+   "nom": "Ciné+ Family",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Ciné Family",
+    "Ciné+ Familly"
+   ],
+   "anciens_noms": [
+    "Ciné+ Famiz",
+    "Ciné Famiz"
+   ]
+  },
+  {
+   "id": "CinePlusClassic.fr",
+   "nom": "Ciné+ Classic",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Ciné Classic",
+    "Cine+ C"
+   ]
+  },
+  {
+   "id": "CinePlusFestival.fr",
+   "nom": "Ciné+ Festival",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Ciné Festival"
+   ]
+  },
+  {
+   "id": "CinePlusClub.fr",
+   "nom": "Ciné+ Club",
+   "categorie": "Fiction",
+   "bouquet": "canalplus",
+   "alias": [
+    "Ciné Club"
+   ]
+  },
+  {
+   "id": "beINSports1.fr",
+   "nom": "beIN Sports 1",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport 1",
+    "BEIN SPORTS 1 FRENCH 4K2",
+    "BEIN SPORTS 1 FRENCH 4K3",
+    "BEIN SPORTS 1 FRENCH SD3",
+    "BEIN SPORTS EN FRANCAIS FHD 50 FPS",
+    "BEIN SPORTS FRENCH HEVC"
+   ]
+  },
+  {
+   "id": "beINSports2.fr",
+   "nom": "beIN Sports 2",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport 2",
+    "BEIN SPORTS 2 FRENCH 4K2",
+    "BEIN SPORTS 2 FRENCH 4K3",
+    "BEIN SPORTS 2 FRENCH SD3"
+   ]
+  },
+  {
+   "id": "beINSports3.fr",
+   "nom": "beIN Sports 3",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport 3",
+    "8K beIN SP⚽RTS 3 FRANCE",
+    "BEIN SPORTS 3 FRANCE FHD",
+    "BEIN SPORTS 3 FRANCE HD SS",
+    "BEIN SPORTS FR 3 SD"
+   ]
+  },
+  {
+   "id": "beINSportsMax4.fr",
+   "nom": "beIN Sports Max 4",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport Max 4",
+    "beIN Max 4"
+   ]
+  },
+  {
+   "id": "beINSportsMax5.fr",
+   "nom": "beIN Sports Max 5",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport Max 5",
+    "beIN Max 5"
+   ]
+  },
+  {
+   "id": "beINSportsMax6.fr",
+   "nom": "beIN Sports Max 6",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport Max 6",
+    "beIN Max 6"
+   ]
+  },
+  {
+   "id": "beINSportsMax7.fr",
+   "nom": "beIN Sports Max 7",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport Max 7",
+    "beIN Max 7"
+   ]
+  },
+  {
+   "id": "beINSportsMax8.fr",
+   "nom": "beIN Sports Max 8",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport Max 8",
+    "beIN Max 8"
+   ]
+  },
+  {
+   "id": "beINSportsMax9.fr",
+   "nom": "beIN Sports Max 9",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport Max 9",
+    "beIN Max 9"
+   ]
+  },
+  {
+   "id": "beINSportsMax10.fr",
+   "nom": "beIN Sports Max 10",
+   "categorie": "Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sport Max 10",
+    "beIN Max 10"
+   ]
+  },
+  {
+   "id": "Eurosport1.fr",
+   "nom": "Eurosport 1",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport 1 France",
+    "EUROSPORT"
+   ]
+  },
+  {
+   "id": "Eurosport2.fr",
+   "nom": "Eurosport 2",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport 2 France"
+   ]
+  },
+  {
+   "id": "Eurosport3601.fr",
+   "nom": "Eurosport 360 1",
+   "categorie": "Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport3602.fr",
+   "nom": "Eurosport 360 2",
+   "categorie": "Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport3603.fr",
+   "nom": "Eurosport 360 3",
+   "categorie": "Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport3604.fr",
+   "nom": "Eurosport 360 4",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT 4"
+   ]
+  },
+  {
+   "id": "Eurosport3605.fr",
+   "nom": "Eurosport 360 5",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT 5"
+   ]
+  },
+  {
+   "id": "Eurosport3606.fr",
+   "nom": "Eurosport 360 6",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT 6"
+   ]
+  },
+  {
+   "id": "Eurosport3607.fr",
+   "nom": "Eurosport 360 7",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT 7"
+   ]
+  },
+  {
+   "id": "Eurosport3608.fr",
+   "nom": "Eurosport 360 8",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT 8"
+   ]
+  },
+  {
+   "id": "Eurosport3609.fr",
+   "nom": "Eurosport 360 9",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "FR (C+FR) EUROSPORT 360 9",
+    "EUROSPORT 9"
+   ]
+  },
+  {
+   "id": "Eurosport36010.fr",
+   "nom": "Eurosport 360 10",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "FR (C+FR) EUROSPORT 360 10"
+   ]
+  },
+  {
+   "id": "Eurosport36011.fr",
+   "nom": "Eurosport 360 11",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "FR (C+FR) EUROSPORT 360 11"
+   ]
+  },
+  {
+   "id": "Eurosport36012.fr",
+   "nom": "Eurosport 360 12",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "FR (C+FR) EUROSPORT 360 12"
+   ]
+  },
+  {
+   "id": "Eurosport36013.fr",
+   "nom": "Eurosport 360 13",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "FR (C+FR) EUROSPORT 360 13"
+   ]
+  },
+  {
+   "id": "Eurosport36014.fr",
+   "nom": "Eurosport 360 14",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "FR (C+FR) EUROSPORT 360 14"
+   ]
+  },
+  {
+   "id": "Eurosport36015.fr",
+   "nom": "Eurosport 360 15",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "FR (C+FR) EUROSPORT 360 15"
+   ]
+  },
+  {
+   "id": "Eurosport36016.fr",
+   "nom": "Eurosport 360 16",
+   "categorie": "Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "FR (C+FR) EUROSPORT 360 16"
+   ]
+  },
+  {
+   "id": "RMCSport1.fr",
+   "nom": "RMC Sport 1",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC Sports 1",
+    "RMC SPORT 1 FHD2"
+   ]
+  },
+  {
+   "id": "RMCSport2.fr",
+   "nom": "RMC Sport 2",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC Sports 2",
+    "RMC SPORT 2 FHD2"
+   ]
+  },
+  {
+   "id": "RMCSport3.fr",
+   "nom": "RMC Sport 3",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC Sports 3"
+   ]
+  },
+  {
+   "id": "RMCSport4.fr",
+   "nom": "RMC Sport 4",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC Sports 4"
+   ]
+  },
+  {
+   "id": "RMCSportLive1.fr",
+   "nom": "RMC Sport Live 1",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
+  },
+  {
+   "id": "RMCSportLive2.fr",
+   "nom": "RMC Sport Live 2",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
+  },
+  {
+   "id": "RMCSportLive3.fr",
+   "nom": "RMC Sport Live 3",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 3 LIVE"
+   ]
+  },
+  {
+   "id": "RMCSportLive4.fr",
+   "nom": "RMC Sport Live 4",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 4 LIVE"
+   ]
+  },
+  {
+   "id": "RMCSportLive5.fr",
+   "nom": "RMC Sport Live 5",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
+  },
+  {
+   "id": "RMCSportLive6.fr",
+   "nom": "RMC Sport Live 6",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
+  },
+  {
+   "id": "RMCSportLive7.fr",
+   "nom": "RMC Sport Live 7",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
+  },
+  {
+   "id": "RMCSportLive8.fr",
+   "nom": "RMC Sport Live 8",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 8"
+   ]
+  },
+  {
+   "id": "RMCSportLive9.fr",
+   "nom": "RMC Sport Live 9",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 9"
+   ]
+  },
+  {
+   "id": "RMCSportLive10.fr",
+   "nom": "RMC Sport Live 10",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
+  },
+  {
+   "id": "RMCSportLive11.fr",
+   "nom": "RMC Sport Live 11",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 11"
+   ]
+  },
+  {
+   "id": "RMCSportLive12.fr",
+   "nom": "RMC Sport Live 12",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 12"
+   ]
+  },
+  {
+   "id": "RMCSportAccess.fr",
+   "nom": "RMC Sport Access",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC Sport 1 Access"
+   ]
+  },
+  {
+   "id": "DAZN1.fr",
+   "nom": "DAZN 1",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 1 France",
+    "DAZN"
+   ]
+  },
+  {
+   "id": "DAZN2.fr",
+   "nom": "DAZN 2",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 2 France"
+   ]
+  },
+  {
+   "id": "DAZN3.fr",
+   "nom": "DAZN 3",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 3 France"
+   ]
+  },
+  {
+   "id": "DAZN4.fr",
+   "nom": "DAZN 4",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 4 France"
+   ]
+  },
+  {
+   "id": "DAZN5.fr",
+   "nom": "DAZN 5",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 5 France"
+   ]
+  },
+  {
+   "id": "DAZN6.fr",
+   "nom": "DAZN 6",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 6 France"
+   ]
+  },
+  {
+   "id": "DAZN7.fr",
+   "nom": "DAZN 7",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 7 France"
+   ]
+  },
+  {
+   "id": "DAZN8.fr",
+   "nom": "DAZN 8",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 8 France"
+   ]
+  },
+  {
+   "id": "DAZN9.fr",
+   "nom": "DAZN 9",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 9 France"
+   ]
+  },
+  {
+   "id": "DAZN10.fr",
+   "nom": "DAZN 10",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 10 France"
+   ]
+  },
+  {
+   "id": "DAZN11.fr",
+   "nom": "DAZN 11",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 11 France"
+   ]
+  },
+  {
+   "id": "DAZN12.fr",
+   "nom": "DAZN 12",
+   "categorie": "Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 12 France"
+   ]
+  },
+  {
+   "id": "Ligue1Plus.fr",
+   "nom": "Ligue 1+",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus",
+   "alias": [
+    "Ligue 1+ 4K",
+    "Ligue 1+ 4K+"
+   ]
+  },
+  {
+   "id": "Ligue1Plus1.fr",
+   "nom": "Ligue 1+ 1",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus2.fr",
+   "nom": "Ligue 1+ 2",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus3.fr",
+   "nom": "Ligue 1+ 3",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus4.fr",
+   "nom": "Ligue 1+ 4",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus5.fr",
+   "nom": "Ligue 1+ 5",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus6.fr",
+   "nom": "Ligue 1+ 6",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus7.fr",
+   "nom": "Ligue 1+ 7",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus8.fr",
+   "nom": "Ligue 1+ 8",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus9.fr",
+   "nom": "Ligue 1+ 9",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "Ligue1Plus10.fr",
+   "nom": "Ligue 1+ 10",
+   "categorie": "Sport",
+   "bouquet": "ligue1plus"
+  },
+  {
+   "id": "France24.fr",
+   "nom": "France 24",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "France 24 French",
+    "FRANCE 24 FAST",
+    "FRANCE 24 FRANCE",
+    "Meo) France 24",
+    "HT FRANCE 24",
+    "MEXICO FRANCE 24 HD",
+    "France-24 HD UA",
+    "FRANCE24 (FR) RAW ES-C",
+    "TV FRANCE24 (FR)",
+    "CLARO CO FRANCE 24 FRANCES",
+    "FRANCE 24 FRANCUSKI",
+    "CLARO EC FRANCE 24 FRANCES"
+   ]
+  },
+  {
+   "id": "TV5Monde.fr",
+   "nom": "TV5Monde",
+   "categorie": "Généraliste",
+   "bouquet": "general",
+   "alias": [
+    "TV5 Monde",
+    "TV5Monde Europe",
+    "TV5 Monde Europe",
+    "TV5 Francia",
+    "M TV5MONDE",
+    "C+AF TV5 MONDE",
+    "HT TV5 MONDE",
+    "MA TV 5 MONDE"
+   ]
+  },
+  {
+   "id": "TiVi5Monde.fr",
+   "nom": "TiVi5Monde",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TiVi5 Monde",
+    "TiVi 5"
+   ]
+  },
+  {
+   "id": "TV5MondeInfo.fr",
+   "nom": "TV5Monde Info",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "TV5 News"
+   ]
+  },
+  {
+   "id": "Euronews.fr",
+   "nom": "Euronews",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "Euronews French",
+    "Euronews Français",
+    "EURONEWS EN DIRECT",
+    "HT EURO NEWS"
+   ]
+  },
+  {
+   "id": "i24News.fr",
+   "nom": "i24News",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "i24 News"
+   ]
+  },
+  {
+   "id": "BFMBusiness.fr",
+   "nom": "BFM Business",
+   "categorie": "Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TechAndCo.fr",
+   "nom": "Tech&Co",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "Tech & Co",
+    "Tech and Co"
+   ],
+   "anciens_noms": [
+    "01 TV"
+   ]
+  },
+  {
+   "id": "LaChaineMeteo.fr",
+   "nom": "La Chaîne Météo",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "Chaîne Météo"
+   ]
+  },
+  {
+   "id": "TVBreizh.fr",
+   "nom": "TV Breizh",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "13emeRue.fr",
+   "nom": "13e Rue",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "13ème Rue",
+    "13 ème Rue",
+    "Treizième Rue"
+   ]
+  },
+  {
+   "id": "SerieClub.fr",
+   "nom": "Série Club",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teva.fr",
+   "nom": "Téva",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL9.fr",
+   "nom": "RTL9",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTL 9"
+   ]
+  },
+  {
+   "id": "AB1.fr",
+   "nom": "AB1",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "AB 1",
+    "VIP AB 1 HD"
+   ]
+  },
+  {
+   "id": "Action.fr",
+   "nom": "Action",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimeDistrict.fr",
+   "nom": "Crime District",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "WarnerTV.fr",
+   "nom": "Warner TV",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "WarnerTVNext.fr",
+   "nom": "Warner TV Next",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "FR (C+FR) WARNER TV NEXT"
+   ]
+  },
+  {
+   "id": "Syfy.fr",
+   "nom": "SciFi",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "Syfy France"
+   ],
+   "anciens_noms": [
+    "Syfy"
+   ]
+  },
+  {
+   "id": "TCMCinema.fr",
+   "nom": "TCM Cinéma",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "TCM",
+    "FR (C+FR) TCM CINEMA",
+    "BEIN TCM HD"
+   ]
+  },
+  {
+   "id": "ParamountChannel.fr",
+   "nom": "Paramount Network",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Paramount Channel"
+   ],
+   "alias": []
+  },
+  {
+   "id": "ParamountChannelDecale.fr",
+   "nom": "Paramount Network Décalé",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "Paramount Décalé",
+    "(M) Paramount Network DÃ©calÃ©"
+   ],
+   "anciens_noms": [
+    "Paramount Channel Décalé"
+   ]
+  },
+  {
+   "id": "Eurochannel.fr",
+   "nom": "Eurochannel",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovelasTV.fr",
+   "nom": "Novelas TV",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "Novelas"
+   ]
+  },
+  {
+   "id": "Mangas.fr",
+   "nom": "Mangas",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "FR (C+FR) MANGAS"
+   ]
+  },
+  {
+   "id": "GameOne.fr",
+   "nom": "Game One",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOne.fr",
+   "nom": "J-One",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "J One"
+   ]
+  },
+  {
+   "id": "ComedyCentral.fr",
+   "nom": "Comedy Central",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.fr",
+   "nom": "TLC",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "EEntertainment.fr",
+   "nom": "Bravo",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E! Entertainement"
+   ],
+   "anciens_noms": [
+    "E! Entertainment",
+    "E!"
+   ]
+  },
+  {
+   "id": "BET.fr",
+   "nom": "BET",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BET France"
+   ]
+  },
+  {
+   "id": "Melody.fr",
+   "nom": "Melody",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Télé Melody",
+    "Melody TV"
+   ]
+  },
+  {
+   "id": "LuxeTV.fr",
+   "nom": "Luxe TV",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "C+FRLUXETV",
+    "VIP LUXETV",
+    "LUXE",
+    "MY LuxeTV"
+   ]
+  },
+  {
+   "id": "FashionTV.fr",
+   "nom": "Fashion TV",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FTV"
+   ]
+  },
+  {
+   "id": "CanalJ.fr",
+   "nom": "Canal J",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TiJi.fr",
+   "nom": "TiJi",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.fr",
+   "nom": "Disney Channel",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.fr",
+   "nom": "Disney Junior",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr",
+    "TS DISNEY JUNIOR"
+   ]
+  },
+  {
+   "id": "Nickelodeon.fr",
+   "nom": "Nickelodeon",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonJunior.fr",
+   "nom": "Nickelodeon Junior",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nickelodeon Jr",
+    "Nick Junior",
+    "Nick Jr"
+   ]
+  },
+  {
+   "id": "NickelodeonTeen.fr",
+   "nom": "Nickelodeon Teen",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Nickelodeon 4Teen"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.fr",
+   "nom": "Cartoon Network",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CARTOON NETWORK (WALLONIE)"
+   ]
+  },
+  {
+   "id": "Boomerang.fr",
+   "nom": "Boomerang",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boing.fr",
+   "nom": "Boing",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.fr",
+   "nom": "Cartoonito",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "FR (C+FR) CARTOONITO"
+   ]
+  },
+  {
+   "id": "Toonami.fr",
+   "nom": "Toonami",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DreamWorks.fr",
+   "nom": "DreamWorks",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DreamWorks Channel"
+   ]
+  },
+  {
+   "id": "BabyTV.fr",
+   "nom": "Baby TV",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ludikids.fr",
+   "nom": "Ludikids",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "EN LUDIKIDS"
+   ]
+  },
+  {
+   "id": "Animaux.fr",
+   "nom": "Animaux",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "HistoireTV.fr",
+   "nom": "Histoire TV",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "Histoire"
+   ]
+  },
+  {
+   "id": "Trek.fr",
+   "nom": "Trek",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "TouteLHistoire.fr",
+   "nom": "Toute l'Histoire",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "Toute Histoire"
+   ]
+  },
+  {
+   "id": "UshuaiaTV.fr",
+   "nom": "Ushuaïa TV",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "Ushuaïa"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.fr",
+   "nom": "Discovery Channel",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryInvestigation.fr",
+   "nom": "Discovery Investigation",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "Discovery ID",
+    "Investigation Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.fr",
+   "nom": "Discovery Science",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.fr",
+   "nom": "National Geographic",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "National Geo",
+    "Nat Geo",
+    "NATIONAL GEO CHANNEL"
+   ]
+  },
+  {
+   "id": "NatGeoWild.fr",
+   "nom": "Nat Geo Wild",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "National Geo Wild",
+    "National Geographic Wild",
+    "NAT GEOGRAPHIC WILD"
+   ]
+  },
+  {
+   "id": "MuseumTV.fr",
+   "nom": "Museum TV",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "Museum",
+    "Museum Channel",
+    "MUSEUM TV FAST",
+    "TELESAT MUSEUM TV"
+   ]
+  },
+  {
+   "id": "ScienceEtVieTV.fr",
+   "nom": "Science et Vie TV",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "Science & Vie",
+    "Science et Vie",
+    "Science Vie",
+    "Science & Vie TV",
+    "Science Vie TV",
+    "SCIENCES & VIE"
+   ]
+  },
+  {
+   "id": "ChasseEtPeche.fr",
+   "nom": "Chasse et Pêche",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "Chasse Pêche",
+    "Chasse & Pêche"
+   ]
+  },
+  {
+   "id": "MyZenTV.fr",
+   "nom": "My Zen TV",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "MyZen TV",
+    "MyZen",
+    "VIP - MYZEN 4K",
+    "MYZEN POLSKA"
+   ]
+  },
+  {
+   "id": "Olympia.fr",
+   "nom": "Olympia TV",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Olympia"
+   ]
+  },
+  {
+   "id": "GolfPlus.fr",
+   "nom": "Golf+",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Golf Plus",
+    "Golf+ 4K"
+   ]
+  },
+  {
+   "id": "GolfChannel.fr",
+   "nom": "Golf Channel",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Equidia.fr",
+   "nom": "Equidia",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Equidia Live"
+   ],
+   "alias": [
+    "EQUIDA"
+   ]
+  },
+  {
+   "id": "SportEnFrance.fr",
+   "nom": "Sport en France",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Automoto.fr",
+   "nom": "Automoto la chaîne",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Automoto",
+    "AUTOMOTO SPORT 4K (FR)"
+   ]
+  },
+  {
+   "id": "NauticalChannel.fr",
+   "nom": "Nautical Channel",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Nautical",
+    "TELESAT NAUTICAL CHANNEL HD",
+    "NAUTICAL  HD [VO]",
+    "NAUTICAL CHANNEL RAW [PLAY+]",
+    "OSNNAUTICALCHANNEL"
+   ]
+  },
+  {
+   "id": "TraceSportStars.fr",
+   "nom": "Trace Sport Stars",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Trace-Sports Stars English",
+    "Trace-Sports Stars French",
+    "TRACE SPORTS",
+    "BEELINE TRACE SPORT STARS",
+    "Trace Sports Stars",
+    "OSNTRACESPORTSTARS",
+    "MS TRACE SPORTS STARTS",
+    "VIP TRACE SPORTS STARTS"
+   ]
+  },
+  {
+   "id": "LuckyJack.fr",
+   "nom": "Lucky Jack",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Lucky Jack TV"
+   ]
+  },
+  {
+   "id": "OLTV.fr",
+   "nom": "OLTV",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "OL TV"
+   ]
+  },
+  {
+   "id": "NRJHits.fr",
+   "nom": "NRJ Hits",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NRJ Hits TV"
+   ]
+  },
+  {
+   "id": "M6Music.fr",
+   "nom": "M6 Music",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MCM.fr",
+   "nom": "MCM",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MCMTop.fr",
+   "nom": "MCM Top",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RFMTV.fr",
+   "nom": "RFM TV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV.fr",
+   "nom": "MTV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MTV France",
+    "TELESAT MTV FRANCE HD +"
+   ]
+  },
+  {
+   "id": "MTVHits.fr",
+   "nom": "MTV Hits",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CStarHits.fr",
+   "nom": "Europe 2 Pop TV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CStar Hits",
+    "CStar Hits France",
+    "C Star Hits",
+    "CStar Hit",
+    "C Star Hit",
+    "CStar TV Hits"
+   ]
+  },
+  {
+   "id": "ClubbingTV.fr",
+   "nom": "Clubbing TV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP CLUBBING TV",
+    "ISL CLUBBING"
+   ]
+  },
+  {
+   "id": "DjazzTV.fr",
+   "nom": "Djazz TV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Djazz"
+   ]
+  },
+  {
+   "id": "Mezzo.fr",
+   "nom": "Mezzo",
+   "categorie": "Culture",
+   "bouquet": "general",
+   "alias": [
+    "Mezzo (576p)",
+    "MEZZO  RAW [PLAY+]"
+   ]
+  },
+  {
+   "id": "MezzoLive.fr",
+   "nom": "Mezzo Live",
+   "categorie": "Culture",
+   "bouquet": "general",
+   "alias": [
+    "Mezzo Live HD",
+    "MEZZO LIVE RAW [PLAY+]"
+   ]
+  },
+  {
+   "id": "TraceUrban.fr",
+   "nom": "Trace Urban",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Trace-Urban English",
+    "Trace-Urban French",
+    "MUSIC TRACE URBAN",
+    "TRACE URBAN DOM",
+    "TRACE URBAN INTER"
+   ]
+  },
+  {
+   "id": "TraceLatina.fr",
+   "nom": "Trace Latina",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceToca.fr",
+   "nom": "Trace Toca",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceGospel.fr",
+   "nom": "Trace Gospel",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceAfrica.fr",
+   "nom": "Trace Africa",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MUSIC TRACE AFRICA"
+   ]
+  },
+  {
+   "id": "TraceAfrikora.fr",
+   "nom": "Trace Afrikora",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TRACERIKORA"
+   ]
+  },
+  {
+   "id": "TraceCaribbean.fr",
+   "nom": "Trace Caribbean",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceVanilla.fr",
+   "nom": "Trace Vanilla",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gong.fr",
+   "nom": "Gong",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "GongMax.fr",
+   "nom": "Gong Max",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "NollywoodTV.fr",
+   "nom": "Nollywood TV",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "Nollywood"
+   ]
+  },
+  {
+   "id": "KTO.fr",
+   "nom": "KTO",
+   "categorie": "Culture",
+   "bouquet": "general"
+  },
+  {
+   "id": "EMCI.fr",
+   "nom": "EMCI",
+   "categorie": "Culture",
+   "bouquet": "general",
+   "alias": [
+    "EMCI TV",
+    "NIGERIA EMCI TV",
+    "VIP EMCI TV OFFLINE"
+   ]
+  },
+  {
+   "id": "SqoolTV.fr",
+   "nom": "Sqool TV",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BFMParis.fr",
+   "nom": "BFM Paris",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM Paris Île-de-France",
+    "BFM TV Paris"
+   ]
+  },
+  {
+   "id": "BFMLyon.fr",
+   "nom": "BFM Lyon",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM Lyon Métropole",
+    "BFM TV Lyon",
+    "BFM Lyon TV",
+    "MBFMLYONMETROPOLE"
+   ]
+  },
+  {
+   "id": "BFMGrandLille.fr",
+   "nom": "BFM Grand Lille",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM Lille",
+    "BFM TV Grand Lille"
+   ]
+  },
+  {
+   "id": "BFMGrandLittoral.fr",
+   "nom": "BFM Grand Littoral",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM TV Grand Littoral"
+   ]
+  },
+  {
+   "id": "BFMAlsace.fr",
+   "nom": "BFM Alsace",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM TV Alsace"
+   ]
+  },
+  {
+   "id": "BFMMarseilleProvence.fr",
+   "nom": "BFM Marseille Provence",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM Marseille",
+    "BFM TV MARSEILLE CÔTE D'AZUR"
+   ]
+  },
+  {
+   "id": "BFMToulonVar.fr",
+   "nom": "BFM Toulon Var",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "BFMNiceCotedAzur.fr",
+   "nom": "BFM Nice Côte d'Azur",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM Nice",
+    "BFM Côte d'Azur",
+    "BFM COTE D"
+   ]
+  },
+  {
+   "id": "BFMNormandie.fr",
+   "nom": "BFM Normandie",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "BFMDiciHauteProvence.fr",
+   "nom": "BFM DICI Haute-Provence",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM Haute-Provence",
+    "BFM Haute Province"
+   ]
+  },
+  {
+   "id": "BFMDiciAlpesduSud.fr",
+   "nom": "BFM DICI Alpes du Sud",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "BFM Alpes du Sud",
+    "BFM Alpes Sud",
+    "BFM DICI Alpes Sud"
+   ]
+  },
+  {
+   "id": "IDF1.fr",
+   "nom": "IDF1",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "IDF 1"
+   ]
+  },
+  {
+   "id": "TL7.fr",
+   "nom": "TL7",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "TL7 Saint-Étienne"
+   ]
+  },
+  {
+   "id": "TV7Bordeaux.fr",
+   "nom": "TV7 Bordeaux",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TeleNantes.fr",
+   "nom": "TéléNantes",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "Télé Nantes"
+   ]
+  },
+  {
+   "id": "TVR.fr",
+   "nom": "TVR",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TV8MontBlanc.fr",
+   "nom": "TV8 Mont-Blanc",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "8 Mont-Blanc"
+   ]
+  },
+  {
+   "id": "TV78.fr",
+   "nom": "TV78",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "TV 78"
+   ]
+  },
+  {
+   "id": "TVPI.fr",
+   "nom": "TVPI",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "MoselleTV.fr",
+   "nom": "Moselle TV",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Weo.fr",
+   "nom": "Wéo",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "Weo TV",
+    "WEO Nord Pas de Calais"
+   ]
+  },
+  {
+   "id": "BIPTV.fr",
+   "nom": "BIP TV",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ViaMatele.fr",
+   "nom": "Vià Matélé",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Guadeloupe1ere.fr",
+   "nom": "Guadeloupe La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Guadeloupe 1ère",
+    "Guadeloupe Première",
+    "Guadloupe Première",
+    "HT - GUADELOUPE 1ERE HD",
+    "HT UADELOUPE 1ERE"
+   ]
+  },
+  {
+   "id": "Martinique1ere.fr",
+   "nom": "Martinique La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Martinique 1ère",
+    "Martinique Première"
+   ]
+  },
+  {
+   "id": "Guyane1ere.fr",
+   "nom": "Guyane La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Guyane 1ère",
+    "Guyane Première"
+   ]
+  },
+  {
+   "id": "Reunion1ere.fr",
+   "nom": "Réunion La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Réunion 1ère",
+    "Réunion Première"
+   ]
+  },
+  {
+   "id": "Mayotte1ere.fr",
+   "nom": "Mayotte La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Mayotte 1ère",
+    "Mayotte Première"
+   ]
+  },
+  {
+   "id": "NouvelleCaledonie1ere.fr",
+   "nom": "Nouvelle-Calédonie La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Nouvelle-Calédonie 1ère",
+    "NC 1ère"
+   ]
+  },
+  {
+   "id": "Polynesie1ere.fr",
+   "nom": "Polynésie La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Polynésie 1ère"
+   ]
+  },
+  {
+   "id": "SaintPierreetMiquelon1ere.fr",
+   "nom": "Saint-Pierre-et-Miquelon La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "SPM 1ère"
+   ]
+  },
+  {
+   "id": "WallisetFutuna1ere.fr",
+   "nom": "Wallis-et-Futuna La 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Wallis et Futuna 1ère"
+   ]
+  },
+  {
+   "id": "ViaATV.fr",
+   "nom": "Vià ATV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "ATV",
+    "ATV Martinique"
+   ]
+  },
+  {
+   "id": "KMT.fr",
+   "nom": "KMT",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "KMT Martinique"
+   ]
+  },
+  {
+   "id": "ETV.fr",
+   "nom": "ETV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "ETV Guadeloupe"
+   ]
+  },
+  {
+   "id": "Canal10.fr",
+   "nom": "Canal 10",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Canal 10 Guadeloupe"
+   ]
+  },
+  {
+   "id": "ZoukTV.fr",
+   "nom": "Zouk TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "AlizesGuadeloupe.fr",
+   "nom": "Alizés Guadeloupe",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Alizés"
+   ]
+  },
+  {
+   "id": "TelePeyiGuyane.fr",
+   "nom": "Télé Péyi Guyane",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Télé Péyi"
+   ]
+  },
+  {
+   "id": "KourouTV.fr",
+   "nom": "Kourou TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "AntenneReunion.fr",
+   "nom": "Antenne Réunion",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "ZitataTV.fr",
+   "nom": "Zitata TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "BBlackCaribbean.fr",
+   "nom": "BBlack Caribbean",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "B Black Caribbean",
+    "Black Caribbean"
+   ]
+  },
+  {
+   "id": "CanalPlusCaraibes.fr",
+   "nom": "Canal+ Caraïbes",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Canal+ Antilles"
+   ]
+  },
+  {
+   "id": "RMCMecanic.fr",
+   "nom": "RMC Mécanic",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "MRMCMECANIC"
+   ]
+  },
+  {
+   "id": "RMCAlerte.fr",
+   "nom": "RMC Alerte",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "RMCWow.fr",
+   "nom": "RMC Wow",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "RMCMystere.fr",
+   "nom": "RMC Mystère",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "MYSTÈRE"
+   ]
+  },
+  {
+   "id": "RMCTalkSport.fr",
+   "nom": "RMC Talk Sport",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "TALK SPORT"
+   ]
+  },
+  {
+   "id": "RMCTalkInfo.fr",
+   "nom": "RMC Talk Info",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "RMCJiraiDormirChezVous.fr",
+   "nom": "RMC J'irai dormir chez vous",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "BFM2.fr",
+   "nom": "BFM2",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "M BFM2"
+   ]
+  },
+  {
+   "id": "FranceTVSeries.fr",
+   "nom": "France TV Séries",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "FR (C+FR) FRANCE TV SERIES"
+   ]
+  },
+  {
+   "id": "TopSanteTV.fr",
+   "nom": "Top Santé TV",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "MaisonEtTravaux.fr",
+   "nom": "Maison & Travaux",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "Maison et Travaux",
+    "Maison Travaux TV"
+   ]
+  },
+  {
+   "id": "StarAcademy.fr",
+   "nom": "Star Academy",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "TF1+ Star Academy",
+    "STAR ACADEMY 2022"
+   ]
+  },
+  {
+   "id": "SecretStory.fr",
+   "nom": "Secret Story",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "Homicide.fr",
+   "nom": "Homicide",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "LeFigaroTV.fr",
+   "nom": "Le Figaro TV",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "Figaro TV",
+    "FR (C+FR) LE FIGARO TV",
+    "(M) Le Figaro TV ÃŽle-de-France",
+    "LE FIGARO IDF",
+    "LE FIGARO TV IDF"
+   ]
+  },
+  {
+   "id": "Europe1TV.fr",
+   "nom": "Europe 1 TV",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "EUROPE 1 FHD"
+   ]
+  },
+  {
+   "id": "Classica.fr",
+   "nom": "Classica",
+   "categorie": "Culture",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorvisionTV.fr",
+   "nom": "Motorvision TV",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Motorvision"
+   ]
+  },
+  {
+   "id": "MensUpTV.fr",
+   "nom": "Men's Up TV",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Men's Up"
+   ]
+  },
+  {
+   "id": "TVPitchoun.fr",
+   "nom": "TV Pitchoun",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Pitchoun"
+   ]
+  },
+  {
+   "id": "LoveNature.fr",
+   "nom": "Love Nature",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstrocenterTV.fr",
+   "nom": "Astrocenter TV",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceTropical.fr",
+   "nom": "Trace Tropical",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacingTrot.fr",
+   "nom": "Equidia Racing Trot",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacingGalop.fr",
+   "nom": "Equidia Racing Galop",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacingMag.fr",
+   "nom": "Equidia Racing Mag",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeLiveFoot.fr",
+   "nom": "L'Équipe Live Foot",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "L'EQUIPE LIVE FOOT 3"
+   ]
+  },
+  {
+   "id": "EquidiaRacing1.fr",
+   "nom": "Equidia Racing 1",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacing2.fr",
+   "nom": "Equidia Racing 2",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacing3.fr",
+   "nom": "Equidia Racing 3",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacing4.fr",
+   "nom": "Equidia Racing 4",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacing5.fr",
+   "nom": "Equidia Racing 5",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacing6.fr",
+   "nom": "Equidia Racing 6",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacing7.fr",
+   "nom": "Equidia Racing 7",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EquidiaRacing8.fr",
+   "nom": "Equidia Racing 8",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeLive1.fr",
+   "nom": "L'Équipe Live 1",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "L'EQUIPE 1"
+   ]
+  },
+  {
+   "id": "LEquipeLive2.fr",
+   "nom": "L'Équipe Live 2",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "L'EQUIPE 2"
+   ]
+  },
+  {
+   "id": "LEquipeLive3.fr",
+   "nom": "L'Équipe Live 3",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeLive4.fr",
+   "nom": "L'Équipe Live 4",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeLive5.fr",
+   "nom": "L'Équipe Live 5",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeLive6.fr",
+   "nom": "L'Équipe Live 6",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeLive7.fr",
+   "nom": "L'Équipe Live 7",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeLive8.fr",
+   "nom": "L'Équipe Live 8",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeLive9.fr",
+   "nom": "L'Équipe Live 9",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleGrenoble.fr",
+   "nom": "Télé Grenoble",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Tebeo.fr",
+   "nom": "Tébéo",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVTours.fr",
+   "nom": "TV Tours",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "BBlackClassik.fr",
+   "nom": "BBlack Classik",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "B Black Classik"
+   ]
+  },
+  {
+   "id": "MGGTV.fr",
+   "nom": "MGG TV",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ES1"
+   ]
+  },
+  {
+   "id": "MandarinTV.fr",
+   "nom": "Mandarin TV",
+   "categorie": "Généraliste",
+   "bouquet": "general"
+  },
+  {
+   "id": "ActionMax.fr",
+   "nom": "Action Max",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChevalTV.fr",
+   "nom": "Cheval TV",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DogCatTV.fr",
+   "nom": "Dog & Cat TV",
+   "categorie": "Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Imearth.fr",
+   "nom": "Imearth",
+   "categorie": "Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarmitonTV.fr",
+   "nom": "Marmiton TV",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Gourmand TV"
+   ]
+  },
+  {
+   "id": "EmotionL.fr",
+   "nom": "Emotion'L",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "Culturebox.fr",
+   "nom": "Culturebox",
+   "categorie": "Culture",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlticeStudio.fr",
+   "nom": "Altice Studio",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "BSmart.fr",
+   "nom": "B Smart",
+   "categorie": "Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ASTV.fr",
+   "nom": "ASTV",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Canal32.fr",
+   "nom": "Canal 32",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "AngersTele.fr",
+   "nom": "Angers Télé",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "Angers TV",
+    "Télé Angers"
+   ]
+  },
+  {
+   "id": "20MinutesTV.fr",
+   "nom": "20 Minutes TV",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "KanalAustral.fr",
+   "nom": "Kanal Austral TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "TeleKreol.fr",
+   "nom": "Télé Kréol",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "TeleKreol"
+   ]
+  },
+  {
+   "id": "CineWestern.fr",
+   "nom": "Ciné Western",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "Cine+ WESTERN"
+   ]
+  },
+  {
+   "id": "CineNanar.fr",
+   "nom": "Ciné Nanar",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu",
+   "alias": [
+    "Ciné Nanar+"
+   ]
+  },
+  {
+   "id": "FrequenceNovelas.fr",
+   "nom": "Fréquence Novelas",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "DestinationNature.fr",
+   "nom": "Destination Nature",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "BFMGrandsReportages.fr",
+   "nom": "BFM Grands Reportages",
+   "categorie": "Flux en continu",
+   "bouquet": "flux-continu"
+  },
+  {
+   "id": "CNewsPrime.fr",
+   "nom": "CNews Prime",
+   "categorie": "Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyZenNature.fr",
+   "nom": "My Zen Nature",
+   "categorie": "Documentaire",
+   "bouquet": "general",
+   "alias": [
+    "MyZen Nature"
+   ]
+  },
+  {
+   "id": "TraceMziki.fr",
+   "nom": "Trace Mziki",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TRACE MIZKI"
+   ]
+  },
+  {
+   "id": "TraceNaija.fr",
+   "nom": "Trace Naija",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "M6International.fr",
+   "nom": "M6 International",
+   "categorie": "Généraliste",
+   "bouquet": "general",
+   "alias": [
+    "M6 International Canada"
+   ]
+  },
+  {
+   "id": "MTVLive.fr",
+   "nom": "MTV Live",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "OMTVLIVE"
+   ]
+  },
+  {
+   "id": "VH1.fr",
+   "nom": "VH1",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCEarth.fr",
+   "nom": "BBC Earth",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "Viceland.fr",
+   "nom": "Viceland",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "StingrayClassica.fr",
+   "nom": "Stingray Classica",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Stingray Classica TV"
+   ]
+  },
+  {
+   "id": "BBlackAfrica.fr",
+   "nom": "BBlack Africa",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AutoPlusTV.fr",
+   "nom": "AutoPlus TV",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Autoplus"
+   ]
+  },
+  {
+   "id": "TV5MondeStyle.fr",
+   "nom": "TV5Monde Style",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV5 Monde Style",
+    "TV5 Style"
+   ]
+  },
+  {
+   "id": "PassionNovelas.fr",
+   "nom": "Passion Novelas",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtremeSports.fr",
+   "nom": "Extreme Sports",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Extrême Sports",
+    "Extreme Sport",
+    "Extreme Sports Channel",
+    "EXTREME SPORT CHANNEL"
+   ]
+  },
+  {
+   "id": "FightBox.fr",
+   "nom": "Fightbox",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Fight Box"
+   ]
+  },
+  {
+   "id": "NatureTime.fr",
+   "nom": "Nature Time",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "LCP100.fr",
+   "nom": "LCP 100%",
+   "categorie": "Parlementaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusFormula1.fr",
+   "nom": "Canal+ Formula 1",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Formula1",
+    "Canal+ F1"
+   ]
+  },
+  {
+   "id": "CanalPlusMotoGP.fr",
+   "nom": "Canal+ MotoGP",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Moto GP"
+   ]
+  },
+  {
+   "id": "TahitiNuiTV.fr",
+   "nom": "Tahiti Nui Télévision",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Tahiti Nui",
+    "TNTV",
+    "TN TV"
+   ]
+  },
+  {
+   "id": "TebeSud.fr",
+   "nom": "TéBéSud",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "Tébé Sud",
+    "TebeSud"
+   ]
+  },
+  {
+   "id": "TelePaese.fr",
+   "nom": "Télé Paese",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "viaTelePaese"
+   ]
+  },
+  {
+   "id": "TV8MoselleEst.fr",
+   "nom": "TV8 Moselle-Est",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "TV8 Moselle"
+   ]
+  },
+  {
+   "id": "TVVendee.fr",
+   "nom": "TV Vendée",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "MaurienneTV.fr",
+   "nom": "Maurienne TV",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "MaritimaTV.fr",
+   "nom": "Maritima TV",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GrapheTV.fr",
+   "nom": "Graphe TV",
+   "categorie": "Divertissement",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "Mieux.fr",
+   "nom": "Mieux",
+   "categorie": "Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Mieux TV",
+    "TV MIEUX"
+   ]
+  },
+  {
+   "id": "FusionTV.fr",
+   "nom": "Fusion TV",
+   "categorie": "Divertissement",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "RTA.fr",
+   "nom": "RTA",
+   "categorie": "Généraliste",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "VoirOceanIndien.fr",
+   "nom": "Voir Océan Indien",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "EnglishClubTV.fr",
+   "nom": "English Club TV",
+   "categorie": "Culture",
+   "bouquet": "general",
+   "alias": [
+    "English Club",
+    "ENGLISH CLUB TV RAW [SKY]"
+   ]
+  },
+  {
+   "id": "EvangileTV.fr",
+   "nom": "Évangile TV",
+   "categorie": "Culture",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "TrottersTV.fr",
+   "nom": "Trotters TV",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Trotters"
+   ]
+  },
+  {
+   "id": "OLPlay.fr",
+   "nom": "OL Play",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "OL Play TV"
+   ]
+  },
+  {
+   "id": "ViaOccitanie.fr",
+   "nom": "ViàOccitanie",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "VIA OCCITANIE MONPELLIER"
+   ]
+  },
+  {
+   "id": "MATV.fr",
+   "nom": "MA TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "Sud1ere.fr",
+   "nom": "Sud 1ère",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "AFR SUD 1ERE",
+    "SUD 1ERE TV",
+    "C+AF SUD 1ERE",
+    "AFR SUD 1ERE TV",
+    "SUD 1ERE TV AFR"
+   ]
+  },
+  {
+   "id": "MyZenFit.fr",
+   "nom": "My Zen Fit",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "My Zen Fit TV"
+   ]
+  },
+  {
+   "id": "4TVGuadeloupe.fr",
+   "nom": "4 TV Guadeloupe",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "MCMPop.fr",
+   "nom": "MCM Pop",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABMoteurs.fr",
+   "nom": "AB Moteurs",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PassionBollywood.fr",
+   "nom": "Passion Bollywood",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "PASSION BOLYWOOD MALI"
+   ]
+  },
+  {
+   "id": "RugbyZoneTV.fr",
+   "nom": "Rugby Zone TV",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zou.fr",
+   "nom": "Zou",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "GenerationsTV.fr",
+   "nom": "Générations TV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "GENERATION TV"
+   ]
+  },
+  {
+   "id": "RMCAfterFootTV.fr",
+   "nom": "RMC After Foot TV",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "After Foot TV"
+   ]
+  },
+  {
+   "id": "DuckTV.fr",
+   "nom": "Duck TV",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KoloTV.fr",
+   "nom": "Kolo TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "KweziTV.fr",
+   "nom": "Kwezi TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Kwezi"
+   ]
+  },
+  {
+   "id": "LoveThePlanet.fr",
+   "nom": "Love the Planet",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVBase.fr",
+   "nom": "MTV Base",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.fr",
+   "nom": "MTV Dance",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVClassic.fr",
+   "nom": "MTV Classic",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MTV CLASSICS+",
+    "MTV CLASSICS"
+   ]
+  },
+  {
+   "id": "NollywoodEpic.fr",
+   "nom": "Nollywood Epic",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "Runtime.fr",
+   "nom": "Runtime",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.fr",
+   "nom": "VH1 Classic",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Voyage.fr",
+   "nom": "Voyage",
+   "categorie": "Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "VibesTV.fr",
+   "nom": "Vibes TV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "7ALimoges.fr",
+   "nom": "7 à Limoges",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "NBATV.fr",
+   "nom": "NBA TV",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "StingrayFestival4K.fr",
+   "nom": "Stingray Festival 4K",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "STRINGRAY FESTIVAL 4K HDR"
+   ]
+  },
+  {
+   "id": "VoyagesPlus.fr",
+   "nom": "Voyages+",
+   "categorie": "Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Voyages Plus"
+   ]
+  },
+  {
+   "id": "WataaaTV.fr",
+   "nom": "Wataaa TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "Wataaa"
+   ]
+  },
+  {
+   "id": "DiscoveryFamily.fr",
+   "nom": "Discovery Family",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "JournalDuGolfTV.fr",
+   "nom": "Journal du Golf TV",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEspritSorcierTV.fr",
+   "nom": "L'Esprit Sorcier TV",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyCuisine.fr",
+   "nom": "My Cuisine",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "StingrayIConcerts.fr",
+   "nom": "Stingray iConcerts",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "iConcerts",
+    "ICONCERT",
+    "SDI ICONCERTS"
+   ]
+  },
+  {
+   "id": "TheExplorers.fr",
+   "nom": "The Explorers",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelXP.fr",
+   "nom": "Travel XP",
+   "categorie": "Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TRAXEL XP"
+   ]
+  },
+  {
+   "id": "A2iTV.fr",
+   "nom": "A2iTV",
+   "categorie": "Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "EclairTV.fr",
+   "nom": "Éclair TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "ElleGirls.fr",
+   "nom": "Elle Girls",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Foot24.fr",
+   "nom": "Foot24",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaNormandeTV.fr",
+   "nom": "La Normande TV",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LeMediaTV.fr",
+   "nom": "Le Média TV",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "Le Média"
+   ]
+  },
+  {
+   "id": "LyonCapitaleTV.fr",
+   "nom": "Lyon Capitale TV",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "M6Boutique.fr",
+   "nom": "M6 Boutique",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MelodyDAfrique.fr",
+   "nom": "Melody d'Afrique",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorsportTV.fr",
+   "nom": "Motorsport TV",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PadelTimeTV.fr",
+   "nom": "Padel Time TV",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PuissanceTV.fr",
+   "nom": "Puissance TV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleBocal.fr",
+   "nom": "Télé Bocal",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TeleSud.fr",
+   "nom": "Télé Sud",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TraceJama.fr",
+   "nom": "Trace Jama",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceKitoko.fr",
+   "nom": "Trace Kitoko",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceTeranga.fr",
+   "nom": "Trace Teranga",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaGrandParis.fr",
+   "nom": "Via Grand Paris",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "VosgesTelevision.fr",
+   "nom": "Vosges Télévision",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "WinamaxTV.fr",
+   "nom": "Winamax TV",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeOne.fr",
+   "nom": "Zee One",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeCinema.fr",
+   "nom": "Zee Cinéma",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeMagic.fr",
+   "nom": "Zee Magic",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeThirai.fr",
+   "nom": "Zee Thirai",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "ZEE THIRAI TV"
+   ]
+  },
+  {
+   "id": "ADNTVPlus.fr",
+   "nom": "ADN TV+",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "ADN",
+    "Animation Digital Network"
+   ]
+  },
+  {
+   "id": "MyTF1Max.fr",
+   "nom": "MyTF1 Max",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyComedyTV.fr",
+   "nom": "My Comedy TV",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MondeduLoisir.fr",
+   "nom": "Monde du Loisir",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Monde Du Loisir TV",
+    "MDL"
+   ]
+  },
+  {
+   "id": "PitchounKidsMusic.fr",
+   "nom": "Pitchoun Kids Music",
+   "categorie": "Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TahitiTV.fr",
+   "nom": "Tahiti TV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer"
+  },
+  {
+   "id": "BFMDICIAlpes.fr",
+   "nom": "BFM DICI Alpes",
+   "categorie": "Information",
+   "bouquet": "regions",
+   "alias": [
+    "Bfm alpes"
+   ]
+  },
+  {
+   "id": "DriveinMovieChannel.fr",
+   "nom": "Drive-in Movie Channel",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "FranceTVDocs.fr",
+   "nom": "France TV Docs",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "BravaHD.fr",
+   "nom": "Brava HD",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyOneFavoris.fr",
+   "nom": "Sony One Favoris",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTVSecrets.fr",
+   "nom": "FashionTV Secrets",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FootPlus.fr",
+   "nom": "Foot+",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FootPlus2424.fr",
+   "nom": "Foot+ 24-24",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "FOOT 24/24 +"
+   ]
+  },
+  {
+   "id": "HLIVE.fr",
+   "nom": "HLIVE",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "IntoCrime.fr",
+   "nom": "Into Crime",
+   "categorie": "Documentaire",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCSportLive13.fr",
+   "nom": "RMC Sport Live 13",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 13"
+   ]
+  },
+  {
+   "id": "RMCSportLive14.fr",
+   "nom": "RMC Sport Live 14",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 14"
+   ]
+  },
+  {
+   "id": "RMCSportLive15.fr",
+   "nom": "RMC Sport Live 15",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 15"
+   ]
+  },
+  {
+   "id": "RMCSportLive16.fr",
+   "nom": "RMC Sport Live 16",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
+  },
+  {
+   "id": "SonyOneHitsAction.fr",
+   "nom": "Sony One Hits Action",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyOneHitsComedie.fr",
+   "nom": "Sony One Hits Comedie",
+   "categorie": "Fiction",
+   "bouquet": "general"
+  },
+  {
+   "id": "Studiocanal.fr",
+   "nom": "Studiocanal",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "TO STUDIOCANAL TV"
+   ]
+  },
+  {
+   "id": "TV3V.fr",
+   "nom": "TV3V",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ViaOccitaniePaysCatalan.fr",
+   "nom": "ViaOccitanie Pays Catalan",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ViaOccitaniePaysGardois.fr",
+   "nom": "ViaOccitanie Pays Gardois",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ViaOccitanieToulouse.fr",
+   "nom": "ViaOccitanie Toulouse",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "WeoPicardie.fr",
+   "nom": "Weo Picardie",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GameToon.fr",
+   "nom": "GameToon",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVMusic.fr",
+   "nom": "MTV Music",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FuelTV.fr",
+   "nom": "Fuel TV",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "Fuel"
+   ]
+  },
+  {
+   "id": "MTV80s.fr",
+   "nom": "MTV 80s",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "(M) MTV 80'",
+    "MTV 80 24"
+   ]
+  },
+  {
+   "id": "MTV90s.fr",
+   "nom": "MTV 90s",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "(M) MTV 90'",
+    "MTV Music 24",
+    "MTV 90'"
+   ]
+  },
+  {
+   "id": "InUltra.fr",
+   "nom": "InUltra",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNBC.fr",
+   "nom": "CNBC",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "CNBC Europe",
+    "CNBC INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "CNN.fr",
+   "nom": "CNN International",
+   "categorie": "Information",
+   "bouquet": "general",
+   "alias": [
+    "CNN NEWS",
+    "ID CNN",
+    "CNN International",
+    "CNN Inter",
+    "ZAPCNNINTER",
+    "CNN INT",
+    "CNN International News",
+    "CNN INTL. Europe",
+    "CNN Europe",
+    "CNN",
+    "CNNI"
+   ]
+  },
+  {
+   "id": "Blaze.fr",
+   "nom": "Blaze",
+   "categorie": "Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCSport5.fr",
+   "nom": "RMC Sport 5",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCSport6.fr",
+   "nom": "RMC Sport 6",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCSport7.fr",
+   "nom": "RMC Sport 7",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCSport10.fr",
+   "nom": "RMC Sport 10",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCSportUHD.fr",
+   "nom": "RMC Sport UHD",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeNature.fr",
+   "nom": "L'Equipe Nature",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeFoot.fr",
+   "nom": "L'Equipe Foot",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeSport.fr",
+   "nom": "L'Equipe Sport",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeSport1.fr",
+   "nom": "L'Equipe Sport 1",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEquipeSport2.fr",
+   "nom": "L'Equipe Sport 2",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportPlus.fr",
+   "nom": "Sport+",
+   "categorie": "Sport › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORT PLUS"
+   ]
+  },
+  {
+   "id": "CanalNews.fr",
+   "nom": "Canal News",
+   "categorie": "Sport › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusEvenement.fr",
+   "nom": "Canal+ Evenement",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusLigue1.fr",
+   "nom": "Canal+ Ligue 1",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36017.fr",
+   "nom": "Eurosport 360 17",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36018.fr",
+   "nom": "Eurosport 360 18",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36019.fr",
+   "nom": "Eurosport 360 19",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36020.fr",
+   "nom": "Eurosport 360 20",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36021.fr",
+   "nom": "Eurosport 360 21",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36022.fr",
+   "nom": "Eurosport 360 22",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36023.fr",
+   "nom": "Eurosport 360 23",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36024.fr",
+   "nom": "Eurosport 360 24",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36025.fr",
+   "nom": "Eurosport 360 25",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36026.fr",
+   "nom": "Eurosport 360 26",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36027.fr",
+   "nom": "Eurosport 360 27",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36028.fr",
+   "nom": "Eurosport 360 28",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36029.fr",
+   "nom": "Eurosport 360 29",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36030.fr",
+   "nom": "Eurosport 360 30",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36031.fr",
+   "nom": "Eurosport 360 31",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport36032.fr",
+   "nom": "Eurosport 360 32",
+   "categorie": "Sport › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FestivalUltra.fr",
+   "nom": "Festival Ultra",
+   "categorie": "Sport › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClubMTV.fr",
+   "nom": "Club MTV",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "(M) Club MTV",
+    "MTV Club"
+   ]
+  },
+  {
+   "id": "FastAndFunBox.fr",
+   "nom": "Fast&FunBox",
+   "categorie": "Sport",
+   "bouquet": "general",
+   "alias": [
+    "(M) Fast&FunBox",
+    "Fastand funbox",
+    "Fast & Fun Box HD DOC",
+    "Fast&amp;Fun Box",
+    "Fast and Fun"
+   ]
+  },
+  {
+   "id": "MTV00s.fr",
+   "nom": "MTV 00s",
+   "categorie": "Musique et divertissement",
+   "bouquet": "general",
+   "alias": [
+    "(M) MTV 2000'"
+   ]
+  },
+  {
+   "id": "TVMonaco.fr",
+   "nom": "TV Monaco",
+   "categorie": "Généraliste",
+   "bouquet": "general",
+   "alias": [
+    "(M) TV Monaco",
+    "VIP TV MONACO",
+    "Monaco TV"
+   ]
+  },
+  {
+   "id": "Canal21.fr",
+   "nom": "Canal 21",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Canal31.fr",
+   "nom": "Canal 31",
+   "categorie": "Généraliste",
+   "bouquet": "regions"
+  },
+  {
+   "id": "CanalPlusTop14.fr",
+   "nom": "Canal+ Top 14",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL TOP 14",
+    "Canal+ Top14 Rugby"
+   ]
+  },
+  {
+   "id": "CanalPlusLigueDesChampions.fr",
+   "nom": "Canal+ Ligue des Champions",
+   "categorie": "Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ LEAGUE DES CHAMPIONS"
+   ]
+  },
+  {
+   "id": "DemainTV.fr",
+   "nom": "Demain TV",
+   "categorie": "Généraliste",
+   "bouquet": "regions",
+   "alias": [
+    "DEMAIN ! IDF"
+   ]
+  },
+  {
+   "id": "IOTV.fr",
+   "nom": "IOTV",
+   "categorie": "Outre-mer",
+   "bouquet": "outre-mer",
+   "alias": [
+    "IO TV GUADELOUPE"
+   ]
+  },
+  {
+   "id": "LEquipeLive10.fr",
+   "nom": "L'Équipe Live 10",
+   "categorie": "Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMCSportAccess2.fr",
+   "nom": "RMC Sport Access 2",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC ACCESS 2",
+    "RMC SPORT 2 ACCESS"
+   ]
+  },
+  {
+   "id": "RMCSportAccess3.fr",
+   "nom": "RMC Sport Access 3",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport",
+   "alias": [
+    "RMC SPORT 3 ACCESS"
+   ]
+  },
+  {
+   "id": "RMCSportLive17.fr",
+   "nom": "RMC Sport Live 17",
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
+  },
+  {
+   "id": "ScreamIN.fr",
+   "nom": "Scream'IN",
+   "categorie": "Fiction",
+   "bouquet": "general",
+   "alias": [
+    "Scream'IN+"
+   ]
+  },
+  {
+   "id": "TV5MondeVoyage.fr",
+   "nom": "TV5Monde Voyage",
+   "categorie": "Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TV5 MONDE VOYAGE HD (EXCLUSIVE)",
+    "TV5 MONDE+ VOYAGE"
+   ]
+  },
+  {
+   "id": "MonacoInfo.fr",
+   "nom": "Monaco Info",
+   "categorie": "Information",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "TF1.fr@Plus1",
+   "parent": "TF1.fr",
+   "nom": "TF1 +1",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "M6.fr@Suisse",
+   "parent": "M6.fr",
+   "nom": "M6 Suisse",
+   "alias": [
+    "M6 CH"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "France3.fr@Alpes",
+   "parent": "France3.fr",
+   "nom": "France 3 Alpes",
+   "alias": [
+    "F3 Alpes"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@Alsace",
+   "parent": "France3.fr",
+   "nom": "France 3 Alsace",
+   "alias": [
+    "F3 Alsace"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@Aquitaine",
+   "parent": "France3.fr",
+   "nom": "France 3 Aquitaine",
+   "alias": [
+    "F3 Aquitaine"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@Auvergne",
+   "parent": "France3.fr",
+   "nom": "France 3 Auvergne",
+   "alias": [
+    "F3 Auvergne"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@BasseNormandie",
+   "parent": "France3.fr",
+   "nom": "France 3 Basse-Normandie",
+   "alias": [
+    "F3 Basse-Normandie",
+    "F3 BNormandie",
+    "France 3 BNormandie"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@Bourgogne",
+   "parent": "France3.fr",
+   "nom": "France 3 Bourgogne",
+   "alias": [
+    "F3 Bourgogne"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@Bretagne",
+   "parent": "France3.fr",
+   "nom": "France 3 Bretagne",
+   "alias": [
+    "F3 Bretagne"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@CentreValdeLoire",
+   "parent": "France3.fr",
+   "nom": "France 3 Centre-Val de Loire",
+   "alias": [
+    "F3 Centre-Val de Loire",
+    "France 3 Centre",
+    "F3 Centre"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@ChampagneArdenne",
+   "parent": "France3.fr",
+   "nom": "France 3 Champagne-Ardenne",
+   "alias": [
+    "F3 Champagne-Ardenne",
+    "F3 Champ Ardenne"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@CorseViaStella",
+   "parent": "France3.fr",
+   "nom": "France 3 Corse Via Stella",
+   "alias": [
+    "Via Stella",
+    "F3 Corse Via Stella",
+    "France 3 Corse"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@CotedAzur",
+   "parent": "France3.fr",
+   "nom": "France 3 Cote d'Azur",
+   "alias": [
+    "France 3 Côte d'Azur",
+    "F3 Cote d'Azur",
+    "F3 Côte d'Azur"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@FrancheComte",
+   "parent": "France3.fr",
+   "nom": "France 3 Franche-Comte",
+   "alias": [
+    "France 3 Franche-Comté",
+    "F3 Franche-Comte",
+    "F3 Franche-Comté"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@HauteNormandie",
+   "parent": "France3.fr",
+   "nom": "France 3 Haute-Normandie",
+   "alias": [
+    "F3 Haute-Normandie",
+    "F3 HNormandie",
+    "France 3 HNormandie",
+    "F3 NORMANDIE"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@LanguedocRoussillon",
+   "parent": "France3.fr",
+   "nom": "France 3 Languedoc-Roussillon",
+   "alias": [
+    "F3 Languedoc-Roussillon",
+    "F3 LanguedocRou",
+    "France 3 LanguedocRou"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@Limousin",
+   "parent": "France3.fr",
+   "nom": "France 3 Limousin",
+   "alias": [
+    "F3 Limousin"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@Lorraine",
+   "parent": "France3.fr",
+   "nom": "France 3 Lorraine",
+   "alias": [
+    "F3 Lorraine"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@MidiPyrenees",
+   "parent": "France3.fr",
+   "nom": "France 3 Midi-Pyrenees",
+   "alias": [
+    "France 3 Midi-Pyrénées",
+    "F3 Midi-Pyrenees",
+    "F3 Midi-Pyrénées"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@NordPasdeCalais",
+   "parent": "France3.fr",
+   "nom": "France 3 Nord Pas-de-Calais",
+   "alias": [
+    "F3 Nord Pas-de-Calais",
+    "F3 Nord PDC",
+    "France 3 Nord PDC"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@NouvelleAquitaineetNoA",
+   "parent": "France3.fr",
+   "nom": "France 3 Nouvelle-Aquitaine et NoA",
+   "alias": [
+    "F3 Nouvelle-Aquitaine et NoA",
+    "France 3 NoA",
+    "F3 NoA"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@ParisIledeFrance",
+   "parent": "France3.fr",
+   "nom": "France 3 Paris Ile-de-France",
+   "alias": [
+    "France 3 Paris Île-de-France",
+    "F3 Paris Ile-de-France",
+    "F3 Paris Île-de-France",
+    "F3 Paris IDF",
+    "France 3 Paris IDF"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@PaysdelaLoire",
+   "parent": "France3.fr",
+   "nom": "France 3 Pays de la Loire",
+   "alias": [
+    "F3 Pays de la Loire"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@Picardie",
+   "parent": "France3.fr",
+   "nom": "France 3 Picardie",
+   "alias": [
+    "F3 Picardie"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@PoitouCharentes",
+   "parent": "France3.fr",
+   "nom": "France 3 Poitou-Charentes",
+   "alias": [
+    "F3 Poitou-Charentes",
+    "F3 PoitouChar",
+    "France 3 PoitouChar"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@ProvenceAlpes",
+   "parent": "France3.fr",
+   "nom": "France 3 Provence-Alpes",
+   "alias": [
+    "F3 Provence-Alpes",
+    "F3 Prov Alpes",
+    "France 3 Prov Alpes"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "France3.fr@RhoneAlpes",
+   "parent": "France3.fr",
+   "nom": "France 3 Rhone-Alpes",
+   "alias": [
+    "France 3 Rhône-Alpes",
+    "F3 Rhone-Alpes",
+    "F3 Rhône-Alpes"
+   ],
+   "bouquet": "regions"
+  },
+  {
+   "id": "TeletoonPlus.fr@Plus1",
+   "nom": "Télétoon+1",
+   "categorie": "Jeunesse",
+   "bouquet": "canalplus",
+   "parent": "TeletoonPlus.fr"
+  },
+  {
+   "id": "Nickelodeon.fr@Plus1",
+   "nom": "Nickelodeon +1",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "parent": "Nickelodeon.fr"
+  },
+  {
+   "id": "DisneyChannel.fr@Plus1",
+   "nom": "Disney Channel +1",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "parent": "DisneyChannel.fr"
+  },
+  {
+   "id": "Boomerang.fr@Plus1",
+   "nom": "Boomerang +1",
+   "categorie": "Jeunesse",
+   "bouquet": "general",
+   "parent": "Boomerang.fr"
+  },
+  {
+   "id": "GameOne.fr@Plus1",
+   "nom": "Game One +1",
+   "categorie": "Divertissement",
+   "bouquet": "general",
+   "parent": "GameOne.fr"
+  },
+  {
+   "id": "TMC.fr@Plus1",
+   "nom": "TMC +1",
+   "categorie": "Généraliste",
+   "bouquet": "general",
+   "parent": "TMC.fr"
+  },
+  {
+   "id": "NovelasTV.fr@Decale12H",
+   "parent": "NovelasTV.fr",
+   "nom": "Novelas TV (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "NovelasTV.fr@Decale8H",
+   "parent": "NovelasTV.fr",
+   "nom": "Novelas TV (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "NovelasTV.fr@Decale4H",
+   "parent": "NovelasTV.fr",
+   "nom": "Novelas TV (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "NovelasTV.fr@Decale2H",
+   "parent": "NovelasTV.fr",
+   "nom": "Novelas TV (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusCinemas.fr@Decale12H",
+   "parent": "CanalPlusCinemas.fr",
+   "nom": "Canal+ Cinéma(s) (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusCinemas.fr@Decale8H",
+   "parent": "CanalPlusCinemas.fr",
+   "nom": "Canal+ Cinéma(s) (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusCinemas.fr@Decale4H",
+   "parent": "CanalPlusCinemas.fr",
+   "nom": "Canal+ Cinéma(s) (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusCinemas.fr@Decale2H",
+   "parent": "CanalPlusCinemas.fr",
+   "nom": "Canal+ Cinéma(s) (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlus.fr@Decale12H",
+   "parent": "CanalPlus.fr",
+   "nom": "Canal+ (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlus.fr@Decale8H",
+   "parent": "CanalPlus.fr",
+   "nom": "Canal+ (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlus.fr@Decale4H",
+   "parent": "CanalPlus.fr",
+   "nom": "Canal+ (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlus.fr@Decale2H",
+   "parent": "CanalPlus.fr",
+   "nom": "Canal+ (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CinePlusEmotion.fr@Decale12H",
+   "parent": "CinePlusEmotion.fr",
+   "nom": "Ciné+ Émotion (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CinePlusEmotion.fr@Decale8H",
+   "parent": "CinePlusEmotion.fr",
+   "nom": "Ciné+ Émotion (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CinePlusEmotion.fr@Decale4H",
+   "parent": "CinePlusEmotion.fr",
+   "nom": "Ciné+ Émotion (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CinePlusEmotion.fr@Decale2H",
+   "parent": "CinePlusEmotion.fr",
+   "nom": "Ciné+ Émotion (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "TV5Monde.fr@Decale12H",
+   "parent": "TV5Monde.fr",
+   "nom": "TV5Monde (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.fr@Decale8H",
+   "parent": "TV5Monde.fr",
+   "nom": "TV5Monde (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.fr@Decale4H",
+   "parent": "TV5Monde.fr",
+   "nom": "TV5Monde (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.fr@Decale2H",
+   "parent": "TV5Monde.fr",
+   "nom": "TV5Monde (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.fr@Decale12H",
+   "parent": "France24.fr",
+   "nom": "France 24 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.fr@Decale8H",
+   "parent": "France24.fr",
+   "nom": "France 24 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.fr@Decale4H",
+   "parent": "France24.fr",
+   "nom": "France 24 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.fr@Decale2H",
+   "parent": "France24.fr",
+   "nom": "France 24 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "CNews.fr@Decale12H",
+   "parent": "CNews.fr",
+   "nom": "CNEWS (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "CNews.fr@Decale8H",
+   "parent": "CNews.fr",
+   "nom": "CNEWS (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "CNews.fr@Decale4H",
+   "parent": "CNews.fr",
+   "nom": "CNEWS (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "CNews.fr@Decale2H",
+   "parent": "CNews.fr",
+   "nom": "CNEWS (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL9.fr@Decale12H",
+   "parent": "RTL9.fr",
+   "nom": "RTL9 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL9.fr@Decale8H",
+   "parent": "RTL9.fr",
+   "nom": "RTL9 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL9.fr@Decale4H",
+   "parent": "RTL9.fr",
+   "nom": "RTL9 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL9.fr@Decale2H",
+   "parent": "RTL9.fr",
+   "nom": "RTL9 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "ParisPremiere.fr@Decale12H",
+   "parent": "ParisPremiere.fr",
+   "nom": "Paris Première (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "ParisPremiere.fr@Decale8H",
+   "parent": "ParisPremiere.fr",
+   "nom": "Paris Première (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "ParisPremiere.fr@Decale4H",
+   "parent": "ParisPremiere.fr",
+   "nom": "Paris Première (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "ParisPremiere.fr@Decale2H",
+   "parent": "ParisPremiere.fr",
+   "nom": "Paris Première (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TFX.fr@Decale12H",
+   "parent": "TFX.fr",
+   "nom": "TFX (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TFX.fr@Decale8H",
+   "parent": "TFX.fr",
+   "nom": "TFX (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TFX.fr@Decale4H",
+   "parent": "TFX.fr",
+   "nom": "TFX (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TFX.fr@Decale2H",
+   "parent": "TFX.fr",
+   "nom": "TFX (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "SerieClub.fr@Decale12H",
+   "parent": "SerieClub.fr",
+   "nom": "Série Club (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "SerieClub.fr@Decale8H",
+   "parent": "SerieClub.fr",
+   "nom": "Série Club (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "SerieClub.fr@Decale4H",
+   "parent": "SerieClub.fr",
+   "nom": "Série Club (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "SerieClub.fr@Decale2H",
+   "parent": "SerieClub.fr",
+   "nom": "Série Club (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "arte.fr@Decale12H",
+   "parent": "arte.fr",
+   "nom": "Arte (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "arte.fr@Decale8H",
+   "parent": "arte.fr",
+   "nom": "Arte (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "arte.fr@Decale4H",
+   "parent": "arte.fr",
+   "nom": "Arte (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "arte.fr@Decale2H",
+   "parent": "arte.fr",
+   "nom": "Arte (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "Franceinfo.fr@Decale12H",
+   "parent": "Franceinfo.fr",
+   "nom": "Franceinfo (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "Franceinfo.fr@Decale8H",
+   "parent": "Franceinfo.fr",
+   "nom": "Franceinfo (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "Franceinfo.fr@Decale4H",
+   "parent": "Franceinfo.fr",
+   "nom": "Franceinfo (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "Franceinfo.fr@Decale2H",
+   "parent": "Franceinfo.fr",
+   "nom": "Franceinfo (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "BFMTV.fr@Decale12H",
+   "parent": "BFMTV.fr",
+   "nom": "BFM TV (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "BFMTV.fr@Decale8H",
+   "parent": "BFMTV.fr",
+   "nom": "BFM TV (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "BFMTV.fr@Decale4H",
+   "parent": "BFMTV.fr",
+   "nom": "BFM TV (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "BFMTV.fr@Decale2H",
+   "parent": "BFMTV.fr",
+   "nom": "BFM TV (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LCI.fr@Decale12H",
+   "parent": "LCI.fr",
+   "nom": "LCI (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LCI.fr@Decale8H",
+   "parent": "LCI.fr",
+   "nom": "LCI (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LCI.fr@Decale4H",
+   "parent": "LCI.fr",
+   "nom": "LCI (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "LCI.fr@Decale2H",
+   "parent": "LCI.fr",
+   "nom": "LCI (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "6ter.fr@Decale12H",
+   "parent": "6ter.fr",
+   "nom": "6ter (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "6ter.fr@Decale8H",
+   "parent": "6ter.fr",
+   "nom": "6ter (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "6ter.fr@Decale4H",
+   "parent": "6ter.fr",
+   "nom": "6ter (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "6ter.fr@Decale2H",
+   "parent": "6ter.fr",
+   "nom": "6ter (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1SeriesFilms.fr@Decale12H",
+   "parent": "TF1SeriesFilms.fr",
+   "nom": "TF1 Séries Films (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1SeriesFilms.fr@Decale8H",
+   "parent": "TF1SeriesFilms.fr",
+   "nom": "TF1 Séries Films (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1SeriesFilms.fr@Decale4H",
+   "parent": "TF1SeriesFilms.fr",
+   "nom": "TF1 Séries Films (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1SeriesFilms.fr@Decale2H",
+   "parent": "TF1SeriesFilms.fr",
+   "nom": "TF1 Séries Films (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TMC.fr@Decale12H",
+   "parent": "TMC.fr",
+   "nom": "TMC (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TMC.fr@Decale8H",
+   "parent": "TMC.fr",
+   "nom": "TMC (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TMC.fr@Decale4H",
+   "parent": "TMC.fr",
+   "nom": "TMC (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TMC.fr@Decale2H",
+   "parent": "TMC.fr",
+   "nom": "TMC (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AB1.fr@Decale12H",
+   "parent": "AB1.fr",
+   "nom": "AB1 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AB1.fr@Decale8H",
+   "parent": "AB1.fr",
+   "nom": "AB1 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AB1.fr@Decale4H",
+   "parent": "AB1.fr",
+   "nom": "AB1 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AB1.fr@Decale2H",
+   "parent": "AB1.fr",
+   "nom": "AB1 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France5.fr@Decale12H",
+   "parent": "France5.fr",
+   "nom": "France 5 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France5.fr@Decale8H",
+   "parent": "France5.fr",
+   "nom": "France 5 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France5.fr@Decale4H",
+   "parent": "France5.fr",
+   "nom": "France 5 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France5.fr@Decale2H",
+   "parent": "France5.fr",
+   "nom": "France 5 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France4.fr@Decale12H",
+   "parent": "France4.fr",
+   "nom": "France 4 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France4.fr@Decale8H",
+   "parent": "France4.fr",
+   "nom": "France 4 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France4.fr@Decale4H",
+   "parent": "France4.fr",
+   "nom": "France 4 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France4.fr@Decale2H",
+   "parent": "France4.fr",
+   "nom": "France 4 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France3.fr@Decale12H",
+   "parent": "France3.fr",
+   "nom": "France 3 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France3.fr@Decale8H",
+   "parent": "France3.fr",
+   "nom": "France 3 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France3.fr@Decale4H",
+   "parent": "France3.fr",
+   "nom": "France 3 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France3.fr@Decale2H",
+   "parent": "France3.fr",
+   "nom": "France 3 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "M6.fr@Decale12H",
+   "parent": "M6.fr",
+   "nom": "M6 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "M6.fr@Decale8H",
+   "parent": "M6.fr",
+   "nom": "M6 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "M6.fr@Decale4H",
+   "parent": "M6.fr",
+   "nom": "M6 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "M6.fr@Decale2H",
+   "parent": "M6.fr",
+   "nom": "M6 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "W9.fr@Decale12H",
+   "parent": "W9.fr",
+   "nom": "W9 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "W9.fr@Decale8H",
+   "parent": "W9.fr",
+   "nom": "W9 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "W9.fr@Decale4H",
+   "parent": "W9.fr",
+   "nom": "W9 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "W9.fr@Decale2H",
+   "parent": "W9.fr",
+   "nom": "W9 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France2.fr@Decale12H",
+   "parent": "France2.fr",
+   "nom": "France 2 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France2.fr@Decale8H",
+   "parent": "France2.fr",
+   "nom": "France 2 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France2.fr@Decale4H",
+   "parent": "France2.fr",
+   "nom": "France 2 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "France2.fr@Decale2H",
+   "parent": "France2.fr",
+   "nom": "France 2 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "W9.fr@Decale6H",
+   "parent": "W9.fr",
+   "nom": "W9 (décalé de 6 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "M6.fr@Decale3H",
+   "parent": "M6.fr",
+   "nom": "M6 (décalé de 3 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1.fr@Decale12H",
+   "parent": "TF1.fr",
+   "nom": "TF1 (décalé de 12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1.fr@Decale8H",
+   "parent": "TF1.fr",
+   "nom": "TF1 (décalé de 8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1.fr@Decale4H",
+   "parent": "TF1.fr",
+   "nom": "TF1 (décalé de 4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "TF1.fr@Decale2H",
+   "parent": "TF1.fr",
+   "nom": "TF1 (décalé de 2 h)",
+   "alias": [],
+   "bouquet": "general"
+  }
+ ]
+}

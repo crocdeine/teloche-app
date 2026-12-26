@@ -1,0 +1,5034 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "DE",
+ "nom": "Allemagne",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes allemandes (ARD, ZDF, RTL Deutschland, ProSiebenSat.1, Sky Deutschland, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Allemagne : publiques (ARD, ZDF, troisièmes chaînes et leurs éditions régionales), privées, Sky Deutschland et thématiques. Les flux de matchs (Sky Sport 3-10, Sky Select, DAZN Bar…) ne sont pas ici. Une ligne est cherchée ici quand le pays de sa liste est l'Allemagne (« DE| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "sky",
+   "nom": "Sky"
+  },
+  {
+   "id": "magenta-sport",
+   "nom": "MagentaSport"
+  },
+  {
+   "id": "sportdigital",
+   "nom": "Sportdigital"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "dazn",
+   "nom": "DAZN"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "regions",
+   "nom": "Régions"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "DasErste.de",
+   "nom": "Das Erste",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARD",
+    "Das Erste (ARD)",
+    "DAS ERSTE HD (LOW BIT)",
+    "OD DAS ERSTE ARD",
+    "DAS ERSTE QHD",
+    "T2 DAS ERSTE ARD RAW"
+   ]
+  },
+  {
+   "id": "ZDF.de",
+   "nom": "ZDF",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP DE ZDF 4K",
+    "MG ZDF",
+    "TTV ZDF",
+    "ZAP ZDF"
+   ]
+  },
+  {
+   "id": "RTL.de",
+   "nom": "RTL",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL TELEVISION",
+    "VIP DE RTL HD"
+   ]
+  },
+  {
+   "id": "Sat1.de",
+   "nom": "Sat.1",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sat 1",
+    "Sat1",
+    "MG SAT 1",
+    "TTV SAT1",
+    "ZAP SAT1",
+    "TV YES SAT 1"
+   ]
+  },
+  {
+   "id": "ProSieben.de",
+   "nom": "ProSieben",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pro7",
+    "Pro 7",
+    "PRO 7 SAT",
+    "PRO 7 QHD"
+   ]
+  },
+  {
+   "id": "VOX.de",
+   "nom": "VOX",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP DE VOX HD"
+   ]
+  },
+  {
+   "id": "KabelEins.de",
+   "nom": "Kabel Eins",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kabel 1",
+    "Kabel1"
+   ]
+  },
+  {
+   "id": "RTLZwei.de",
+   "nom": "RTL Zwei",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL 2",
+    "RTL II",
+    "RTLII",
+    "RTLII ZWEI",
+    "RTL ZWEL",
+    "VIP DE RTL ZWEI HD",
+    "RTL 2 QHD"
+   ]
+  },
+  {
+   "id": "SuperRTL.de",
+   "nom": "Super RTL",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tele5.de",
+   "nom": "Tele 5",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ServusTV.de",
+   "nom": "ServusTV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Servus TV"
+   ]
+  },
+  {
+   "id": "One.de",
+   "nom": "One",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ONE"
+   ]
+  },
+  {
+   "id": "ARDalpha.de",
+   "nom": "ARD alpha",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARD-alpha"
+   ]
+  },
+  {
+   "id": "3sat.de",
+   "nom": "3sat",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "3 Sat",
+    "MG 3SAT"
+   ]
+  },
+  {
+   "id": "Arte.de",
+   "nom": "Arte",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARTE"
+   ]
+  },
+  {
+   "id": "Phoenix.de",
+   "nom": "Phoenix",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MY PHOENIX"
+   ]
+  },
+  {
+   "id": "KiKA.de",
+   "nom": "KiKA",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KIKA"
+   ]
+  },
+  {
+   "id": "BRFernsehen.de",
+   "nom": "BR Fernsehen",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BR",
+    "Bayerisches Fernsehen"
+   ]
+  },
+  {
+   "id": "WDR.de",
+   "nom": "WDR",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WDR Fernsehen"
+   ]
+  },
+  {
+   "id": "NDR.de",
+   "nom": "NDR",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NDR Fernsehen",
+    "NDR FERSEHEN"
+   ]
+  },
+  {
+   "id": "MDR.de",
+   "nom": "MDR",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MDR Fernsehen"
+   ]
+  },
+  {
+   "id": "hrfernsehen.de",
+   "nom": "hr-fernsehen",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HR",
+    "HR Fernsehen",
+    "hr fernsehen",
+    "Hessischer Rundfunk"
+   ]
+  },
+  {
+   "id": "SWR.de",
+   "nom": "SWR",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SWR Fernsehen"
+   ]
+  },
+  {
+   "id": "rbb.de",
+   "nom": "rbb",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RBB"
+   ]
+  },
+  {
+   "id": "SRFernsehen.de",
+   "nom": "SR Fernsehen",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SR"
+   ]
+  },
+  {
+   "id": "RadioBremenTV.de",
+   "nom": "Radio Bremen TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ntv.de",
+   "nom": "n-tv",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "NTV",
+    "n tv",
+    "VIP DE NTV HD"
+   ]
+  },
+  {
+   "id": "Welt.de",
+   "nom": "Welt",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "WELT",
+    "N24"
+   ]
+  },
+  {
+   "id": "Tagesschau24.de",
+   "nom": "Tagesschau24",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "tagesschau24"
+   ]
+  },
+  {
+   "id": "ZDFinfo.de",
+   "nom": "ZDFinfo",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "ZDF Info",
+    "DFINFO"
+   ]
+  },
+  {
+   "id": "Bild.de",
+   "nom": "Bild",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "BILD",
+    "Bild TV"
+   ]
+  },
+  {
+   "id": "N24Doku.de",
+   "nom": "N24 Doku",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "WELT Doku"
+   ]
+  },
+  {
+   "id": "KabelEinsDoku.de",
+   "nom": "Kabel Eins Doku",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "Kabel 1 Doku",
+    "Kabel1 Doku",
+    "KABEL EINS DOCU"
+   ]
+  },
+  {
+   "id": "SpiegelGeschichte.de",
+   "nom": "Spiegel Geschichte",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "SPIEGEL TV GESCHICHTE"
+   ]
+  },
+  {
+   "id": "SpiegelTVWissen.de",
+   "nom": "Spiegel TV Wissen",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport1.de",
+   "nom": "Sport1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 1"
+   ]
+  },
+  {
+   "id": "Sport1Plus.de",
+   "nom": "Sport1+",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 1+",
+    "SPORT 1 PLUS",
+    "SPORT1+ 4K"
+   ]
+  },
+  {
+   "id": "Eurosport1.de",
+   "nom": "Eurosport 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport",
+    "EUROPORT 1"
+   ]
+  },
+  {
+   "id": "Eurosport2.de",
+   "nom": "Eurosport 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "SkySportNews.de",
+   "nom": "Sky Sport News",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport1.de",
+   "nom": "Sky Sport 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport2.de",
+   "nom": "Sky Sport 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportBundesliga.de",
+   "nom": "Sky Sport Bundesliga",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga",
+    "Sky Bundesliga 1",
+    "Sky Sport Bundesliga 1",
+    "SKY FuBball BUNDESLIGA 1",
+    "SKY SPORT BUNDESLIGA 1 QHD",
+    "SKY FuBball BUNDESLIGA 4K HDR (EXCLUSIVE)",
+    "VIP SKY BUNDESLIGA UHD HDR"
+   ]
+  },
+  {
+   "id": "SkySportF1.de",
+   "nom": "Sky Sport F1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport Formel 1",
+    "SKY SPORTS F1",
+    "SKY SPORTS F1 DE",
+    "SKY SPORT F1 FHD DOLBY 5.1"
+   ]
+  },
+  {
+   "id": "SkySportGolf.de",
+   "nom": "Sky Sport Golf",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportTennis.de",
+   "nom": "Sky Sport Tennis",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "ƧKЧ ƧPӨЯT TENNIS FHD DE"
+   ]
+  },
+  {
+   "id": "SkySportMix.de",
+   "nom": "Sky Sport Mix",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportPremierLeague.de",
+   "nom": "Sky Sport Premier League",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "sportdigitalFussball.de",
+   "nom": "sportdigital Fussball",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sportdigital",
+   "alias": [
+    "sportdigital",
+    "Sportdigital Fußball",
+    "sportdigital TV"
+   ]
+  },
+  {
+   "id": "DAZN1.de",
+   "nom": "DAZN 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 1 ᴿᴬᵂ (KABEL)",
+    "DAZN 1 ᴿᴬᵂ (WEB 1080)",
+    "DAZN 1 ᴴᴰ (WEB 720P)",
+    "DAZN 1 (MOBILE)",
+    "DAZN 1HD"
+   ]
+  },
+  {
+   "id": "DAZN2.de",
+   "nom": "DAZN 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 2 ᴿᴬᵂ (KABEL)",
+    "DAZN 2 ᴿᴬᵂ (WEB 1080)",
+    "DAZN 2 ᴴᴰ (WEB 720P)",
+    "DAZN 2 (MOBILE)",
+    "DAZN 2HD"
+   ]
+  },
+  {
+   "id": "MagentaSport1.de",
+   "nom": "Magenta Sport 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport",
+   "alias": [
+    "MagentaSport 1"
+   ]
+  },
+  {
+   "id": "MotorvisionTV.de",
+   "nom": "Motorvision TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Motorvision",
+    "MOTOVISION",
+    "MOTORVISON",
+    "MOTORVISION DEUTSCH HD (S)",
+    "Motorvision.TV Deutsch",
+    "MOTORVISION D"
+   ]
+  },
+  {
+   "id": "automotorundsportchannel.de",
+   "nom": "auto motor und sport channel",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor Sport",
+    "Auto Motor und Sport",
+    "AUTO MOTOR SPORT CHANNEL 4ᴋ ◉ rec"
+   ]
+  },
+  {
+   "id": "FCBayerntv.de",
+   "nom": "FC Bayern.tv",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FC Bayern TV"
+   ]
+  },
+  {
+   "id": "eSports1.de",
+   "nom": "eSports1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "eSports 1",
+    "ESPO.ts1"
+   ]
+  },
+  {
+   "id": "RedBullTV.de",
+   "nom": "Red Bull TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Red Bull",
+    "RED BULL (CAM)",
+    "RED BULL EXTREME",
+    "REDBULL DACH HD",
+    "REDBULL TV MELBOURNE",
+    "REDBULL TV NATIONAL",
+    "REDBULL TV PERTH"
+   ]
+  },
+  {
+   "id": "SkyOne.de",
+   "nom": "Sky One",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY 1"
+   ]
+  },
+  {
+   "id": "SkyAtlantic.de",
+   "nom": "Sky Atlantic",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY ATLANTIC FHD (MUTI AUDIO)"
+   ]
+  },
+  {
+   "id": "SkyShowcase.de",
+   "nom": "Sky Showcase",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyKrimi.de",
+   "nom": "Sky Krimi",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY KRIME",
+    "Krimi"
+   ]
+  },
+  {
+   "id": "SkyCrime.de",
+   "nom": "Sky Crime",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyComedy.de",
+   "nom": "Sky Comedy",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaPremieren.de",
+   "nom": "Sky Cinema Premieren",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Premiere",
+    "SKY CINEMA PRIMIEREN",
+    "SKY CINEMA PPRIMIERN"
+   ]
+  },
+  {
+   "id": "SkyCinemaPremierenPlus24.de",
+   "nom": "Sky Cinema Premieren +24",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Premiere +24",
+    "SKY CINEMA +24"
+   ]
+  },
+  {
+   "id": "SkyCinemaAction.de",
+   "nom": "Sky Cinema Action",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY ACTION"
+   ]
+  },
+  {
+   "id": "SkyCinemaFamily.de",
+   "nom": "Sky Cinema Family",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaClassics.de",
+   "nom": "Sky Cinema Classics",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Nostalgie",
+    "SKY CINEMA CLASSIC"
+   ]
+  },
+  {
+   "id": "SkyCinemaHighlights.de",
+   "nom": "Sky Cinema Highlights",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Highlight",
+    "SKY HIGHLIGHT *"
+   ]
+  },
+  {
+   "id": "SkyCinemaSpecial.de",
+   "nom": "Sky Cinema Special",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaThriller.de",
+   "nom": "Sky Cinema Thriller",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaBestOf.de",
+   "nom": "Sky Cinema Best Of",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "13thStreet.de",
+   "nom": "13th Street",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "13TH Street"
+   ]
+  },
+  {
+   "id": "Syfy.de",
+   "nom": "Syfy",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SYFY",
+    "SYFY4K"
+   ]
+  },
+  {
+   "id": "UniversalTV.de",
+   "nom": "Universal TV",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Universal",
+    "Universal Channel"
+   ]
+  },
+  {
+   "id": "WarnerTVFilm.de",
+   "nom": "Warner TV Film",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Warner Film",
+    "TNT FILM",
+    "WARNER TV FILME",
+    "WB Film"
+   ]
+  },
+  {
+   "id": "WarnerTVSerie.de",
+   "nom": "Warner TV Serie",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Warner Serie",
+    "TNT SERIE",
+    "WB Serie"
+   ]
+  },
+  {
+   "id": "WarnerTVComedy.de",
+   "nom": "Warner TV Comedy",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Warner Comedy",
+    "TNT COMEDY"
+   ]
+  },
+  {
+   "id": "AXN.de",
+   "nom": "AXN",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sony AXN"
+   ]
+  },
+  {
+   "id": "SonyChannel.de",
+   "nom": "Sony Channel",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sony",
+    "Sony Entertainment Television",
+    "Sony TV",
+    "Sony Enterainment"
+   ]
+  },
+  {
+   "id": "KinoweltTV.de",
+   "nom": "Kinowelt TV",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Kinowelt"
+   ]
+  },
+  {
+   "id": "RTLCrime.de",
+   "nom": "RTL Crime",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VIP DE RTL CRIME HD"
+   ]
+  },
+  {
+   "id": "RTLPassion.de",
+   "nom": "RTL Passion",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VIP DE RTL PASSION HD"
+   ]
+  },
+  {
+   "id": "RTLLiving.de",
+   "nom": "RTL Living",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VIP DE RTL LIVING HD"
+   ]
+  },
+  {
+   "id": "RTLup.de",
+   "nom": "RTLup",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RTL Up",
+    "RTL Plus",
+    "VIP DE RTL UP HD",
+    "RTLPLUS AUSTRIA"
+   ],
+   "anciens_noms": [
+    "RTL plus"
+   ]
+  },
+  {
+   "id": "Voxup.de",
+   "nom": "Vox up",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VOXup",
+    "VIP DE VOX UP HD"
+   ]
+  },
+  {
+   "id": "Nitro.de",
+   "nom": "Nitro",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RTL Nitro",
+    "NTRO",
+    "VIP DE RTL NITRO HD",
+    "PLAY+ NITRO AUSTRIA RAW",
+    "NITRO AUSTRIA RAW PLAY+"
+   ]
+  },
+  {
+   "id": "Sixx.de",
+   "nom": "Sixx",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SIXX",
+    "Sixx TV"
+   ]
+  },
+  {
+   "id": "Sat1Gold.de",
+   "nom": "Sat.1 Gold",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sat 1 Gold",
+    "Sat1 Gold"
+   ]
+  },
+  {
+   "id": "Sat1emotions.de",
+   "nom": "Sat.1 emotions",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sat 1 Emotions",
+    "Sat1 Emotions",
+    "SAT 1 EMOTHIMS"
+   ]
+  },
+  {
+   "id": "ProSiebenMaxx.de",
+   "nom": "ProSieben Maxx",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Pro7 Maxx",
+    "Pro 7 Maxx",
+    "ProSiebenMaxx",
+    "PRO 7MAX",
+    "PRO7 MAXX AUSTRIA"
+   ]
+  },
+  {
+   "id": "ProSiebenFun.de",
+   "nom": "ProSieben Fun",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Pro7 Fun"
+   ]
+  },
+  {
+   "id": "KabelEinsClassics.de",
+   "nom": "Kabel Eins Classics",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Kabel 1 Classics"
+   ]
+  },
+  {
+   "id": "RomanceTV.de",
+   "nom": "Romance TV",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RomanceTV"
+   ]
+  },
+  {
+   "id": "Heimatkanal.de",
+   "nom": "Heimatkanal",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Silverline.de",
+   "nom": "Silverline",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Silverline TV"
+   ]
+  },
+  {
+   "id": "Anixe.de",
+   "nom": "Anixe",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ANIXE"
+   ]
+  },
+  {
+   "id": "AnixeSerie.de",
+   "nom": "Anixe Serie",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ToggoPlus.de",
+   "nom": "Toggo Plus",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TOGGO plus",
+    "VIP DE TOGGO PLUS HD"
+   ]
+  },
+  {
+   "id": "DisneyChannel.de",
+   "nom": "Disney Channel",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.de",
+   "nom": "Nickelodeon",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick",
+    "Nickeloden"
+   ]
+  },
+  {
+   "id": "NickJr.de",
+   "nom": "Nick Jr.",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.de",
+   "nom": "Nicktoons",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICKTOON",
+    "NICKTOOS"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.de",
+   "nom": "Cartoon Network",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.de",
+   "nom": "Boomerang",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.de",
+   "nom": "Baby TV",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "ZDFneo.de",
+   "nom": "ZDFneo",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ZDF Neo"
+   ]
+  },
+  {
+   "id": "DMAX.de",
+   "nom": "DMAX",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DMAX TV",
+    "DMAX AUSTRIA",
+    "SKY DMAX"
+   ]
+  },
+  {
+   "id": "TLC.de",
+   "nom": "TLC",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.de",
+   "nom": "Comedy Central",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "COMEDY CENTRAL/VIVA"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.de",
+   "nom": "Crime + Investigation",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Crime+Investigation",
+    "Crime & Investigation",
+    "A&E"
+   ]
+  },
+  {
+   "id": "HGTV.de",
+   "nom": "HGTV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HOME & GARDEN TV",
+    "HOME GARTEN TV",
+    "HG DE"
+   ]
+  },
+  {
+   "id": "BonGusto.de",
+   "nom": "Bon Gusto",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BonGusto"
+   ]
+  },
+  {
+   "id": "SonnenklarTV.de",
+   "nom": "Sonnenklar TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Sonnenklar"
+   ]
+  },
+  {
+   "id": "QVC.de",
+   "nom": "QVC",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "QVCZwei.de",
+   "nom": "QVC Zwei",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "QVC 2"
+   ]
+  },
+  {
+   "id": "HSE.de",
+   "nom": "HSE",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HSE24"
+   ]
+  },
+  {
+   "id": "Waidwerk.de",
+   "nom": "Waidwerk",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Waidwerk Free"
+   ]
+  },
+  {
+   "id": "BibelTV.de",
+   "nom": "Bibel TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTV.de",
+   "nom": "K-TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "KTV",
+    "25 K.TV"
+   ]
+  },
+  {
+   "id": "MarcoPoloTV.de",
+   "nom": "Marco Polo TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Marco Polo"
+   ]
+  },
+  {
+   "id": "SkyNature.de",
+   "nom": "Sky Nature",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyDocumentaries.de",
+   "nom": "Sky Documentaries",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "AnimalPlanet.de",
+   "nom": "Animal Planet",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.de",
+   "nom": "National Geographic",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo"
+   ]
+  },
+  {
+   "id": "NatGeoWild.de",
+   "nom": "Nat Geo Wild",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild"
+   ]
+  },
+  {
+   "id": "History.de",
+   "nom": "History",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "History Channel",
+    "THE HISTORY CHANNEL"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.de",
+   "nom": "Discovery Channel",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "CuriosityChannel.de",
+   "nom": "Curiosity Channel",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "CURIOSITY CHANNEL POWERED BY SPIEGEL"
+   ]
+  },
+  {
+   "id": "GeoTelevision.de",
+   "nom": "Geo Television",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "GEO TV",
+    "GEO Television",
+    "VIP DE GEO TV HD"
+   ]
+  },
+  {
+   "id": "WeltderWunder.de",
+   "nom": "Welt der Wunder",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "WELT DER WUNDER TV",
+    "WELTR WUNDER"
+   ]
+  },
+  {
+   "id": "MTV.de",
+   "nom": "MTV",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeluxeMusic.de",
+   "nom": "Deluxe Music",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "PLAY+ DELUXE MUSIC AUSTRIA RAW",
+    "DELUXE MUSIC AUSTRIA RAW PLAY+"
+   ]
+  },
+  {
+   "id": "Jukebox.de",
+   "nom": "Jukebox",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "JUKEBOX TV"
+   ]
+  },
+  {
+   "id": "DeutschesMusikFernsehen.de",
+   "nom": "Deutsches Musik Fernsehen",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "DEUTSCHMUSIK FERNSEHEN"
+   ]
+  },
+  {
+   "id": "HBO.de",
+   "nom": "HBO",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.de",
+   "nom": "HBO 2",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.de",
+   "nom": "HBO 3",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.de",
+   "nom": "Cinemax",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.de",
+   "nom": "Cinemax 2",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXNBlack.de",
+   "nom": "AXN Black",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.de",
+   "nom": "AXN White",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.de",
+   "nom": "AXN Spin",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.de",
+   "nom": "AMC",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.de",
+   "nom": "Epic Drama",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.de",
+   "nom": "FilmBox",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.de",
+   "nom": "FilmBox Premium",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.de",
+   "nom": "FilmBox Extra",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.de",
+   "nom": "FilmBox Family",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.de",
+   "nom": "FilmBox Action",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.de",
+   "nom": "FilmBox Stars",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.de",
+   "nom": "Viasat History",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.de",
+   "nom": "Viasat Explore",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.de",
+   "nom": "Viasat Nature",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryScience.de",
+   "nom": "Discovery Science",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.de",
+   "nom": "Investigation Discovery",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "History2.de",
+   "nom": "History 2",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.de",
+   "nom": "BBC Earth",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.de",
+   "nom": "Travel Channel",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.de",
+   "nom": "Food Network",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.de",
+   "nom": "24Kitchen",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.de",
+   "nom": "Da Vinci",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.de",
+   "nom": "Fishing & Hunting",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "GolfChannel.de",
+   "nom": "Golf Channel",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.de",
+   "nom": "Cartoonito",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.de",
+   "nom": "Disney Junior",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.de",
+   "nom": "Minimax",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.de",
+   "nom": "JimJam",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "CBSReality.de",
+   "nom": "CBS Reality",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.de",
+   "nom": "E! Entertainment",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "E! ENTERTAINM"
+   ]
+  },
+  {
+   "id": "SkySport3.de",
+   "nom": "Sky Sport 3",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport4.de",
+   "nom": "Sky Sport 4",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport5.de",
+   "nom": "Sky Sport 5",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport6.de",
+   "nom": "Sky Sport 6",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport7.de",
+   "nom": "Sky Sport 7",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport8.de",
+   "nom": "Sky Sport 8",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport9.de",
+   "nom": "Sky Sport 9",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT 9 4KD"
+   ]
+  },
+  {
+   "id": "SkySport10.de",
+   "nom": "Sky Sport 10",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Eurosport2Xtra.de",
+   "nom": "Eurosport 2 Xtra",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "Euro Sport 2 Xtra",
+    "Eurosport 2Xtra"
+   ]
+  },
+  {
+   "id": "DAZNRise.de",
+   "nom": "DAZN Rise",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN REISE"
+   ]
+  },
+  {
+   "id": "MoreThanSportsTV.de",
+   "nom": "More Than Sports TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "More Than Sports"
+   ]
+  },
+  {
+   "id": "ClipMyHorseTV.de",
+   "nom": "ClipMyHorse.TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ClipMyHorse TV"
+   ]
+  },
+  {
+   "id": "Euronews.de",
+   "nom": "Euronews",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Euronews Deutsch",
+    "EURONEWS LIVE"
+   ]
+  },
+  {
+   "id": "ZeeOne.de",
+   "nom": "Zee One",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DF1.de",
+   "nom": "DF1",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Unbeaten.de",
+   "nom": "Unbeaten",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoldstarTV.de",
+   "nom": "Goldstar TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "VolksmusikTV.de",
+   "nom": "Volksmusik TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel21.de",
+   "nom": "Channel 21",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSEExtra.de",
+   "nom": "HSE Extra",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HSE 24 Extra",
+    "HSE24 Extra"
+   ]
+  },
+  {
+   "id": "QVCStyle.de",
+   "nom": "QVC Style",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filmgold.de",
+   "nom": "Filmgold",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FILME GOLD"
+   ]
+  },
+  {
+   "id": "DEFATV.de",
+   "nom": "DEFA TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TerraMaterWild.de",
+   "nom": "Terra Mater Wild",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bergblick.de",
+   "nom": "Bergblick",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Bergblick TV"
+   ]
+  },
+  {
+   "id": "Travelxp.de",
+   "nom": "Travelxp",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Travel XP"
+   ]
+  },
+  {
+   "id": "FashionTV.de",
+   "nom": "Fashion TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FashionTV"
+   ]
+  },
+  {
+   "id": "RiC.de",
+   "nom": "RiC",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RIC TV"
+   ]
+  },
+  {
+   "id": "SkySelect1.de",
+   "nom": "Sky Select 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY STORE SELECT 1",
+    "SKY SELCT 1"
+   ]
+  },
+  {
+   "id": "SkySelect2.de",
+   "nom": "Sky Select 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY STORE SELECT 2",
+    "SKY SELCT 2"
+   ]
+  },
+  {
+   "id": "SkySelect3.de",
+   "nom": "Sky Select 3",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY STORE SELECT 3",
+    "SKY SELCT 3"
+   ]
+  },
+  {
+   "id": "SkySelect4.de",
+   "nom": "Sky Select 4",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY STORE SELECT 4",
+    "SKY SELCT 4"
+   ]
+  },
+  {
+   "id": "SkySelect5.de",
+   "nom": "Sky Select 5",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY STORE SELECT 5",
+    "SKY SELCT 5"
+   ]
+  },
+  {
+   "id": "SkySelect6.de",
+   "nom": "Sky Select 6",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY STORE SELECT 6",
+    "SKY SELCT 6"
+   ]
+  },
+  {
+   "id": "SkySelect7.de",
+   "nom": "Sky Select 7",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY STORE SELECT 7",
+    "SKY SELCT 7"
+   ]
+  },
+  {
+   "id": "SkySelect8.de",
+   "nom": "Sky Select 8",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY STORE SELECT 8",
+    "SKY SELCT 8"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga2.de",
+   "nom": "Sky Sport Bundesliga 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 2",
+    "VIP SKY SPORT BUNDESLIGA 2 HD (SPIELZEIT)"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga3.de",
+   "nom": "Sky Sport Bundesliga 3",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 3",
+    "VIP SKY SPORT BUNDESLIGA 3 HD (SPIELZEIT)"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga4.de",
+   "nom": "Sky Sport Bundesliga 4",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 4",
+    "VIP SKY SPORT BUNDESLIGA 4 HD (SPIELZEIT)"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga5.de",
+   "nom": "Sky Sport Bundesliga 5",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 5",
+    "VIP SKY SPORT BUNDESLIGA 5 HD (SPIELZEIT)"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga6.de",
+   "nom": "Sky Sport Bundesliga 6",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 6",
+    "VIP SKY SPORT BUNDESLIGA 6 HD (SPIELZEIT)"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga7.de",
+   "nom": "Sky Sport Bundesliga 7",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 7",
+    "VIP SKY SPORT BUNDESLIGA 7 HD (SPIELZEIT)"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga8.de",
+   "nom": "Sky Sport Bundesliga 8",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 8",
+    "VIP SKY SPORT BUNDESLIGA 8 HD (SPIELZEIT)"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga9.de",
+   "nom": "Sky Sport Bundesliga 9",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 9",
+    "VIP SKY SPORT BUNDESLIGA 9 HD (SPIELZEIT)"
+   ]
+  },
+  {
+   "id": "SkySportBundesliga10.de",
+   "nom": "Sky Sport Bundesliga 10",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Bundesliga 10",
+    "VIP SKY SPORT BUNDESLIGA 10 HD SPIELZEIT"
+   ]
+  },
+  {
+   "id": "MagentaSport2.de",
+   "nom": "Magenta Sport 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport3.de",
+   "nom": "Magenta Sport 3",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport4.de",
+   "nom": "Magenta Sport 4",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport5.de",
+   "nom": "Magenta Sport 5",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport6.de",
+   "nom": "Magenta Sport 6",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport7.de",
+   "nom": "Magenta Sport 7",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport8.de",
+   "nom": "Magenta Sport 8",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport9.de",
+   "nom": "Magenta Sport 9",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport10.de",
+   "nom": "Magenta Sport 10",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport11.de",
+   "nom": "Magenta Sport 11",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MunchenTV.de",
+   "nom": "München TV",
+   "categorie": "Allemagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "München.TV",
+    "Muenchen TV",
+    "Munchen TV"
+   ]
+  },
+  {
+   "id": "Hamburg1.de",
+   "nom": "Hamburg 1",
+   "categorie": "Allemagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "FixFoxi.de",
+   "nom": "Fix & Foxi",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Fix & Foxi TV",
+    "FIX UND FOXI",
+    "FIX & FOX",
+    "SAF - FIX & FOXI SD",
+    "DSTV FIX & FOXI",
+    "MYHD FIX FOXI",
+    "GOBX FIX & FOXI",
+    "Fixi Foxi TZ"
+   ]
+  },
+  {
+   "id": "BadenTV.de",
+   "nom": "Baden TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportTopEvent.de",
+   "nom": "Sky Sport Top Event",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyReplay.de",
+   "nom": "Sky Replay",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaFun.de",
+   "nom": "Sky Cinema Fun",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SKY CINEMA COMEDY",
+    "SKY CIENMA FUN"
+   ]
+  },
+  {
+   "id": "DeluxeLounge.de",
+   "nom": "Deluxe Lounge",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VIP DELUXE LOUNGE"
+   ]
+  },
+  {
+   "id": "SchlagerDeluxe.de",
+   "nom": "Schlager Deluxe",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SCHLAGER DELUX"
+   ]
+  },
+  {
+   "id": "MeinTVShop.de",
+   "nom": "Mein TV Shop",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SachsenEins.de",
+   "nom": "Sachsen Eins",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SACHSEN FERNSEHEN EINS"
+   ]
+  },
+  {
+   "id": "Wir24TV.de",
+   "nom": "Wir24 TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Wir 24"
+   ]
+  },
+  {
+   "id": "Handystar.de",
+   "nom": "Handystar",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HANDY STAR TV"
+   ]
+  },
+  {
+   "id": "FolxMusicTelevision.de",
+   "nom": "Folx Music Television",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FLOX MUSIX",
+    "FOLX MUSIC HD 4ᴋ"
+   ]
+  },
+  {
+   "id": "AstroTV.de",
+   "nom": "AstroTV",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SenderNeuJerusalem.de",
+   "nom": "Sender Neu Jerusalem",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SAT1NRW.de",
+   "nom": "SAT.1 NRW",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SAT.1 NORDRHEIN-WESTFALEN"
+   ]
+  },
+  {
+   "id": "RTLBayern.de",
+   "nom": "RTL Bayern",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FUSSBALLTV1.de",
+   "nom": "FUSSBALL.TV 1",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeluxeRap.de",
+   "nom": "Deluxe Rap",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RheinMainTV.de",
+   "nom": "RheinMain TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "WettercomTV.de",
+   "nom": "Wetter.com TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneMusicTelevision.de",
+   "nom": "One Music Television",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MUSIK ONE",
+    "ONE MUSIC"
+   ]
+  },
+  {
+   "id": "GuteLauneTV.de",
+   "nom": "Gute Laune TV",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "GUTE LAUNE"
+   ]
+  },
+  {
+   "id": "Juwelo.de",
+   "nom": "Juwelo",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "JUWELOTV"
+   ]
+  },
+  {
+   "id": "HSETrend.de",
+   "nom": "HSE Trend",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HSE 24 TREND",
+    "HSE TRENDSD"
+   ]
+  },
+  {
+   "id": "BallermannTV.de",
+   "nom": "Ballermann TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport9myTeamTV.de",
+   "nom": "Sport 9 myTeamTV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport8myTeamTV.de",
+   "nom": "Sport 8 myTeamTV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport7myTeamTV.de",
+   "nom": "Sport 7 myTeamTV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport5myTeamTV.de",
+   "nom": "Sport 5 myTeamTV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport4myTeamTV.de",
+   "nom": "Sport 4 myTeamTV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport3myTeamTV.de",
+   "nom": "Sport 3 myTeamTV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport2myTeamTV.de",
+   "nom": "Sport 2 myTeamTV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MSSport.de",
+   "nom": "MS Sport",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MAGENTA MS SPORT"
+   ]
+  },
+  {
+   "id": "NRWision.de",
+   "nom": "NRWision",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaMusik2.de",
+   "nom": "Magenta Musik 2",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaMusik1.de",
+   "nom": "Magenta Musik 1",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MAGENTA MUSIC 1",
+    "MG DE MAGENTA MUSIC 1 HD"
+   ]
+  },
+  {
+   "id": "GeniusFamily.de",
+   "nom": "Genius Family",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EagleCinemaAktion.de",
+   "nom": "Eagle Cinema Aktion",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "LightChannel.de",
+   "nom": "Light Channel",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NiederbayernTV.de",
+   "nom": "Niederbayern TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NIEDERBAYERN TV PASSAU"
+   ]
+  },
+  {
+   "id": "MSGOLF2.de",
+   "nom": "MS GOLF 2",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MSGOLF1.de",
+   "nom": "MS GOLF 1",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportdigitalFUSSBALL2.de",
+   "nom": "Sportdigital FUSSBALL 2",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "sportdigital"
+  },
+  {
+   "id": "Sportdigital1Plus.de",
+   "nom": "Sportdigital 1+",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sportdigital",
+   "alias": [
+    "SPORTDIGIAL +1"
+   ]
+  },
+  {
+   "id": "PearlTV.de",
+   "nom": "Pearl TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PEARL TV SHOP"
+   ]
+  },
+  {
+   "id": "SachsenFernsehenChemnitz.de",
+   "nom": "Sachsen Fernsehen Chemnitz",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CHEMNITZ FERNSEHEN"
+   ]
+  },
+  {
+   "id": "SachsenFernsehenDresden.de",
+   "nom": "Sachsen Fernsehen Dresden",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DRESDEN FERNSEHEN"
+   ]
+  },
+  {
+   "id": "SaarlandFernsehen2.de",
+   "nom": "Saarland Fernsehen 2",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaarlandFernsehen1.de",
+   "nom": "Saarland Fernsehen 1",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Parlamentsfernsehen2.de",
+   "nom": "Parlamentsfernsehen 2",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Parlamentsfernsehen1.de",
+   "nom": "Parlamentsfernsehen 1",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKWernigerode.de",
+   "nom": "OK Wernigerode",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpiegelTV.de",
+   "nom": "Spiegel TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SPIEGELE TV"
+   ]
+  },
+  {
+   "id": "MotorvisionPlus.de",
+   "nom": "Motorvision+",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RiCtoday.de",
+   "nom": "RiC.today",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SWRFernsehenRheinlandPfalz.de",
+   "nom": "SWR Fernsehen Rheinland-Pfalz",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SWRFernsehenBadenWurttemberg.de",
+   "nom": "SWR Fernsehen Baden-Wurttemberg",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SWR-Baden-Württemberg"
+   ]
+  },
+  {
+   "id": "AnixePlus.de",
+   "nom": "Anixe +",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLHessen.de",
+   "nom": "RTL Hessen",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLWest.de",
+   "nom": "RTL West",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTL NORDRHEIN-WESTFALEN",
+    "RTL REGIONALNRW"
+   ]
+  },
+  {
+   "id": "RTLNordHamburgSchleswigHolstein.de",
+   "nom": "RTL Nord Hamburg & Schleswig-Holstein",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTL HAMBURG & SCHLESWIG HOLSTEIN"
+   ]
+  },
+  {
+   "id": "RTLNordNiedersachsenBremen.de",
+   "nom": "RTL Nord Niedersachsen & Bremen",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTL BREMEN & NIEDERSACHSEN"
+   ]
+  },
+  {
+   "id": "Dokusat.de",
+   "nom": "Dokusat",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Xplore.de",
+   "nom": "Xplore",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "XPOLRE"
+   ]
+  },
+  {
+   "id": "TVIngolstadt.de",
+   "nom": "TV Ingolstadt",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TOPTRUECRIME.de",
+   "nom": "TOP TRUE CRIME",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TOPSERIEN.de",
+   "nom": "TOP SERIEN",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TOPSCIFI.de",
+   "nom": "TOP SCI-FI",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegioTVSchwaben.de",
+   "nom": "Regio TV Schwaben",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AugsburgTV.de",
+   "nom": "Augsburg TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ATV"
+   ]
+  },
+  {
+   "id": "AllgauTV.de",
+   "nom": "Allgau TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FrankenFernsehen.de",
+   "nom": "Franken Fernsehen",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySport11.de",
+   "nom": "Sky Sport 11",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "HopeChannelGerman.de",
+   "nom": "Hope Channel German",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HOPE TV",
+    "Hope Channel"
+   ]
+  },
+  {
+   "id": "MagentaSport.de",
+   "nom": "Magenta Sport",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport",
+   "alias": [
+    "MG DE MAGENTA SPORT HD"
+   ]
+  },
+  {
+   "id": "ShopLCDeutschland.de",
+   "nom": "Shop LC Deutschland",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Shop LC"
+   ]
+  },
+  {
+   "id": "Junior.de",
+   "nom": "Junior",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "123tv.de",
+   "nom": "1-2-3.tv",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTVHits.de",
+   "nom": "MTV Hits",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVClassic.de",
+   "nom": "MTV Classic",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVBase.de",
+   "nom": "MTV Base",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.de",
+   "nom": "Love Nature",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorseAndCountry.de",
+   "nom": "Horse & Country",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Horse & Country TV",
+    "HORSE AND COUNTRY"
+   ]
+  },
+  {
+   "id": "BBCLifestyle.de",
+   "nom": "BBC Lifestyle",
+   "categorie": "Allemagne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCHistory.de",
+   "nom": "BBC History",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BildLive.de",
+   "nom": "Bild Live",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZNBar1.de",
+   "nom": "DAZN Bar 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNBar2.de",
+   "nom": "DAZN Bar 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DFBTV.de",
+   "nom": "DFB.TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EDGEsport.de",
+   "nom": "EDGEsport",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FolxTV.de",
+   "nom": "Folx TV",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaSport12.de",
+   "nom": "MagentaSport 12",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport13.de",
+   "nom": "MagentaSport 13",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport14.de",
+   "nom": "MagentaSport 14",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport15.de",
+   "nom": "MagentaSport 15",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport16.de",
+   "nom": "MagentaSport 16",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport17.de",
+   "nom": "MagentaSport 17",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSport18.de",
+   "nom": "MagentaSport 18",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSportFree.de",
+   "nom": "MagentaSport Free",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "OneTerra.de",
+   "nom": "One Terra",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "ONETRRA"
+   ]
+  },
+  {
+   "id": "RTLComedy.de",
+   "nom": "RTL Comedy",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTL+ COMEDY"
+   ]
+  },
+  {
+   "id": "RTLNord.de",
+   "nom": "RTL Nord",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL HB NDS",
+    "RTL HH SH"
+   ]
+  },
+  {
+   "id": "ServusTVMotorsport.de",
+   "nom": "ServusTV Motorsport",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SWRRheinlandPfalz.de",
+   "nom": "SWR Rheinland-Pfalz",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportUHD.de",
+   "nom": "Sky Sport UHD",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "TVMainfranken.de",
+   "nom": "TV Mainfranken",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UHD1.de",
+   "nom": "UHD1",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UHD1 BY ASTRA"
+   ]
+  },
+  {
+   "id": "WDRDusseldorf.de",
+   "nom": "WDR Düsseldorf",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WDR FERNSEHEN DUSSELDORF 8K"
+   ]
+  },
+  {
+   "id": "WedoMovies.de",
+   "nom": "Wedo Movies",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BadenTVSud.de",
+   "nom": "Baden TV Süd",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BibelTVImpuls.de",
+   "nom": "Bibel TV Impuls",
+   "categorie": "Allemagne › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal9.de",
+   "nom": "Canal 9",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalAlphaJura.de",
+   "nom": "Canal Alpha Jura",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HealthTV.de",
+   "nom": "Health TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hiptrips.de",
+   "nom": "Hiptrips",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HIP TIPS",
+    "HIPTRIPS TV HD"
+   ]
+  },
+  {
+   "id": "Lausitzwelle.de",
+   "nom": "Lausitzwelle",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaSportInfo.de",
+   "nom": "Magenta Sport Info",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "OberpfalzTV.de",
+   "nom": "Oberpfalz TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV OBERPFALZ FHD"
+   ]
+  },
+  {
+   "id": "OK4.de",
+   "nom": "OK 4",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OutTV.de",
+   "nom": "OutTV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Parlamentsfernsehen.de",
+   "nom": "Parlamentsfernsehen",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegioTV.de",
+   "nom": "Regio TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "REGIO HD"
+   ]
+  },
+  {
+   "id": "RFO.de",
+   "nom": "RFO",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLHausAndGarten.de",
+   "nom": "RTL Haus & Garten",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SalveTV.de",
+   "nom": "Salve TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SchauTV.de",
+   "nom": "Schau TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpiegelTVKonflikte.de",
+   "nom": "Spiegel TV Konflikte",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportdigitalEdge.de",
+   "nom": "Sportdigital Edge",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sportdigital"
+  },
+  {
+   "id": "TVOberfranken.de",
+   "nom": "TV Oberfranken",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVAOstbayern.de",
+   "nom": "TVA Ostbayern",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVA"
+   ]
+  },
+  {
+   "id": "ZweiMusicTelevision.de",
+   "nom": "Zwei Music Television",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ZWEI MUSIC"
+   ]
+  },
+  {
+   "id": "ZoneCinemaAction.de",
+   "nom": "Zone Cinema Action",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportoutdoorTV.de",
+   "nom": "Sportoutdoor TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BilliardsTV.de",
+   "nom": "Billiards TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMF.de",
+   "nom": "DMF",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EchtJetztTV.de",
+   "nom": "Echt Jetzt TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ECHT JETZT"
+   ]
+  },
+  {
+   "id": "Failarmy.de",
+   "nom": "Failarmy",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FarmlandTV.de",
+   "nom": "Farmland TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FreeComedy.de",
+   "nom": "Free Comedy",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FREE COMEDY DE"
+   ]
+  },
+  {
+   "id": "Grjngo.de",
+   "nom": "Grjngo",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HimmlischesKino.de",
+   "nom": "Himmlisches Kino",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "HIMMLISCHES KINO DE"
+   ]
+  },
+  {
+   "id": "JustCooking.de",
+   "nom": "Just Cooking",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JustFishing.de",
+   "nom": "Just Fishing",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JUSTFISHING TV"
+   ]
+  },
+  {
+   "id": "LTV.de",
+   "nom": "L-TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Moviedome.de",
+   "nom": "Moviedome",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MOVIES DOME HD"
+   ]
+  },
+  {
+   "id": "MoviedomeFamily.de",
+   "nom": "Moviedome Family",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorvisionClassic.de",
+   "nom": "Motorvision Classic",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MOTOVISION CLASSIC HD"
+   ]
+  },
+  {
+   "id": "NFLNetwork.de",
+   "nom": "NFL Network",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NONTV.de",
+   "nom": "NÖN TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParlamentTV.de",
+   "nom": "Parlament TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RBW.de",
+   "nom": "RBW",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RNF.de",
+   "nom": "RNF",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RHEIN NECKAR FERNSEHEN"
+   ]
+  },
+  {
+   "id": "Revry.de",
+   "nom": "Revry",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StimmungsgartenTV.de",
+   "nom": "Stimmungsgarten TV",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThrillerTV.de",
+   "nom": "Thriller TV",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "M+ THRILLER FHD",
+    "KS THRILLER HD"
+   ]
+  },
+  {
+   "id": "TopFilme.de",
+   "nom": "Top Filme",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TOP FILM"
+   ]
+  },
+  {
+   "id": "WedotvMovies.de",
+   "nom": "Wedotv Movies",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "WedotvSports.de",
+   "nom": "Wedotv Sports",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "WEDO TV SPORT HD"
+   ]
+  },
+  {
+   "id": "WedotvBigStories.de",
+   "nom": "Wedotv Big Stories",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "WEDO BIG STORIES HD"
+   ]
+  },
+  {
+   "id": "Wetterpanorama.de",
+   "nom": "Wetterpanorama",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Xite.de",
+   "nom": "Xite",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "emsTV.de",
+   "nom": "ems TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARDPlusKrimi.de",
+   "nom": "ARD Plus Krimi",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ARD PLUS KRIMI DE"
+   ]
+  },
+  {
+   "id": "MediashopMeineEinkaufswelt.de",
+   "nom": "Mediashop Meine Einkaufswelt",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaTVInfo.de",
+   "nom": "Magenta TV Info",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MG DE MAGENTA TV INFO"
+   ]
+  },
+  {
+   "id": "SkyHistory.de",
+   "nom": "Sky History",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "InUltra.de",
+   "nom": "InUltra",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InPlus.de",
+   "nom": "InPlus",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySelect9.de",
+   "nom": "Sky Select 9",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "AltenburgTV.de",
+   "nom": "Altenburg TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BibelTVMusik.de",
+   "nom": "Bibel TV Musik",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BLKRegionalTV.de",
+   "nom": "BLK Regional TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DabeiTV.de",
+   "nom": "Dabei TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZNFAST.de",
+   "nom": "DAZN FAST",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN FAST+"
+   ]
+  },
+  {
+   "id": "DeluxeDance.de",
+   "nom": "Deluxe Dance",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeluxeFlashback.de",
+   "nom": "Deluxe Flashback",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filstalwelle.de",
+   "nom": "Filstalwelle",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FriesischerRundfunk.de",
+   "nom": "Friesischer Rundfunk",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FUSSBALLTV2.de",
+   "nom": "FUSSBALL.TV 2",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FUSSBALLTV3.de",
+   "nom": "FUSSBALL.TV 3",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GluckAufTV.de",
+   "nom": "Gluck Auf! TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GustrowTV.de",
+   "nom": "GustrowTV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HauptstadtTV.de",
+   "nom": "Hauptstadt.TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JenaTV.de",
+   "nom": "JenaTV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KultKrimi.de",
+   "nom": "KultKrimi",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KulturMD.de",
+   "nom": "KulturMD",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LandlustTV.de",
+   "nom": "Landlust TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LausitzTV.de",
+   "nom": "Lausitz TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LiloTV.de",
+   "nom": "Lilo TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MDF1.de",
+   "nom": "MDF.1",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MDF.1 FERNSEHEN"
+   ]
+  },
+  {
+   "id": "MOMENTS.de",
+   "nom": "MOMENTS",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyTVplus.de",
+   "nom": "MyTVplus",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "naheTV.de",
+   "nom": "naheTV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NiederbayernTVDeggendorfAndStraubing.de",
+   "nom": "Niederbayern TV Deggendorf & Straubing",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NIEDERBAYRN TV DEGGENDORF-STRAUBING"
+   ]
+  },
+  {
+   "id": "NiederbayernTVLandshut.de",
+   "nom": "Niederbayern TV Landshut",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NIEDEBAYERN TV LANDSHUT"
+   ]
+  },
+  {
+   "id": "noa4Hamburg.de",
+   "nom": "noa4 Hamburg",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOA 4"
+   ]
+  },
+  {
+   "id": "noa4Norderstedt.de",
+   "nom": "noa4 Norderstedt",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OK54.de",
+   "nom": "OK54",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OK54 TRIER"
+   ]
+  },
+  {
+   "id": "OKKaiserslautern.de",
+   "nom": "OK Kaiserslautern",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKTVLudwigshafen.de",
+   "nom": "OK-TV Ludwigshafen",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OK LUDWIGSHAFEN"
+   ]
+  },
+  {
+   "id": "OKTVMainz.de",
+   "nom": "OK:TV Mainz",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OK MAINZ"
+   ]
+  },
+  {
+   "id": "OkWeinstrasse.de",
+   "nom": "Ok Weinstrasse",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OK WEINSTRABE"
+   ]
+  },
+  {
+   "id": "RAN1.de",
+   "nom": "RAN1",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegionalfernsehenOberbayern.de",
+   "nom": "Regionalfernsehen Oberbayern",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegioTVBodensee.de",
+   "nom": "Regio TV Bodensee",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegioTVStuttgart.de",
+   "nom": "Regio TV Stuttgart",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RennsteigTV.de",
+   "nom": "Rennsteig TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RfhRegionalfernsehenHarz.de",
+   "nom": "Rfh Regionalfernsehen Harz",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RFH"
+   ]
+  },
+  {
+   "id": "rheinlOKal.de",
+   "nom": "rheinlOKal",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RockAntenne.de",
+   "nom": "Rock Antenne",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RtlRheinNeckar.de",
+   "nom": "Rtl Rhein-Neckar",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SachsenFernsehenLausitz.de",
+   "nom": "Sachsen Fernsehen Lausitz",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SachsenFernsehenLeipzig.de",
+   "nom": "Sachsen Fernsehen Leipzig",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SachsenFernsehenVogtland.de",
+   "nom": "Sachsen Fernsehen Vogtland",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SchlagerparadiesTV.de",
+   "nom": "Schlagerparadies.TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Scooore.de",
+   "nom": "Scooore",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ServusTVDeutschland.de",
+   "nom": "ServusTV Deutschland",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyCinema.de",
+   "nom": "Sky Cinema",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema HD DE"
+   ]
+  },
+  {
+   "id": "Sylt1.de",
+   "nom": "Sylt1",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "teltOwkanal.de",
+   "nom": "teltOwkanal",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TideTV.de",
+   "nom": "Tide TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMittelrhein.de",
+   "nom": "TV Mittelrhein",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVWestsachsen.de",
+   "nom": "TV Westsachsen",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WorldofFreesports.de",
+   "nom": "World of Freesports",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Classica.de",
+   "nom": "Classica",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Classica DE"
+   ]
+  },
+  {
+   "id": "DAZN12.de",
+   "nom": "DAZN 12",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 12 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN11.de",
+   "nom": "DAZN 11",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 11 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN10.de",
+   "nom": "DAZN 10",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 10 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN9.de",
+   "nom": "DAZN 9",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 9 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN8.de",
+   "nom": "DAZN 8",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 8 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN7.de",
+   "nom": "DAZN 7",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 7 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN6.de",
+   "nom": "DAZN 6",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 6 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN5.de",
+   "nom": "DAZN 5",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 5 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN4.de",
+   "nom": "DAZN 4",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 4 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "DAZN3.de",
+   "nom": "DAZN 3",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 3 HD [MATCH TIME ONLY]"
+   ]
+  },
+  {
+   "id": "Action.de",
+   "nom": "Action",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.de",
+   "nom": "FOX",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaTelePeru.de",
+   "nom": "La Tele (Perú)",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LA TELE"
+   ]
+  },
+  {
+   "id": "BBCNews.de",
+   "nom": "BBC News",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1.de",
+   "nom": "TV1",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVMusic.de",
+   "nom": "MTV Music",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RANNFLNetwork.de",
+   "nom": "RAN NFL Network",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nicklodeon.de",
+   "nom": "Nicklodeon",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeluxeTV.de",
+   "nom": "Deluxe TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeOneBollywood.de",
+   "nom": "Zee One Bollywood",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "skySyFy.de",
+   "nom": "sky SyFy",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCINEMAHits.de",
+   "nom": "Sky CINEMA Hits",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky CINEMA Hits HD DE"
+   ]
+  },
+  {
+   "id": "SkyCinemaEmotion.de",
+   "nom": "Sky Cinema Emotion",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Emotion HD DE"
+   ]
+  },
+  {
+   "id": "RTLHausUNDGarten.de",
+   "nom": "RTL Haus UND Garten",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLShine.de",
+   "nom": "RTL Shine",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LacrosseTV.de",
+   "nom": "Lacrosse TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PadelTimeTV.de",
+   "nom": "Padel Time TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GustoTV.de",
+   "nom": "Gusto TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EATClubTV.de",
+   "nom": "EAT Club TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCFood.de",
+   "nom": "BBC Food",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GQTV.de",
+   "nom": "GQ TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VougeTV.de",
+   "nom": "Vouge TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Moconomy.de",
+   "nom": "Moconomy",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReutersNews.de",
+   "nom": "Reuters News",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoucusTV.de",
+   "nom": "Foucus TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WOFTV.de",
+   "nom": "WOF TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NachtNews.de",
+   "nom": "Nacht News",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrueCrime.de",
+   "nom": "True Crime",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarINGefar.de",
+   "nom": "Star IN Gefar",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RocketBeansTV.de",
+   "nom": "Rocket Beans TV",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeopleAREAwesome.de",
+   "nom": "People ARE Awesome",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThePETCollective.de",
+   "nom": "The PET Collective",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDRTV.de",
+   "nom": "DDR TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Family.de",
+   "nom": "Family",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HandystarTV2.de",
+   "nom": "Handystar TV 2",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Planet.de",
+   "nom": "Planet",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportPprimierLeague.de",
+   "nom": "Sky Sport Pprimier League",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "WorldBilliradTV.de",
+   "nom": "World Billirad TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorsportTV.de",
+   "nom": "Motorsport TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FuleTV.de",
+   "nom": "Fule TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsGerman.de",
+   "nom": "Euronews German",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "TOEURONEWSGERMAN",
+    "VIP EURONEWS ALL",
+    "EURONEWS ALL"
+   ]
+  },
+  {
+   "id": "RTLPlusTV.de",
+   "nom": "RTL+ TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVSerie.de",
+   "nom": "MTV Serie",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheWickedTunaChannel.de",
+   "nom": "The Wicked Tuna Channel",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "VevoSchlagerPop.de",
+   "nom": "Vevo Schlager Pop",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNNFast.de",
+   "nom": "CNN Fast",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CNN Fast DE"
+   ]
+  },
+  {
+   "id": "ServusTvOesterreich.de",
+   "nom": "ServusTv Oesterreich",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HAndCTV.de",
+   "nom": "H&C TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLTeleLetzebuerg.de",
+   "nom": "RTL Tele Letzebuerg",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ORFSport.de",
+   "nom": "ORF Sport",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNL.de",
+   "nom": "BBC NL",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Alpha.de",
+   "nom": "Alpha",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "F1TVPRO.de",
+   "nom": "F1 TV PRO",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaSportGolf2.de",
+   "nom": "Magenta Sport Golf 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "MagentaSportGolf1.de",
+   "nom": "Magenta Sport Golf 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "TVWurzburg.de",
+   "nom": "TV Würzburg",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NauticalCH.de",
+   "nom": "Nautical CH",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MySports1.de",
+   "nom": "MySports 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelekomBBLSport3.de",
+   "nom": "Telekom BBL Sport 3",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "TelekomBBLSport2.de",
+   "nom": "Telekom BBL Sport 2",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "TelekomBBLSport1.de",
+   "nom": "Telekom BBL Sport 1",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "SkyDocumentairs.de",
+   "nom": "Sky Documentairs",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "AmericanCrimes.de",
+   "nom": "American Crimes",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PowerTV.de",
+   "nom": "Power TV",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaSportProgrammubersicht.de",
+   "nom": "Magenta Sport Programmübersicht",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "magenta-sport"
+  },
+  {
+   "id": "WWEChannel.de",
+   "nom": "WWE Channel",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedBullTVMotorsport.de",
+   "nom": "Red Bull TV Motorsport",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DWTV.de",
+   "nom": "DW TV",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioWeserTV.de",
+   "nom": "Radio Weser TV",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KielTV.de",
+   "nom": "Kiel TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5MONDEEurope.de",
+   "nom": "TV5MONDE Europe",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsharqNews.de",
+   "nom": "Asharq News",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Imearth.de",
+   "nom": "Imearth",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BLKTV.de",
+   "nom": "BLK TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyTV.de",
+   "nom": "Comedy TV",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AniverseTV.de",
+   "nom": "Aniverse TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCSeries.de",
+   "nom": "BBC Series",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpiegelTVACTIONPlusCRIME.de",
+   "nom": "Spiegel TV ACTION+CRIME",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DasWortTV.de",
+   "nom": "Das Wort TV",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorvisionMoreThanSports.de",
+   "nom": "Motorvision More Than Sports",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MOTOVISION MTS HD"
+   ]
+  },
+  {
+   "id": "SkyCinemaBlockbuster.de",
+   "nom": "Sky Cinema Blockbuster",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaFeelgood.de",
+   "nom": "Sky Cinema Feelgood",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Insight.de",
+   "nom": "Insight",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FocusTVReportage.de",
+   "nom": "Focus TV Reportage",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlueSportZoom.de",
+   "nom": "Blue Sport Zoom",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ToggoRTLSuper.de",
+   "nom": "Toggo RTL Super",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP DE TOGGO HD"
+   ]
+  },
+  {
+   "id": "MyTeamTV.de",
+   "nom": "My Team TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLPlusShopingQueen.de",
+   "nom": "RTL+ Shoping Queen",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLPlusHundkatzemaus.de",
+   "nom": "RTL+ Hundkatzemaus",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLPlusHauseAndGarten.de",
+   "nom": "RTL+ Hause & Garten",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLPlusBauerSuchtFrau.de",
+   "nom": "RTL+ Bauer Sucht Frau",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLPlusShine.de",
+   "nom": "RTL+ Shine",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DataChannel.de",
+   "nom": "Data Channel",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "F1TVPROINT.de",
+   "nom": "F1 TV PRO INT",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNOW.de",
+   "nom": "TV NOW",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP DE NOW ! HD"
+   ]
+  },
+  {
+   "id": "SKYSCIFI.de",
+   "nom": "SKY SCI-FI",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "BIGSKY.de",
+   "nom": "BIG SKY",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "ProSiebenSat1.de",
+   "nom": "ProSiebenSat.1",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PRO7SAT.1"
+   ]
+  },
+  {
+   "id": "DAZNMBL.de",
+   "nom": "DAZN MBL",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "RNFHamburg.de",
+   "nom": "RNF Hamburg",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BauersuchtFrau.de",
+   "nom": "Bauer sucht Frau",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "hundkatzemaus.de",
+   "nom": "hundkatzemaus",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShoppingQueen.de",
+   "nom": "Shopping Queen",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Naruto.de",
+   "nom": "Naruto",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlleswaszahltClassics.de",
+   "nom": "Alles was zahlt Classics",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ALLES WAS ZAEHLT CLASSICS",
+    "VIP DE ALLES WAS ZAHLT CLASSIC",
+    "RTL+ ALLES WAS ZAHLT CLASSICS"
+   ]
+  },
+  {
+   "id": "Sat1RheinlandPfalzHessen.de",
+   "nom": "Sat.1 Rheinland-Pfalz Hessen",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAT 1 RhlPf/HESSEN",
+    "SAT 1 RLP HESSEN",
+    "SAT.1 RHEINLAND-PFALZ UND HESSEN"
+   ]
+  },
+  {
+   "id": "Sat1NiedersachsenBremen.de",
+   "nom": "Sat.1 Niedersachsen Bremen",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAT 1 NS/Bremen",
+    "SAT.1 NIEDERSACHSEN UND BREMEN"
+   ]
+  },
+  {
+   "id": "Sat1HamburgSchleswigHolstein.de",
+   "nom": "Sat.1 Hamburg Schleswig-Holstein",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAT1HH",
+    "SAT.1 HAMBURG UND SCHLESWIG-HOLSTEIN"
+   ]
+  },
+  {
+   "id": "Sat1Bayern.de",
+   "nom": "Sat.1 Bayern",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ELF.de",
+   "nom": "ELF",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ELF TV"
+   ]
+  },
+  {
+   "id": "StarsinGefahr.de",
+   "nom": "Stars in Gefahr",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Serienklassiker.de",
+   "nom": "Serienklassiker",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyAndShows.de",
+   "nom": "Comedy & Shows",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARDPlusLindenstrasse.de",
+   "nom": "ARD Plus Lindenstrasse",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Filmreise.de",
+   "nom": "Filmreise",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fantasija.de",
+   "nom": "Fantasija",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlexImax.de",
+   "nom": "Plex Imax",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlexOriginal.de",
+   "nom": "Plex Original",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlexMTV.de",
+   "nom": "Plex MTV",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Clubbing1.de",
+   "nom": "Clubbing 1",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kinoplus.de",
+   "nom": "Kinoplus",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "(TO) German Kino Plus"
+   ]
+  },
+  {
+   "id": "Amasia.de",
+   "nom": "Amasia",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimeSceneTV.de",
+   "nom": "Crime Scene TV",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyOneActionHits.de",
+   "nom": "Sony One Action Hits",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SONY ACTION HITS"
+   ]
+  },
+  {
+   "id": "SonyOneComedyTV.de",
+   "nom": "Sony One Comedy TV",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SONY COMEDY HIT",
+    "SONY COMEDY TV",
+    "SONY ONE COMEDY HITS"
+   ]
+  },
+  {
+   "id": "SonyOneThrillerTV.de",
+   "nom": "Sony One Thriller TV",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SONY THRILLER TV"
+   ]
+  },
+  {
+   "id": "BildDoku.de",
+   "nom": "Bild Doku",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergOriginals.de",
+   "nom": "Bloomberg Originals",
+   "categorie": "Allemagne › Info",
+   "bouquet": "general",
+   "alias": [
+    "BLOOMBERG ORGINALS"
+   ]
+  },
+  {
+   "id": "DAZN13.de",
+   "nom": "DAZN 13",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 13 HD MATCH TIME ONLY"
+   ]
+  },
+  {
+   "id": "DAZN14.de",
+   "nom": "DAZN 14",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 14 HD MATCH TIME ONLY"
+   ]
+  },
+  {
+   "id": "DAZN15.de",
+   "nom": "DAZN 15",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 15 HD MATCH TIME ONLY"
+   ]
+  },
+  {
+   "id": "DAZN16.de",
+   "nom": "DAZN 16",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 16 HD MATCH TIME ONLY"
+   ]
+  },
+  {
+   "id": "DAZN17.de",
+   "nom": "DAZN 17",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 17 HD MATCH TIME ONLY"
+   ]
+  },
+  {
+   "id": "LFCTV.de",
+   "nom": "LFC TV",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DAZN LFC TV"
+   ]
+  },
+  {
+   "id": "DeluxeDanceByKontor.de",
+   "nom": "Deluxe Dance by Kontor",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeluxeRock.de",
+   "nom": "Deluxe Rock",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyCinemagic.de",
+   "nom": "Disney Cinemagic",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY CINEMAGIC HD DE"
+   ]
+  },
+  {
+   "id": "FrankenPlus.de",
+   "nom": "Franken Plus",
+   "categorie": "Allemagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GeniusExklusiv.de",
+   "nom": "Genius Exklusiv",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GENIUS EXLUSIV"
+   ]
+  },
+  {
+   "id": "GeniusTrend.de",
+   "nom": "Genius Trend",
+   "categorie": "Allemagne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoFeminin.de",
+   "nom": "goFeminin",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "GOFEMINI"
+   ]
+  },
+  {
+   "id": "Mediashop.de",
+   "nom": "Mediashop",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MediashopNeuheiten.de",
+   "nom": "Mediashop Neuheiten",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneMusicTelevision2.de",
+   "nom": "One Music Television 2",
+   "categorie": "Allemagne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MUSIK ONE 2"
+   ]
+  },
+  {
+   "id": "Netzkino.de",
+   "nom": "Netzkino",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickMTVPlus.de",
+   "nom": "Nick/MTV+",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICK+ /MTV"
+   ]
+  },
+  {
+   "id": "NickComedyCentralPlus1.de",
+   "nom": "Nick/Comedy Central+1",
+   "categorie": "Allemagne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKSudwestpfalz.de",
+   "nom": "OK Südwestpfalz",
+   "categorie": "Allemagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "PanoByWetterCom.de",
+   "nom": "Pano by wetter.com",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PunktumFernsehen.de",
+   "nom": "Punktum Fernsehen",
+   "categorie": "Allemagne › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "PUNKTUM"
+   ]
+  },
+  {
+   "id": "RedAdventure.de",
+   "nom": "Red Adventure",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegionalfernsehenBitterfeldWolfen.de",
+   "nom": "Regionalfernsehen Bitterfeld-Wolfen",
+   "categorie": "Allemagne › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SBNInternational.de",
+   "nom": "SBN International",
+   "categorie": "Allemagne › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SerienPlus.de",
+   "nom": "Serien+",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyCinemaPlus1.de",
+   "nom": "Sky Cinema +1",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySelect.de",
+   "nom": "Sky Select",
+   "categorie": "Allemagne › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Select 10",
+    "Sky Select 26 (Familie)",
+    "Sky Select 28 (Science-Fiction)",
+    "Sky Select 29 (Drama)",
+    "Sky Select Abenteuer",
+    "Sky Select Drama",
+    "Sky Select Familie",
+    "Sky Select Komödie",
+    "Sky Select Krimi",
+    "Sky Select Programm",
+    "Sky Select Science Fiction"
+   ]
+  },
+  {
+   "id": "SkySport12.de",
+   "nom": "Sky Sport 12",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT 12 FHD (NUR WÄHREND DER LIVE SPIELE)"
+   ]
+  },
+  {
+   "id": "SkySport13.de",
+   "nom": "Sky Sport 13",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT 13 FHD (NUR WÄHREND DER LIVE SPIELE)"
+   ]
+  },
+  {
+   "id": "SkySport14.de",
+   "nom": "Sky Sport 14",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT 14 FHD (NUR WÄHREND DER LIVE SPIELE)"
+   ]
+  },
+  {
+   "id": "SkySportNFL.de",
+   "nom": "Sky Sport NFL",
+   "categorie": "Allemagne › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "TemporaTV.de",
+   "nom": "Tempora TV",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TEMPORA"
+   ]
+  },
+  {
+   "id": "TheDesignNetwork.de",
+   "nom": "The Design Network",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "THE DESINE NETWORK TV"
+   ]
+  },
+  {
+   "id": "TierweltLive.de",
+   "nom": "Tierwelt Live",
+   "categorie": "Allemagne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TIERWELT"
+   ]
+  },
+  {
+   "id": "YoungHollywood.de",
+   "nom": "Young Hollywood",
+   "categorie": "Allemagne › Divertissement",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "BRFernsehen.de@Sud",
+   "parent": "BRFernsehen.de",
+   "nom": "BR Fernsehen Süd",
+   "alias": [
+    "BR Süd",
+    "PLAY+ BR SUD RAW"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "BRFernsehen.de@Nord",
+   "parent": "BRFernsehen.de",
+   "nom": "BR Fernsehen Nord",
+   "alias": [
+    "BR Nord",
+    "BRFERSEHENNORD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Koln",
+   "parent": "WDR.de",
+   "nom": "WDR Köln",
+   "alias": [
+    "WDR Fernsehen Köln",
+    "WDR Koeln",
+    "WDR KOLEN HD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Aachen",
+   "parent": "WDR.de",
+   "nom": "WDR Aachen",
+   "alias": [
+    "WDR Fernsehen Aachen"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Bonn",
+   "parent": "WDR.de",
+   "nom": "WDR Bonn",
+   "alias": [
+    "WDR Fernsehen Bonn"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Dortmund",
+   "parent": "WDR.de",
+   "nom": "WDR Dortmund",
+   "alias": [
+    "WDR Fernsehen Dortmund"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Duisburg",
+   "parent": "WDR.de",
+   "nom": "WDR Duisburg",
+   "alias": [
+    "WDR Fernsehen Duisburg"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Essen",
+   "parent": "WDR.de",
+   "nom": "WDR Essen",
+   "alias": [
+    "WDR Fernsehen Essen"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Siegen",
+   "parent": "WDR.de",
+   "nom": "WDR Siegen",
+   "alias": [
+    "WDR Fernsehen Siegen"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Wuppertal",
+   "parent": "WDR.de",
+   "nom": "WDR Wuppertal",
+   "alias": [
+    "WDR Fernsehen Wuppertal"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Bielefeld",
+   "parent": "WDR.de",
+   "nom": "WDR Bielefeld",
+   "alias": [
+    "WDR Fernsehen Bielefeld"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "WDR.de@Munster",
+   "parent": "WDR.de",
+   "nom": "WDR Münster",
+   "alias": [
+    "WDR Fernsehen Münster",
+    "WDR Muenster"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NDR.de@Hamburg",
+   "parent": "NDR.de",
+   "nom": "NDR Hamburg",
+   "alias": [
+    "NDR Fernsehen Hamburg",
+    "NDR Fernsehen HH",
+    "NDR FRENSEHEN HAMBURG",
+    "NDR FS HH"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NDR.de@Niedersachsen",
+   "parent": "NDR.de",
+   "nom": "NDR Niedersachsen",
+   "alias": [
+    "NDR Fernsehen Niedersachsen",
+    "NDR FS NDS",
+    "NDR NDS",
+    "PLAY+ NDR FS NDS RAW",
+    "NDR FS NDS RAW PLAY+"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NDR.de@SchleswigHolstein",
+   "parent": "NDR.de",
+   "nom": "NDR Schleswig-Holstein",
+   "alias": [
+    "NDR Fernsehen Schleswig-Holstein",
+    "NDRFS"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NDR.de@MecklenburgVorpommern",
+   "parent": "NDR.de",
+   "nom": "NDR Mecklenburg-Vorpommern",
+   "alias": [
+    "NDR Fernsehen Mecklenburg-Vorpommern",
+    "NDR Fernsehen MV",
+    "NDR FS MV",
+    "NDR HD MECKLENBURG V.",
+    "NDR MV"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "MDR.de@Sachsen",
+   "parent": "MDR.de",
+   "nom": "MDR Sachsen",
+   "alias": [
+    "MDR Fernsehen Sachsen",
+    "MDR FS SACHSEN"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "MDR.de@SachsenAnhalt",
+   "parent": "MDR.de",
+   "nom": "MDR Sachsen-Anhalt",
+   "alias": [
+    "MDR Fernsehen Sachsen-Anhalt",
+    "MDR FS S-ANHALT",
+    "MDR S-ANHALT"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "MDR.de@Thuringen",
+   "parent": "MDR.de",
+   "nom": "MDR Thüringen",
+   "alias": [
+    "MDR Fernsehen Thüringen",
+    "MDR FS THÜRINGEN",
+    "MDR THOERINGEN",
+    "MDR THUERINGEN"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SWR.de@BW",
+   "parent": "SWR.de",
+   "nom": "SWR BW",
+   "alias": [
+    "SWR Fernsehen BW",
+    "SWR BADEN-W"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SWR.de@RP",
+   "parent": "SWR.de",
+   "nom": "SWR RP",
+   "alias": [
+    "SWR Fernsehen RP"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "rbb.de@Berlin",
+   "parent": "rbb.de",
+   "nom": "rbb Berlin",
+   "alias": [
+    "RBB Berlin",
+    "rbb fernsehen Berlin"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "rbb.de@Brandenburg",
+   "parent": "rbb.de",
+   "nom": "rbb Brandenburg",
+   "alias": [
+    "RBB Brandenburg",
+    "RBB BRANDENBRRG",
+    "RBB FERNSEHEN BRANDEBURG",
+    "RBB FERNSEHEN BRANDENBURG"
+   ],
+   "bouquet": "general"
+  }
+ ]
+}

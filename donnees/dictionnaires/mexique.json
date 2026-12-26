@@ -1,0 +1,3640 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "MX",
+ "nom": "Mexique",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes mexicaines (Televisa, TV Azteca, IFT, Wikipédia)"
+ ],
+ "explication": "Chaînes du Mexique : Televisa, TV Azteca, Imagen, chaînes publiques, câble latino-américain. Une ligne est cherchée ici quand le pays de sa liste est le Mexique (« MX| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "sky",
+   "nom": "Sky Sports"
+  },
+  {
+   "id": "vix",
+   "nom": "ViX"
+  },
+  {
+   "id": "mlb",
+   "nom": "MLB"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "LasEstrellas.mx",
+   "nom": "Las Estrellas",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal de las Estrellas",
+    "Canal 2",
+    "Canal Las Estrellas",
+    "Las Estrellas CDMX",
+    "ESTRELLAS",
+    "Estrellas TV",
+    "C ESTRELLAS",
+    "M+ CANAL ESTRELLAS RAW",
+    "ESTRELLAS 2",
+    "ESTRELLAS NEWS",
+    "LAS ESTRELLAS 2",
+    "LAS ESTRELLAS LATIN AMERICA HD"
+   ]
+  },
+  {
+   "id": "Canal5.mx",
+   "nom": "Canal 5",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AztecaUno.mx",
+   "nom": "Azteca Uno",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Azteca 13",
+    "Azteca 1",
+    "TP AZTECA UNO",
+    "AZUNO",
+    "VO AZTECA UNO B1 MX HD"
+   ]
+  },
+  {
+   "id": "Azteca7.mx",
+   "nom": "Azteca 7",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Aeteca 7",
+    "VO AZTECA 7 MX HD"
+   ]
+  },
+  {
+   "id": "ImagenTV.mx",
+   "nom": "Imagen TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Imagen"
+   ]
+  },
+  {
+   "id": "Canal22.mx",
+   "nom": "Canal 22",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 22 Nacional"
+   ]
+  },
+  {
+   "id": "CanalOnce.mx",
+   "nom": "Canal Once",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Once",
+    "Once Mexico",
+    "Once TV",
+    "TP CANAL ONCE"
+   ]
+  },
+  {
+   "id": "Multimedios.mx",
+   "nom": "Multimedios",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MULTIMEDIOS TV",
+    "MULTIMEDIOS TELEVISIÓN",
+    "Canal 6",
+    "TP MULTIMEDIOS SD",
+    "LATIN MULTIMEDIOS A"
+   ]
+  },
+  {
+   "id": "Telemundo.mx",
+   "nom": "Telemundo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARO EC TELEMUNDO"
+   ]
+  },
+  {
+   "id": "TVC.mx",
+   "nom": "TVC",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MilenioTV.mx",
+   "nom": "Milenio TV",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "Milenio",
+    "Milenio Television"
+   ]
+  },
+  {
+   "id": "ForoTV.mx",
+   "nom": "Foro TV",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "FOROtv",
+    "N+ Foro",
+    "N+Foro",
+    "TV Foro"
+   ]
+  },
+  {
+   "id": "ADN40.mx",
+   "nom": "ADN 40",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "ADN40"
+   ]
+  },
+  {
+   "id": "Teleformula.mx",
+   "nom": "Teleformula",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "Telefórmula",
+    "FORMULA NOTICIAS"
+   ]
+  },
+  {
+   "id": "CanalJudicial.mx",
+   "nom": "Canal Judicial",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "Justicia TV",
+    "JUSTICIA"
+   ]
+  },
+  {
+   "id": "TUDN.mx",
+   "nom": "TUDN",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TDN",
+    "TUDNMEXICO",
+    "TUDN #2",
+    "TUDNZONAFUTBOL",
+    "VIX+ TUDN"
+   ]
+  },
+  {
+   "id": "ESPN.mx",
+   "nom": "ESPN",
+   "categorie": "Mexique › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN Mexico"
+   ]
+  },
+  {
+   "id": "ESPN2.mx",
+   "nom": "ESPN 2",
+   "categorie": "Mexique › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN2",
+    "ESPN 2 MEXICO"
+   ]
+  },
+  {
+   "id": "ESPN3.mx",
+   "nom": "ESPN 3",
+   "categorie": "Mexique › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN3",
+    "ESPN 3 MEXICO"
+   ]
+  },
+  {
+   "id": "FoxSports.mx",
+   "nom": "Fox Sports",
+   "categorie": "Mexique › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports 1",
+    "Fox Sports Mexico",
+    "FOX SPORTS 1 MEXICO",
+    "TV FOX SPORTS RAW",
+    "VO FOX SPORTS 1 MX HD"
+   ]
+  },
+  {
+   "id": "FoxSports2.mx",
+   "nom": "Fox Sports 2",
+   "categorie": "Mexique › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "VO FOX SPORTS 2 MX HD"
+   ]
+  },
+  {
+   "id": "FoxSports3.mx",
+   "nom": "Fox Sports 3",
+   "categorie": "Mexique › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "VO FOX SPORTS 3 MX HD"
+   ]
+  },
+  {
+   "id": "FoxSportsPremium.mx",
+   "nom": "Fox Sports Premium",
+   "categorie": "Mexique › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "TVCDeportes.mx",
+   "nom": "TVC Deportes",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TVCD",
+    "Deprotes TVC"
+   ]
+  },
+  {
+   "id": "DePelicula.mx",
+   "nom": "DePelícula",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DePelicula",
+    "dp_De_Pelicula",
+    "CLARO CO DE PELICULA",
+    "D Pelicula",
+    "LA DE PELICULA"
+   ]
+  },
+  {
+   "id": "DePeliculaPlus.mx",
+   "nom": "DePelícula Plus",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DePelicula Plus",
+    "DP_DE_PELICULA PLUS",
+    "MEXICO L DE PELICULA PLUS"
+   ]
+  },
+  {
+   "id": "Golden.mx",
+   "nom": "Golden",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoldenPlus.mx",
+   "nom": "Golden Plus",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoldenEdge.mx",
+   "nom": "Golden Edge",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinecanal.mx",
+   "nom": "Cinecanal",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Unicable.mx",
+   "nom": "Unicable",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Canal U",
+    "CANAL U (UNICABLE)",
+    "U TV",
+    "MEXICO L UNICABLE",
+    "IZ U HD",
+    "VIP U HD",
+    "MXC U HD"
+   ]
+  },
+  {
+   "id": "TNT.mx",
+   "nom": "TNT",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTSeries.mx",
+   "nom": "TNT Series",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Space.mx",
+   "nom": "Space",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SPACE 210"
+   ]
+  },
+  {
+   "id": "StarChannel.mx",
+   "nom": "Star Channel",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Star",
+    "CLARO STAR HD",
+    "CLARO EC STAR CHANNEL",
+    "STAR CHANNEL (SOUTH)",
+    "URY STAR CHANNEL SOUTH"
+   ]
+  },
+  {
+   "id": "AXN.mx",
+   "nom": "AXN",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AXN 199"
+   ]
+  },
+  {
+   "id": "Sony.mx",
+   "nom": "Sony",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sony Channel"
+   ]
+  },
+  {
+   "id": "StudioUniversal.mx",
+   "nom": "Studio Universal",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.mx",
+   "nom": "AMC",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AMC 199"
+   ]
+  },
+  {
+   "id": "Lifetime.mx",
+   "nom": "Lifetime",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.mx",
+   "nom": "TCM",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FX.mx",
+   "nom": "FX",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MXC FX",
+    "DSH FX",
+    "FX LAT",
+    "CLARO FX HD",
+    "ARGENTINA FX HD",
+    "CHL FX HD",
+    "GTD FX",
+    "CLARO CO FX",
+    "URUGUAY FX AM ERICA COLOMBIA",
+    "URY FX AM ERICA COLOMBIA",
+    "FX AMERICA COLOMBIA",
+    "CLARO EC FX"
+   ]
+  },
+  {
+   "id": "DistritoComedia.mx",
+   "nom": "Distrito Comedia",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AztecaCorazon.mx",
+   "nom": "Azteca Corazón",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Azteca Corazon",
+    "AZ Corazon",
+    "CLARO CO AZ CORAZON CHANNEL",
+    "AZCORAZON",
+    "VFAZCORAZA3N",
+    "VO AZ CORAZON MX HD"
+   ]
+  },
+  {
+   "id": "Tlnovelas.mx",
+   "nom": "Tlnovelas",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TL Novelas"
+   ]
+  },
+  {
+   "id": "MasChic.mx",
+   "nom": "Más Chic",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Mas Chic"
+   ]
+  },
+  {
+   "id": "FilmandArts.mx",
+   "nom": "Film&Arts",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Film & Arts",
+    "FilmArts",
+    "CHL FILM & ARTS HD",
+    "ARTS",
+    "Films & Arts"
+   ]
+  },
+  {
+   "id": "HBOMundi.mx",
+   "nom": "HBO Mundi",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "DiscoveryKids.mx",
+   "nom": "Discovery Kids",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tooncast.mx",
+   "nom": "Tooncast",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.mx",
+   "nom": "Cartoon Network",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.mx",
+   "nom": "Cartoonito",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CARTOONITO MEXICO"
+   ]
+  },
+  {
+   "id": "Nickelodeon.mx",
+   "nom": "Nickelodeon",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick"
+   ]
+  },
+  {
+   "id": "NickJr.mx",
+   "nom": "Nick Jr.",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr"
+   ]
+  },
+  {
+   "id": "TeenNick.mx",
+   "nom": "TeenNick",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Teen Nick"
+   ]
+  },
+  {
+   "id": "DisneyChannel.mx",
+   "nom": "Disney Channel",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.mx",
+   "nom": "Disney Junior",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "BabyTV.mx",
+   "nom": "Baby TV",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "DiscoveryTheater.mx",
+   "nom": "Discovery Theater",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.mx",
+   "nom": "Discovery World",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryTurbo.mx",
+   "nom": "Discovery Turbo",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHomeandHealth.mx",
+   "nom": "Discovery Home & Health",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Discovery H&H",
+    "Home and Health"
+   ]
+  },
+  {
+   "id": "FoodNetwork.mx",
+   "nom": "Food Network",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElGourmet.mx",
+   "nom": "El Gourmet",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Gourment"
+   ]
+  },
+  {
+   "id": "EEntertainment.mx",
+   "nom": "E! Entertainment",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "MXC E!",
+    "DSH E!",
+    "CLARO EC E!"
+   ]
+  },
+  {
+   "id": "ComedyCentral.mx",
+   "nom": "Comedy Central",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HolaTV.mx",
+   "nom": "Holá! TV",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Hola TV",
+    "Holá!"
+   ]
+  },
+  {
+   "id": "TLC.mx",
+   "nom": "TLC",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Discovery TLC"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.mx",
+   "nom": "Discovery Channel",
+   "categorie": "Mexique › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "Discovery The",
+    "DSHDISCOVERYTHE"
+   ]
+  },
+  {
+   "id": "History.mx",
+   "nom": "History",
+   "categorie": "Mexique › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.mx",
+   "nom": "Animal Planet",
+   "categorie": "Mexique › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoWild.mx",
+   "nom": "Nat Geo Wild",
+   "categorie": "Mexique › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bandamax.mx",
+   "nom": "Bandamax",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telehit.mx",
+   "nom": "Telehit",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelehitMusica.mx",
+   "nom": "Telehit Música",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Telehit Musica"
+   ]
+  },
+  {
+   "id": "Ritmoson.mx",
+   "nom": "Ritmoson",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Teleritmo"
+   ]
+  },
+  {
+   "id": "MTV.mx",
+   "nom": "MTV",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AztecaMundo.mx",
+   "nom": "Azteca Mundo",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "VO AZ MUNDO MX HD",
+    "MXC AZ MUNDO",
+    "AZMUNDO",
+    "MUNDO"
+   ]
+  },
+  {
+   "id": "AztecaClick.mx",
+   "nom": "Azteca Click",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Azteca Clic",
+    "AZTECA CLIC B1",
+    "AZCLIC",
+    "VO AZ CLICK B1 MX HD",
+    "DSH AZ CLIC",
+    "AZCLICK",
+    "CLARO CO AZCLIC"
+   ]
+  },
+  {
+   "id": "GarageTV.mx",
+   "nom": "Garage TV",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "MultimediosMonterrey.mx",
+   "nom": "Multimedios Monterrey",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Multimedios MTY",
+    "Canal 6 Monterrey"
+   ]
+  },
+  {
+   "id": "MultimediosPlus.mx",
+   "nom": "Multimedios Plus",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mexiquense.mx",
+   "nom": "Mexiquense",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Televisión Mexiquense"
+   ]
+  },
+  {
+   "id": "ESPNExtra.mx",
+   "nom": "ESPN Extra",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "espn",
+   "alias": [
+    "PY CLARO ESPN EXTRA",
+    "CLARO ESPN EXTRA",
+    "Espn Extra SD CL"
+   ]
+  },
+  {
+   "id": "HBOFamily.mx",
+   "nom": "HBO Family",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOPlus.mx",
+   "nom": "HBO Plus",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOPop.mx",
+   "nom": "HBO Pop",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOSignature.mx",
+   "nom": "HBO Signature",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "History2.mx",
+   "nom": "History 2",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "DSH H2",
+    "H2",
+    "MXC H2"
+   ]
+  },
+  {
+   "id": "ISat.mx",
+   "nom": "I.Sat",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "I Sat",
+    "ISat"
+   ]
+  },
+  {
+   "id": "truTV.mx",
+   "nom": "truTV",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Tru TV"
+   ]
+  },
+  {
+   "id": "FXM.mx",
+   "nom": "FXM",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "FX LAT 2"
+   ]
+  },
+  {
+   "id": "Wobi.mx",
+   "nom": "Wobi",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "DreamWorks.mx",
+   "nom": "DreamWorks",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Dream Works"
+   ]
+  },
+  {
+   "id": "NationalGeographic.mx",
+   "nom": "National Geographic",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NATIONAL GEOGRAPHIC 199",
+    "NATIONAL GEOGRAPHIC CULTURAL"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.mx",
+   "nom": "Discovery Science",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Sci"
+   ]
+  },
+  {
+   "id": "EWTN.mx",
+   "nom": "EWTN",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "CLARO EC EWTN"
+   ]
+  },
+  {
+   "id": "HBO.mx",
+   "nom": "HBO",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.mx",
+   "nom": "HBO 2",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.mx",
+   "nom": "HBO 3",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.mx",
+   "nom": "Cinemax",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.mx",
+   "nom": "Cinemax 2",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXNBlack.mx",
+   "nom": "AXN Black",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.mx",
+   "nom": "AXN White",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.mx",
+   "nom": "AXN Spin",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.mx",
+   "nom": "Epic Drama",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.mx",
+   "nom": "FilmBox",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.mx",
+   "nom": "FilmBox Premium",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.mx",
+   "nom": "FilmBox Extra",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.mx",
+   "nom": "FilmBox Family",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.mx",
+   "nom": "FilmBox Action",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.mx",
+   "nom": "FilmBox Stars",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.mx",
+   "nom": "Viasat History",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.mx",
+   "nom": "Viasat Explore",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.mx",
+   "nom": "Viasat Nature",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.mx",
+   "nom": "Investigation Discovery",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "IZ ID HD",
+    "VIP ID HD",
+    "MXC ID HD",
+    "ID",
+    "CLARO EC ID"
+   ]
+  },
+  {
+   "id": "BBCEarth.mx",
+   "nom": "BBC Earth",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.mx",
+   "nom": "Travel Channel",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.mx",
+   "nom": "24Kitchen",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.mx",
+   "nom": "Da Vinci",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.mx",
+   "nom": "Fishing & Hunting",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.mx",
+   "nom": "Auto Motor Sport",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.mx",
+   "nom": "Golf Channel",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.mx",
+   "nom": "Eurosport 1",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.mx",
+   "nom": "Eurosport 2",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Boomerang.mx",
+   "nom": "Boomerang",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nicktoons.mx",
+   "nom": "Nicktoons",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.mx",
+   "nom": "Minimax",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.mx",
+   "nom": "JimJam",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "CBSReality.mx",
+   "nom": "CBS Reality",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nu9ve.mx",
+   "nom": "Nu9ve",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nueve",
+    "Canal 9",
+    "Nue9ve",
+    "Canal Nueve",
+    "Nu9ve TV",
+    "El Nu9ve",
+    "Gala TV",
+    "Canal 9 NUE 9 EV",
+    "NU 9 VE OPC1",
+    "VIP NU9VE HD PACHUCA",
+    "NU 9 VE 2"
+   ]
+  },
+  {
+   "id": "OnceNinasyNinos.mx",
+   "nom": "Once Niñas y Niños",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Once Ninas y Ninos",
+    "Once Niños"
+   ]
+  },
+  {
+   "id": "AprendePlus.mx",
+   "nom": "Aprende+",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Aprende Mas",
+    "Ingenio TV",
+    "prende +"
+   ]
+  },
+  {
+   "id": "Canal6Plus.mx",
+   "nom": "Canal 6 Plus",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 6+",
+    "Canal 6+ Monterrey"
+   ]
+  },
+  {
+   "id": "QuieroTV.mx",
+   "nom": "Quiero TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NuestroCine.mx",
+   "nom": "Nuestro Cine",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MX Nuestro Cine",
+    "Nuestro Cine TV"
+   ]
+  },
+  {
+   "id": "UniversalChannel.mx",
+   "nom": "Universal Channel",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Universal TV",
+    "UNIVERSAL",
+    "CLARO UNIVERSAL HD",
+    "ARGENTINA UNIVERSAL HD",
+    "CLARO EC UNIVERSAL",
+    "CLARO CO UNIVERSAL",
+    "UNIVERSAL CHILE",
+    "URUGUAY UNIVERSAL CHILE",
+    "URY UNIVERSAL CHILE"
+   ]
+  },
+  {
+   "id": "UniversalPremiere.mx",
+   "nom": "Universal Premiere",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniversalCinema.mx",
+   "nom": "Universal Cinema",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniversalReality.mx",
+   "nom": "Universal Reality",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniversalCrime.mx",
+   "nom": "Universal Crime",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMovies.mx",
+   "nom": "Sony Movies",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CLARO SONY MOVIES"
+   ]
+  },
+  {
+   "id": "TNTNovelas.mx",
+   "nom": "TNT Novelas",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CO TNT NOVELAS CHANNEL"
+   ]
+  },
+  {
+   "id": "ParamountChannel.mx",
+   "nom": "Paramount Channel",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Paramount",
+    "PARAMOUNT 199"
+   ]
+  },
+  {
+   "id": "WarnerChannel.mx",
+   "nom": "Warner Channel",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Warner"
+   ]
+  },
+  {
+   "id": "AdultSwim.mx",
+   "nom": "Adult Swim",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.mx",
+   "nom": "HGTV",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Home & Garden TV",
+    "Home and Garden TV",
+    "Discovery Home and Garden"
+   ]
+  },
+  {
+   "id": "MTV00s.mx",
+   "nom": "MTV 00s",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MTV 00"
+   ]
+  },
+  {
+   "id": "Syfy.mx",
+   "nom": "Syfy",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AandE.mx",
+   "nom": "A&E",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MXC A&E",
+    "DSH A&E",
+    "CINE SD A&E",
+    "CINE Y SERIE A&E",
+    "A AND E",
+    "CLARO EC A&E"
+   ]
+  },
+  {
+   "id": "PXSports.mx",
+   "nom": "PX Sports",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AYMSports.mx",
+   "nom": "AYM Sports",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "AYM Sport",
+    "AYM Sports TV",
+    "AYM",
+    "VO AYM SPORTS MX HD"
+   ]
+  },
+  {
+   "id": "GoldenPremier.mx",
+   "nom": "Golden Premier",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMas.mx",
+   "nom": "TVMÁS",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV TV Más",
+    "TVMás Xalapa"
+   ]
+  },
+  {
+   "id": "BitMe.mx",
+   "nom": "BitMe",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoldenMultiplex.mx",
+   "nom": "Golden Multiplex",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Golden MPX"
+   ]
+  },
+  {
+   "id": "NPlusGuadalajara.mx",
+   "nom": "N+ Guadalajara",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "N+ GLD"
+   ]
+  },
+  {
+   "id": "TuClio.mx",
+   "nom": "Tu Clío",
+   "categorie": "Mexique › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevisaGuadalajara.mx",
+   "nom": "Canal 4 Guadalajara",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Televisa Guadalajara",
+    "Canal 4 GDL",
+    "Canal 4 de GDL"
+   ]
+  },
+  {
+   "id": "TelevisaMonterrey.mx",
+   "nom": "Canal 4 Monterrey",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Televisa Monterrey",
+    "Canal 4 Televisa MTY",
+    "Televisa MTY",
+    "Televisa Monterrey 4",
+    "Televisa Monterey",
+    "Canal 4 Televisa MYT"
+   ]
+  },
+  {
+   "id": "NPlusMedia.mx",
+   "nom": "N+ Media",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelehitMusicaPlus.mx",
+   "nom": "Telehit Música Plus",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Multipremier.mx",
+   "nom": "Multipremier",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVSTV.mx",
+   "nom": "MVS TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "52MX",
+    "DSH MVS"
+   ]
+  },
+  {
+   "id": "CanalCatorce.mx",
+   "nom": "Canal Catorce",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 14"
+   ]
+  },
+  {
+   "id": "CanalDelCongreso.mx",
+   "nom": "Canal del Congreso",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "Congreso"
+   ]
+  },
+  {
+   "id": "TVUNAM.mx",
+   "nom": "TV UNAM",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "MariaVision.mx",
+   "nom": "María Visión",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "MARIAVISIONCAPILLA"
+   ]
+  },
+  {
+   "id": "Capital21.mx",
+   "nom": "Capital 21",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUAT.mx",
+   "nom": "TV UAT",
+   "categorie": "Mexique › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "UAT"
+   ]
+  },
+  {
+   "id": "HeraldoTV.mx",
+   "nom": "Heraldo TV",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "Heraldo"
+   ]
+  },
+  {
+   "id": "XHIJ.mx",
+   "nom": "Canal 44 Juárez",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "44 XHIJ TV Juárez",
+    "Canal 44 Ciudad Juárez"
+   ]
+  },
+  {
+   "id": "CongresoDiputados.mx",
+   "nom": "Canal del Congreso Diputados",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CongresoSenado.mx",
+   "nom": "Canal del Congreso Senado",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "XEWT.mx",
+   "nom": "Canal 12 Tijuana",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 12 de Tijuana",
+    "Televisa Tijuana"
+   ]
+  },
+  {
+   "id": "XHBC.mx",
+   "nom": "Canal 4 Mexicali",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "4 de Mexicali",
+    "Televisa Mexicali"
+   ]
+  },
+  {
+   "id": "XHP.mx",
+   "nom": "Televisa Puebla",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Televisa Ciudad Puebla",
+    "TELEVISA PUEBLO"
+   ]
+  },
+  {
+   "id": "XHSLT.mx",
+   "nom": "NU9VE San Luis Potosí",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nueve San Luis Potosí"
+   ]
+  },
+  {
+   "id": "XHTOB.mx",
+   "nom": "NU9VE Laguna",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Televisa Laguna"
+   ]
+  },
+  {
+   "id": "XHCUM.mx",
+   "nom": "NU9VE Morelos",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Televisa Morelos"
+   ]
+  },
+  {
+   "id": "XHL.mx",
+   "nom": "Bajío TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 11 de León"
+   ]
+  },
+  {
+   "id": "XHCNL.mx",
+   "nom": "Canal 8 Monterrey",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 8 Televisa MTY",
+    "Teleactiva"
+   ]
+  },
+  {
+   "id": "XHBR.mx",
+   "nom": "Canal 4 Nuevo Laredo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 4 Televisa Nuevo Laredo"
+   ]
+  },
+  {
+   "id": "XHTPZ.mx",
+   "nom": "Televisa del Golfo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHAB.mx",
+   "nom": "Vallevisión",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHFM.mx",
+   "nom": "Tele Ver",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MultimediosTampico.mx",
+   "nom": "Multimedios Tampico",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 6 (ALTAMIRA)",
+    "CANAL 6 (TAMPICO)",
+    "MULTIMEDIOS TAMPICO (ALTAMIRA)",
+    "MULTIMEDIOS TAMPICO (VICTORIA)"
+   ]
+  },
+  {
+   "id": "MultimediosLaguna.mx",
+   "nom": "Multimedios Laguna",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Multimedios Torreón",
+    "MULTIMEDIOS TORREON (SALTILLO)"
+   ]
+  },
+  {
+   "id": "MultimediosCDMX.mx",
+   "nom": "Multimedios CDMX",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 6 CDMX",
+    "CANAL 6 (CHIMALHUACAN)",
+    "CANAL 6 (ECATEPEC)",
+    "CANAL 6 (IXTAPALUCA)",
+    "CANAL 6 (MELCHOR OCAMPO)",
+    "CANAL 6 (METRO)"
+   ]
+  },
+  {
+   "id": "MultimediosGuadalajara.mx",
+   "nom": "Multimedios Guadalajara",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Multimedios GDL",
+    "Canal Multimedios Guadalajara",
+    "CANAL 6 (ZAPOPAN)"
+   ]
+  },
+  {
+   "id": "MultimediosPuebla.mx",
+   "nom": "Multimedios Puebla",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MultimediosVictoria.mx",
+   "nom": "Multimedios Ciudad Victoria",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 6 (VICTORIA)"
+   ]
+  },
+  {
+   "id": "MultimediosMatamoros.mx",
+   "nom": "Multimedios Matamoros-Reynosa",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 6 (MATAMOROS)",
+    "CANAL 6 (REYNOSA)"
+   ]
+  },
+  {
+   "id": "MultimediosNuevoLaredo.mx",
+   "nom": "Multimedios Nuevo Laredo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 6 (NUEVO LAREDO)"
+   ]
+  },
+  {
+   "id": "XHPNW.mx",
+   "nom": "Super Channel 12",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySports16.mx",
+   "nom": "Sky Sports 16",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports21.mx",
+   "nom": "Sky Sports 21",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports24.mx",
+   "nom": "Sky Sports 24",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports80.mx",
+   "nom": "Sky Sports 80",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports81.mx",
+   "nom": "Sky Sports 81",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports82.mx",
+   "nom": "Sky Sports 82",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports83.mx",
+   "nom": "Sky Sports 83",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports84.mx",
+   "nom": "Sky Sports 84",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports85.mx",
+   "nom": "Sky Sports 85",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports86.mx",
+   "nom": "Sky Sports 86",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySports87.mx",
+   "nom": "Sky Sports 87",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "MLBExtraInnings1.mx",
+   "nom": "MLB Extra Innings 1",
+   "categorie": "Mexique › Sport",
+   "bouquet": "mlb",
+   "alias": [
+    "MLB EI 1"
+   ]
+  },
+  {
+   "id": "MLBExtraInnings2.mx",
+   "nom": "MLB Extra Innings 2",
+   "categorie": "Mexique › Sport",
+   "bouquet": "mlb",
+   "alias": [
+    "MLB EI 2"
+   ]
+  },
+  {
+   "id": "MLBExtraInnings3.mx",
+   "nom": "MLB Extra Innings 3",
+   "categorie": "Mexique › Sport",
+   "bouquet": "mlb",
+   "alias": [
+    "MLB EI 3"
+   ]
+  },
+  {
+   "id": "MLBExtraInnings4.mx",
+   "nom": "MLB Extra Innings 4",
+   "categorie": "Mexique › Sport",
+   "bouquet": "mlb",
+   "alias": [
+    "MLB EI 4"
+   ]
+  },
+  {
+   "id": "MLBExtraInnings5.mx",
+   "nom": "MLB Extra Innings 5",
+   "categorie": "Mexique › Sport",
+   "bouquet": "mlb",
+   "alias": [
+    "MLB EI 5"
+   ]
+  },
+  {
+   "id": "MLBExtraInnings6.mx",
+   "nom": "MLB Extra Innings 6",
+   "categorie": "Mexique › Sport",
+   "bouquet": "mlb",
+   "alias": [
+    "MLB EI 6"
+   ]
+  },
+  {
+   "id": "MLBExtraInnings7.mx",
+   "nom": "MLB Extra Innings 7",
+   "categorie": "Mexique › Sport",
+   "bouquet": "mlb",
+   "alias": [
+    "MLB EI 7"
+   ]
+  },
+  {
+   "id": "MLBExtraInnings8.mx",
+   "nom": "MLB Extra Innings 8",
+   "categorie": "Mexique › Sport",
+   "bouquet": "mlb",
+   "alias": [
+    "MLB EI 8"
+   ]
+  },
+  {
+   "id": "AYMSports2.mx",
+   "nom": "AYM Sports 2",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AYMSports3.mx",
+   "nom": "AYM Sports 3",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AYMSports4.mx",
+   "nom": "AYM Sports 4",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AYMSports5.mx",
+   "nom": "AYM Sports 5",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AYMSports6.mx",
+   "nom": "AYM Sports 6",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTQ.mx",
+   "nom": "RTQ",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTQ (Radio Televisión Querétaro)",
+    "RTQ Querétaro",
+    "RTQ (Querétaro) TV"
+   ]
+  },
+  {
+   "id": "CORTV.mx",
+   "nom": "CORTV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SUMATV.mx",
+   "nom": "SUMA TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Suma TV UAEH"
+   ]
+  },
+  {
+   "id": "TVUAQ.mx",
+   "nom": "TV UAQ",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Universidad Autónoma de Querétaro"
+   ]
+  },
+  {
+   "id": "Canal44UDG.mx",
+   "nom": "Canal 44 UdeG",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Universidad de Guadalajara (UDG)"
+   ]
+  },
+  {
+   "id": "XHUJAT.mx",
+   "nom": "TV UJAT",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Universidad Juárez Autónoma de Tabasco XHUJAT"
+   ]
+  },
+  {
+   "id": "SummaSaberes.mx",
+   "nom": "Canal 15 Summa Saberes",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 15 ILCE Summa Sabres",
+    "Canal 15 ILCE Summa"
+   ]
+  },
+  {
+   "id": "XHZHZ.mx",
+   "nom": "Canal 24 SIZART",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 24 SIZART (XHZHZ)"
+   ]
+  },
+  {
+   "id": "XHZAC.mx",
+   "nom": "B15 Televisión",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "15 TV (XHZAC)"
+   ]
+  },
+  {
+   "id": "HidalgoTV.mx",
+   "nom": "Radio y Televisión de Hidalgo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Radio y TV de Hidalgo"
+   ]
+  },
+  {
+   "id": "TRC.mx",
+   "nom": "Televisión y Radio de Campeche",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRC Televisión Campechana",
+    "TRC"
+   ]
+  },
+  {
+   "id": "TVMorelos.mx",
+   "nom": "TV Morelos",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TlaxcalaTV.mx",
+   "nom": "Tlaxcala TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VAPlus.mx",
+   "nom": "VA+",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 26 VA+",
+    "Canal 26 Aguascalientes"
+   ]
+  },
+  {
+   "id": "Canal28NL.mx",
+   "nom": "Canal 28 Nuevo León",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 28 (MONTERREY)"
+   ]
+  },
+  {
+   "id": "XHILA.mx",
+   "nom": "Canal 66 Mexicali",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "66 XHILA TV",
+    "Mexicali Canal 66",
+    "Canal 66 XHILA TV",
+    "Canal 66"
+   ]
+  },
+  {
+   "id": "Telemax.mx",
+   "nom": "Telemax",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telemax Hermosillo",
+    "TLX Telemax"
+   ]
+  },
+  {
+   "id": "Canal44Chihuahua.mx",
+   "nom": "Canal 44 Chihuahua",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHCEP.mx",
+   "nom": "Expresa TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Expresa TV (XHCEP)"
+   ]
+  },
+  {
+   "id": "Canal10Cancun.mx",
+   "nom": "Canal 10 Cancún",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMarLaPaz.mx",
+   "nom": "TV Mar La Paz",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal TV Mar La Paz"
+   ]
+  },
+  {
+   "id": "SIPSETV.mx",
+   "nom": "SIPSE TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal SIPSE TV",
+    "CANAL SIPSE TV (MERIDA)"
+   ]
+  },
+  {
+   "id": "TVCUN.mx",
+   "nom": "SIPSE TVCUN",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal SIPSE TVCUN"
+   ]
+  },
+  {
+   "id": "AMas.mx",
+   "nom": "a más+",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "A+ 7.2",
+    "A Mas+ TV",
+    "A+ 4K",
+    "A+"
+   ]
+  },
+  {
+   "id": "AztecaInternacional.mx",
+   "nom": "Azteca Internacional",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Azteca Int.",
+    "AZTECA UNO INTERNACIONAL"
+   ]
+  },
+  {
+   "id": "CanalOnceInternacional.mx",
+   "nom": "Canal Once Internacional",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal Once Int.",
+    "Canal Once Intnl"
+   ]
+  },
+  {
+   "id": "TV4Uno.mx",
+   "nom": "TV4 4.1",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 4.1",
+    "Canal TV Cuatro 4.1"
+   ]
+  },
+  {
+   "id": "TV4Dos.mx",
+   "nom": "TV4 4.2",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 4.2",
+    "Canal TV Cuatro 4.2"
+   ]
+  },
+  {
+   "id": "ElFinancieroBloomberg.mx",
+   "nom": "El Financiero Bloomberg TV",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "El Financiero Bloomberg",
+    "El Financiero"
+   ]
+  },
+  {
+   "id": "AztecaDeportesNetwork.mx",
+   "nom": "Azteca Deportes Network",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TV Azteca Deportes",
+    "Azteca Deportes",
+    "AZTECA DEPORTES PREMIUM",
+    "70WAZTECADEPORTESSTARONE"
+   ]
+  },
+  {
+   "id": "JaliscoTV.mx",
+   "nom": "Jalisco TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNRTV.mx",
+   "nom": "CNR Televisión",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CNR TV"
+   ]
+  },
+  {
+   "id": "TVOOrizaba.mx",
+   "nom": "TVO Orizaba",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHS.mx",
+   "nom": "Canal 23 Ensenada",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 23 de Ensenada"
+   ]
+  },
+  {
+   "id": "XHBJ.mx",
+   "nom": "PSN Canal 45 Tijuana",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 45 TV Tijuana"
+   ]
+  },
+  {
+   "id": "XHDTV.mx",
+   "nom": "XHDTV-TDT",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal XHDTV"
+   ]
+  },
+  {
+   "id": "XHNSS.mx",
+   "nom": "Más TV Nogales",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 8 Nogales"
+   ]
+  },
+  {
+   "id": "Canal10Chiapas.mx",
+   "nom": "Canal 10 Chiapas",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICOM.mx",
+   "nom": "SICOM Televisión",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal SICOM"
+   ]
+  },
+  {
+   "id": "SICOM262.mx",
+   "nom": "SICOM 26.2",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SET Televisión Canal 26.2"
+   ]
+  },
+  {
+   "id": "TVPCuliacan.mx",
+   "nom": "TVP Culiacán",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPObregon.mx",
+   "nom": "TVP Obregón",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHNQR.mx",
+   "nom": "Canal 4 SQCS Cancún",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 4 (CANCUN)"
+   ]
+  },
+  {
+   "id": "XHLQR.mx",
+   "nom": "Canal 4 SQCS Chetumal",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 4 (CHETUMAL)"
+   ]
+  },
+  {
+   "id": "XHTAM.mx",
+   "nom": "Las Estrellas Reynosa-Matamoros",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RCG1.mx",
+   "nom": "RCG 1",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCG",
+    "RCG La Nueva Televisión"
+   ]
+  },
+  {
+   "id": "RCG2.mx",
+   "nom": "RCG 2",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RCG3.mx",
+   "nom": "RCG 3",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniversalComedy.mx",
+   "nom": "Universal Comedy",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HiSports.mx",
+   "nom": "Hi! Sports TV",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Hi Sports"
+   ]
+  },
+  {
+   "id": "UnoTV.mx",
+   "nom": "Uno TV",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "VideoRola.mx",
+   "nom": "Video Rola",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general",
+   "alias": [
+    "LATIN VIDEO ROLA",
+    "AT&T VIDEO ROLA RAW",
+    "LATIN VIDEO ROLA S",
+    "LATIN VIDEOROLA A",
+    "VIDEO ROLA MX FHD (S)"
+   ]
+  },
+  {
+   "id": "XHTMCA.mx",
+   "nom": "Canal 13 Campeche",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHTMQR.mx",
+   "nom": "Canal 13 Cancún",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHTMCH.mx",
+   "nom": "Canal 13 Chetumal",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHCVP.mx",
+   "nom": "Canal 13 Coatzacoalcos",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHTMYC.mx",
+   "nom": "Canal 13 Mérida",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHBO.mx",
+   "nom": "Canal 13 Oaxaca",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XHTVL.mx",
+   "nom": "Canal 13 Villahermosa",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XEDK.mx",
+   "nom": "Canal 13 Guadalajara",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 13 (ZAPOPAN)"
+   ]
+  },
+  {
+   "id": "Canal28Chihuahua.mx",
+   "nom": "Canal 28 Chihuahua",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 28 STC"
+   ]
+  },
+  {
+   "id": "TVMarVallarta.mx",
+   "nom": "TV Mar Puerto Vallarta",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalMediaTV.mx",
+   "nom": "GlobalMedia TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTRTV.mx",
+   "nom": "NTR TV Zacatecas",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTRTV"
+   ]
+  },
+  {
+   "id": "XHAS.mx",
+   "nom": "Canal 33 Tijuana",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTTabasco.mx",
+   "nom": "Televisión Tabasqueña",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVT (TABASQUENA)"
+   ]
+  },
+  {
+   "id": "SkySportsMexico.mx",
+   "nom": "Sky Sports México",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport",
+    "Sky Sports"
+   ]
+  },
+  {
+   "id": "FoxOne.mx",
+   "nom": "FOX One",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Afizzionados.mx",
+   "nom": "Afizzionados",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExaTV.mx",
+   "nom": "Exa TV",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general",
+   "alias": [
+    "70WEXATVSTARONE"
+   ]
+  },
+  {
+   "id": "ClubMTV.mx",
+   "nom": "Club MTV",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MTV CLUB"
+   ]
+  },
+  {
+   "id": "Enlace13.mx",
+   "nom": "Enlace 13",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Enlace 13 Saltillo"
+   ]
+  },
+  {
+   "id": "TeleSaltillo.mx",
+   "nom": "Tele Saltillo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlcanceTV.mx",
+   "nom": "Alcance TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal21Chignahuapan.mx",
+   "nom": "Canal 21 Chignahuapan",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUG.mx",
+   "nom": "TV UG",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV UG Guanajuato"
+   ]
+  },
+  {
+   "id": "FixAndFoxi.mx",
+   "nom": "Fix & Foxi TV",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Fix and Foxi",
+    "FIX AND FOXI TV UHD"
+   ]
+  },
+  {
+   "id": "RTGuerrero.mx",
+   "nom": "Radio y Televisión de Guerrero",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportsMexico1.mx",
+   "nom": "Sky Sports 1 México",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "DePeliculaClasico.mx",
+   "nom": "Película Clásico",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Pelicula Classico",
+    "USA LATIN PELICULA CLASICO",
+    "LATIN DE PELICULA CLASICO F"
+   ]
+  },
+  {
+   "id": "AzCinema.mx",
+   "nom": "Azteca Cinema",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV Azteca Cinema",
+    "DSH AZ CINEMA",
+    "AZCINEMA"
+   ]
+  },
+  {
+   "id": "CVShopping.mx",
+   "nom": "CV Shopping",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoldenPremier2.mx",
+   "nom": "Golden Premier 2",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Golden Premier 2Hr"
+   ]
+  },
+  {
+   "id": "TELE4Ojocaliente.mx",
+   "nom": "TELE 4 Ojocaliente",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal21Jalisco.mx",
+   "nom": "Canal 21 Jalisco",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VibraTV.mx",
+   "nom": "Vibra TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIBRA"
+   ]
+  },
+  {
+   "id": "ITVDeportes.mx",
+   "nom": "ITV Deportes",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyOne.mx",
+   "nom": "Sky One",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mayavision.mx",
+   "nom": "Mayavision",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UltraTVPuebla.mx",
+   "nom": "Ultra TV Puebla",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleplaySureste.mx",
+   "nom": "Teleplay Sureste",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal10TV.mx",
+   "nom": "Canal 10 TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal6Tecpan.mx",
+   "nom": "Canal 6 Tecpan",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NuestraVision.mx",
+   "nom": "NuestraVision",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySports1.mx",
+   "nom": "Sky Sports 1",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport 1"
+   ]
+  },
+  {
+   "id": "Cablesenal.mx",
+   "nom": "Cablesenal",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cablesenal (Tlaxcala)",
+    "Cablesenal (Tijuana)",
+    "Cablesenal (Parral)",
+    "Cablesenal (Mexicali)",
+    "Cablesenal (Ensenada)",
+    "Cablesenal (Cuernavaca)",
+    "Cablesenal (Coatzacoalcos)",
+    "Cablesenal (Ciudad Juarez)",
+    "Cablesenal (Chilpancingo)",
+    "Cablesenal (Chetumal)",
+    "Cablesenal (Campeche)",
+    "CableSenal (Merida)",
+    "Cable senal (Cancun)"
+   ]
+  },
+  {
+   "id": "Cablesenal2.mx",
+   "nom": "Cablesenal 2",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cablesenal 2 (Tijuana)",
+    "Cablesenal 2 (Merida)",
+    "Cablesenal 2 (Ensenada)"
+   ]
+  },
+  {
+   "id": "CanaldelPuente.mx",
+   "nom": "Canal del Puente",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal del Puente (Reynosa)",
+    "Canal del Puente (Piedras Negras)"
+   ]
+  },
+  {
+   "id": "Canalizzi.mx",
+   "nom": "Canal izzi",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal izzi (METRO)",
+    "Cannal Izzi"
+   ]
+  },
+  {
+   "id": "CanalSeisTres.mx",
+   "nom": "Canal Seis Tres",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal Seis Tres (Monterrey)",
+    "Canal Seis Tres (Saltillo)"
+   ]
+  },
+  {
+   "id": "CocinaTV.mx",
+   "nom": "Cocina TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN COCINA TV",
+    "COCINA",
+    "AV COCINA RAW",
+    "LCDLF MEXICO - COCINA"
+   ]
+  },
+  {
+   "id": "D99TV.mx",
+   "nom": "D99 TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "D99"
+   ]
+  },
+  {
+   "id": "DixTV.mx",
+   "nom": "Dix TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dix TV (Cuernavaca)"
+   ]
+  },
+  {
+   "id": "ExitosTVArizona.mx",
+   "nom": "Exitos TV Arizona",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxAire.mx",
+   "nom": "Fox Aire",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Fox Aire (Tijuana)",
+    "Fox Aire (Ensenada)",
+    "Fox Aire (Ciudad Juarez)",
+    "Fox Aire (Nuevo Laredo)",
+    "Fox Aire (Mexicali)"
+   ]
+  },
+  {
+   "id": "Infocable.mx",
+   "nom": "Infocable",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Infocable (Celaya)"
+   ]
+  },
+  {
+   "id": "LineaFronteriza.mx",
+   "nom": "Linea Fronteriza",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Linea Fronteriza (Tijuana)",
+    "Linea Fronteriza (Ensenada)"
+   ]
+  },
+  {
+   "id": "RadarTV.mx",
+   "nom": "Radar TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Radar TV (Queretaro)"
+   ]
+  },
+  {
+   "id": "RCGNoticierosDiferidos.mx",
+   "nom": "RCG Noticieros Diferidos",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "RCG Noticieros Diferidos (Saltillo)"
+   ]
+  },
+  {
+   "id": "LasEstrellasRegional.mx",
+   "nom": "Las Estrellas Regional",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Las Estrellas Regional (Reynosa)",
+    "Las Estrellas Regional (Matamoros)"
+   ]
+  },
+  {
+   "id": "TelemundoArizona.mx",
+   "nom": "Telemundo Arizona",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEMUNDO ARIZONA USA"
+   ]
+  },
+  {
+   "id": "TelemundoLocal.mx",
+   "nom": "Telemundo Local",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telemundo Local (Reynosa)",
+    "Telemundo Local (Mexicali)",
+    "Telemundo Local (Ciudad Juarez)",
+    "Telemundo local (Tijuana)",
+    "Telemundo local (Ensenada)"
+   ]
+  },
+  {
+   "id": "UnivisionArizona.mx",
+   "nom": "Univision Arizona",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UNIVISION ARIZONA USA"
+   ]
+  },
+  {
+   "id": "IonTVUSA.mx",
+   "nom": "Ion TV USA",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxOnePlus.mx",
+   "nom": "Fox One Plus",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZerTV.mx",
+   "nom": "Zer TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZER"
+   ]
+  },
+  {
+   "id": "11TV.mx",
+   "nom": "11 TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "11 TV (Delicias)",
+    "11 TV (Chihuahua)",
+    "11 TV (Camargo)"
+   ]
+  },
+  {
+   "id": "RTGGuerrero.mx",
+   "nom": "RTG Guerrero",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTG"
+   ]
+  },
+  {
+   "id": "RMS.mx",
+   "nom": "RMS",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImagenTV1h.mx",
+   "nom": "Imagen TV (-1 h)",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IMAGEN TV SD (-1HR)",
+    "IMAGEN TV SD (-1HR) (Parral)",
+    "IMAGEN TV SD (-1HR) (Ciudad Juarez)"
+   ]
+  },
+  {
+   "id": "LasEstrellas1h.mx",
+   "nom": "Las Estrellas (-1 h)",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Las Estrellas -1hr",
+    "las estrellas -1 HORA"
+   ]
+  },
+  {
+   "id": "LasEstrellas2h.mx",
+   "nom": "Las Estrellas (-2 h)",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Las Estrellas -2hr",
+    "LAS ESTRELLAS -2 HORA",
+    "las estrellas -2 HORAS",
+    "(IZ)LAS ESTRELLAS 2HRS"
+   ]
+  },
+  {
+   "id": "GoldenPremier2h.mx",
+   "nom": "Golden Premier (-2 h)",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Golden Premier HD Delay -2hrs"
+   ]
+  },
+  {
+   "id": "Telefutura.mx",
+   "nom": "Telefutura",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telefutura HD (Ciudad Juarez)",
+    "Telefutura (Nuevo Laredo)",
+    "Telefutura (Matamoros)"
+   ]
+  },
+  {
+   "id": "Gamavision.mx",
+   "nom": "Gamavision",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Gamavision (Monterrey)"
+   ]
+  },
+  {
+   "id": "Nick2.mx",
+   "nom": "Nick 2",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV80s.mx",
+   "nom": "MTV 80s",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DSHMTV80S",
+    "MTV 80"
+   ]
+  },
+  {
+   "id": "Canal13.mx",
+   "nom": "Canal 13",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 13 (Tlaxcala)"
+   ]
+  },
+  {
+   "id": "Canal12.mx",
+   "nom": "Canal 12",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 12 (Manzanillo)"
+   ]
+  },
+  {
+   "id": "Canal4.mx",
+   "nom": "Canal 4",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.mx",
+   "nom": "FOX",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal11.mx",
+   "nom": "Canal 11",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 11 MX",
+    "LATIN GT CANAL 11"
+   ]
+  },
+  {
+   "id": "Viva.mx",
+   "nom": "Viva",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Viva Mexico"
+   ]
+  },
+  {
+   "id": "ANTENA3.mx",
+   "nom": "ANTENA3",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "DSHANTENA3",
+    "TP ANTENA 3 SD"
+   ]
+  },
+  {
+   "id": "TuCanal.mx",
+   "nom": "Tu Canal",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tu Canal (Ciudad Juarez)"
+   ]
+  },
+  {
+   "id": "NBCAereo.mx",
+   "nom": "NBC Aereo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NBC Aereo (Tijuana)",
+    "NBC Aereo (Mexicali)",
+    "NBC Aereo (Ciudad Juarez)"
+   ]
+  },
+  {
+   "id": "InmigranteTV.mx",
+   "nom": "Inmigrante TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Inmigrante TV HD (Ciudad Juarez)"
+   ]
+  },
+  {
+   "id": "CBS13Kswt.mx",
+   "nom": "CBS 13 Kswt",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CBS 13 KSWT (Mexicali)"
+   ]
+  },
+  {
+   "id": "ABCAereo.mx",
+   "nom": "ABC Aereo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ABC Aereo (Tijuana)",
+    "ABC Aereo (Mexicali)",
+    "ABC Aereo (Ciudad Juarez)"
+   ]
+  },
+  {
+   "id": "SkySportLaLiga.mx",
+   "nom": "Sky Sport LaLiga",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "CNNInternacionalLaPNR.mx",
+   "nom": "CNN Internacional La PNR",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DWSpanish.mx",
+   "nom": "DW Spanish",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DW",
+    "CLARO DW"
+   ]
+  },
+  {
+   "id": "TYCSportsINT.mx",
+   "nom": "TYC Sports INT",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DSHTYCSPORTSINT"
+   ]
+  },
+  {
+   "id": "Veplus.mx",
+   "nom": "Veplus",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DSHVEPLUS"
+   ]
+  },
+  {
+   "id": "WorldFishingNetwork.mx",
+   "nom": "World Fishing Network",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DSHWORLDFISHINGNETWORKWFN"
+   ]
+  },
+  {
+   "id": "MTVHitsLatinAmerica.mx",
+   "nom": "MTV Hits Latin America",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general",
+   "alias": [
+    "DSHMTVHITSLATINAMERICA"
+   ]
+  },
+  {
+   "id": "AdrenalineSports.mx",
+   "nom": "Adrénaline Sports",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Adrénaline Sports MX"
+   ]
+  },
+  {
+   "id": "SkySportsLaLiga.mx",
+   "nom": "Sky Sports LaLiga",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Telediario.mx",
+   "nom": "Telediario",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSeries.mx",
+   "nom": "AXN Series",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNNENEspa.mx",
+   "nom": "CNN EN Espa",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CNN EN ESPANIOL"
+   ]
+  },
+  {
+   "id": "TPEspn2.mx",
+   "nom": "TP Espn 2",
+   "categorie": "Mexique › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "HgtvCultural.mx",
+   "nom": "Hgtv Cultural",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NBCGolfNagra.mx",
+   "nom": "NBC Golf Nagra",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork1Turgo.mx",
+   "nom": "Cartoon Network 1 Turgo",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ULTRAMEXICO.mx",
+   "nom": "ULTRA MEXICO",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork2Turgo.mx",
+   "nom": "Cartoon Network 2 Turgo",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TPMilenioTV.mx",
+   "nom": "TP Milenio TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TPTeleritmo.mx",
+   "nom": "TP Teleritmo",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TPCNNESP.mx",
+   "nom": "TP CNN ESP",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telehitplus.mx",
+   "nom": "Telehitplus",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomanceTV.mx",
+   "nom": "Romance TV",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVENVivo.mx",
+   "nom": "TV EN Vivo",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TV EN VIVO (LA LIGA) MX"
+   ]
+  },
+  {
+   "id": "CanalTodoNovelas.mx",
+   "nom": "Canal Todo Novelas",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportsPremier.mx",
+   "nom": "Sky Sports Premier",
+   "categorie": "Mexique › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKYSPORTSPREMIERBUNDESLIGA"
+   ]
+  },
+  {
+   "id": "VIXSports.mx",
+   "nom": "VIX Sports",
+   "categorie": "Mexique › Sport",
+   "bouquet": "vix",
+   "alias": [
+    "VIX SPORTS (LA LIGA)"
+   ]
+  },
+  {
+   "id": "VIXDeportes.mx",
+   "nom": "VIX Deportes",
+   "categorie": "Mexique › Sport",
+   "bouquet": "vix"
+  },
+  {
+   "id": "VisionTV.mx",
+   "nom": "Visión TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal10Noticias.mx",
+   "nom": "Canal 10 Noticias",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelesistemaCanal9.mx",
+   "nom": "Telesistema Canal 9",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemundoNoticias.mx",
+   "nom": "Telemundo Noticias",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SunChannel.mx",
+   "nom": "Sun Channel",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PY CLARO SUNCHANNEL"
+   ]
+  },
+  {
+   "id": "AdrenalinaNetwork.mx",
+   "nom": "Adrenalina Network",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal14Noticias.mx",
+   "nom": "Canal 14 Noticias",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSonyOneNovelas.mx",
+   "nom": "Canal Sony One Novelas",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CANAL SONY ONE NOVELAS MX"
+   ]
+  },
+  {
+   "id": "Televisa.mx",
+   "nom": "Televisa",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLR.mx",
+   "nom": "TLR",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TLR NOVELAS"
+   ]
+  },
+  {
+   "id": "HBOXtreme.mx",
+   "nom": "HBO Xtreme",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "CHL HBO XTREME HD",
+    "CLARO CO HBO XTREME",
+    "HBO EXTREME"
+   ]
+  },
+  {
+   "id": "LasEstrellas1.mx",
+   "nom": "Las Estrellas 1",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ESTRELLAS 1"
+   ]
+  },
+  {
+   "id": "Canal61h.mx",
+   "nom": "Canal 6 (−1 h)",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 6 DELAY -1HR"
+   ]
+  },
+  {
+   "id": "Canal62h.mx",
+   "nom": "Canal 6 (−2 h)",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 6 DELAY -2HRS"
+   ]
+  },
+  {
+   "id": "OperaPlus.mx",
+   "nom": "Opera Plus",
+   "categorie": "Mexique › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroLatino.mx",
+   "nom": "Retro Latino",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NPlus.mx",
+   "nom": "N+",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CalienteTV.mx",
+   "nom": "Caliente TV",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Adrenalina.mx",
+   "nom": "Adrenalina",
+   "categorie": "Mexique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RisasdeOro.mx",
+   "nom": "Risas de Oro",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "LATIN RISAS DE ORO"
+   ]
+  },
+  {
+   "id": "TVE.mx",
+   "nom": "TVE",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARO TVE",
+    "CHL TVE",
+    "CLARO CO TVE"
+   ]
+  },
+  {
+   "id": "Francia24.mx",
+   "nom": "Francia 24",
+   "categorie": "Mexique › Info",
+   "bouquet": "general",
+   "alias": [
+    "FRANCE 24 ESPANOL",
+    "LATIN FRANCE 24 EN ESPAA OL"
+   ]
+  },
+  {
+   "id": "Popcorn.mx",
+   "nom": "Popcorn",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "POPCORN CENTRAL"
+   ]
+  },
+  {
+   "id": "SoloparaPeques.mx",
+   "nom": "Solo para Peques",
+   "categorie": "Mexique › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "QTV.mx",
+   "nom": "Q TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBC.mx",
+   "nom": "BBC",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal12dePozaRica.mx",
+   "nom": "Canal 12 de Poza Rica",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 12 DE POZA RICA (POZA RICA)"
+   ]
+  },
+  {
+   "id": "VidaTV.mx",
+   "nom": "Vida TV",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIDA"
+   ]
+  },
+  {
+   "id": "Canal22Internacional.mx",
+   "nom": "Canal 22 Internacional",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN CANAL 22 INTERNACIONAL A"
+   ]
+  },
+  {
+   "id": "APlus5.mx",
+   "nom": "a+ 5",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMCSeries.mx",
+   "nom": "AMC Series",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CO AMC SERIES HD"
+   ]
+  },
+  {
+   "id": "AztecaUno1H.mx",
+   "nom": "Azteca Uno -1H",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "C4EnAlerta.mx",
+   "nom": "C4 en Alerta",
+   "categorie": "Mexique › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CadenaH.mx",
+   "nom": "Cadena H",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal662H.mx",
+   "nom": "Canal 66 -2H",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 66 XHILA TV DELAY -2 HR MEXICALI"
+   ]
+  },
+  {
+   "id": "CanalOchoBajaCalifornia.mx",
+   "nom": "Canal Ocho Baja California",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL OCHO 8.1 BAJA CALIFORNIA"
+   ]
+  },
+  {
+   "id": "Filmex.mx",
+   "nom": "Filmex",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DSH FILMEX"
+   ]
+  },
+  {
+   "id": "FilmexDocumentales.mx",
+   "nom": "Filmex Documentales",
+   "categorie": "Mexique › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "DSH FILMEX DOCUMENTALES"
+   ]
+  },
+  {
+   "id": "Gameton.mx",
+   "nom": "Gametón",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DSH GAMETON"
+   ]
+  },
+  {
+   "id": "KanalDDrama.mx",
+   "nom": "Kanal D Drama",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DSH KANAL DRAMA",
+    "KANAL DRAMA",
+    "MXC KANAL DRAMA"
+   ]
+  },
+  {
+   "id": "MC.mx",
+   "nom": "MC",
+   "categorie": "Mexique › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DSH"
+   ]
+  },
+  {
+   "id": "ThisTV.mx",
+   "nom": "This TV",
+   "categorie": "Mexique › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "THIS CIUDAD JUAREZ",
+    "VIP THIS CIUDAD JUAREZ",
+    "MXC THIS CIUDAD JUAREZ"
+   ]
+  },
+  {
+   "id": "TV5MONDEAmeriqueLatine.mx",
+   "nom": "TV5MONDE Amérique latine",
+   "categorie": "Mexique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TV5 FRANCIA"
+   ]
+  },
+  {
+   "id": "TVO.mx",
+   "nom": "TVO",
+   "categorie": "Mexique › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

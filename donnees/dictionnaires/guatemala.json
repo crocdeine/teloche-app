@@ -1,0 +1,220 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "GT",
+ "nom": "Guatemala",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Guatemala. Une ligne est cherchée ici quand sa liste porte « GT » ou « GUATEMALA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TN23.gt",
+   "nom": "TN23",
+   "categorie": "Guatemala › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RhemaTV.gt",
+   "nom": "Rhema TV",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RHEMA"
+   ]
+  },
+  {
+   "id": "Guatevision.gt",
+   "nom": "Guatevision",
+   "categorie": "Guatemala › Info",
+   "bouquet": "general",
+   "alias": [
+    "LATIN GT GUATEVISION",
+    "70WGUATEVISIONGUASTARONE"
+   ]
+  },
+  {
+   "id": "CanalAntigua.gt",
+   "nom": "Canal Antigua",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WCANALANTIGUAGUASTARONE"
+   ]
+  },
+  {
+   "id": "Canal7.gt",
+   "nom": "Canal 7",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN GT CANAL 7"
+   ]
+  },
+  {
+   "id": "Canal3.gt",
+   "nom": "Canal 3",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GT GUATEMALA CANAL 3",
+    "LATIN GT CANAL 3",
+    "GUATEMALA CANAL 3",
+    "70WCANAL3GUASTARONE"
+   ]
+  },
+  {
+   "id": "Canal27.gt",
+   "nom": "Canal 27",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal13.gt",
+   "nom": "Canal 13",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal11.gt",
+   "nom": "Canal 11",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GUATEMALA CANAL 11"
+   ]
+  },
+  {
+   "id": "TVFlorencia.gt",
+   "nom": "TV Florencia",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telecosta.gt",
+   "nom": "Telecosta",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SolTV.gt",
+   "nom": "Sol TV",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SASTV.gt",
+   "nom": "SAS TV",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NimTV.gt",
+   "nom": "Nim TV",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComoAntesTV.gt",
+   "nom": "Como Antes TV",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BarbeTV.gt",
+   "nom": "Barbe TV",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVAzteca.gt",
+   "nom": "TV Azteca",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV AZTECA [GU]",
+    "HN AZTECA",
+    "70WCANALAZTECAGUASTARONE"
+   ]
+  },
+  {
+   "id": "NuevoMundoCanal29.gt",
+   "nom": "Nuevo Mundo Canal 29",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemaya.gt",
+   "nom": "Telemaya",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QuesadaTV.gt",
+   "nom": "Quesada TV",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuatemalaCanal7.gt",
+   "nom": "Guatemala Canal 7",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuatemalaFoxGuatemalaPlus.gt",
+   "nom": "Guatemala Fox Guatemala +",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalVisionTV.gt",
+   "nom": "Canal Vision TV",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RCNGuatemala.gt",
+   "nom": "RCN Guatemala",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WRCNGUASTARONE"
+   ]
+  },
+  {
+   "id": "AuroraMedia.gt",
+   "nom": "Aurora Media",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GT AURORA MEDIA"
+   ]
+  },
+  {
+   "id": "Canal26ConoSur.gt",
+   "nom": "Canal 26 Cono Sur",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GT CANAL 26 CONO SUR DE GUATEMALA"
+   ]
+  },
+  {
+   "id": "Todovision.gt",
+   "nom": "Todovisión",
+   "categorie": "Guatemala › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GT TODOVISION"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1560 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "HU",
+ "nom": "Hongrie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Hongrie, Wikipédia)"
+ ],
+ "explication": "Chaînes de Hongrie : MTVA (M1, M2, M4 Sport, M5, Duna), TV2, RTL, thématiques. Une ligne est cherchée ici quand le pays de sa liste est la Hongrie (« HU| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "M1.hu",
+   "nom": "M1",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "M2.hu",
+   "nom": "M2",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "M4Sport.hu",
+   "nom": "M4 Sport",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "M4 RAW SKY",
+    "SKY M4",
+    "M4",
+    "ONE M4"
+   ]
+  },
+  {
+   "id": "M5.hu",
+   "nom": "M5",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Duna.hu",
+   "nom": "Duna",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Duna TV",
+    "DUNA TELEVIZIO",
+    "DUNA 1"
+   ]
+  },
+  {
+   "id": "DunaWorld.hu",
+   "nom": "Duna World",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2.hu",
+   "nom": "TV2",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 2"
+   ]
+  },
+  {
+   "id": "SuperTV2.hu",
+   "nom": "Super TV2",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL.hu",
+   "nom": "RTL",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL Klub",
+    "RTL Live",
+    "ONE RTL"
+   ]
+  },
+  {
+   "id": "RTLKetto.hu",
+   "nom": "RTL Kettő",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL2",
+    "RTL 2",
+    "RTL II"
+   ]
+  },
+  {
+   "id": "RTLGold.hu",
+   "nom": "RTL Gold",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV.hu",
+   "nom": "ATV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HirTV.hu",
+   "nom": "Hír TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hir TV"
+   ]
+  },
+  {
+   "id": "TV4.hu",
+   "nom": "TV4",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 4"
+   ]
+  },
+  {
+   "id": "Story4.hu",
+   "nom": "Story4",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Story 4",
+    "SKY STORY4 HU",
+    "STORY4 HU RAW SKY",
+    "TV4 STORY"
+   ]
+  },
+  {
+   "id": "Viasat3.hu",
+   "nom": "Viasat 3",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Viasat6.hu",
+   "nom": "Viasat 6",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cool.hu",
+   "nom": "Cool",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cool TV"
+   ]
+  },
+  {
+   "id": "Prime.hu",
+   "nom": "Prime",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prime TV"
+   ]
+  },
+  {
+   "id": "FilmPlus.hu",
+   "nom": "Film+",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Film Plus"
+   ]
+  },
+  {
+   "id": "Fem3.hu",
+   "nom": "Fem3",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IzauraTV.hu",
+   "nom": "Izaura TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JockyTV.hu",
+   "nom": "Jocky TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ErdelyTV.hu",
+   "nom": "Erdély TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Erdely TV"
+   ]
+  },
+  {
+   "id": "LifeTV.hu",
+   "nom": "Life TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Life"
+   ]
+  },
+  {
+   "id": "Galaxy4.hu",
+   "nom": "Galaxy4",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Galaxy 4"
+   ]
+  },
+  {
+   "id": "Sport1.hu",
+   "nom": "Sport1",
+   "categorie": "Hongrie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 1"
+   ]
+  },
+  {
+   "id": "Sport2.hu",
+   "nom": "Sport2",
+   "categorie": "Hongrie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 2"
+   ]
+  },
+  {
+   "id": "Arena4.hu",
+   "nom": "Arena4",
+   "categorie": "Hongrie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Arena 4"
+   ]
+  },
+  {
+   "id": "Spiler2.hu",
+   "nom": "Spíler2",
+   "categorie": "Hongrie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Spiler2",
+    "Spiler 2",
+    "SPILER 2 TV",
+    "SPIELER2 TV"
+   ]
+  },
+  {
+   "id": "FilmCafe.hu",
+   "nom": "Film Café",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Film Cafe",
+    "FilmBox Cafe"
+   ]
+  },
+  {
+   "id": "Filmmania.hu",
+   "nom": "Filmmánia",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Filmmania"
+   ]
+  },
+  {
+   "id": "MoziPlus.hu",
+   "nom": "Mozi+",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Mozi Plus",
+    "Mozi"
+   ]
+  },
+  {
+   "id": "Moziverzum.hu",
+   "nom": "Moziverzum",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Film4.hu",
+   "nom": "Film4",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Film 4"
+   ]
+  },
+  {
+   "id": "TV2Comedy.hu",
+   "nom": "TV2 Comedy",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV2 COMEDIE"
+   ]
+  },
+  {
+   "id": "TV2Kids.hu",
+   "nom": "TV2 Kids",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.hu",
+   "nom": "Minimax",
+   "categorie": "Hongrie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPaprika.hu",
+   "nom": "TV Paprika",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Paprika TV"
+   ]
+  },
+  {
+   "id": "Spektrum.hu",
+   "nom": "Spektrum",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpektrumHome.hu",
+   "nom": "Spektrum Home",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OzoneNetwork.hu",
+   "nom": "Ozone Network",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Ozone",
+    "Ozone TV"
+   ]
+  },
+  {
+   "id": "FixTV.hu",
+   "nom": "Fix TV",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FIX HD"
+   ]
+  },
+  {
+   "id": "MuzsikaTV.hu",
+   "nom": "Muzsika TV",
+   "categorie": "Hongrie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SlagerTV.hu",
+   "nom": "Sláger TV",
+   "categorie": "Hongrie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Slager TV"
+   ]
+  },
+  {
+   "id": "HBO.hu",
+   "nom": "HBO",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1",
+    "TTV HBO 576P"
+   ]
+  },
+  {
+   "id": "HBO2.hu",
+   "nom": "HBO 2",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.hu",
+   "nom": "HBO 3",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.hu",
+   "nom": "Cinemax",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.hu",
+   "nom": "Cinemax 2",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.hu",
+   "nom": "AXN",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "AXN CE"
+   ]
+  },
+  {
+   "id": "AXNBlack.hu",
+   "nom": "AXN Black",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.hu",
+   "nom": "AXN White",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.hu",
+   "nom": "AXN Spin",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.hu",
+   "nom": "AMC",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.hu",
+   "nom": "Epic Drama",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.hu",
+   "nom": "FilmBox",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.hu",
+   "nom": "FilmBox Premium",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.hu",
+   "nom": "FilmBox Extra",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.hu",
+   "nom": "FilmBox Family",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.hu",
+   "nom": "FilmBox Action",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.hu",
+   "nom": "FilmBox Stars",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.hu",
+   "nom": "Viasat History",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.hu",
+   "nom": "Viasat Explore",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.hu",
+   "nom": "Viasat Nature",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.hu",
+   "nom": "National Geographic",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "National Geo"
+   ]
+  },
+  {
+   "id": "NatGeoWild.hu",
+   "nom": "Nat Geo Wild",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild",
+    "NAT GEO WILD CEE"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.hu",
+   "nom": "Discovery Channel",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.hu",
+   "nom": "Discovery Science",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.hu",
+   "nom": "Investigation Discovery",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "ID",
+    "Discovery Investigation"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.hu",
+   "nom": "Animal Planet",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.hu",
+   "nom": "TLC",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.hu",
+   "nom": "History",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.hu",
+   "nom": "History 2",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.hu",
+   "nom": "BBC Earth",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.hu",
+   "nom": "Travel Channel",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.hu",
+   "nom": "Food Network",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.hu",
+   "nom": "24Kitchen",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.hu",
+   "nom": "Da Vinci",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.hu",
+   "nom": "Fishing & Hunting",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting",
+    "THE FISHING & HUNTING",
+    "TTV F & H HD",
+    "The Fishing &amp;nting",
+    "The Fishing andnting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.hu",
+   "nom": "Auto Motor Sport",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.hu",
+   "nom": "Golf Channel",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.hu",
+   "nom": "Eurosport 1",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.hu",
+   "nom": "Eurosport 2",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.hu",
+   "nom": "Cartoon Network",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.hu",
+   "nom": "Cartoonito",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.hu",
+   "nom": "Boomerang",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.hu",
+   "nom": "Nickelodeon",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.hu",
+   "nom": "Nick Jr.",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.hu",
+   "nom": "Nicktoons",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.hu",
+   "nom": "Disney Channel",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.hu",
+   "nom": "Disney Junior",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "JimJam.hu",
+   "nom": "JimJam",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.hu",
+   "nom": "Baby TV",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.hu",
+   "nom": "MTV",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.hu",
+   "nom": "Comedy Central",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "COMEDY CENTRAL HUNGARY"
+   ]
+  },
+  {
+   "id": "CBSReality.hu",
+   "nom": "CBS Reality",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.hu",
+   "nom": "E! Entertainment",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "DigiSport1.hu",
+   "nom": "Digi Sport 1",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigiSport2.hu",
+   "nom": "Digi Sport 2",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigiSport3.hu",
+   "nom": "Digi Sport 3",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigiAnimalWorld.hu",
+   "nom": "Digi Animal World",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigiWorld.hu",
+   "nom": "Digi World",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigiLife.hu",
+   "nom": "Digi Life",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigiFilm.hu",
+   "nom": "Digi Film",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DIGI FILIM"
+   ]
+  },
+  {
+   "id": "ATVSpirit.hu",
+   "nom": "ATV Spirit",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Viasat2.hu",
+   "nom": "Viasat 2",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatFilm.hu",
+   "nom": "Viasat Film",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Sef.hu",
+   "nom": "TV2 Séf",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Sef"
+   ]
+  },
+  {
+   "id": "Spiler1TV.hu",
+   "nom": "Spíler1 TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Spiler 1 TV",
+    "Spiler1",
+    "Spíler 1",
+    "Spiler TV 1",
+    "Spiler TV"
+   ]
+  },
+  {
+   "id": "Zenebutik.hu",
+   "nom": "Zenebutik",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zenebutik TV"
+   ]
+  },
+  {
+   "id": "ApostolTV.hu",
+   "nom": "Apostol TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Apostol"
+   ]
+  },
+  {
+   "id": "BonumTV.hu",
+   "nom": "Bonum TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bonum"
+   ]
+  },
+  {
+   "id": "SorozatPlus.hu",
+   "nom": "Sorozat+",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sorozat Plus",
+    "SORAZAT PLUS",
+    "Sorozat",
+    "SORAZAT+"
+   ]
+  },
+  {
+   "id": "RTLPlus.hu",
+   "nom": "RTL+",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL Plusz",
+    "RTL PLUS"
+   ]
+  },
+  {
+   "id": "RTLHarom.hu",
+   "nom": "RTL Három",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL Harom",
+    "RTL 3"
+   ]
+  },
+  {
+   "id": "PannonTV.hu",
+   "nom": "Pannon TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pannon",
+    "PANNON RTV"
+   ]
+  },
+  {
+   "id": "LifeNetwork.hu",
+   "nom": "Life Network",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HitTV.hu",
+   "nom": "Hit TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Moziklub.hu",
+   "nom": "Moziklub",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LiChiTV.hu",
+   "nom": "LiChi TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagyarSlagerTV.hu",
+   "nom": "Magyar Sláger TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Magyar Slager TV"
+   ]
+  },
+  {
+   "id": "TiszaTV.hu",
+   "nom": "Tisza TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMax.hu",
+   "nom": "Sony Max",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMovieChannel.hu",
+   "nom": "Sony Movie Channel",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sony Movie",
+    "Sony Movies Channel"
+   ]
+  },
+  {
+   "id": "ParamountChannel.hu",
+   "nom": "Paramount Channel",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LightChannel.hu",
+   "nom": "Light Channel",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HetiTV.hu",
+   "nom": "Heti TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Match4.hu",
+   "nom": "Match4",
+   "categorie": "Hongrie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DikhTV.hu",
+   "nom": "Dikh TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PaxTV.hu",
+   "nom": "Pax TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TTV PAX"
+   ]
+  },
+  {
+   "id": "MagyarMoziTV.hu",
+   "nom": "Magyar Mozi TV",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MAGYAR MOZI"
+   ]
+  },
+  {
+   "id": "M4SportPlus.hu",
+   "nom": "M4 Sport+",
+   "categorie": "Hongrie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentralFamily.hu",
+   "nom": "Comedy Central Family",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KecskemetiTV.hu",
+   "nom": "Kecskemeti TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalatonTV.hu",
+   "nom": "Balaton TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sorozatklub.hu",
+   "nom": "Sorozatklub",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kolyokklub.hu",
+   "nom": "Kolyokklub",
+   "categorie": "Hongrie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "D1TV.hu",
+   "nom": "D1 TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "M2Petofi.hu",
+   "nom": "M2 Petofi",
+   "categorie": "Hongrie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "M2 PETOFI TV",
+    "PETOFI",
+    "SAT M2 / PETOFI"
+   ]
+  },
+  {
+   "id": "ParamountNetwork.hu",
+   "nom": "Paramount Network",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Paramount Channel Hungary",
+    "Paramount"
+   ]
+  },
+  {
+   "id": "RTLOtthon.hu",
+   "nom": "RTL Otthon",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTL OTTON"
+   ]
+  },
+  {
+   "id": "MAX4.hu",
+   "nom": "MAX4",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV4 MAX HD"
+   ]
+  },
+  {
+   "id": "MusicChannel.hu",
+   "nom": "Music Channel",
+   "categorie": "Hongrie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Music TV"
+   ]
+  },
+  {
+   "id": "TeenNick.hu",
+   "nom": "TeenNick",
+   "categorie": "Hongrie › Jeunesse",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "HGTV.hu",
+   "nom": "HGTV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NickMusic.hu",
+   "nom": "Nick Music",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVHits.hu",
+   "nom": "MTV Hits",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.hu",
+   "nom": "MTV Dance",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.hu",
+   "nom": "VH1",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTX.hu",
+   "nom": "DTX",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.hu",
+   "nom": "Love Nature",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.hu",
+   "nom": "Fashion TV",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlus.hu",
+   "nom": "FilmBox Plus",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travelxp.hu",
+   "nom": "Travelxp",
+   "categorie": "Hongrie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "1Music.hu",
+   "nom": "1Music",
+   "categorie": "Hongrie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVExtra.hu",
+   "nom": "ATV Extra",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxBasic.hu",
+   "nom": "FilmBox Basic",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FenyTV.hu",
+   "nom": "Fény TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SzekelyfoldTV.hu",
+   "nom": "Székelyföld TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "1Mus.hu",
+   "nom": "1Mus",
+   "categorie": "Hongrie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DirectOne.hu",
+   "nom": "Direct One",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlusHits.hu",
+   "nom": "FilmBox+ Hits",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlusOne.hu",
+   "nom": "FilmBox+ One",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KiwiTV.hu",
+   "nom": "Kiwi TV",
+   "categorie": "Hongrie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7Bekescsaba.hu",
+   "nom": "TV7 Békéscsaba",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BartokRadio.hu",
+   "nom": "Bartok Radio",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KossuthRadio.hu",
+   "nom": "Kossuth Radio",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PetofiRadio.hu",
+   "nom": "Petofi Radio",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8.hu",
+   "nom": "TV8",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000.hu",
+   "nom": "TV 1000",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.hu",
+   "nom": "FOX",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShowtime2.hu",
+   "nom": "SkyShowtime 2",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShowtime1.hu",
+   "nom": "SkyShowtime 1",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EWTN.hu",
+   "nom": "EWTN",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.hu",
+   "nom": "CCTV-4",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tvnz.hu",
+   "nom": "Tvnz",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroTV.hu",
+   "nom": "Retro TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OxygenHirTV.hu",
+   "nom": "Oxygen Hir TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVEU.hu",
+   "nom": "MTV EU",
+   "categorie": "Hongrie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Galaxy.hu",
+   "nom": "Galaxy",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EchoTV.hu",
+   "nom": "Echo TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChiliTV.hu",
+   "nom": "Chili TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsHungarian.hu",
+   "nom": "Euronews Hungarian",
+   "categorie": "Hongrie › Info",
+   "bouquet": "general",
+   "alias": [
+    "TOEURONEWSHUNGARIAN"
+   ]
+  },
+  {
+   "id": "TV2KLUB.hu",
+   "nom": "TV2KLUB",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpielerTV.hu",
+   "nom": "Spieler TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVngary.hu",
+   "nom": "MTVngary",
+   "categorie": "Hongrie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLSpike.hu",
+   "nom": "RTL Spike.",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Spikengary"
+   ]
+  },
+  {
+   "id": "NovaSport.hu",
+   "nom": "Nova Sport",
+   "categorie": "Hongrie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Super.hu",
+   "nom": "TV2 Super",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Premier.hu",
+   "nom": "TV2 Premier",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelekomTV.hu",
+   "nom": "Telekom TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mediaset.hu",
+   "nom": "Mediaset",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KanapeTV.hu",
+   "nom": "Kanape TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JazzTV.hu",
+   "nom": "Jazz TV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Newsmax.hu",
+   "nom": "Newsmax",
+   "categorie": "Hongrie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVEurope.hu",
+   "nom": "MTV Europe",
+   "categorie": "Hongrie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CANALPlusAction.hu",
+   "nom": "CANAL+ Action",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonHungary.hu",
+   "nom": "Nickelodeon Hungary",
+   "categorie": "Hongrie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJRHungary.hu",
+   "nom": "Nick JR Hungary",
+   "categorie": "Hongrie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "HumorTV.hu",
+   "nom": "Humor TV",
+   "categorie": "Hongrie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Humor",
+    "HUMOR+"
+   ]
+  },
+  {
+   "id": "TV4Galaxy.hu",
+   "nom": "TV4 Galaxy",
+   "categorie": "Hongrie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Neshama.hu",
+   "nom": "Neshama",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fit.hu",
+   "nom": "Fit",
+   "categorie": "Hongrie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FIT TV"
+   ]
+  },
+  {
+   "id": "DTV.hu",
+   "nom": "dTV",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoodGame.hu",
+   "nom": "Good Game",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "M3.hu",
+   "nom": "M3",
+   "categorie": "Hongrie › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

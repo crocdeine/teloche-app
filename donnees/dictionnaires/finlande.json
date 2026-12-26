@@ -1,0 +1,1187 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "FI",
+ "nom": "Finlande",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes finlandaises (Yle, MTV, Sanoma, Wikipédia)"
+ ],
+ "explication": "Chaînes de Finlande : Yle, MTV, Nelonen et versions finlandaises des marques internationales. Une ligne est cherchée ici quand le pays de sa liste est la Finlande (« FI| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "viaplay",
+   "nom": "Viaplay"
+  },
+  {
+   "id": "mtv-katsomo",
+   "nom": "MTV Katsomo+"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "VFilmPremiere.fi",
+   "nom": "V Film Premiere",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Premiere",
+    "VIASAT FILM PREMIER",
+    "V FILM PREMIER"
+   ]
+  },
+  {
+   "id": "VFilmAction.fi",
+   "nom": "V Film Action",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Action"
+   ]
+  },
+  {
+   "id": "VFilmHits.fi",
+   "nom": "V Film Hits",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Hits"
+   ]
+  },
+  {
+   "id": "VFilmFamily.fi",
+   "nom": "V Film Family",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Family",
+    "VIASAT FILM FAMILY (SUB) [FL]"
+   ]
+  },
+  {
+   "id": "VSeries.fi",
+   "nom": "V Series",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Series"
+   ]
+  },
+  {
+   "id": "VNature.fi",
+   "nom": "V Nature",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Nature"
+   ]
+  },
+  {
+   "id": "VHistory.fi",
+   "nom": "V History",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat History"
+   ]
+  },
+  {
+   "id": "VExplore.fi",
+   "nom": "V Explore",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Explore",
+    "Viasat Explorer",
+    "V Explorer",
+    "VEXPLOREFI"
+   ]
+  },
+  {
+   "id": "VSportGolf.fi",
+   "nom": "V Sport Golf",
+   "categorie": "Finlande › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Golf",
+    "V Golf"
+   ]
+  },
+  {
+   "id": "YleTV1.fi",
+   "nom": "Yle TV1",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YLE TV1",
+    "Yle TV 1"
+   ]
+  },
+  {
+   "id": "YleTV2.fi",
+   "nom": "Yle TV2",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YLE TV2",
+    "Yle TV 2"
+   ]
+  },
+  {
+   "id": "YleTeemaandFem.fi",
+   "nom": "Yle Teema & Fem",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Yle Teema Fem",
+    "Yle TV Fem",
+    "Yle Fem"
+   ]
+  },
+  {
+   "id": "MTV3.fi",
+   "nom": "MTV3",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MTV 3",
+    "MTV Finland"
+   ]
+  },
+  {
+   "id": "Nelonen.fi",
+   "nom": "Nelonen",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FN PNelonen (TV 4 )",
+    "Nelone",
+    "Nelonen 4"
+   ]
+  },
+  {
+   "id": "Sub.fi",
+   "nom": "Sub",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SubTV",
+    "Sub TV"
+   ]
+  },
+  {
+   "id": "TV5.fi",
+   "nom": "TV5",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 5"
+   ]
+  },
+  {
+   "id": "Liv.fi",
+   "nom": "Liv",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Liv TV"
+   ]
+  },
+  {
+   "id": "Jim.fi",
+   "nom": "Jim",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Jim TV"
+   ]
+  },
+  {
+   "id": "Kutonen.fi",
+   "nom": "Kutonen",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ava.fi",
+   "nom": "Ava",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AVA"
+   ]
+  },
+  {
+   "id": "Hero.fi",
+   "nom": "Hero",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Frii.fi",
+   "nom": "Frii",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7.fi",
+   "nom": "TV7",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 7"
+   ]
+  },
+  {
+   "id": "MTVUrheilu1.fi",
+   "nom": "MTV Urheilu 1",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo",
+   "anciens_noms": [
+    "C More Sport 1"
+   ]
+  },
+  {
+   "id": "MTVUrheilu2.fi",
+   "nom": "MTV Urheilu 2",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo",
+   "anciens_noms": [
+    "C More Sport 2"
+   ]
+  },
+  {
+   "id": "MTVUrheilu3.fi",
+   "nom": "MTV Urheilu 3",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "VSport1Suomi.fi",
+   "nom": "V Sport 1 Suomi",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "SPORT 1 SUOMI",
+    "V Sport Suomi 1"
+   ]
+  },
+  {
+   "id": "VSport2Suomi.fi",
+   "nom": "V Sport 2 Suomi",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIASAT SPORT 2 SUOMI"
+   ]
+  },
+  {
+   "id": "MTVMax.fi",
+   "nom": "MTV Max",
+   "categorie": "Finlande › Cinéma et séries",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVViihde.fi",
+   "nom": "MTV Viihde",
+   "categorie": "Finlande › Cinéma et séries",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVAitio.fi",
+   "nom": "MTV Aitio",
+   "categorie": "Finlande › Cinéma et séries",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "StarChannel.fi",
+   "nom": "Star Channel",
+   "categorie": "Finlande › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX",
+    "FOX Channel"
+   ]
+  },
+  {
+   "id": "NickJr.fi",
+   "nom": "Nick Jr.",
+   "categorie": "Finlande › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Jr Nordic"
+   ]
+  },
+  {
+   "id": "DisneyChannel.fi",
+   "nom": "Disney Channel",
+   "categorie": "Finlande › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.fi",
+   "nom": "Cartoon Network",
+   "categorie": "Finlande › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.fi",
+   "nom": "National Geographic",
+   "categorie": "Finlande › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.fi",
+   "nom": "Discovery Channel",
+   "categorie": "Finlande › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.fi",
+   "nom": "Discovery Science",
+   "categorie": "Finlande › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.fi",
+   "nom": "Animal Planet",
+   "categorie": "Finlande › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.fi",
+   "nom": "History",
+   "categorie": "Finlande › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "History2.fi",
+   "nom": "History 2",
+   "categorie": "Finlande › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "HBO.fi",
+   "nom": "HBO",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.fi",
+   "nom": "HBO 2",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.fi",
+   "nom": "HBO 3",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.fi",
+   "nom": "Cinemax",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.fi",
+   "nom": "Cinemax 2",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.fi",
+   "nom": "AXN",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.fi",
+   "nom": "AXN Black",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.fi",
+   "nom": "AXN White",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.fi",
+   "nom": "AXN Spin",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.fi",
+   "nom": "AMC",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.fi",
+   "nom": "Epic Drama",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.fi",
+   "nom": "FilmBox",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.fi",
+   "nom": "FilmBox Premium",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.fi",
+   "nom": "FilmBox Extra",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.fi",
+   "nom": "FilmBox Family",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.fi",
+   "nom": "FilmBox Action",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.fi",
+   "nom": "FilmBox Stars",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "NatGeoWild.fi",
+   "nom": "Nat Geo Wild",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.fi",
+   "nom": "Investigation Discovery",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "Discovery Investigation"
+   ]
+  },
+  {
+   "id": "TLC.fi",
+   "nom": "TLC",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCEarth.fi",
+   "nom": "BBC Earth",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.fi",
+   "nom": "Travel Channel",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.fi",
+   "nom": "Food Network",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.fi",
+   "nom": "24Kitchen",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.fi",
+   "nom": "Da Vinci",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.fi",
+   "nom": "Fishing & Hunting",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.fi",
+   "nom": "Auto Motor Sport",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.fi",
+   "nom": "Golf Channel",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.fi",
+   "nom": "Eurosport 1",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.fi",
+   "nom": "Eurosport 2",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Cartoonito.fi",
+   "nom": "Cartoonito",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.fi",
+   "nom": "Boomerang",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.fi",
+   "nom": "Nickelodeon",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nicktoons.fi",
+   "nom": "Nicktoons",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.fi",
+   "nom": "Disney Junior",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.fi",
+   "nom": "Minimax",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.fi",
+   "nom": "JimJam",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.fi",
+   "nom": "Baby TV",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.fi",
+   "nom": "MTV",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.fi",
+   "nom": "Comedy Central",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.fi",
+   "nom": "CBS Reality",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.fi",
+   "nom": "E! Entertainment",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "VSport1.fi",
+   "nom": "V Sport 1",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Sport 1 Suomi",
+    "Viasport 1 Suomi",
+    "VIASAT SPORT"
+   ]
+  },
+  {
+   "id": "VSportPremium.fi",
+   "nom": "V Sport Premium",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Sport Premium"
+   ]
+  },
+  {
+   "id": "VSportFootball.fi",
+   "nom": "V Sport Football",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "V Sport Jalkapallo",
+    "VIASAT SPORT JALKAPALLO"
+   ]
+  },
+  {
+   "id": "VSportUrheilu.fi",
+   "nom": "V Sport Urheilu",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSportJaakiekko.fi",
+   "nom": "V Sport Jääkiekko",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "V Sport Jaakiekko",
+    "V Sport Hockey",
+    "Viasat Hockey",
+    "V SPORT JAKIEKKO"
+   ]
+  },
+  {
+   "id": "MTVLiiga1.fi",
+   "nom": "MTV Liiga 1",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVLiiga2.fi",
+   "nom": "MTV Liiga 2",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVLiiga3.fi",
+   "nom": "MTV Liiga 3",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVLiiga4.fi",
+   "nom": "MTV Liiga 4",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVLiiga5.fi",
+   "nom": "MTV Liiga 5",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVLiiga6.fi",
+   "nom": "MTV Liiga 6",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVLiiga7.fi",
+   "nom": "MTV Liiga 7",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "VFilmSeries.fi",
+   "nom": "V Film Series",
+   "categorie": "Finlande › Cinéma",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "SkyShowtime1.fi",
+   "nom": "SkyShowtime 1",
+   "categorie": "Finlande › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Sky ShowTime 1"
+   ]
+  },
+  {
+   "id": "SkyShowtime2.fi",
+   "nom": "SkyShowtime 2",
+   "categorie": "Finlande › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Sky ShowTime 2"
+   ]
+  },
+  {
+   "id": "BBCNordic.fi",
+   "nom": "BBC Nordic",
+   "categorie": "Finlande › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.fi",
+   "nom": "Euronews",
+   "categorie": "Finlande › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SFkanalen.fi",
+   "nom": "SF-kanalen",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SF-kanalen ᵁᴸᵀ"
+   ]
+  },
+  {
+   "id": "MTVJuniori.fi",
+   "nom": "MTV Juniori",
+   "categorie": "Finlande › Jeunesse",
+   "bouquet": "mtv-katsomo",
+   "alias": [
+    "TV4 JUNIORI"
+   ]
+  },
+  {
+   "id": "Viaplay2Urheilu.fi",
+   "nom": "Viaplay 2 Urheilu",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "Viaplay1Urheilu.fi",
+   "nom": "Viaplay 1 Urheilu",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "Viaplay3Urheilu.fi",
+   "nom": "Viaplay 3 Urheilu",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VViaplay 3 Urheilu"
+   ]
+  },
+  {
+   "id": "MTVAva.fi",
+   "nom": "MTV Ava",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVSub.fi",
+   "nom": "MTV Sub",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaplayTV.fi",
+   "nom": "Viaplay TV",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "TaivasTV7.fi",
+   "nom": "Taivas TV7",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OnniTV.fi",
+   "nom": "Onni TV",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HimlenTV7.fi",
+   "nom": "Himlen TV7",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eveo.fi",
+   "nom": "Eveo",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVFinland.fi",
+   "nom": "TV Finland",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FINLAND"
+   ]
+  },
+  {
+   "id": "CMoreMax.fi",
+   "nom": "C More Max",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "mtv-katsomo",
+   "alias": []
+  },
+  {
+   "id": "CMoreJuniori.fi",
+   "nom": "C More Juniori",
+   "categorie": "Finlande › Jeunesse",
+   "bouquet": "mtv-katsomo",
+   "alias": []
+  },
+  {
+   "id": "VSportPlusSuomi.fi",
+   "nom": "V Sport+ Suomi",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "MTVSport2.fi",
+   "nom": "MTV Sport 2",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo",
+   "alias": []
+  },
+  {
+   "id": "MTVSport1.fi",
+   "nom": "MTV Sport 1",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo",
+   "alias": []
+  },
+  {
+   "id": "MTVHits.fi",
+   "nom": "MTV Hits",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.fi",
+   "nom": "Discovery World",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.fi",
+   "nom": "Disney XD",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.fi",
+   "nom": "Love Nature",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCBrit.fi",
+   "nom": "BBC Brit",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorvisionTV.fi",
+   "nom": "Motorvision TV",
+   "categorie": "Finlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVFotboll.fi",
+   "nom": "MTV Fotboll",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "MTVLiiga.fi",
+   "nom": "MTV Liiga",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo",
+   "alias": [
+    "MTV Liiga UHD4K",
+    "TELIA LIIGA"
+   ]
+  },
+  {
+   "id": "MTVStars.fi",
+   "nom": "MTV Stars",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "TV7Eesti.fi",
+   "nom": "TV7 Eesti",
+   "categorie": "Finlande › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7Heaven.fi",
+   "nom": "TV7 Heaven",
+   "categorie": "Finlande › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TV 7 NEWS HEAVEN",
+    "TV 7 NEWS HEAVEN F"
+   ]
+  },
+  {
+   "id": "YleItaSuomi.fi",
+   "nom": "Yle Itä-Suomi",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YleKantajaPaijatHame.fi",
+   "nom": "Yle Kanta- ja Päijät-Häme",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YleKeskiSuomi.fi",
+   "nom": "Yle Keski-Suomi",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YleLappi.fi",
+   "nom": "Yle Lappi",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YlePohjanmaa.fi",
+   "nom": "Yle Pohjanmaa",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YlePohjoisSuomi.fi",
+   "nom": "Yle Pohjois-Suomi",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatJaakiekko.fi",
+   "nom": "Viasat Jaakiekko",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "TV6.fi",
+   "nom": "TV6",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNews.fi",
+   "nom": "BBC News",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hits.fi",
+   "nom": "Hits",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7PlusB.fi",
+   "nom": "TV7 Plus B",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4Sport2.fi",
+   "nom": "TV4 Sport 2",
+   "categorie": "Finlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4First.fi",
+   "nom": "TV4 First",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FRITV.fi",
+   "nom": "FRI TV",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatSportPlusSuomi.fi",
+   "nom": "Viasat Sport + Suomi",
+   "categorie": "Finlande › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIASAT SPORT + SUOMI HD [FL]"
+   ]
+  },
+  {
+   "id": "MTVLiiga8.fi",
+   "nom": "MTV Liiga 8",
+   "categorie": "Finlande › Musique",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "Tototv.fi",
+   "nom": "Tototv",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CMoreSport3.fi",
+   "nom": "C More Sport 3",
+   "categorie": "Finlande › Sport",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "Eurosport1Finland.fi",
+   "nom": "Eurosport 1 Finland",
+   "categorie": "Finlande › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "TV7Plus.fi",
+   "nom": "TV7 Plus",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7Himlen.fi",
+   "nom": "TV 7 Himlen",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVUutisetLive.fi",
+   "nom": "MTV Uutiset Live",
+   "categorie": "Finlande › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlfaTV.fi",
+   "nom": "AlfaTV",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alfa"
+   ]
+  },
+  {
+   "id": "CMoreMax2.fi",
+   "nom": "C More Max 2",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "mtv-katsomo"
+  },
+  {
+   "id": "TV4Max.fi",
+   "nom": "TV4 Max",
+   "categorie": "Finlande › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

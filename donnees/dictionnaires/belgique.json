@@ -1,0 +1,1574 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "BE",
+ "nom": "Belgique",
+ "mise_a_jour": "2026-12-18",
+ "sources": [
+  "Noms officiels des chaînes belges (sites des diffuseurs, Wikipédia)",
+  "Grilles TV de VOO, Telenet et Proximus, CSA Belgique, contrat de gestion RTBF 2023-2027 et BBC Studios"
+ ],
+ "explication": "Chaînes de Belgique. Une ligne est cherchée ici quand le pays de sa liste est la Belgique (préfixe « BE| », groupe « BELGIQUE ») : le pays de la liste décide. Catégories préfixées « Belgique › » pour ne pas se mêler à celles de la France.",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "play-sports",
+   "nom": "Play Sports"
+  },
+  {
+   "id": "pickx",
+   "nom": "Pickx Sports"
+  },
+  {
+   "id": "dazn",
+   "nom": "DAZN"
+  },
+  {
+   "id": "voo-be1",
+   "nom": "VOO et BE1"
+  },
+  {
+   "id": "canalplus",
+   "nom": "Canal+"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "osn",
+   "nom": "OSN"
+  },
+  {
+   "id": "wallonie",
+   "nom": "Wallonie et Bruxelles"
+  },
+  {
+   "id": "flandre",
+   "nom": "Flandre"
+  }
+ ],
+ "regles": {
+  "mentions_techniques": [
+   "WA",
+   "VL",
+   "REC"
+  ]
+ },
+ "chaines": [
+  {
+   "id": "LaUne.be",
+   "nom": "La Une",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "RTBF La Une",
+    "RTBF 1",
+    "LA UNE (13)"
+   ]
+  },
+  {
+   "id": "Tipik.be",
+   "nom": "Tipik",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "La Deux",
+    "RTBF Tipik",
+    "Tipik TV",
+    "TIPIK (13)"
+   ]
+  },
+  {
+   "id": "LaTrois.be",
+   "nom": "La Trois",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "RTBF La Trois",
+    "Ouftivi",
+    "LA TRIOS",
+    "LA TROIS (13)"
+   ]
+  },
+  {
+   "id": "RTLTVI.be",
+   "nom": "RTL TVI",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "RTL TVi",
+    "RTL TVI (13)"
+   ]
+  },
+  {
+   "id": "ClubRTL.be",
+   "nom": "Club RTL",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "RTL Club"
+   ]
+  },
+  {
+   "id": "PlugRTL.be",
+   "nom": "Plug RTL",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "RTL Plug",
+    "RTL PLUG (13)"
+   ]
+  },
+  {
+   "id": "RTLDistrict.be",
+   "nom": "RTL District",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "AB3.be",
+   "nom": "AB3",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "LN24.be",
+   "nom": "LN24",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "BX1.be",
+   "nom": "BX1",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "BXL 1",
+    "Télé Bruxelles",
+    "TELE BRUXELLERS"
+   ]
+  },
+  {
+   "id": "Notele.be",
+   "nom": "Notélé",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "NOTELE TV"
+   ]
+  },
+  {
+   "id": "TVLux.be",
+   "nom": "TV Lux",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "Telesambre.be",
+   "nom": "Télésambre",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "TeleMB.be",
+   "nom": "Télé MB",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "Matele.be",
+   "nom": "Matélé",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "Ma Télé"
+   ]
+  },
+  {
+   "id": "CanalZoom.be",
+   "nom": "Canal Zoom",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "RTCTeleLiege.be",
+   "nom": "RTC Télé Liège",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "RTC Liège"
+   ]
+  },
+  {
+   "id": "TVCom.be",
+   "nom": "TV Com",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "TV2Com"
+   ]
+  },
+  {
+   "id": "Vedia.be",
+   "nom": "Vedia",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "ACTV.be",
+   "nom": "ACTV",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "Bouke.be",
+   "nom": "Bouké",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "BE1.be",
+   "nom": "BE1",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "voo-be1"
+  },
+  {
+   "id": "ArteBelgique.be",
+   "nom": "Arte Belgique",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "Qu4tre.be",
+   "nom": "Qu4tre",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "QU4TRE (VOO Tv)"
+   ]
+  },
+  {
+   "id": "CanalZ.be",
+   "nom": "Canal Z",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "VOOSportWorld1.be",
+   "nom": "VOO Sport World 1",
+   "categorie": "Belgique › Sport",
+   "bouquet": "voo-be1",
+   "alias": [
+    "VOO World 1",
+    "VOO Sports World 1",
+    "VOO Sport 1"
+   ]
+  },
+  {
+   "id": "VOOSportWorld2.be",
+   "nom": "VOO Sport World 2",
+   "categorie": "Belgique › Sport",
+   "bouquet": "voo-be1",
+   "alias": [
+    "VOO World 2",
+    "VOO Sports World 2",
+    "VOO Sport 2"
+   ]
+  },
+  {
+   "id": "VOOSportWorld3.be",
+   "nom": "VOO Sport World 3",
+   "categorie": "Belgique › Sport",
+   "bouquet": "voo-be1",
+   "alias": [
+    "VOO World 3",
+    "VOO Sports World 3"
+   ]
+  },
+  {
+   "id": "Een.be",
+   "nom": "Eén",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "VRT 1",
+    "VRT1",
+    "Een",
+    "VRT 1 HD (FLAMAND)",
+    "VRT"
+   ]
+  },
+  {
+   "id": "Canvas.be",
+   "nom": "Canvas",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "VRT Canvas"
+   ]
+  },
+  {
+   "id": "Ketnet.be",
+   "nom": "Ketnet",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "KetnetJunior.be",
+   "nom": "Ketnet Junior",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTM.be",
+   "nom": "VTM",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "VTM 1"
+   ]
+  },
+  {
+   "id": "VTM2.be",
+   "nom": "VTM 2",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTM3.be",
+   "nom": "VTM 3",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTM4.be",
+   "nom": "VTM 4",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTMGold.be",
+   "nom": "VTM Gold",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTMKids.be",
+   "nom": "VTM Kids",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "VTM KIDS / KANAL Z"
+   ]
+  },
+  {
+   "id": "VTMNonStopDokters.be",
+   "nom": "VTM Non-Stop Dokters",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "Play4.be",
+   "nom": "Play4",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Vier"
+   ]
+  },
+  {
+   "id": "Play5.be",
+   "nom": "Play5",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Vijf",
+    "Play5 TV"
+   ]
+  },
+  {
+   "id": "Play6.be",
+   "nom": "Play6",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Zes"
+   ]
+  },
+  {
+   "id": "Play7.be",
+   "nom": "Play7",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlayCrime.be",
+   "nom": "Play Crime",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlayActie.be",
+   "nom": "Play Actie",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlayFictie.be",
+   "nom": "Play Fictie",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlayReality.be",
+   "nom": "Play Reality",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlayMoreCinema.be",
+   "nom": "Play More Cinema",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "play-sports"
+  },
+  {
+   "id": "PlayMoreBlack.be",
+   "nom": "Play More Black",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "play-sports",
+   "alias": [
+    "PLAY MORE BLOCK"
+   ]
+  },
+  {
+   "id": "PlayMoreKicks.be",
+   "nom": "Play More Kicks",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "play-sports"
+  },
+  {
+   "id": "MentTV.be",
+   "nom": "Ment TV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "MENT 55",
+    "MENT"
+   ]
+  },
+  {
+   "id": "Njam.be",
+   "nom": "Njam",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "Xite.be",
+   "nom": "Xite",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Xite Belgie"
+   ]
+  },
+  {
+   "id": "QMusic.be",
+   "nom": "Q-Music",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Qmusic",
+    "QMUSIC (VILVOORDE)",
+    "QMUSIC LIVE"
+   ]
+  },
+  {
+   "id": "Studio100TV.be",
+   "nom": "Studio 100 TV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "ST 100 TV",
+    "ST100 TV HD (FLAMAND)",
+    "STUDIO100"
+   ]
+  },
+  {
+   "id": "EclipsTV.be",
+   "nom": "Eclips TV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Eclips",
+    "ECLIPS HD (FLAMAND)"
+   ]
+  },
+  {
+   "id": "ATV.be",
+   "nom": "ATV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "ATV Antwerpen"
+   ]
+  },
+  {
+   "id": "TVOost.be",
+   "nom": "TV Oost",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "TVL.be",
+   "nom": "TVL",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "TV Limburg",
+    "TVL Limburg"
+   ]
+  },
+  {
+   "id": "Bruzz.be",
+   "nom": "Bruzz",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "RBRUZZ"
+   ]
+  },
+  {
+   "id": "VlaamsParlementTV.be",
+   "nom": "Vlaams Parlement TV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "VLAAMS PARLEMENT TV HD (FLAMAND)"
+   ]
+  },
+  {
+   "id": "PlattelandsTV.be",
+   "nom": "Plattelands TV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "PLATTELANDS HD (FLAMAND)"
+   ]
+  },
+  {
+   "id": "TrendsZ.be",
+   "nom": "Trends Z",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Kanaal Z"
+   ]
+  },
+  {
+   "id": "Sport10.be",
+   "nom": "Sport 10",
+   "categorie": "Belgique › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORTS 10"
+   ]
+  },
+  {
+   "id": "Ketop12.be",
+   "nom": "Ketop12",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "DobbitTV.be",
+   "nom": "Dobbit TV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "L1TV.be",
+   "nom": "L1 TV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "L1 Limburg"
+   ]
+  },
+  {
+   "id": "OmroepZeeland.be",
+   "nom": "Omroep Zeeland",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlaySports1.be",
+   "nom": "Play Sports 1",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports",
+   "alias": [
+    "Play Sport 1"
+   ]
+  },
+  {
+   "id": "PlaySports2.be",
+   "nom": "Play Sports 2",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports",
+   "alias": [
+    "Play Sport 2"
+   ]
+  },
+  {
+   "id": "PlaySports3.be",
+   "nom": "Play Sports 3",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports",
+   "alias": [
+    "Play Sport 3"
+   ]
+  },
+  {
+   "id": "PlaySports4.be",
+   "nom": "Play Sports 4",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports",
+   "alias": [
+    "Play Sport 4"
+   ]
+  },
+  {
+   "id": "PlaySports5.be",
+   "nom": "Play Sports 5",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports",
+   "alias": [
+    "PLAY SPORTS 5 (VLAANDEREN) SOON"
+   ]
+  },
+  {
+   "id": "PlaySports6.be",
+   "nom": "Play Sports 6",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports",
+   "alias": [
+    "PLAY SPORTS 6 (VLAANDEREN) SOON"
+   ]
+  },
+  {
+   "id": "PlaySports7.be",
+   "nom": "Play Sports 7",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports"
+  },
+  {
+   "id": "PlaySportsGolf.be",
+   "nom": "Play Sports Golf",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports"
+  },
+  {
+   "id": "BeCine.be",
+   "nom": "BeCiné",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "BE1 CINE"
+   ]
+  },
+  {
+   "id": "BeSeries.be",
+   "nom": "BeSéries",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "RadioContactVision.be",
+   "nom": "Radio Contact Vision",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "Contact Vision"
+   ]
+  },
+  {
+   "id": "TipikVision.be",
+   "nom": "Tipik Vision",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "BBCBelgium.be",
+   "nom": "BBC Belgium",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "MentPop.be",
+   "nom": "MENT Pop",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTMSeries.be",
+   "nom": "VTM Series",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTMNonStop90s.be",
+   "nom": "VTM Non-stop 90’s",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlaySportsPremierLeague.be",
+   "nom": "Play Sports Premier League",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports"
+  },
+  {
+   "id": "PickxPlusSports1.be",
+   "nom": "Pickx+ Sports 1",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORT 1"
+   ]
+  },
+  {
+   "id": "PickxPlusSports2.be",
+   "nom": "Pickx+ Sports 2",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORT 2"
+   ]
+  },
+  {
+   "id": "PickxPlusSports3.be",
+   "nom": "Pickx+ Sports 3",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORT 3"
+   ]
+  },
+  {
+   "id": "PickxPlusSports4.be",
+   "nom": "Pickx+ Sports 4",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORT 4"
+   ]
+  },
+  {
+   "id": "DivertissezVOO.be",
+   "nom": "Divertissez-VOO",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie"
+  },
+  {
+   "id": "VTMXmas.be",
+   "nom": "VTM Xmas",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTMKidsJr.be",
+   "nom": "VTM Kids Jr",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "VTMKZOOM"
+   ]
+  },
+  {
+   "id": "WSport.be",
+   "nom": "W-Sport",
+   "categorie": "Belgique › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABX.be",
+   "nom": "ABX",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "ABXplore",
+    "ABexplore",
+    "ABexlore",
+    "ABxploler"
+   ]
+  },
+  {
+   "id": "NRJHitsTV.be",
+   "nom": "NRJ Hits TV Belgique",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "wallonie",
+   "alias": [
+    "NRJ Hits Belgique"
+   ]
+  },
+  {
+   "id": "PickxPlus.be",
+   "nom": "Pickx+",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "pickx"
+  },
+  {
+   "id": "PlayNostalgie.be",
+   "nom": "Play Nostalgie",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Nostalgie Play"
+   ]
+  },
+  {
+   "id": "DAZN1.be",
+   "nom": "DAZN 1",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 1 Wallonie",
+    "DAZN 1 Vlaanderen",
+    "DAZN Sports 1"
+   ]
+  },
+  {
+   "id": "DAZN2.be",
+   "nom": "DAZN 2",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN 2 Wallonie",
+    "DAZN 2 Vlaanderen",
+    "DAZN Sports 2"
+   ]
+  },
+  {
+   "id": "DAZN3.be",
+   "nom": "DAZN 3",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNProLeague1.be",
+   "nom": "DAZN Pro League 1",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Pro League 1 FRB",
+    "PRO LEAGUE 1",
+    "DAZN PRO LEAGUES 1"
+   ]
+  },
+  {
+   "id": "DAZNProLeague2.be",
+   "nom": "DAZN Pro League 2",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Pro League 2 FRB",
+    "DAZN Pro Leagues 2",
+    "PRO LEAGUE 2"
+   ]
+  },
+  {
+   "id": "DAZNProLeague3.be",
+   "nom": "DAZN Pro League 3",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "ElevenProLeague1.be",
+   "nom": "Eleven Pro League 1",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "Eleven Pro Leagues 1"
+   ]
+  },
+  {
+   "id": "ElevenProLeague2.be",
+   "nom": "Eleven Pro League 2",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "Eleven Pro Leagues 2"
+   ]
+  },
+  {
+   "id": "ElevenProLeague3.be",
+   "nom": "Eleven Pro League 3",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "Eleven Pro Leagues 3"
+   ]
+  },
+  {
+   "id": "ElevenSports1.be",
+   "nom": "Eleven Sports 1",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "ElevenSports2.be",
+   "nom": "Eleven Sports 2",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "ElevenSports3.be",
+   "nom": "Eleven Sports 3",
+   "categorie": "Belgique › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "BelRTL.be",
+   "nom": "Bel RTL",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": []
+  },
+  {
+   "id": "Nicktoons.be",
+   "nom": "Nicktoons",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickMusic.be",
+   "nom": "Nick Music",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.be",
+   "nom": "Eurosport 1",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport2.be",
+   "nom": "Eurosport 2",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "History.be",
+   "nom": "History",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.be",
+   "nom": "Crime + Investigation",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation"
+   ]
+  },
+  {
+   "id": "24Kitchen.be",
+   "nom": "24Kitchen",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.be",
+   "nom": "TLC",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetePlus.be",
+   "nom": "Planète+",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "PLANETE+ CI HD"
+   ]
+  },
+  {
+   "id": "ParamountNetwork.be",
+   "nom": "Paramount Network",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Paramount"
+   ]
+  },
+  {
+   "id": "LoveNature.be",
+   "nom": "Love Nature",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AutoMotorSport.be",
+   "nom": "Auto Motor Sport",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorseAndCountry.be",
+   "nom": "Horse & Country",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeluxeMusic.be",
+   "nom": "Deluxe Music",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannel.be",
+   "nom": "Star Channel",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "STAR"
+   ]
+  },
+  {
+   "id": "BBCOne.be",
+   "nom": "BBC One",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "BBCTwo.be",
+   "nom": "BBC Two",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "BE1SERIES.be",
+   "nom": "BE1 SERIES",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "voo-be1"
+  },
+  {
+   "id": "ClublandTV.be",
+   "nom": "Clubland TV",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre",
+   "alias": [
+    "CLUBLAND"
+   ]
+  },
+  {
+   "id": "Klara.be",
+   "nom": "Klara",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "MNM.be",
+   "nom": "MNM",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre",
+   "alias": [
+    "MNM (WEBRADIO)"
+   ]
+  },
+  {
+   "id": "MNMHits.be",
+   "nom": "MNM Hits",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "OckoBlack.be",
+   "nom": "Óčko Black",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "Play.be",
+   "nom": "Play",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "TeletoonPlus.be",
+   "nom": "Teletoon+",
+   "categorie": "Belgique › Jeunesse",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "CanalPlusCinema.be",
+   "nom": "Canal+ Cinéma",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusDocs.be",
+   "nom": "Canal+ Docs",
+   "categorie": "Belgique › Découverte",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusGrandEcran.be",
+   "nom": "Canal+ Grand Écran",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusKids.be",
+   "nom": "Canal+ Kids",
+   "categorie": "Belgique › Jeunesse",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSeries.be",
+   "nom": "Canal+ Séries",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CinePlusClub.be",
+   "nom": "Ciné+ Club",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CinePlusEmotion.be",
+   "nom": "Ciné+ Emotion",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "HLNLive.be",
+   "nom": "HLN Live",
+   "categorie": "Belgique › Info",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PickxPlusSports10.be",
+   "nom": "Pickx+ Sports 10",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORTS 10 (WALLONIE)",
+    "PICKX+ SPORTS 10 (VLAANDEREN)",
+    "PICKX+ SPORT 10"
+   ]
+  },
+  {
+   "id": "PickxPlusSports5.be",
+   "nom": "Pickx+ Sports 5",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORTS 5 (WALLONIE)",
+    "PICKX+ SPORTS 5 (VLAANDEREN)",
+    "PICKX+ SPORT 5"
+   ]
+  },
+  {
+   "id": "PickxPlusSports6.be",
+   "nom": "Pickx+ Sports 6",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORTS 6 (WALLONIE)",
+    "PICKX+ SPORTS 6 (VLAANDEREN)",
+    "PICKX+ SPORT 6"
+   ]
+  },
+  {
+   "id": "PickxPlusSports7.be",
+   "nom": "Pickx+ Sports 7",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORTS 7 (WALLONIE)",
+    "PICKX+ SPORTS 7 (VLAANDEREN)",
+    "PICKX+ SPORT 7"
+   ]
+  },
+  {
+   "id": "PickxPlusSports8.be",
+   "nom": "Pickx+ Sports 8",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORTS 8 (WALLONIE)",
+    "PICKX+ SPORTS 8 (VLAANDEREN)",
+    "PICKX+ SPORT 8"
+   ]
+  },
+  {
+   "id": "PickxPlusSports9.be",
+   "nom": "Pickx+ Sports 9",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORTS 9 (WALLONIE)",
+    "PICKX+ SPORTS 9 (VLAANDEREN)",
+    "PICKX+ SPORT 9"
+   ]
+  },
+  {
+   "id": "StudioBrussel.be",
+   "nom": "Studio Brussel",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTMLife.be",
+   "nom": "VTM Life",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "InvestigationDiscovery.be",
+   "nom": "Investigation Discovery",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "ID UHD"
+   ]
+  },
+  {
+   "id": "FOX.be",
+   "nom": "FOX",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "DISCOVERYID.be",
+   "nom": "DISCOVERYID",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "INPLUS.be",
+   "nom": "INPLUS",
+   "categorie": "Belgique › Découverte",
+   "bouquet": "flandre",
+   "alias": [
+    "INPLUS HD (FLAMAND)"
+   ]
+  },
+  {
+   "id": "NGC.be",
+   "nom": "National Geographic",
+   "categorie": "Belgique › Découverte",
+   "bouquet": "flandre",
+   "alias": [
+    "NGC",
+    "Nat Geographic",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "CanalC.be",
+   "nom": "Canal C",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "TelevesdreVerviers.be",
+   "nom": "Televesdre Verviers",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "RTLLuxembourgzwei.be",
+   "nom": "RTL Luxembourg zwei",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "Nick4Teen.be",
+   "nom": "Nick 4 Teen",
+   "categorie": "Belgique › Jeunesse",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "NickMusicGlobal.be",
+   "nom": "Nick Music Global",
+   "categorie": "Belgique › Jeunesse",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlaySports8.be",
+   "nom": "Play Sports 8",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports",
+   "alias": [
+    "PLAY SPORTS 8 (VLAANDEREN)"
+   ]
+  },
+  {
+   "id": "LesNews24.be",
+   "nom": "Les News 24",
+   "categorie": "Belgique › Sport",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "RTLLuxembourg.be",
+   "nom": "RTL Luxembourg",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "Mvtv.be",
+   "nom": "Mvtv",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "BalkanikaMusicTV.be",
+   "nom": "Balkanika Music TV",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "TV5MondeFBS.be",
+   "nom": "TV5 Monde FBS",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "RTLLUX1.be",
+   "nom": "RTL LUX 1",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "RTLLuxemburg.be",
+   "nom": "RTL Luxemburg",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PickxSportsPopUP.be",
+   "nom": "Pickx Sports Pop UP",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX SPORTS POP UP (WALLONIE)"
+   ]
+  },
+  {
+   "id": "PICKXPlusSportsPopUP.be",
+   "nom": "PICKX+ Sports Pop UP",
+   "categorie": "Belgique › Sport",
+   "bouquet": "pickx",
+   "alias": [
+    "PICKX+ SPORTS POP UP (VLAANDEREN)"
+   ]
+  },
+  {
+   "id": "StadsradioVlaanderen.be",
+   "nom": "Stadsradio Vlaanderen",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre",
+   "alias": [
+    "STADSRADIO VLAANDEREN (BG-CONSULTING)"
+   ]
+  },
+  {
+   "id": "Relax.be",
+   "nom": "Relax",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "AlMajdHadeeth.be",
+   "nom": "Al Majd Hadeeth",
+   "categorie": "Belgique › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "OSNFoxNews.be",
+   "nom": "OSN Fox News",
+   "categorie": "Belgique › Info",
+   "bouquet": "osn"
+  },
+  {
+   "id": "OSNFashionTV.be",
+   "nom": "OSN Fashion TV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "osn"
+  },
+  {
+   "id": "OSNC1.be",
+   "nom": "OSN C1",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "osn"
+  },
+  {
+   "id": "OSNCartoonNetwork.be",
+   "nom": "OSN Cartoon Network",
+   "categorie": "Belgique › Jeunesse",
+   "bouquet": "osn"
+  },
+  {
+   "id": "OSNMusalsalat2.be",
+   "nom": "OSN Musalsalat 2",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "osn"
+  },
+  {
+   "id": "OSNArtMoives.be",
+   "nom": "OSN Art Moives",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "osn"
+  },
+  {
+   "id": "OSNART.be",
+   "nom": "OSN ART",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "osn"
+  },
+  {
+   "id": "ThmanyahMinasa2.be",
+   "nom": "Thmanyah Minasa 2",
+   "categorie": "Belgique › Sport",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "ThmanyahMinasa1.be",
+   "nom": "Thmanyah Minasa 1",
+   "categorie": "Belgique › Sport",
+   "bouquet": "flandre",
+   "alias": [
+    "THMANYAH MINASA ᵁᴴᴰ ³⁸⁴⁰ᴾ"
+   ]
+  },
+  {
+   "id": "ThmanyahMinasa3.be",
+   "nom": "Thmanyah Minasa 3",
+   "categorie": "Belgique › Sport",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "MauveTV.be",
+   "nom": "Mauve TV",
+   "categorie": "Belgique › Sport",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "F1TVLive.be",
+   "nom": "F1 TV Live",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "ShortsTV.be",
+   "nom": "Shorts TV",
+   "categorie": "Belgique › Cinéma et séries",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlaySportsPL.be",
+   "nom": "Play Sports PL",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports"
+  },
+  {
+   "id": "AntenneCentre.be",
+   "nom": "Antenne Centre",
+   "categorie": "Belgique › Wallonie et Bruxelles",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "PlaySportsOpen.be",
+   "nom": "Play Sports Open",
+   "categorie": "Belgique › Sport",
+   "bouquet": "play-sports",
+   "alias": [
+    "PLAY SPORT OPEN (VLAANDEREN) SOON"
+   ]
+  },
+  {
+   "id": "VTMGOPlusJoe.be",
+   "nom": "VTM GO+ Joe",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTMGOPlusTop.be",
+   "nom": "VTM GO+ Top",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "VTMGOPlusWilly.be",
+   "nom": "VTM GO+ Willy",
+   "categorie": "Belgique › Musique",
+   "bouquet": "flandre"
+  },
+  {
+   "id": "Nickelodeon.be",
+   "nom": "Nickelodeon",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nickelodeon Vlaanderen"
+   ]
+  },
+  {
+   "id": "DisneyChannel.be",
+   "nom": "Disney Channel",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Channel Vlaanderen"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.be",
+   "nom": "Discovery Channel",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "Discovery",
+    "Discovery Vlaanderen"
+   ]
+  },
+  {
+   "id": "ComedyCentral.be",
+   "nom": "Comedy Central",
+   "categorie": "Belgique › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Comedy Central Vlaanderen"
+   ]
+  },
+  {
+   "id": "MTV.be",
+   "nom": "MTV",
+   "categorie": "Belgique › Flandre",
+   "bouquet": "flandre",
+   "alias": [
+    "MTV Vlaanderen"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "BE1.be@Plus1",
+   "parent": "BE1.be",
+   "nom": "BE1 +1",
+   "alias": [
+    "BE1 +1H"
+   ],
+   "bouquet": "voo-be1",
+   "categorie": "Belgique › Wallonie et Bruxelles"
+  }
+ ]
+}

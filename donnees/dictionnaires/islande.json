@@ -1,0 +1,495 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "IS",
+ "nom": "Islande",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Islande. Une ligne est cherchée ici quand sa liste porte « IS » ou « ICELAND ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "syn",
+   "nom": "Sýn"
+  },
+  {
+   "id": "siminn",
+   "nom": "Síminn Sport"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "RUV2.is",
+   "nom": "RUV 2",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Skjar1.is",
+   "nom": "Skjar 1",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SjonvarpSimans.is",
+   "nom": "Sjonvarp Simans",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SJONVARP SIMANS FREEMIUM"
+   ]
+  },
+  {
+   "id": "Omega.is",
+   "nom": "Omega",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiminnSport2.is",
+   "nom": "Siminn Sport 2",
+   "categorie": "Islande › Sport",
+   "bouquet": "siminn"
+  },
+  {
+   "id": "SiminnSport.is",
+   "nom": "Siminn Sport",
+   "categorie": "Islande › Sport",
+   "bouquet": "siminn"
+  },
+  {
+   "id": "Hringbraut.is",
+   "nom": "Hringbraut",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "K100.is",
+   "nom": "K100",
+   "categorie": "Islande › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Visir.is",
+   "nom": "Visir",
+   "categorie": "Islande › Info",
+   "bouquet": "general",
+   "alias": [
+    "VÍSIR TV",
+    "SÝN VÍSIR"
+   ]
+  },
+  {
+   "id": "Althingi.is",
+   "nom": "Althingi",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALTHINGI TV",
+    "ALÞINGI"
+   ]
+  },
+  {
+   "id": "Eurosport1.is",
+   "nom": "Eurosport 1",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.is",
+   "nom": "Eurosport 2",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "History.is",
+   "nom": "History",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.is",
+   "nom": "History 2",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.is",
+   "nom": "Animal Planet",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.is",
+   "nom": "Discovery Channel",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.is",
+   "nom": "Discovery Science",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.is",
+   "nom": "TLC",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TLC EUROPE"
+   ]
+  },
+  {
+   "id": "FoodNetwork.is",
+   "nom": "Food Network",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.is",
+   "nom": "E! Entertainment",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.is",
+   "nom": "Disney Channel",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.is",
+   "nom": "National Geographic",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoWild.is",
+   "nom": "Nat Geo Wild",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCBrit.is",
+   "nom": "BBC Brit",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNordic.is",
+   "nom": "BBC Nordic",
+   "categorie": "Islande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARTE.is",
+   "nom": "ARTE",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IDDiscovery.is",
+   "nom": "ID Discovery",
+   "categorie": "Islande › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SYNSportIsland.is",
+   "nom": "SÝN Sport Ísland",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSportViaplay.is",
+   "nom": "SÝN Sport Viaplay",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNPremiereLeagueTV.is",
+   "nom": "SÝN Premiere League TV",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "Arteysk.is",
+   "nom": "Arte Þýsk",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiminnSport4.is",
+   "nom": "Síminn Sport 4",
+   "categorie": "Islande › Sport",
+   "bouquet": "siminn"
+  },
+  {
+   "id": "SiminnSport3.is",
+   "nom": "Síminn Sport 3",
+   "categorie": "Islande › Sport",
+   "bouquet": "siminn"
+  },
+  {
+   "id": "VodafoneSport.is",
+   "nom": "Vodafone Sport",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "MMATV.is",
+   "nom": "MMA-TV",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Trash.is",
+   "nom": "Trash",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VivaRussia.is",
+   "nom": "Viva Russia",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gagsnetwork.is",
+   "nom": "Gagsnetwork",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBrics.is",
+   "nom": "TV Brics",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP BRICS TV"
+   ]
+  },
+  {
+   "id": "ShantKids.is",
+   "nom": "Shant Kids",
+   "categorie": "Islande › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscoveryDcovery.is",
+   "nom": "Investigation Discovery Dcovery",
+   "categorie": "Islande › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiminnSport1.is",
+   "nom": "Siminn Sport 1",
+   "categorie": "Islande › Sport",
+   "bouquet": "siminn"
+  },
+  {
+   "id": "Sto2Esport.il",
+   "nom": "Stöð 2 Esport",
+   "categorie": "Israël › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "Sto2SportKynning.il",
+   "nom": "Stöð 2 Sport Kynning",
+   "categorie": "Israël › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "VodafoneSports.il",
+   "nom": "Vodafone Sports",
+   "categorie": "Israël › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "Sto2Sport.is",
+   "nom": "Stöð 2 Sport",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "BestaDeildin1.is",
+   "nom": "Besta Deildin 1",
+   "categorie": "Islande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "N4.is",
+   "nom": "N4",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ICE N4",
+    "ICE N4 ICELAND"
+   ]
+  },
+  {
+   "id": "RUV.is",
+   "nom": "RÚV",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ICE RUV 1",
+    "IC RUV 1 HD",
+    "IC RUV"
+   ]
+  },
+  {
+   "id": "7TV.is",
+   "nom": "7TV",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ISL 7TV"
+   ]
+  },
+  {
+   "id": "C4K360.is",
+   "nom": "C4K360",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ISL C4K360"
+   ]
+  },
+  {
+   "id": "FashionAndStyle.is",
+   "nom": "Fashion & Style",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ISL FASHION & STYLE"
+   ]
+  },
+  {
+   "id": "Filmzone.is",
+   "nom": "Filmzone",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ISL FILMZONE"
+   ]
+  },
+  {
+   "id": "KVF.is",
+   "nom": "KVF",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sto2Sport2.is",
+   "nom": "Stöð 2 Sport 2",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "Sto2Sport3.is",
+   "nom": "Stöð 2 Sport 3",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "Sto2Sport4.is",
+   "nom": "Stöð 2 Sport 4",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "Sto2Sport5.is",
+   "nom": "Stöð 2 Sport 5",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYN.is",
+   "nom": "SÝN",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSport.is",
+   "nom": "SÝN Sport",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNPlus.is",
+   "nom": "SÝN+",
+   "categorie": "Islande › Généralistes",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSport2.is",
+   "nom": "SÝN Sport 2",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSport3.is",
+   "nom": "SÝN Sport 3",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSport4.is",
+   "nom": "SÝN Sport 4",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSport5.is",
+   "nom": "SÝN Sport 5",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSportIsland2.is",
+   "nom": "SÝN Sport Ísland 2",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSportIsland3.is",
+   "nom": "SÝN Sport Ísland 3",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSportIsland4.is",
+   "nom": "SÝN Sport Ísland 4",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  },
+  {
+   "id": "SYNSportIsland5.is",
+   "nom": "SÝN Sport Ísland 5",
+   "categorie": "Islande › Sport",
+   "bouquet": "syn"
+  }
+ ]
+}

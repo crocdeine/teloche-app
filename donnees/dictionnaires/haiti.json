@@ -1,0 +1,746 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "HT",
+ "nom": "Haïti",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Noms relevés dans les listes de chaînes"
+ ],
+ "explication": "Chaînes : Haïti. Une ligne est cherchée ici quand sa liste porte « HT » ou « HAITI ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "AfroBeats.ht",
+   "nom": "AfroBeats",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "AFROBEATS [HT]"
+   ]
+  },
+  {
+   "id": "AfricaMovies1.ht",
+   "nom": "Africa Movies 1",
+   "categorie": "Haïti › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AFRICAN MOVIES 1"
+   ]
+  },
+  {
+   "id": "BBlackCaribbean.ht",
+   "nom": "BBlack Caribbean",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BBlack Caribbean [HT]",
+    "BBLACK CARRABEAN",
+    "SAF - BBLACK CARRABEAN HD",
+    "DSTV BBLACK CARRABEAN HD"
+   ]
+  },
+  {
+   "id": "BBlackTV.ht",
+   "nom": "BBlack TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BPXTV.ht",
+   "nom": "BPX TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BPX TV [HT]"
+   ]
+  },
+  {
+   "id": "CanalBleu.ht",
+   "nom": "Canal Bleu",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Canal Bleu [HT]",
+    "ANAL BLEU"
+   ]
+  },
+  {
+   "id": "CinePam1.ht",
+   "nom": "Cine Pam 1",
+   "categorie": "Haïti › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINE PAM 1 [HT]"
+   ]
+  },
+  {
+   "id": "DBMTV.ht",
+   "nom": "DBM TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DegaTV.ht",
+   "nom": "Dega TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EvandisTV.ht",
+   "nom": "Evandis TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "EVANDIS TV [HT]"
+   ]
+  },
+  {
+   "id": "Guadeloupe4TV.ht",
+   "nom": "Guadeloupe 4 TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "GUADELOUPE 4 TV [HT]",
+    "4 TV Guadeloupe"
+   ]
+  },
+  {
+   "id": "HaitiNewsTV.ht",
+   "nom": "Haiti News TV",
+   "categorie": "Haïti › Info",
+   "bouquet": "general",
+   "alias": [
+    "Haiti News TV [HT]"
+   ]
+  },
+  {
+   "id": "HMIPromzNews.ht",
+   "nom": "HMI Promz News",
+   "categorie": "Haïti › Info",
+   "bouquet": "general",
+   "alias": [
+    "HMI PROMZ NEWS [HT]"
+   ]
+  },
+  {
+   "id": "IslandTV.ht",
+   "nom": "Island TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ISLAND TV [HT]",
+    "FLOWISLANDTV"
+   ]
+  },
+  {
+   "id": "IstwaLakay.ht",
+   "nom": "Istwa Lakay",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Juno7TV.ht",
+   "nom": "Juno 7 TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "JUNO 7 TV [HT]"
+   ]
+  },
+  {
+   "id": "KajouTV.ht",
+   "nom": "Kajou TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Kajou TV [HT]"
+   ]
+  },
+  {
+   "id": "KanavalLakay.ht",
+   "nom": "Kanaval Lakay",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KANAVAL LAKAY [HT]"
+   ]
+  },
+  {
+   "id": "KoulTV.ht",
+   "nom": "Koul TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTO.ht",
+   "nom": "KTO",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general",
+   "alias": [
+    "KTO TELE CATHOLIQUE",
+    "KTO Tele Catholique [HT]"
+   ]
+  },
+  {
+   "id": "KanavalTV.ht",
+   "nom": "Kanaval TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManmanMariTV.ht",
+   "nom": "Manman Mari TV",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MediaPamTV.ht",
+   "nom": "Media Pam TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MizikTV.ht",
+   "nom": "Mizik TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NagoTV.ht",
+   "nom": "Nago TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NAGO TV [HT]"
+   ]
+  },
+  {
+   "id": "NetAlkoleTV.ht",
+   "nom": "NetAlkole TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NetAlkole",
+    "NETALKOLE TV [HT]"
+   ]
+  },
+  {
+   "id": "NovelasTV1.ht",
+   "nom": "Novelas TV 1",
+   "categorie": "Haïti › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovelasTV2.ht",
+   "nom": "Novelas TV 2",
+   "categorie": "Haïti › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetHaiti.ht",
+   "nom": "Planet Haiti",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Planet Haiti [HT]"
+   ]
+  },
+  {
+   "id": "RTH2000.ht",
+   "nom": "RTH 2000",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RTH2000 TV",
+    "RTH2000 TV [HT]"
+   ]
+  },
+  {
+   "id": "RTNH.ht",
+   "nom": "RTNH",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RTNH [HT]",
+    "TNH"
+   ]
+  },
+  {
+   "id": "ScoopTV.ht",
+   "nom": "Scoop TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SCOOP TV [HT]"
+   ]
+  },
+  {
+   "id": "SNLTelevision.ht",
+   "nom": "SNL Television",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SNL Television [HT]"
+   ]
+  },
+  {
+   "id": "SportsLakay.ht",
+   "nom": "Sports Lakay",
+   "categorie": "Haïti › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShekinahTV.ht",
+   "nom": "Shekinah TV",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tele4VEH.ht",
+   "nom": "Télé 4VEH",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Tele 4VEH [HT]"
+   ]
+  },
+  {
+   "id": "Tele6Univers.ht",
+   "nom": "Télé 6 Univers",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TELE 6 UNIVERS [HT]"
+   ]
+  },
+  {
+   "id": "TeleBoston.ht",
+   "nom": "Télé Boston",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleCaraibes.ht",
+   "nom": "Télé Caraïbes",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Caraibes [HT]"
+   ]
+  },
+  {
+   "id": "TeleEclair.ht",
+   "nom": "Télé Éclair",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Eclair [HT]"
+   ]
+  },
+  {
+   "id": "TeleGinen.ht",
+   "nom": "Télé Ginen",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TELE GINEN [HT]"
+   ]
+  },
+  {
+   "id": "TeleHirondelle.ht",
+   "nom": "Télé Hirondelle",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Hirondelle [HT]"
+   ]
+  },
+  {
+   "id": "TeleKiskeya.ht",
+   "nom": "Télé Kiskeya",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Kiskeya [HT]",
+    "ELE KISKEYA"
+   ]
+  },
+  {
+   "id": "TeleLouange.ht",
+   "nom": "Télé Louange",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Tele Louange [HT]",
+    "ELE LOUANGE"
+   ]
+  },
+  {
+   "id": "TeleMetropole.ht",
+   "nom": "Télé Métropole",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Metropole [HT]"
+   ]
+  },
+  {
+   "id": "TeleMonopole.ht",
+   "nom": "Télé Monopole",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Monopole [HT]"
+   ]
+  },
+  {
+   "id": "TelePacific.ht",
+   "nom": "Télé Pacific",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Pacific [HT]"
+   ]
+  },
+  {
+   "id": "TelePam.ht",
+   "nom": "Télé Pam",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TELE PAM [HT]"
+   ]
+  },
+  {
+   "id": "TelePluriel.ht",
+   "nom": "Télé Pluriel",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Pluriel [HT]"
+   ]
+  },
+  {
+   "id": "TeleSignal.ht",
+   "nom": "Télé Signal",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TELE SIGNAL [HT]"
+   ]
+  },
+  {
+   "id": "TeleSoleil.ht",
+   "nom": "Télé Soleil",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Tele Soleil. [HT]"
+   ]
+  },
+  {
+   "id": "TeleSuperStar.ht",
+   "nom": "Télé Super Star",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Tele Super Star [HT]"
+   ]
+  },
+  {
+   "id": "Telemix.ht",
+   "nom": "Telemix",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TELEMIX [HT]"
+   ]
+  },
+  {
+   "id": "TMACaraibes.ht",
+   "nom": "TMA Caraïbes",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TMA CARLIBES",
+    "TMA Caraibes [HT]",
+    "TMA CARAIBES TV",
+    "VIP TMA CARAIBES TV FHD"
+   ]
+  },
+  {
+   "id": "TotalMixSports1.ht",
+   "nom": "Total Mix Sports 1",
+   "categorie": "Haïti › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TOTAL MIX SPORTS 1 [HT]"
+   ]
+  },
+  {
+   "id": "TraceBrazuca.ht",
+   "nom": "Trace Brazuca",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TRACE BRASIL",
+    "Trace Brasil [HT]"
+   ]
+  },
+  {
+   "id": "TripotayLakay.ht",
+   "nom": "Tripotay Lakay",
+   "categorie": "Haïti › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Tripotay Lakay [HT]"
+   ]
+  },
+  {
+   "id": "TropicalGroove.ht",
+   "nom": "Tropical Groove",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TROPICAL GROOVE [HT]"
+   ]
+  },
+  {
+   "id": "TropikTV.ht",
+   "nom": "Tropik TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TROPIK TV [HT]"
+   ]
+  },
+  {
+   "id": "TVA30.ht",
+   "nom": "TVA 30",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TVA 30 [HT]"
+   ]
+  },
+  {
+   "id": "TeleAdoration.ht",
+   "nom": "Télé Adoration",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleNovelas1.ht",
+   "nom": "Télé Novelas 1",
+   "categorie": "Haïti › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleNovelas2.ht",
+   "nom": "Télé Novelas 2",
+   "categorie": "Haïti › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelePuissance.ht",
+   "nom": "Télé Puissance",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleShalom.ht",
+   "nom": "Télé Shalom",
+   "categorie": "Haïti › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleSolid.ht",
+   "nom": "Télé Solid",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ToucheDouceTV.ht",
+   "nom": "Touche Douce TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VAStudio.ht",
+   "nom": "VA Studio",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VA STUDIO [HT]"
+   ]
+  },
+  {
+   "id": "TeleAyisyana.ht",
+   "nom": "Tele Ayisyana",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfroVibesTV.ht",
+   "nom": "AfroVibes TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceUrban.ht",
+   "nom": "Trace Urban",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Trace Urban [HT]"
+   ]
+  },
+  {
+   "id": "TraceLatina.ht",
+   "nom": "Trace Latina",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Trace Latina [HT]"
+   ]
+  },
+  {
+   "id": "LCTV.ht",
+   "nom": "LC TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BblackCLASSIK.ht",
+   "nom": "Bblack CLASSIK...",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BBlack Classik... [HT]"
+   ]
+  },
+  {
+   "id": "BblackAfrica.ht",
+   "nom": "Bblack Africa",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BBlack Africa [HT]"
+   ]
+  },
+  {
+   "id": "MadrasFMTV.ht",
+   "nom": "Madras FM TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Madras FM TV [HT]"
+   ]
+  },
+  {
+   "id": "Haiti24News.ht",
+   "nom": "Haiti 24 News",
+   "categorie": "Haïti › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceTropical.ht",
+   "nom": "Trace Tropical",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevisionNationaleTNH.ht",
+   "nom": "Télévision Nationale TNH",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfricaChannel.ht",
+   "nom": "Africa Channel",
+   "categorie": "Haïti › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImpacTV.ht",
+   "nom": "Impac TV",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOTELE.ht",
+   "nom": "NOTÉLÉ",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleConscienceHaitienne.ht",
+   "nom": "Télé Conscience Haïtienne",
+   "categorie": "Haïti › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PassionNovelas.ht",
+   "nom": "Passion Novelas",
+   "categorie": "Haïti › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Passion Novelas [HT]"
+   ]
+  },
+  {
+   "id": "FrequenceNovelas.ht",
+   "nom": "Frequence Novelas",
+   "categorie": "Haïti › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Frequence Novelas [HT]",
+    "EQUENCE NOVELAS"
+   ]
+  },
+  {
+   "id": "Martinique1ere.ht",
+   "nom": "Martinique 1ere",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Martinique 1ere [HT]",
+    "Martinique La 1ere"
+   ]
+  },
+  {
+   "id": "Guyane1ERE.ht",
+   "nom": "Guyane 1ERE",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "GUYANE 1ERE [HT]",
+    "Guyane La 1ere"
+   ]
+  },
+  {
+   "id": "FusionTV.ht",
+   "nom": "Fusion TV...",
+   "categorie": "Haïti › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FUSION TV... [HT]"
+   ]
+  },
+  {
+   "id": "ETele.ht",
+   "nom": "E Télé",
+   "categorie": "Haïti › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HT ETELE"
+   ]
+  }
+ ]
+}

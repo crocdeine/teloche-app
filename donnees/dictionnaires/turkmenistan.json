@@ -1,0 +1,88 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "TM",
+ "nom": "Turkménistan",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Turkménistan. Une ligne est cherchée ici quand sa liste porte « TM » ou « TURKMENISTAN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Yaslyk.tm",
+   "nom": "Yaslyk",
+   "categorie": "Turkménistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INT YASLYK TV"
+   ]
+  },
+  {
+   "id": "TurkmenistanSport.tm",
+   "nom": "Turkmenistan Sport",
+   "categorie": "Turkménistan › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Turkmenistan.tm",
+   "nom": "Turkmenistan",
+   "categorie": "Turkménistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkmenOwazy.tm",
+   "nom": "Turkmen Owazy",
+   "categorie": "Turkménistan › Musique",
+   "bouquet": "general",
+   "alias": [
+    "INT TURKMEN QWAZY"
+   ]
+  },
+  {
+   "id": "Miras.tm",
+   "nom": "Miras",
+   "categorie": "Turkménistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INT MIRAS TV"
+   ]
+  },
+  {
+   "id": "Asgabat.tm",
+   "nom": "Asgabat",
+   "categorie": "Turkménistan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INT ASGABAT TV"
+   ]
+  },
+  {
+   "id": "ArkadagTV.tm",
+   "nom": "Arkadag TV",
+   "categorie": "Turkménistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AltynAsyr.tm",
+   "nom": "Altyn Asyr",
+   "categorie": "Turkménistan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurkmenSport.tm",
+   "nom": "Turkmen Sport",
+   "categorie": "Turkménistan › Sport",
+   "bouquet": "general",
+   "alias": [
+    "INT TURKMEN SPORT"
+   ]
+  }
+ ]
+}

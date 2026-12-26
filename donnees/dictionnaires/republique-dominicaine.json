@@ -1,0 +1,2000 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "DO",
+ "nom": "République dominicaine",
+ "mise_a_jour": "2026-12-22",
+ "sources": [
+  "Sites officiels des chaînes (République dominicaine)"
+ ],
+ "explication": "Chaînes de République dominicaine. Une ligne est cherchée ici quand sa liste porte « DO » ou « DOM ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "ColorVision.do",
+   "nom": "Color Visión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Colorvision 9",
+    "70WCOLORVISION9RDSTARONE"
+   ]
+  },
+  {
+   "id": "TeleAntillas.do",
+   "nom": "Tele Antillas",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL Teleantillas",
+    "70WTELEANTILLASRDSTARONE",
+    "Tele Antilles"
+   ]
+  },
+  {
+   "id": "Telecentro.do",
+   "nom": "Telecentro",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telecentro 13",
+    "70WTELECENTRORDSTARONE",
+    "TELECENTRO DO"
+   ]
+  },
+  {
+   "id": "CDN.do",
+   "nom": "CDN",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemicroInternacional.do",
+   "nom": "Telemicro Internacional",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN TELEMICRO INTERNACIONAL",
+    "AT&T TELEMICRO INTERNACIONAL RAW",
+    "LATIN TELEMICRO INTERNACIONAL S"
+   ]
+  },
+  {
+   "id": "Teleunion.do",
+   "nom": "Teleunión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "70WTELEUNIONRDSTARONE"
+   ]
+  },
+  {
+   "id": "AME47.do",
+   "nom": "Amé 47",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN AME 47 TV HD DR",
+    "USA LATIN AME 47 TV HD DR"
+   ]
+  },
+  {
+   "id": "CDNDeportes.do",
+   "nom": "CDN Deportes",
+   "categorie": "République dominicaine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "CDN DEPORTES (R. DO)"
+   ]
+  },
+  {
+   "id": "Cinevision19.do",
+   "nom": "Cinevisión 19",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cinevision"
+   ]
+  },
+  {
+   "id": "Antena7.do",
+   "nom": "Antena 7",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Antena Latina",
+    "ANTENA LATINA R.D",
+    "ANTENA LATINA R.D [DO]",
+    "70WANTENA7RDSTARONE"
+   ]
+  },
+  {
+   "id": "Telemicro.do",
+   "nom": "Telemicro",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telemicro 5",
+    "TELEMICRO CANAL 5"
+   ]
+  },
+  {
+   "id": "Microvision.do",
+   "nom": "Microvisión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RD 10 MICROVISION"
+   ]
+  },
+  {
+   "id": "OndaTVCanal10.do",
+   "nom": "Onda TV Canal 10",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RNN.do",
+   "nom": "RNN",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general",
+   "alias": [
+    "RNN Canal 27",
+    "RNN TV"
+   ]
+  },
+  {
+   "id": "SuperCanal33.do",
+   "nom": "Super Canal 33",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telesistema11.do",
+   "nom": "Telesistema 11",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELESISTEMA",
+    "LATIN TELESISTEMA SD DR"
+   ]
+  },
+  {
+   "id": "Teleimpacto.do",
+   "nom": "Teleimpacto",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEIMPACTO TV"
+   ]
+  },
+  {
+   "id": "PuntaCanaTV.do",
+   "nom": "Punta Cana TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telesantodomingo.do",
+   "nom": "Telesantodomingo",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELE SANTO DOMINGO TV"
+   ]
+  },
+  {
+   "id": "VegavisionCanal18.do",
+   "nom": "Vegavision Canal 18",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevisiondelEste.do",
+   "nom": "Television del Este",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaHoraTV.do",
+   "nom": "La Hora TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDaja.do",
+   "nom": "TV Daja",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ValleNuevoTV.do",
+   "nom": "Valle Nuevo TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AhoraTV.do",
+   "nom": "Ahora TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal17RTVD.do",
+   "nom": "Canal 17 RTVD",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vallevision.do",
+   "nom": "Vallevisión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO VALLEVISION TV NEW!"
+   ]
+  },
+  {
+   "id": "TVPlata.do",
+   "nom": "TV Plata",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Plata TV",
+    "Plata TV Canal 3"
+   ]
+  },
+  {
+   "id": "Digital15.do",
+   "nom": "Digital 15",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Digital Quince",
+    "DO DIGITAL 15 RD SD",
+    "RD DIGITAL QUINCE"
+   ]
+  },
+  {
+   "id": "Teleuniverso.do",
+   "nom": "Teleuniverso",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Teleuniverso 29",
+    "Teleuniverso tv",
+    "TELEUNIVERSO FHD (S)"
+   ]
+  },
+  {
+   "id": "Bellavision.do",
+   "nom": "Bellavision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CascaraTV.do",
+   "nom": "Cascara TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanTV.do",
+   "nom": "Dan TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Digital809TV.do",
+   "nom": "Digital 809 TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO -Digital809 tv HD DO",
+    "Digital 809"
+   ]
+  },
+  {
+   "id": "GHTelevision.do",
+   "nom": "GH Television",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO -Gh television FHD DO"
+   ]
+  },
+  {
+   "id": "LaRutaTV.do",
+   "nom": "La Ruta TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO -La ruta tv HD DO"
+   ]
+  },
+  {
+   "id": "OrbitTV.do",
+   "nom": "Orbit TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO -Orbit tv FHD DO",
+    "RDOM ORBIT CABLE"
+   ]
+  },
+  {
+   "id": "SuperTV55.do",
+   "nom": "Super TV 55",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO -Super tv 55 HD DO"
+   ]
+  },
+  {
+   "id": "Telecanal12.do",
+   "nom": "Telecanal 12",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO -Telecanal 12 HD DO"
+   ]
+  },
+  {
+   "id": "ElPuertoTV.do",
+   "nom": "El Puerto TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Puerto TV"
+   ]
+  },
+  {
+   "id": "HilandoFinoTV.do",
+   "nom": "Hilando Fino TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HMTV.do",
+   "nom": "HM TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaVozdeMaria.do",
+   "nom": "La Voz de María",
+   "categorie": "République dominicaine › Religion",
+   "bouquet": "general",
+   "alias": [
+    "70WLAVOZDEMARIASTARONE",
+    "RD LA VOZ MARIA",
+    "RD VOZ DE MARIA",
+    "VOZ DE MARIA DO"
+   ]
+  },
+  {
+   "id": "LunaTV.do",
+   "nom": "Luna TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LUNA TV OPC 2"
+   ]
+  },
+  {
+   "id": "ReadyTelevision.do",
+   "nom": "Ready Television",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ready TV",
+    "Ready tv canal 6"
+   ]
+  },
+  {
+   "id": "TeleNord8.do",
+   "nom": "Tele Nord 8",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleNord12.do",
+   "nom": "Tele Nord 12",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevisionDominicana.do",
+   "nom": "Televisión Dominicana",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Dominicana",
+    "TELEVISON DOMINICANA",
+    "DOMINICANA HD",
+    "DOMINICANA HD DO"
+   ]
+  },
+  {
+   "id": "TVQuisqueya.do",
+   "nom": "TV Quisqueya",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtlantoTV.do",
+   "nom": "Atlanto TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal18RD.do",
+   "nom": "Canal 18 RD",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 18"
+   ]
+  },
+  {
+   "id": "Canal25Santiago.do",
+   "nom": "Canal 25 Santiago",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanaldelSol65.do",
+   "nom": "Canal del Sol 65",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalDigitalRD.do",
+   "nom": "Canal Digital RD",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL DIGITAL"
+   ]
+  },
+  {
+   "id": "GDMTV.do",
+   "nom": "GDM TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL GDM TV",
+    "GDM TELEVISION",
+    "GDM TELEVISION HD [DO]"
+   ]
+  },
+  {
+   "id": "Super7FMTV.do",
+   "nom": "Super 7 FM TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal super7fm"
+   ]
+  },
+  {
+   "id": "CDN2Sports.do",
+   "nom": "CDN 2 Sports",
+   "categorie": "République dominicaine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Cdn 2 sports (deportes)",
+    "70WCDN2RDSTARONE"
+   ]
+  },
+  {
+   "id": "CDN37.do",
+   "nom": "CDN 37",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general",
+   "alias": [
+    "70WCDN37RDSTARONE"
+   ]
+  },
+  {
+   "id": "CERTV.do",
+   "nom": "CERTV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CERTV [DO]",
+    "70WCERTVSTARONE"
+   ]
+  },
+  {
+   "id": "GalaxiaTV.do",
+   "nom": "Galaxia TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RD Galaxia"
+   ]
+  },
+  {
+   "id": "HigueyCanal12.do",
+   "nom": "Higüey Canal 12",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radio105TV.do",
+   "nom": "Radio 105 TV",
+   "categorie": "République dominicaine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RCCMedia.do",
+   "nom": "RCC Media",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomanaTV.do",
+   "nom": "Romana TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ROMANA TV CANAL 42"
+   ]
+  },
+  {
+   "id": "RTVD17.do",
+   "nom": "RTVD 17",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telecibao.do",
+   "nom": "Telecibao",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleradioAmerica45.do",
+   "nom": "Teleradio América 45",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELERADIO AMERICA"
+   ]
+  },
+  {
+   "id": "TeleverCanal12.do",
+   "nom": "Telever Canal 12",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRA45TV.do",
+   "nom": "TRA 45 TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VegaTV.do",
+   "nom": "Vega TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XtremoPremium.do",
+   "nom": "Xtremo Premium",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YunaVision10.do",
+   "nom": "Yuna Visión 10",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Agenda56TV.do",
+   "nom": "Agenda 56 TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AGENDA 56"
+   ]
+  },
+  {
+   "id": "Boreal.do",
+   "nom": "Boreal",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BOREAL TV"
+   ]
+  },
+  {
+   "id": "EduPlus.do",
+   "nom": "Edu+",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "E+ edu mas"
+   ]
+  },
+  {
+   "id": "GlobalTV.do",
+   "nom": "Global TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HermanasMirabalTV.do",
+   "nom": "Hermanas Mirabal TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HERMANAS MIRABAL"
+   ]
+  },
+  {
+   "id": "Megavision.do",
+   "nom": "Megavisión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Megavisión tv"
+   ]
+  },
+  {
+   "id": "Miavision.do",
+   "nom": "Miavisión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Miavision tv",
+    "MIAVISION [DO]"
+   ]
+  },
+  {
+   "id": "Oxitv.do",
+   "nom": "Oxitv",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RDN.do",
+   "nom": "RDN",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SITV.do",
+   "nom": "SITV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Supercanal.do",
+   "nom": "Supercanal",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telealtura.do",
+   "nom": "Telealtura",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEALTURA TV"
+   ]
+  },
+  {
+   "id": "Teletur.do",
+   "nom": "Teletur",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Teletur tv"
+   ]
+  },
+  {
+   "id": "TVO.do",
+   "nom": "TVO",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO TVO ROMANA"
+   ]
+  },
+  {
+   "id": "TVS.do",
+   "nom": "TVS",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UVATV.do",
+   "nom": "UVA TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisionNDV.do",
+   "nom": "Vision NDV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Visionndv tv"
+   ]
+  },
+  {
+   "id": "Canal56.do",
+   "nom": "Canal 56",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AcentoTV.do",
+   "nom": "Acento TV",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdoramTV.do",
+   "nom": "Adoram TV",
+   "categorie": "République dominicaine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AguilaTV.do",
+   "nom": "Aguila TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AIONTV.do",
+   "nom": "AION TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlegreTVRD.do",
+   "nom": "Alegre TV RD",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AltantoTV.do",
+   "nom": "Altanto TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antena21.do",
+   "nom": "Antena 21",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BajoTechoTV.do",
+   "nom": "Bajo Techo TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BebetoTV.do",
+   "nom": "Bebeto TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BocaChicaTV.do",
+   "nom": "Boca Chica TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BonaoTV.do",
+   "nom": "Bonao TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BonchesLatinosTV.do",
+   "nom": "Bonches Latinos TV",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal25.do",
+   "nom": "Canal 25",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4RD.do",
+   "nom": "Canal 4 RD",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 4 TV"
+   ]
+  },
+  {
+   "id": "Canalda26.do",
+   "nom": "Canalda 26",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalDTV.do",
+   "nom": "Canal DTV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO DTV"
+   ]
+  },
+  {
+   "id": "CanalMultivision.do",
+   "nom": "Canal Multivision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanangaTV.do",
+   "nom": "Cananga TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanaTVDigital.do",
+   "nom": "Cana TV Digital",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaobaTVRadio.do",
+   "nom": "Caoba TV Radio",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Carivision.do",
+   "nom": "Carivision",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cenovision.do",
+   "nom": "Cenovision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChinolaTV.do",
+   "nom": "Chinola TV",
+   "categorie": "République dominicaine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CibaenaTv.do",
+   "nom": "Cibaeña Tv",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CieloTV.do",
+   "nom": "Cielo TV",
+   "categorie": "République dominicaine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinevisionCanal19.do",
+   "nom": "Cinevisión Canal 19",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Clarovisiontv.do",
+   "nom": "Claro visión tv",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "COCOTV.do",
+   "nom": "COCO TV",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CodigoTV.do",
+   "nom": "Codigo TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColimdoTV.do",
+   "nom": "Colimdo TV",
+   "categorie": "République dominicaine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColomeTV.do",
+   "nom": "Colome TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ConstanzaTV.do",
+   "nom": "ConstanzaTV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Coral39.do",
+   "nom": "Coral 39",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CotubanamaTv.do",
+   "nom": "Cotubanamá Tv",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CromTV.do",
+   "nom": "CromTV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CVVisionTV.do",
+   "nom": "CV Vision TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeltaTVCanal50.do",
+   "nom": "Delta TV Canal 50",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigitalVision63.do",
+   "nom": "Digital Vision 63",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DominicanView.do",
+   "nom": "Dominican View",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "LATIN DOMINICAN VIEW",
+    "AT&T DOMINICAN VIEW RAW",
+    "LATIN DOMINICAN VIEW S",
+    "DOMINICAN VIEW FHD (S)"
+   ]
+  },
+  {
+   "id": "EcosCanal57.do",
+   "nom": "Ecos Canal 57",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ecovision.do",
+   "nom": "Ecovisión",
+   "categorie": "République dominicaine › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "EliasPinaTV.do",
+   "nom": "Elias Pina TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElNuevoDiarioTV.do",
+   "nom": "El Nuevo Diario TV",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElSeis6.do",
+   "nom": "El Seis 6",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO EL SEIS"
+   ]
+  },
+  {
+   "id": "Enntivision.do",
+   "nom": "Enntivision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Entelevision.do",
+   "nom": "Entelevisión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnterateRD.do",
+   "nom": "Enterate RD",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Extra86TV.do",
+   "nom": "Extra 86 TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Farovision.do",
+   "nom": "Farovisión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FRATATV.do",
+   "nom": "FRATA TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FuegoTV.do",
+   "nom": "Fuego TV",
+   "categorie": "République dominicaine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FUEGO TV [DO]"
+   ]
+  },
+  {
+   "id": "GiTelevision.do",
+   "nom": "Gi Television",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuaymateTV.do",
+   "nom": "Guaymate TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HainaVision.do",
+   "nom": "Haina Vision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hits360TV.do",
+   "nom": "Hits 360 TV",
+   "categorie": "République dominicaine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HTVLive.do",
+   "nom": "HTV Live",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImagenUniversalTV.do",
+   "nom": "Imagen Universal TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InformeTV.do",
+   "nom": "Informe TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JARABACOATV.do",
+   "nom": "JARABACOA TV",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimaniTV.do",
+   "nom": "Jimani TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaCaletaTV.do",
+   "nom": "La Caleta TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaDescargaTV.do",
+   "nom": "La Descarga TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LagunaTV.do",
+   "nom": "Laguna TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaReinaTV.do",
+   "nom": "La Reina TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LatinaTVInternacional.do",
+   "nom": "Latina TV Internacional",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Lavozdejesus.do",
+   "nom": "La voz de jesus",
+   "categorie": "République dominicaine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "LenaTV.do",
+   "nom": "Lena TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LunaTVCanal53.do",
+   "nom": "Luna TV Canal 53",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LuzDivinaTV.do",
+   "nom": "Luz Divina TV",
+   "categorie": "République dominicaine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MakaoTV.do",
+   "nom": "Makao TV",
+   "categorie": "République dominicaine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManaclarTelevision.do",
+   "nom": "Manaclar Televisión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarkaTV.do",
+   "nom": "Marka TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaCineTV.do",
+   "nom": "Mega Cine TV",
+   "categorie": "République dominicaine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Microvision10.do",
+   "nom": "Microvision 10",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MITurnoTV.do",
+   "nom": "MI Turno TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MontecristiDigital8.do",
+   "nom": "Montecristi Digital 8",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MorroTV.do",
+   "nom": "MorroTV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Musavision.do",
+   "nom": "Musavision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NaranjaTV.do",
+   "nom": "Naranja TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NexxoTV.do",
+   "nom": "Nexxo TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NitidaTV.do",
+   "nom": "Nitida TV",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Noticias16.do",
+   "nom": "Noticias 16",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general",
+   "alias": [
+    "DO NOTICIAS N16"
+   ]
+  },
+  {
+   "id": "NotisurTV.do",
+   "nom": "Notisur TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OEPMTV.do",
+   "nom": "OEPM TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OndaTV.do",
+   "nom": "Onda TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PalmarTV.do",
+   "nom": "Palmar TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeraviaVision.do",
+   "nom": "Peravia Vision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PortalDigitalTV.do",
+   "nom": "Portal Digital TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PronemsTV.do",
+   "nom": "Pronems TV",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PuntoTVDigital40.do",
+   "nom": "Punto TV Digital 40",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReporteroTV.do",
+   "nom": "Reportero TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RocavisionTV.do",
+   "nom": "Rocavision TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTelevision.do",
+   "nom": "R Television",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rtvd4.do",
+   "nom": "Rtvd 4",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ruta66TV.do",
+   "nom": "Ruta 66 TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SanIsidroTV.do",
+   "nom": "San Isidro TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SantiagoTV.do",
+   "nom": "Santiago TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SenalDigitalTv.do",
+   "nom": "Señal Digital Tv",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiembraTV.do",
+   "nom": "Siembra TV",
+   "categorie": "République dominicaine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SolucionTV.do",
+   "nom": "Solucion TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SomosTopoPointTV.do",
+   "nom": "Somos Topo Point TV",
+   "categorie": "République dominicaine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperDigitalTV.do",
+   "nom": "Super Digital TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RDOM SUPER DIGITAL HD DO C"
+   ]
+  },
+  {
+   "id": "Telecanal28.do",
+   "nom": "Telecanal 28",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelecomercioTV.do",
+   "nom": "Telecomercio TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telecontacto.do",
+   "nom": "Telecontacto",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemetroTV.do",
+   "nom": "Telemetro TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telenord10.do",
+   "nom": "Telenord 10",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telenovisa43.do",
+   "nom": "Telenovisa43",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleProyectoTV.do",
+   "nom": "Tele Proyecto TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleRadioNorte.do",
+   "nom": "TeleRadioNorte",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Televida.do",
+   "nom": "Televida",
+   "categorie": "République dominicaine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TenarensesTV.do",
+   "nom": "Tenarenses TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TigueritoTV.do",
+   "nom": "Tiguerito TV",
+   "categorie": "République dominicaine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopicalMoonRD.do",
+   "nom": "Topical Moon RD",
+   "categorie": "République dominicaine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Turismo.do",
+   "nom": "Turismo",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurismoRDTV.do",
+   "nom": "Turismo RDTV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCanalSur.do",
+   "nom": "TV Canal Sur",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCotuiCanal31.do",
+   "nom": "TV Cotui Canal 31",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVExitos.do",
+   "nom": "TV Exitos",
+   "categorie": "République dominicaine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLuz.do",
+   "nom": "TV Luz",
+   "categorie": "République dominicaine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vision3000.do",
+   "nom": "Vision 3000",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTVCanal32.do",
+   "nom": "VTV Canal 32",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XtraTv.do",
+   "nom": "Xtra Tv",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FLOW XTRA"
+   ]
+  },
+  {
+   "id": "XtremoChannel.do",
+   "nom": "Xtremo Channel",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zol106.do",
+   "nom": "Zol106",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZOL 106 HD [DO]"
+   ]
+  },
+  {
+   "id": "Canal9.do",
+   "nom": "Canal 9",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV6.do",
+   "nom": "TV6",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antena3.do",
+   "nom": "Antena 3",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vallevisioncanal10.do",
+   "nom": "Vallevision canal 10",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Megavisioncanal43.do",
+   "nom": "Megavision canal 43",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal52hitv.do",
+   "nom": "Canal 52 hitv",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canalentelivisontv.do",
+   "nom": "Canal entelivisón tv",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canalsol.do",
+   "nom": "Canal sol",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canalcatorce.do",
+   "nom": "Canal catorce",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCascaraTV.do",
+   "nom": "Canal Cascara TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleNordCanal8.do",
+   "nom": "Tele Nord Canal 8",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RDTelemicroINT.do",
+   "nom": "RD Telemicro INT",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RDTelebendicion.do",
+   "nom": "RD Telebendicion",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RDRomanaTV.do",
+   "nom": "RD Romana TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemicroInt.do",
+   "nom": "Telemicro Int.",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtremaTV.do",
+   "nom": "Extrema TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KBSCAMDOK.do",
+   "nom": "KBS CAM DOK",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVHiguey.do",
+   "nom": "TV Higuey",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CatorceTV.do",
+   "nom": "Catorce TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlonTelevision.do",
+   "nom": "Alon Televisión",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GITV.do",
+   "nom": "GI TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaobaTV.do",
+   "nom": "Caoba TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalRAndE.do",
+   "nom": "Canal R&E",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "26QuesadaTV.do",
+   "nom": "26 Quesada TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "14NuevaVisionTV.do",
+   "nom": "14 Nueva Vision TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DJKennyTV.do",
+   "nom": "DJ Kenny TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeltaTV.do",
+   "nom": "Delta TV",
+   "categorie": "République dominicaine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZOLTV.do",
+   "nom": "ZOL TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MPATV.do",
+   "nom": "MPA TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemicroRD.do",
+   "nom": "Telemicro RD",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SEAAlesTV.do",
+   "nom": "SEA Ales TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OndaTV10.do",
+   "nom": "Onda TV 10",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemicroInternacionalRD.do",
+   "nom": "Telemicro Internacional R D",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEMICRO INTERNACIONAL RD FHD (S)"
+   ]
+  },
+  {
+   "id": "Canal5.do",
+   "nom": "Canal 5",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 5 [DO]"
+   ]
+  },
+  {
+   "id": "Canal14Rtvd.do",
+   "nom": "Canal 14 Rtvd",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV6DO.do",
+   "nom": "TV6 DO",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV6 SD DO (C)"
+   ]
+  },
+  {
+   "id": "CanalTVDominicana.do",
+   "nom": "Canal TV Dominicana",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rtvd4Do.do",
+   "nom": "Rtvd 4 Do",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTVD 4 DO (C)"
+   ]
+  },
+  {
+   "id": "TeleturTVDo.do",
+   "nom": "Teletur TV Do",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELETUR TV HD DO (C)"
+   ]
+  },
+  {
+   "id": "Telecontacto57.do",
+   "nom": "Telecontacto 57",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Super7TV.do",
+   "nom": "Super 7 TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HMTV33.do",
+   "nom": "HM TV 33",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YunaTV.do",
+   "nom": "Yuna TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YUNA TV [DO]"
+   ]
+  },
+  {
+   "id": "Teleradio.do",
+   "nom": "Teleradio",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general",
+   "alias": [
+    "TELERADIO [DO]"
+   ]
+  },
+  {
+   "id": "Telenord.do",
+   "nom": "Telenord",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELENORD [DO]"
+   ]
+  },
+  {
+   "id": "Telemedios.do",
+   "nom": "Telemedios",
+   "categorie": "République dominicaine › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TELEMEDIOS [DO]"
+   ]
+  },
+  {
+   "id": "MaimonTV.do",
+   "nom": "Maimon TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAIMON TV [DO]"
+   ]
+  },
+  {
+   "id": "Channel4.do",
+   "nom": "Channel 4",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHANNEL 4 [DO]"
+   ]
+  },
+  {
+   "id": "ATVSUR.do",
+   "nom": "ATV SUR",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV SUR [DO]"
+   ]
+  },
+  {
+   "id": "Multivision.do",
+   "nom": "Multivision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MULITIVISION",
+    "CLARO MULTIVISION"
+   ]
+  },
+  {
+   "id": "TuMundo.do",
+   "nom": "Tu Mundo",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DigitalVision.do",
+   "nom": "Digital Vision",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SMSuMundo.do",
+   "nom": "SM Su Mundo",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SM SU MUNDO DO"
+   ]
+  },
+  {
+   "id": "DominicanPHTV.do",
+   "nom": "Dominican PH TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal26DO.do",
+   "nom": "Canal 26 (DO)",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DOMINICAN CANAL 26 TV"
+   ]
+  },
+  {
+   "id": "CDNSportsMax.do",
+   "nom": "CDN Sports Max",
+   "categorie": "République dominicaine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DO CDN SPORT MAX",
+    "CDN SPORT MAX DO"
+   ]
+  },
+  {
+   "id": "CTN.do",
+   "nom": "CTN",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CTN DO"
+   ]
+  },
+  {
+   "id": "El75.do",
+   "nom": "El 75",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EL 75 DO"
+   ]
+  },
+  {
+   "id": "RedDigitalNoticias.do",
+   "nom": "Red Digital Noticias",
+   "categorie": "République dominicaine › Information",
+   "bouquet": "general",
+   "alias": [
+    "DO RED DIGITAL NOTICIAS"
+   ]
+  },
+  {
+   "id": "Telefuturo23.do",
+   "nom": "Telefuturo 23",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO TELEFUTURO 23",
+    "RDOM TELEFUTURO 23",
+    "DO -TELEFUTURO 23 HD DO"
+   ]
+  },
+  {
+   "id": "TigueritosTV.do",
+   "nom": "Tigueritos TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO TIGUERITOS TV"
+   ]
+  },
+  {
+   "id": "TVDigital809.do",
+   "nom": "TV Digital 809",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RDOM TV DIGITAL 809 DO C"
+   ]
+  },
+  {
+   "id": "TVHispanic.do",
+   "nom": "TV Hispanic",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO TV HISPANIC"
+   ]
+  },
+  {
+   "id": "UltimoMinutoTV.do",
+   "nom": "Último Minuto TV",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO -DE ULTIMO MINUTO TV HD DO"
+   ]
+  },
+  {
+   "id": "VisionNVD.do",
+   "nom": "Visión NVD",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO VISION NVD"
+   ]
+  },
+  {
+   "id": "Telemax.do",
+   "nom": "Telemax",
+   "categorie": "République dominicaine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DO -TELEMAX FHD DO"
+   ]
+  }
+ ]
+}

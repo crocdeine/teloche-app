@@ -1,0 +1,2231 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "PT",
+ "nom": "Portugal",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes portugaises (RTP, SIC, TVI, NOS, MEO, Wikipédia)"
+ ],
+ "explication": "Chaînes du Portugal : RTP, SIC, TVI, Sport TV, TVCine et thématiques. Une ligne est cherchée ici quand le pays de sa liste est le Portugal (« PT| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "sport-tv",
+   "nom": "Sport TV"
+  },
+  {
+   "id": "tvcine",
+   "nom": "TVCine"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "dazn",
+   "nom": "DAZN"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "RTP1.pt",
+   "nom": "RTP1",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTP 1"
+   ]
+  },
+  {
+   "id": "RTP2.pt",
+   "nom": "RTP2",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTP 2"
+   ]
+  },
+  {
+   "id": "SIC.pt",
+   "nom": "SIC",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVI.pt",
+   "nom": "TVI",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTPAcores.pt",
+   "nom": "RTP Açores",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTP Acores"
+   ]
+  },
+  {
+   "id": "RTPMadeira.pt",
+   "nom": "RTP Madeira",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTP 3 MADEIRA"
+   ]
+  },
+  {
+   "id": "RTPMemoria.pt",
+   "nom": "RTP Memória",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTP Memoria"
+   ]
+  },
+  {
+   "id": "RTPAfrica.pt",
+   "nom": "RTP África",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTP Africa",
+    "MEO TELEVISAO AFRICA"
+   ]
+  },
+  {
+   "id": "RTPInternacional.pt",
+   "nom": "RTP Internacional",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTPi",
+    "RTP INT",
+    "RTP INTERNATIONAL",
+    "RTP INT. (AFR)"
+   ]
+  },
+  {
+   "id": "CMTV.pt",
+   "nom": "CMTV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CM TV"
+   ]
+  },
+  {
+   "id": "ARtv.pt",
+   "nom": "ARtv",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PARLAMENTO"
+   ]
+  },
+  {
+   "id": "PortoCanal.pt",
+   "nom": "Porto Canal",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VO CANAL PORTO HD",
+    "CANAL PORTO HD VO"
+   ]
+  },
+  {
+   "id": "RTP3.pt",
+   "nom": "RTP3",
+   "categorie": "Portugal › Info",
+   "bouquet": "general",
+   "alias": [
+    "RTP 3"
+   ]
+  },
+  {
+   "id": "SICNoticias.pt",
+   "nom": "SIC Notícias",
+   "categorie": "Portugal › Info",
+   "bouquet": "general",
+   "alias": [
+    "SIC Noticias",
+    "STC NOTICIAS HD"
+   ]
+  },
+  {
+   "id": "CNNPortugal.pt",
+   "nom": "CNN Portugal",
+   "categorie": "Portugal › Info",
+   "bouquet": "general",
+   "anciens_noms": [
+    "TVI 24",
+    "TVI24"
+   ],
+   "alias": [
+    "CNN",
+    "TVI 24",
+    "CNN Portugal ( Mobile )"
+   ]
+  },
+  {
+   "id": "SportTV1.pt",
+   "nom": "Sport TV 1",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "Sport TV1",
+    "SPORT TV 1 NOS",
+    "VIP - SPORT TV 1 4K"
+   ]
+  },
+  {
+   "id": "SportTV2.pt",
+   "nom": "Sport TV 2",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "Sport TV2"
+   ]
+  },
+  {
+   "id": "SportTV3.pt",
+   "nom": "Sport TV 3",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "Sport TV3"
+   ]
+  },
+  {
+   "id": "SportTV4.pt",
+   "nom": "Sport TV 4",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "Sport TV4"
+   ]
+  },
+  {
+   "id": "SportTV5.pt",
+   "nom": "Sport TV 5",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "Sport TV5"
+   ]
+  },
+  {
+   "id": "SportTV6.pt",
+   "nom": "Sport TV 6",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "Sport TV6"
+   ]
+  },
+  {
+   "id": "SportTV7.pt",
+   "nom": "Sport TV 7",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "Sport TV7"
+   ]
+  },
+  {
+   "id": "SportTVPlus.pt",
+   "nom": "Sport TV+",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "Sport TV Plus",
+    "SPORTV +"
+   ]
+  },
+  {
+   "id": "SportTVNBA.pt",
+   "nom": "Sport TV NBA",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv"
+  },
+  {
+   "id": "Canal11.pt",
+   "nom": "Canal 11",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Canal11",
+    "MEO 11",
+    "VO 11 HD",
+    "11 HD VO"
+   ]
+  },
+  {
+   "id": "BenficaTV.pt",
+   "nom": "Benfica TV",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general",
+   "alias": [
+    "BTV",
+    "BTV1",
+    "BENFICA FC",
+    "Benfica",
+    "MEO BTV CAM1",
+    "MEO BTV CAM2",
+    "MEO BTV CAM3",
+    "MEO BTV CAM4"
+   ]
+  },
+  {
+   "id": "SportingTV.pt",
+   "nom": "Sporting TV",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABolaTV.pt",
+   "nom": "A Bola TV",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ABola TV",
+    "A Bola"
+   ]
+  },
+  {
+   "id": "TVCineTop.pt",
+   "nom": "TVCine Top",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "tvcine",
+   "alias": [
+    "TV Cine Top"
+   ]
+  },
+  {
+   "id": "TVCineEdition.pt",
+   "nom": "TVCine Edition",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "tvcine",
+   "alias": [
+    "TV Cine Edition"
+   ]
+  },
+  {
+   "id": "TVCineEmotion.pt",
+   "nom": "TVCine Emotion",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "tvcine",
+   "alias": [
+    "TV Cine Emotion"
+   ]
+  },
+  {
+   "id": "TVCineAction.pt",
+   "nom": "TVCine Action",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "tvcine",
+   "alias": [
+    "TV Cine Action"
+   ]
+  },
+  {
+   "id": "AMC.pt",
+   "nom": "AMC",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMCBreak.pt",
+   "nom": "AMC Break",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BREAK"
+   ]
+  },
+  {
+   "id": "AMCCrime.pt",
+   "nom": "AMC Crime",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXN.pt",
+   "nom": "AXN",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.pt",
+   "nom": "AXN White",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNMovies.pt",
+   "nom": "AXN Movies",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hollywood.pt",
+   "nom": "Hollywood",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Canal Hollywood"
+   ]
+  },
+  {
+   "id": "Cinemundo.pt",
+   "nom": "Cinemundo",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Syfy.pt",
+   "nom": "Syfy",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SYFY",
+    "VO SYFY HD"
+   ]
+  },
+  {
+   "id": "StarChannel.pt",
+   "nom": "Star Channel",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Star"
+   ],
+   "anciens_noms": [
+    "FOX"
+   ]
+  },
+  {
+   "id": "StarMovies.pt",
+   "nom": "Star Movies",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Fox Movies"
+   ]
+  },
+  {
+   "id": "StarCrime.pt",
+   "nom": "Star Crime",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Fox Crime"
+   ]
+  },
+  {
+   "id": "StarComedy.pt",
+   "nom": "Star Comedy",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarLife.pt",
+   "nom": "Star Life",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Fox Life"
+   ]
+  },
+  {
+   "id": "SICNovelas.pt",
+   "nom": "SIC Novelas",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICRadical.pt",
+   "nom": "SIC Radical",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICMulher.pt",
+   "nom": "SIC Mulher",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICCaras.pt",
+   "nom": "SIC Caras",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVIFiccao.pt",
+   "nom": "TVI Ficção",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVI Ficcao"
+   ]
+  },
+  {
+   "id": "TVIReality.pt",
+   "nom": "TVI Reality",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPanda.pt",
+   "nom": "Canal Panda",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Panda"
+   ]
+  },
+  {
+   "id": "PandaKids.pt",
+   "nom": "Panda Kids",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Biggs.pt",
+   "nom": "Biggs",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICK.pt",
+   "nom": "SIC K",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "K SIC",
+    "SIC KIDS"
+   ]
+  },
+  {
+   "id": "DisneyChannel.pt",
+   "nom": "Disney Channel",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.pt",
+   "nom": "Disney Junior",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY JR",
+    "DISNEY JR HD [VO]"
+   ]
+  },
+  {
+   "id": "Nickelodeon.pt",
+   "nom": "Nickelodeon",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NIKELODEON"
+   ]
+  },
+  {
+   "id": "NickJr.pt",
+   "nom": "Nick Jr.",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.pt",
+   "nom": "Cartoon Network",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.pt",
+   "nom": "Cartoonito",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.pt",
+   "nom": "Boomerang",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.pt",
+   "nom": "Baby TV",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "JimJam.pt",
+   "nom": "JimJam",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "24Kitchen.pt",
+   "nom": "24Kitchen",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "CasaeCozinha.pt",
+   "nom": "Casa e Cozinha",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CASA & COZINHA"
+   ]
+  },
+  {
+   "id": "TLC.pt",
+   "nom": "TLC",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.pt",
+   "nom": "E! Entertainment",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "E! HD VO",
+    "NOS| E! HD"
+   ]
+  },
+  {
+   "id": "FoodNetwork.pt",
+   "nom": "Food Network",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.pt",
+   "nom": "Travel Channel",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TRAVEL CHENNEL",
+    "TRAVEL CHANEL",
+    "Travel"
+   ]
+  },
+  {
+   "id": "CanalQ.pt",
+   "nom": "Canal Q",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MEO Q"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.pt",
+   "nom": "Crime+Investigation",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Crime + Investigation",
+    "Crime Investigation"
+   ]
+  },
+  {
+   "id": "IDInvestigationDiscovery.pt",
+   "nom": "ID Investigation Discovery",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Investigation Discovery",
+    "ID",
+    "Disc ID",
+    "ID HD VO",
+    "INVESTIGATION DISCOVERY INVESTIGATION DISCOVERY",
+    "INVESTIGATION DISCOVERY INVESTIGATION H265"
+   ]
+  },
+  {
+   "id": "CBSReality.pt",
+   "nom": "CBS Reality",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KuriakosTV.pt",
+   "nom": "Kuriakos TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRecord.pt",
+   "nom": "TV Record",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Record",
+    "Record TV",
+    "TORECORDTV"
+   ]
+  },
+  {
+   "id": "Globo.pt",
+   "nom": "Globo",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV Globo",
+    "TV Globo TV",
+    "TV GLOBO TV PORTUGAL"
+   ]
+  },
+  {
+   "id": "CacaePesca.pt",
+   "nom": "Caça e Pesca",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Caca e Pesca",
+    "Cacavision",
+    "CACEA E PESCA",
+    "CAZA E PESCA",
+    "CAçA Y PESCA"
+   ]
+  },
+  {
+   "id": "Odisseia.pt",
+   "nom": "Odisseia",
+   "categorie": "Portugal › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Historia.pt",
+   "nom": "História",
+   "categorie": "Portugal › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Historia"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.pt",
+   "nom": "Discovery Channel",
+   "categorie": "Portugal › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "NationalGeographic.pt",
+   "nom": "National Geographic",
+   "categorie": "Portugal › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NAT GEO GEOGRAPHIC",
+    "NAT. GEOGRAPHIC",
+    "National Geographic Channel",
+    "NETIONAL GEOGRAPHIC",
+    "VO NAT GEO GEOGRAPHIC HD"
+   ]
+  },
+  {
+   "id": "NatGeoWild.pt",
+   "nom": "Nat Geo Wild",
+   "categorie": "Portugal › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NATIONAL GEOGRAFIC WILD",
+    "NATIONAL GEO WILD"
+   ]
+  },
+  {
+   "id": "Motorvision.pt",
+   "nom": "Motorvision",
+   "categorie": "Portugal › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Motorvision TV"
+   ]
+  },
+  {
+   "id": "MTVPortugal.pt",
+   "nom": "MTV Portugal",
+   "categorie": "Portugal › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MTV"
+   ]
+  },
+  {
+   "id": "VH1.pt",
+   "nom": "VH1",
+   "categorie": "Portugal › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfroMusic.pt",
+   "nom": "Afro Music",
+   "categorie": "Portugal › Musique",
+   "bouquet": "general",
+   "alias": [
+    "AfroMusic",
+    "Afro Music Channel",
+    "VFAFROMUSICCHANNEL"
+   ]
+  },
+  {
+   "id": "TraceToca.pt",
+   "nom": "Trace Toca",
+   "categorie": "Portugal › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.pt",
+   "nom": "HBO",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.pt",
+   "nom": "HBO 2",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.pt",
+   "nom": "HBO 3",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.pt",
+   "nom": "Cinemax",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.pt",
+   "nom": "Cinemax 2",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXNBlack.pt",
+   "nom": "AXN Black",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.pt",
+   "nom": "AXN Spin",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.pt",
+   "nom": "Epic Drama",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.pt",
+   "nom": "FilmBox",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.pt",
+   "nom": "FilmBox Premium",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.pt",
+   "nom": "FilmBox Extra",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.pt",
+   "nom": "FilmBox Family",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.pt",
+   "nom": "FilmBox Action",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.pt",
+   "nom": "FilmBox Stars",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.pt",
+   "nom": "Viasat History",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.pt",
+   "nom": "Viasat Explore",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.pt",
+   "nom": "Viasat Nature",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryScience.pt",
+   "nom": "Discovery Science",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.pt",
+   "nom": "Animal Planet",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.pt",
+   "nom": "History",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.pt",
+   "nom": "History 2",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.pt",
+   "nom": "BBC Earth",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaVinci.pt",
+   "nom": "Da Vinci",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.pt",
+   "nom": "Fishing & Hunting",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.pt",
+   "nom": "Auto Motor Sport",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.pt",
+   "nom": "Golf Channel",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.pt",
+   "nom": "Eurosport 1",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.pt",
+   "nom": "Eurosport 2",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT 2 2"
+   ]
+  },
+  {
+   "id": "Nicktoons.pt",
+   "nom": "Nicktoons",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.pt",
+   "nom": "Minimax",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.pt",
+   "nom": "Comedy Central",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZN1.pt",
+   "nom": "DAZN 1",
+   "categorie": "Portugal › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Eleven 1",
+    "DAZN Eleven Sports 1",
+    "DAZN Sports 1",
+    "ELEVEN SPORTS 1",
+    "DAZN SPORT 1"
+   ],
+   "anciens_noms": [
+    "Eleven 1",
+    "Eleven Sports 1"
+   ]
+  },
+  {
+   "id": "DAZN2.pt",
+   "nom": "DAZN 2",
+   "categorie": "Portugal › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Eleven 2",
+    "DAZN Eleven Sports 2",
+    "DAZN Sports 2",
+    "ELEVEN SPORTS 2",
+    "DAZN SPORT 2"
+   ],
+   "anciens_noms": [
+    "Eleven 2",
+    "Eleven Sports 2"
+   ]
+  },
+  {
+   "id": "DAZN3.pt",
+   "nom": "DAZN 3",
+   "categorie": "Portugal › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Eleven 3",
+    "DAZN Eleven Sports 3",
+    "DAZN Sports 3",
+    "ELEVEN SPORTS 3",
+    "DAZN SPORT 3"
+   ],
+   "anciens_noms": [
+    "Eleven 3",
+    "Eleven Sports 3"
+   ]
+  },
+  {
+   "id": "DAZN4.pt",
+   "nom": "DAZN 4",
+   "categorie": "Portugal › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Eleven 4",
+    "DAZN Eleven Sports 4",
+    "DAZN Sports 4",
+    "ELEVEN SPORTS 4",
+    "DAZN SPORT 4",
+    "ELEVEN 4 FHD 4 3 VIP"
+   ],
+   "anciens_noms": [
+    "Eleven 4",
+    "Eleven Sports 4"
+   ]
+  },
+  {
+   "id": "DAZN5.pt",
+   "nom": "DAZN 5",
+   "categorie": "Portugal › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Eleven 5",
+    "DAZN Eleven Sports 5",
+    "DAZN Sports 5",
+    "ELEVEN SPORTS 5",
+    "DAZN SPORT 5",
+    "ELEVEN 5 FHD 4 3 VIP"
+   ],
+   "anciens_noms": [
+    "Eleven 5",
+    "Eleven Sports 5"
+   ]
+  },
+  {
+   "id": "DAZN6.pt",
+   "nom": "DAZN 6",
+   "categorie": "Portugal › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Eleven 6",
+    "DAZN Eleven Sports 6",
+    "DAZN Sports 6",
+    "ELEVEN SPORTS 6",
+    "DAZN SPORT 6",
+    "ELEVEN 6 FHD 4 3 VIP"
+   ],
+   "anciens_noms": [
+    "Eleven 6",
+    "Eleven Sports 6"
+   ]
+  },
+  {
+   "id": "KombatSport.pt",
+   "nom": "Kombat Sport",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightNetwork.pt",
+   "nom": "Fight Network",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TorosTV.pt",
+   "nom": "Toros TV",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.pt",
+   "nom": "Euronews",
+   "categorie": "Portugal › Information",
+   "bouquet": "general",
+   "alias": [
+    "(Meo) Euronews",
+    "Euronews (I)",
+    "Euronews (A)",
+    "(TO) Euronews Portuguese"
+   ]
+  },
+  {
+   "id": "RecordNews.pt",
+   "nom": "Record News",
+   "categorie": "Portugal › Information",
+   "bouquet": "general",
+   "alias": [
+    "TV Record News"
+   ]
+  },
+  {
+   "id": "NOSStudios.pt",
+   "nom": "NOS Studios",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NOS Studio",
+    "VIP STUDIOS HD"
+   ]
+  },
+  {
+   "id": "ZAPViva.pt",
+   "nom": "ZAP Viva",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceUrban.pt",
+   "nom": "Trace Urban",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MCMPop.pt",
+   "nom": "MCM Pop",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MCMTop.pt",
+   "nom": "MCM Top",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CancaoNova.pt",
+   "nom": "Canção Nova",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Cancao Nova",
+    "CANACAO NOVA",
+    "CANCOA NOVA",
+    "CANCAO NOVA AO VIVO",
+    "TV CanÃ§Ã£o Nova Portugal"
+   ]
+  },
+  {
+   "id": "LollyKids.pt",
+   "nom": "Lolly Kids",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PandaBiggs.pt",
+   "nom": "Panda Biggs",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DogTV.pt",
+   "nom": "Dog TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LocalvisaoTV.pt",
+   "nom": "Localvisão TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "LocalVisao TV",
+    "Localvisao",
+    "LocalVisão"
+   ]
+  },
+  {
+   "id": "FashionTV.pt",
+   "nom": "Fashion TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FTV",
+    "Fashion",
+    "Meo) Fashion TV"
+   ]
+  },
+  {
+   "id": "AlmaLusa.pt",
+   "nom": "Alma Lusa",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVZimbo.pt",
+   "nom": "TV Zimbo",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Blaze.pt",
+   "nom": "Blaze",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Blaze TV"
+   ]
+  },
+  {
+   "id": "GloboNow.pt",
+   "nom": "Globo Now",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV Globo Now"
+   ]
+  },
+  {
+   "id": "VPlusTVI.pt",
+   "nom": "V+ TVI",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "V+",
+    "TVI V+"
+   ]
+  },
+  {
+   "id": "TVFatima.pt",
+   "nom": "TV Fátima",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV Fatima",
+    "FATIMA TV"
+   ]
+  },
+  {
+   "id": "Canal180.pt",
+   "nom": "Canal 180",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "180"
+   ]
+  },
+  {
+   "id": "AzoresTV.pt",
+   "nom": "Azores TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICInternacional.pt",
+   "nom": "SIC Internacional",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SIC INTERNATIONAL",
+    "SIC NA"
+   ]
+  },
+  {
+   "id": "TCVInternacional.pt",
+   "nom": "TCV Internacional",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TCV Cabo",
+    "TCV CABO VERDE",
+    "TCV News",
+    "TCV NEWS HD [VO]",
+    "CABO TCV CABO",
+    "TCV International"
+   ]
+  },
+  {
+   "id": "TPA.pt",
+   "nom": "TPA",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TPA Internacional",
+    "TPA INTERNATIOCAL"
+   ]
+  },
+  {
+   "id": "iConcerts.pt",
+   "nom": "iConcerts",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanuca.pt",
+   "nom": "Kanuca",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Kanuca TV"
+   ]
+  },
+  {
+   "id": "Dizi.pt",
+   "nom": "Dizi",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Dizi Channel"
+   ]
+  },
+  {
+   "id": "TV5Monde.pt",
+   "nom": "TV5 Monde",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV5Monde"
+   ]
+  },
+  {
+   "id": "UnifeTV.pt",
+   "nom": "Unife TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Unife"
+   ]
+  },
+  {
+   "id": "SobrenaturalTV.pt",
+   "nom": "Sobrenatural TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KuriakosKids.pt",
+   "nom": "Kuriakos Kids",
+   "categorie": "Portugal › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KuriakosCine.pt",
+   "nom": "Kuriakos Cine",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxComedy.pt",
+   "nom": "Fox Comedy",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CampoPequenoTV.pt",
+   "nom": "Campo Pequeno TV",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Campo Pequeno"
+   ]
+  },
+  {
+   "id": "BomSomTV.pt",
+   "nom": "Bom Som TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ADAlmadaTV.pt",
+   "nom": "AD Almada TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsNow.pt",
+   "nom": "News Now",
+   "categorie": "Portugal › Information",
+   "bouquet": "general",
+   "alias": [
+    "VO NOW HD",
+    "NOW HD VO",
+    "NOW NEWS"
+   ]
+  },
+  {
+   "id": "CanalNos.pt",
+   "nom": "Canal Nos",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTPNoticias.pt",
+   "nom": "RTP Noticias",
+   "categorie": "Portugal › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICAltaDefinicao.pt",
+   "nom": "SIC Alta Definicao",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "VinTV.pt",
+   "nom": "VinTV",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ContaLa.pt",
+   "nom": "Conta La",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICReplay.pt",
+   "nom": "SIC Replay",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVVerdade.pt",
+   "nom": "TV Verdade",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVIInternacional.pt",
+   "nom": "TVI Internacional",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TVI INTERNATION",
+    "TVI INTERNATIONAL",
+    "(LC) TVI Internacional"
+   ]
+  },
+  {
+   "id": "RecordTVEuropa.pt",
+   "nom": "RecordTV Europa",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Record Europa"
+   ]
+  },
+  {
+   "id": "MTVHits.pt",
+   "nom": "MTV Hits",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.pt",
+   "nom": "MTV Rocks",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.pt",
+   "nom": "MTV Dance",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.pt",
+   "nom": "VH1 Classic",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.pt",
+   "nom": "HGTV",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJazeera.pt",
+   "nom": "Al Jazeera",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsEnglish.pt",
+   "nom": "Euronews English",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.pt",
+   "nom": "France 24",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FRANCE 24  HD [VO]",
+    "France 24 (I)"
+   ]
+  },
+  {
+   "id": "Travelxp.pt",
+   "nom": "Travelxp",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalHistoria.pt",
+   "nom": "Canal História",
+   "categorie": "Portugal › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "FPTV.pt",
+   "nom": "FPTV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TOFPTV"
+   ]
+  },
+  {
+   "id": "TVGloboPortugal.pt",
+   "nom": "TV Globo Portugal",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GLOBO MEO"
+   ]
+  },
+  {
+   "id": "PFC.pt",
+   "nom": "PFC",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general",
+   "alias": [
+    "LATIN PFC PORTUGUES S"
+   ]
+  },
+  {
+   "id": "SaudeTV.pt",
+   "nom": "Saúde TV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAUDE"
+   ]
+  },
+  {
+   "id": "SportTV.pt",
+   "nom": "Sport TV",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv",
+   "alias": [
+    "HT SPORT",
+    "SPORT HD"
+   ]
+  },
+  {
+   "id": "TPA1.pt",
+   "nom": "TPA 1",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGloboPremium.pt",
+   "nom": "TV Globo Premium",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GLOBO PREMIUM"
+   ]
+  },
+  {
+   "id": "TVE24h.pt",
+   "nom": "TVE 24h",
+   "categorie": "Portugal › Information",
+   "bouquet": "general",
+   "alias": [
+    "TVE24"
+   ]
+  },
+  {
+   "id": "WSport.pt",
+   "nom": "W-Sport",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SPlus.pt",
+   "nom": "S+",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general",
+   "alias": [
+    "S PLUS",
+    "VFSPLUS",
+    "S+ HD VO",
+    "CANAL S+"
+   ]
+  },
+  {
+   "id": "Conectv.pt",
+   "nom": "Conectv",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboInternacional.pt",
+   "nom": "Globo Internacional",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GLOBO INTERNATIONAL",
+    "TV Globo Internacional (Portugues) (S)",
+    "TV GLOBO INTERNATCIONAL"
+   ]
+  },
+  {
+   "id": "HomeAndGardenTV.pt",
+   "nom": "Home & Garden TV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InsightTV.pt",
+   "nom": "Insight TV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Insight",
+    "INSIGHT  HD [VO]"
+   ]
+  },
+  {
+   "id": "KissTV.pt",
+   "nom": "Kiss TV",
+   "categorie": "Portugal › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KvartalTV.pt",
+   "nom": "Kvartal TV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kvartal TV International"
+   ]
+  },
+  {
+   "id": "1Plus1UnitedNews.pt",
+   "nom": "1+1 United News",
+   "categorie": "Portugal › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewBrasil.pt",
+   "nom": "New Brasil",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OptoSIC.pt",
+   "nom": "Opto SIC",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OPTO"
+   ]
+  },
+  {
+   "id": "ProTVInternacional.pt",
+   "nom": "Pro TV Internacional",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PROTV INTERNATIONAL",
+    "VFPROTVINTERNATIONAL",
+    "PROTV INTERNATIONAL HD [VO]",
+    "ProTV"
+   ]
+  },
+  {
+   "id": "Rai2.pt",
+   "nom": "Rai 2",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rai3.pt",
+   "nom": "Rai 3",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedeSeculo21.pt",
+   "nom": "Rede Século 21",
+   "categorie": "Portugal › Religion",
+   "bouquet": "general",
+   "alias": [
+    "REDE SECULO 21 (2)"
+   ]
+  },
+  {
+   "id": "STVNoticias.pt",
+   "nom": "STV Notícias",
+   "categorie": "Portugal › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TPANoticias.pt",
+   "nom": "TPA Notícias",
+   "categorie": "Portugal › Information",
+   "bouquet": "general",
+   "alias": [
+    "TPA NOTICAS"
+   ]
+  },
+  {
+   "id": "TVEvangelizar.pt",
+   "nom": "TV Evangelizar",
+   "categorie": "Portugal › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMaanaim.pt",
+   "nom": "TV Maanaim",
+   "categorie": "Portugal › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPaiEterno.pt",
+   "nom": "TV Pai Eterno",
+   "categorie": "Portugal › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TV PAI ETERNO AO VIVO"
+   ]
+  },
+  {
+   "id": "ZDF.pt",
+   "nom": "ZDF",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeCinema.pt",
+   "nom": "Zee Cinema",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeTV.pt",
+   "nom": "Zee TV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SETAsia.pt",
+   "nom": "SET Asia",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SETMax.pt",
+   "nom": "SET Max",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelOneRussia.pt",
+   "nom": "Channel One Russia",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 1 Russia"
+   ]
+  },
+  {
+   "id": "TVIAfrica.pt",
+   "nom": "TVI África",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL.pt",
+   "nom": "RTL",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVMusic.pt",
+   "nom": "MTV Music",
+   "categorie": "Portugal › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SICAltaDefincao.pt",
+   "nom": "SIC Alta Defincao",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OPSICALTADEFINCAO"
+   ]
+  },
+  {
+   "id": "VOX.pt",
+   "nom": "VOX",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "i24NEWS.pt",
+   "nom": "i24NEWS",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "i24 News (I)",
+    "i24 News (F)"
+   ]
+  },
+  {
+   "id": "StarCinema.pt",
+   "nom": "Star Cinema",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightSports.pt",
+   "nom": "Fight Sports",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.pt",
+   "nom": "CCTV-4",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARTE.pt",
+   "nom": "ARTE",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SNews.pt",
+   "nom": "S News",
+   "categorie": "Portugal › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARTVParlamento.pt",
+   "nom": "ARTV Parlamento",
+   "categorie": "Portugal › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "KktvAngola.pt",
+   "nom": "Kktv Angola",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalParlamento.pt",
+   "nom": "Canal Parlamento",
+   "categorie": "Portugal › Information",
+   "bouquet": "general",
+   "alias": [
+    "CANALPARLAMENTOARTV"
+   ]
+  },
+  {
+   "id": "ChinaChannel.pt",
+   "nom": "China Channel",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VFCHINACHANNEL"
+   ]
+  },
+  {
+   "id": "24Horas.pt",
+   "nom": "24 Horas",
+   "categorie": "Portugal › Information",
+   "bouquet": "general",
+   "alias": [
+    "VF24HORAS"
+   ]
+  },
+  {
+   "id": "WinTV.pt",
+   "nom": "Win TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TOWINTV"
+   ]
+  },
+  {
+   "id": "TVIMosaico.pt",
+   "nom": "TVI Mosaico",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportvBrasil.pt",
+   "nom": "Sportv Brasil",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "XSport.pt",
+   "nom": "X Sport",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Venus.pt",
+   "nom": "Venus",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayboyTV.pt",
+   "nom": "Playboy TV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PLAYBOY HEVC",
+    "CLARO PLAYBOY",
+    "CARIB PLAYBOY",
+    "(M) Playboy TV"
+   ]
+  },
+  {
+   "id": "MulticamBTV.pt",
+   "nom": "Multicam BTV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DorcelTV.pt",
+   "nom": "Dorcel TV",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CG DORCEL RAW"
+   ]
+  },
+  {
+   "id": "Antena1.pt",
+   "nom": "Antena 1",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVZimboInternacional.pt",
+   "nom": "TV Zimbo Internacional",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BenficaTV1.pt",
+   "nom": "Benfica TV 1",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaboTVAOVivo.pt",
+   "nom": "Cabo TV AO Vivo",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloboBrasila.pt",
+   "nom": "Globo Brasila",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RecordBrasilia.pt",
+   "nom": "Record Brasilia",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVMultiScreen.pt",
+   "nom": "BTV Multi Screen",
+   "categorie": "Portugal › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportTVMultiScreen.pt",
+   "nom": "Sport TV Multi Screen",
+   "categorie": "Portugal › Sport",
+   "bouquet": "sport-tv"
+  },
+  {
+   "id": "TVTiver.pt",
+   "nom": "TV Tiver",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSALONE.pt",
+   "nom": "TV SAL ONE",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCidade.pt",
+   "nom": "TV Cidade",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVE.pt",
+   "nom": "TVE",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperRTLDizi.pt",
+   "nom": "Super RTL Dizi",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "CapeladeFatima.pt",
+   "nom": "Capela de Fatima",
+   "categorie": "Portugal › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SantuariodeFatima.pt",
+   "nom": "Santuario de Fatima",
+   "categorie": "Portugal › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SANTUARIO FATIMA"
+   ]
+  },
+  {
+   "id": "TiverCaboVerde.pt",
+   "nom": "Tiver Cabo Verde",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Viva.pt",
+   "nom": "Viva",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CANAL VIVA"
+   ]
+  },
+  {
+   "id": "Freedom.pt",
+   "nom": "Freedom",
+   "categorie": "Portugal › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Food.pt",
+   "nom": "Food",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FOOD TV"
+   ]
+  },
+  {
+   "id": "180Music.pt",
+   "nom": "180 Music",
+   "categorie": "Portugal › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCSM.pt",
+   "nom": "TCSM",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSeries.pt",
+   "nom": "TV Series",
+   "categorie": "Portugal › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalLutarAteVencer.pt",
+   "nom": "Canal Lutar até Vencer",
+   "categorie": "Portugal › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTC.pt",
+   "nom": "CTC",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KuriakosMusic.pt",
+   "nom": "Kuriakos Music",
+   "categorie": "Portugal › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MundoTouroTV.pt",
+   "nom": "Mundo Touro TV",
+   "categorie": "Portugal › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PhoenixCNE.pt",
+   "nom": "Phoenix CNE",
+   "categorie": "Portugal › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VO PHEONIX HD",
+    "PHEONIX HD VO",
+    "MEO PHOENIX CNE"
+   ]
+  },
+  {
+   "id": "TVACaboVerde.pt",
+   "nom": "TVA Cabo Verde",
+   "categorie": "Portugal › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CABO TVA"
+   ]
+  }
+ ],
+ "editions": []
+}

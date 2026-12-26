@@ -1,0 +1,3656 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "PL",
+ "nom": "Pologne",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes polonaises (TVP, Polsat, TVN, KRRiT, Wikipédia)"
+ ],
+ "explication": "Chaînes de Pologne : TVP, Polsat, TVN, Canal+ Polska, thématiques. Une ligne est cherchée ici quand le pays de sa liste est la Pologne (« PL| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "canalplus",
+   "nom": "Canal+"
+  },
+  {
+   "id": "polsat-sport",
+   "nom": "Polsat Sport"
+  },
+  {
+   "id": "eleven",
+   "nom": "Eleven Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "dazn",
+   "nom": "DAZN"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "viaplay",
+   "nom": "Viaplay"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TVP1.pl",
+   "nom": "TVP1",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVP 1",
+    "TVP 1 NA"
+   ]
+  },
+  {
+   "id": "TVP2.pl",
+   "nom": "TVP2",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVP 2",
+    "TVP 2 NA"
+   ]
+  },
+  {
+   "id": "TVP3.pl",
+   "nom": "TVP3",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3"
+   ]
+  },
+  {
+   "id": "Polsat.pl",
+   "nom": "Polsat",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "POLSAT NA"
+   ]
+  },
+  {
+   "id": "TVN.pl",
+   "nom": "TVN",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVN HD NA"
+   ]
+  },
+  {
+   "id": "TV4.pl",
+   "nom": "TV4",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 4",
+    "TV4 HD NA"
+   ]
+  },
+  {
+   "id": "TV6.pl",
+   "nom": "TV6",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 6",
+    "TV6 HD NA"
+   ]
+  },
+  {
+   "id": "TVPuls.pl",
+   "nom": "TV Puls",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Puls"
+   ]
+  },
+  {
+   "id": "Puls2.pl",
+   "nom": "Puls 2",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV PULS 2",
+    "TV PLUS 2"
+   ]
+  },
+  {
+   "id": "TVN7.pl",
+   "nom": "TVN7",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVN 7",
+    "TVN 7 NA"
+   ]
+  },
+  {
+   "id": "TTV.pl",
+   "nom": "TTV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Polsat2.pl",
+   "nom": "Polsat 2",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "POLSAT2 NA"
+   ]
+  },
+  {
+   "id": "SuperPolsat.pl",
+   "nom": "Super Polsat",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Metro.pl",
+   "nom": "Metro",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Metro TV"
+   ]
+  },
+  {
+   "id": "NowaTV.pl",
+   "nom": "Nowa TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nowa"
+   ]
+  },
+  {
+   "id": "ZoomTV.pl",
+   "nom": "Zoom TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WP.pl",
+   "nom": "WP",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WP TV",
+    "C+PL WP"
+   ]
+  },
+  {
+   "id": "Stopklatka.pl",
+   "nom": "Stopklatka",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Stopklatka TV"
+   ]
+  },
+  {
+   "id": "FokusTV.pl",
+   "nom": "Fokus TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Fokus"
+   ]
+  },
+  {
+   "id": "TVRepublika.pl",
+   "nom": "TV Republika",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Republika",
+    "TV REBUBLIKA"
+   ]
+  },
+  {
+   "id": "TVN24.pl",
+   "nom": "TVN24",
+   "categorie": "Pologne › Info",
+   "bouquet": "general",
+   "alias": [
+    "TVN24 NA"
+   ]
+  },
+  {
+   "id": "TVN24BiS.pl",
+   "nom": "TVN24 BiS",
+   "categorie": "Pologne › Info",
+   "bouquet": "general",
+   "alias": [
+    "TVN24 Bis",
+    "TVN24 BIZ"
+   ]
+  },
+  {
+   "id": "TVPInfo.pl",
+   "nom": "TVP Info",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatNews.pl",
+   "nom": "Polsat News",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatNews2.pl",
+   "nom": "Polsat News 2",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPSport.pl",
+   "nom": "TVP Sport",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatSport.pl",
+   "nom": "Polsat Sport",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport"
+  },
+  {
+   "id": "PolsatSportExtra.pl",
+   "nom": "Polsat Sport Extra",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport",
+   "alias": [
+    "Polsat Sport Extra 1"
+   ]
+  },
+  {
+   "id": "PolsatSportFight.pl",
+   "nom": "Polsat Sport Fight",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport"
+  },
+  {
+   "id": "CanalPlusSport.pl",
+   "nom": "Canal+ Sport",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Sport 1",
+    "CANAL SPORT"
+   ]
+  },
+  {
+   "id": "CanalPlusSport2.pl",
+   "nom": "Canal+ Sport 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport3.pl",
+   "nom": "Canal+ Sport 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport4.pl",
+   "nom": "Canal+ Sport 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport5.pl",
+   "nom": "Canal+ Sport 5",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ SPORT 5 POLSKA"
+   ]
+  },
+  {
+   "id": "ElevenSports1.pl",
+   "nom": "Eleven Sports 1",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven",
+   "alias": [
+    "ELEVEN SPORT 1 -"
+   ]
+  },
+  {
+   "id": "ElevenSports2.pl",
+   "nom": "Eleven Sports 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven",
+   "alias": [
+    "ELEVEN SPORT 2 -",
+    "ELEVEN SPORTS2 FFHD"
+   ]
+  },
+  {
+   "id": "ElevenSports3.pl",
+   "nom": "Eleven Sports 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven",
+   "alias": [
+    "ELEVEN SPORT 3 -"
+   ]
+  },
+  {
+   "id": "Sportklub.pl",
+   "nom": "Sportklub",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport Klub"
+   ]
+  },
+  {
+   "id": "GolfChannel.pl",
+   "nom": "Golf Channel",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusPremium.pl",
+   "nom": "Canal+ Premium",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ PREMIUM NA"
+   ]
+  },
+  {
+   "id": "CanalPlusFilm.pl",
+   "nom": "Canal+ Film",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ FILM NA"
+   ]
+  },
+  {
+   "id": "CanalPlusSeriale.pl",
+   "nom": "Canal+ Seriale",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ SERIALE NA",
+    "CANAL SERIALE"
+   ]
+  },
+  {
+   "id": "CanalPlus1.pl",
+   "nom": "Canal+ 1",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+1",
+    "CANAL+ 1 NA"
+   ]
+  },
+  {
+   "id": "HBO.pl",
+   "nom": "HBO",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1",
+    "HBO HD NA"
+   ]
+  },
+  {
+   "id": "HBO2.pl",
+   "nom": "HBO 2",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2",
+    "HBO 2 NA"
+   ]
+  },
+  {
+   "id": "HBO3.pl",
+   "nom": "HBO 3",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3",
+    "HBO 3 NA"
+   ]
+  },
+  {
+   "id": "Cinemax.pl",
+   "nom": "Cinemax",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.pl",
+   "nom": "Cinemax 2",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.pl",
+   "nom": "FilmBox Premium",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.pl",
+   "nom": "FilmBox Extra",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.pl",
+   "nom": "FilmBox Family",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.pl",
+   "nom": "FilmBox Action",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxArthouse.pl",
+   "nom": "FilmBox Arthouse",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Arthouse"
+   ]
+  },
+  {
+   "id": "KinoPolska.pl",
+   "nom": "Kino Polska",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "KINO POLSKA NA"
+   ]
+  },
+  {
+   "id": "PolsatFilm.pl",
+   "nom": "Polsat Film",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatCafe.pl",
+   "nom": "Polsat Cafe",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "POLSAT CAFE NA"
+   ]
+  },
+  {
+   "id": "PolsatPlay.pl",
+   "nom": "Polsat Play",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Polsatay",
+    "POLSAT PLAY NA"
+   ]
+  },
+  {
+   "id": "PolsatRodzina.pl",
+   "nom": "Polsat Rodzina",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatDoku.pl",
+   "nom": "Polsat Doku",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNFabua.pl",
+   "nom": "TVN Fabuła",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVN Fabula"
+   ]
+  },
+  {
+   "id": "TVNStyle.pl",
+   "nom": "TVN Style",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVN STYLE NA"
+   ]
+  },
+  {
+   "id": "TVNTurbo.pl",
+   "nom": "TVN Turbo",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVN TURBO NA"
+   ]
+  },
+  {
+   "id": "TVPSeriale.pl",
+   "nom": "TVP Seriale",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVP SERIALE NA"
+   ]
+  },
+  {
+   "id": "TVPRozrywka.pl",
+   "nom": "TVP Rozrywka",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVP ROZRYWKA NA",
+    "VP ROZRYWKA"
+   ]
+  },
+  {
+   "id": "TVPKultura.pl",
+   "nom": "TVP Kultura",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVP KULTURA NA"
+   ]
+  },
+  {
+   "id": "TVPHistoria.pl",
+   "nom": "TVP Historia",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVP HISTORIA NA"
+   ]
+  },
+  {
+   "id": "AXN.pl",
+   "nom": "AXN",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.pl",
+   "nom": "AXN White",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.pl",
+   "nom": "AXN Black",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.pl",
+   "nom": "AXN Spin",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.pl",
+   "nom": "AMC",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.pl",
+   "nom": "Epic Drama",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "13Ulica.pl",
+   "nom": "13 Ulica",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "13th Street"
+   ]
+  },
+  {
+   "id": "ParamountChannel.pl",
+   "nom": "Paramount Channel",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PARAMOUNT CHANNEL POLSKA"
+   ]
+  },
+  {
+   "id": "ComedyCentral.pl",
+   "nom": "Comedy Central",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "COMEDY CENTRAL POLAND",
+    "Comedy Central Polska"
+   ]
+  },
+  {
+   "id": "NovelasPlus.pl",
+   "nom": "Novelas+",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "NOVELAS"
+   ]
+  },
+  {
+   "id": "BBCFirst.pl",
+   "nom": "BBC First",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCBrit.pl",
+   "nom": "BBC Brit",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tele5.pl",
+   "nom": "Tele 5",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPABC.pl",
+   "nom": "TVP ABC",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TVP ABC NA"
+   ]
+  },
+  {
+   "id": "TeletoonPlus.pl",
+   "nom": "Teletoon+",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "canalplus",
+   "alias": [
+    "TELETOON"
+   ]
+  },
+  {
+   "id": "PolsatJimJam.pl",
+   "nom": "Polsat JimJam",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "JimJam",
+    "JIMJAM POLSKA"
+   ]
+  },
+  {
+   "id": "Nickelodeon.pl",
+   "nom": "Nickelodeon",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nicktoons.pl",
+   "nom": "Nicktoons",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.pl",
+   "nom": "Disney Channel",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.pl",
+   "nom": "Disney XD",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.pl",
+   "nom": "Disney Junior",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY JR."
+   ]
+  },
+  {
+   "id": "CartoonNetwork.pl",
+   "nom": "Cartoon Network",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCCBeebies.pl",
+   "nom": "BBC CBeebies",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CBeebies"
+   ]
+  },
+  {
+   "id": "BabyTV.pl",
+   "nom": "Baby TV",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "TLC.pl",
+   "nom": "TLC",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.pl",
+   "nom": "HGTV",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.pl",
+   "nom": "Food Network",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.pl",
+   "nom": "Travel Channel",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCLifestyle.pl",
+   "nom": "BBC Lifestyle",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BBC LIFESTYLE POLSKA"
+   ]
+  },
+  {
+   "id": "DTX.pl",
+   "nom": "DTX",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryLife.pl",
+   "nom": "Discovery Life",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatGames.pl",
+   "nom": "Polsat Games",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.pl",
+   "nom": "E! Entertainment",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "NatGeoPeople.pl",
+   "nom": "Nat Geo People",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NATIONAL GEOGRAPHIC PEOPLE"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.pl",
+   "nom": "Discovery Channel",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.pl",
+   "nom": "Discovery Science",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHistoria.pl",
+   "nom": "Discovery Historia",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.pl",
+   "nom": "History",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "HISTORY CHANNEL"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.pl",
+   "nom": "Animal Planet",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "ANIMAL PLANE",
+    "Animalanet"
+   ]
+  },
+  {
+   "id": "NatGeoWild.pl",
+   "nom": "Nat Geo Wild",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCEarth.pl",
+   "nom": "BBC Earth",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatViasatHistory.pl",
+   "nom": "Polsat Viasat History",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatViasatNature.pl",
+   "nom": "Polsat Viasat Nature",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatViasatExplore.pl",
+   "nom": "Polsat Viasat Explore",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusDokument.pl",
+   "nom": "Canal+ Dokument",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Dokument FHD (ENG Commentary)"
+   ]
+  },
+  {
+   "id": "PoloTV.pl",
+   "nom": "Polo TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoPoloMusic.pl",
+   "nom": "Disco Polo Music",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "DISCO POLO"
+   ]
+  },
+  {
+   "id": "EskaTV.pl",
+   "nom": "Eska TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EskaTVExtra.pl",
+   "nom": "Eska TV Extra",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EskaRockTV.pl",
+   "nom": "Eska Rock TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Eska Rock"
+   ]
+  },
+  {
+   "id": "4FunTV.pl",
+   "nom": "4Fun TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "4FUN TV"
+   ]
+  },
+  {
+   "id": "4FunDance.pl",
+   "nom": "4Fun Dance",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "4FUN Dance"
+   ]
+  },
+  {
+   "id": "VoxMusicTV.pl",
+   "nom": "Vox Music TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Vox Music"
+   ]
+  },
+  {
+   "id": "MTVPolska.pl",
+   "nom": "MTV Polska",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MTV"
+   ]
+  },
+  {
+   "id": "PolsatMusic.pl",
+   "nom": "Polsat Music",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PowerTV.pl",
+   "nom": "Power TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Power"
+   ]
+  },
+  {
+   "id": "KinoPolskaMuzyka.pl",
+   "nom": "Kino Polska Muzyka",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NutaTV.pl",
+   "nom": "Nuta TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarsTV.pl",
+   "nom": "Stars TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.pl",
+   "nom": "FilmBox",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.pl",
+   "nom": "FilmBox Stars",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "Docubox.pl",
+   "nom": "Docubox",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DocuBox",
+    "DUCUBOX",
+    "DUCUBOX  HD [VO]",
+    "DokuBox HD DOC",
+    "DOKU BOX"
+   ]
+  },
+  {
+   "id": "ViasatHistory.pl",
+   "nom": "Viasat History",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "V HISTORY"
+   ]
+  },
+  {
+   "id": "ViasatExplore.pl",
+   "nom": "Viasat Explore",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer",
+    "VIASAT EXPLORE POLSAT"
+   ]
+  },
+  {
+   "id": "ViasatNature.pl",
+   "nom": "Viasat Nature",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VISAT NATURE",
+    "VIASAT NATURE POLSAT"
+   ]
+  },
+  {
+   "id": "NationalGeographic.pl",
+   "nom": "National Geographic",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "National Geo"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.pl",
+   "nom": "Investigation Discovery",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "DISCOVEY ID",
+    "INVESTIGATION DISCOVERY POLSKA",
+    "ID",
+    "INVESTIGATION DISCOVERY FHD [EN-PL]",
+    "C+PL INVESTIGATION DISCOVERY FHD EN-PL"
+   ]
+  },
+  {
+   "id": "History2.pl",
+   "nom": "History 2",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2",
+    "History Channel 2",
+    "H2ʳᵃʷ"
+   ]
+  },
+  {
+   "id": "24Kitchen.pl",
+   "nom": "24Kitchen",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.pl",
+   "nom": "Da Vinci",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.pl",
+   "nom": "Fishing & Hunting",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.pl",
+   "nom": "Auto Motor Sport",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "Eurosport1.pl",
+   "nom": "Eurosport 1",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.pl",
+   "nom": "Eurosport 2",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Cartoonito.pl",
+   "nom": "Cartoonito",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.pl",
+   "nom": "Boomerang",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.pl",
+   "nom": "Nick Jr.",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "NICK JR POLSKA"
+   ]
+  },
+  {
+   "id": "Minimax.pl",
+   "nom": "Minimax",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.pl",
+   "nom": "CBS Reality",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CBS RRALITY"
+   ]
+  },
+  {
+   "id": "PolsatSportPremium1.pl",
+   "nom": "Polsat Sport Premium 1",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport",
+   "alias": [
+    "POLSAT SPORT PREM. 1",
+    "POLSAT SPORT PREMIUM 1 NA",
+    "C+PL POLSAT SPORT PREMIUM 1 SUPER HD"
+   ]
+  },
+  {
+   "id": "PolsatSportPremium2.pl",
+   "nom": "Polsat Sport Premium 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport",
+   "alias": [
+    "POLSAT SPORT PREM. 2",
+    "POLSAT SPORT PREMIUM 2 NA",
+    "C+PL POLSAT SPORT PREMIUM 2 SUPER HD"
+   ]
+  },
+  {
+   "id": "PolsatSportPremium3.pl",
+   "nom": "Polsat Sport Premium 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport",
+   "alias": [
+    "POLSAT SPORT PREM. 3"
+   ]
+  },
+  {
+   "id": "PolsatSportPremium4.pl",
+   "nom": "Polsat Sport Premium 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport",
+   "alias": [
+    "POLSAT SPORT PREM. 4"
+   ]
+  },
+  {
+   "id": "PolsatSportPremium5.pl",
+   "nom": "Polsat Sport Premium 5",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport",
+   "alias": [
+    "POLSAT SPORT PREM. 5"
+   ]
+  },
+  {
+   "id": "PolsatSportPremium6.pl",
+   "nom": "Polsat Sport Premium 6",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport",
+   "alias": [
+    "POLSAT SPORT PREM. 6"
+   ]
+  },
+  {
+   "id": "PolsatSportExtra2.pl",
+   "nom": "Polsat Sport Extra 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport"
+  },
+  {
+   "id": "PolsatSportExtra3.pl",
+   "nom": "Polsat Sport Extra 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport",
+   "alias": [
+    "POLSAT SPORT EXTRA 3 FDH"
+   ]
+  },
+  {
+   "id": "PolsatSportExtra4.pl",
+   "nom": "Polsat Sport Extra 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport"
+  },
+  {
+   "id": "PolsatSport2.pl",
+   "nom": "Polsat Sport 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport"
+  },
+  {
+   "id": "PolsatSport3.pl",
+   "nom": "Polsat Sport 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "polsat-sport"
+  },
+  {
+   "id": "ElevenSports4.pl",
+   "nom": "Eleven Sports 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven",
+   "alias": [
+    "Eleven Sport 4"
+   ]
+  },
+  {
+   "id": "CanalPlusSport6.pl",
+   "nom": "Canal+ Sport 6",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusSport7.pl",
+   "nom": "Canal+ Sport 7",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra1.pl",
+   "nom": "Canal+ Extra 1",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra2.pl",
+   "nom": "Canal+ Extra 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra3.pl",
+   "nom": "Canal+ Extra 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ SPORT EXTRA 3"
+   ]
+  },
+  {
+   "id": "CanalPlusExtra4.pl",
+   "nom": "Canal+ Extra 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ SPORT EXTRA 4"
+   ]
+  },
+  {
+   "id": "CanalPlusExtra5.pl",
+   "nom": "Canal+ Extra 5",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": []
+  },
+  {
+   "id": "CanalPlusExtra6.pl",
+   "nom": "Canal+ Extra 6",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": []
+  },
+  {
+   "id": "CanalPlusExtra7.pl",
+   "nom": "Canal+ Extra 7",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": []
+  },
+  {
+   "id": "Fightklub.pl",
+   "nom": "Fightklub",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Motowizja.pl",
+   "nom": "Motowizja",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Motowizja TV"
+   ]
+  },
+  {
+   "id": "TVPPolonia.pl",
+   "nom": "TVP Polonia",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Polonia"
+   ]
+  },
+  {
+   "id": "TVPKobieta.pl",
+   "nom": "TVP Kobieta",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPDokument.pl",
+   "nom": "TVP Dokument",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVP DOKUMEN"
+   ]
+  },
+  {
+   "id": "Polonia1.pl",
+   "nom": "Polonia 1",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVP POLONIA 1"
+   ]
+  },
+  {
+   "id": "TVS.pl",
+   "nom": "TVS",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVC.pl",
+   "nom": "TVC",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Wydarzenia24.pl",
+   "nom": "Wydarzenia 24",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Biznes24.pl",
+   "nom": "Biznes24",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Biznes 24",
+    "BIZNES24 TV"
+   ]
+  },
+  {
+   "id": "wPolsce24.pl",
+   "nom": "wPolsce24",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "wPolsce.pl",
+    "wPolsce",
+    "WPolsce Plus",
+    "WPolce"
+   ]
+  },
+  {
+   "id": "StudioMedTV.pl",
+   "nom": "StudioMed TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HomeTV.pl",
+   "nom": "Home TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Home"
+   ]
+  },
+  {
+   "id": "CanalPlusNow.pl",
+   "nom": "Canal+ Now",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ NOW NA"
+   ]
+  },
+  {
+   "id": "CanalPlus360.pl",
+   "nom": "Canal+ 360",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ 360 HD NA"
+   ]
+  },
+  {
+   "id": "CanalPlusFamily.pl",
+   "nom": "Canal+ Family",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL FAMILY",
+    "CANAL+ FAMILY HD NA"
+   ]
+  },
+  {
+   "id": "CanalPlusDomo.pl",
+   "nom": "Canal+ Domo",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "Domo+",
+    "DOMO+ NA",
+    "CANAL Domo+"
+   ]
+  },
+  {
+   "id": "KuchniaPlus.pl",
+   "nom": "Kuchnia+",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Kuchnia",
+    "CANAL + KUCHINIA",
+    "KUCHNIA+ NA",
+    "KUCHNIA"
+   ]
+  },
+  {
+   "id": "AleKinoPlus.pl",
+   "nom": "Ale Kino+",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "Ale Kino",
+    "AlLE INO+",
+    "ALA KINO TV"
+   ]
+  },
+  {
+   "id": "PlanetePlus.pl",
+   "nom": "Planète+",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "canalplus",
+   "alias": [
+    "Canal+ Planete",
+    "Planete",
+    "Planete Plus",
+    "Planete+"
+   ]
+  },
+  {
+   "id": "KinoTV.pl",
+   "nom": "Kino TV",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatSeriale.pl",
+   "nom": "Polsat Seriale",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "POLSAT SERIALE NA",
+    "POLSAT SERIAL ◉ rec",
+    "Polsat Romans"
+   ]
+  },
+  {
+   "id": "PolsatComedyCentralExtra.pl",
+   "nom": "Polsat Comedy Central Extra",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Comedy Central Family",
+    "COMEDY CENTRAL EXTRA FHD"
+   ]
+  },
+  {
+   "id": "FoxComedy.pl",
+   "nom": "Fox Comedy",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FX COMEDY"
+   ]
+  },
+  {
+   "id": "WarnerTV.pl",
+   "nom": "Warner TV",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "WARNER"
+   ],
+   "anciens_noms": [
+    "TNT"
+   ]
+  },
+  {
+   "id": "SciFiUniversal.pl",
+   "nom": "SciFi Universal",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sci Fi",
+    "Sci Fi Universal",
+    "Sci-Fi Universal",
+    "SciFi",
+    "C+PL SCI FI FHD",
+    "SCIFI UNIVERSAL FULL HD"
+   ]
+  },
+  {
+   "id": "CBSEuropa.pl",
+   "nom": "CBS Europa",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SundanceTV.pl",
+   "nom": "Sundance TV",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sundance"
+   ]
+  },
+  {
+   "id": "NovelaTV.pl",
+   "nom": "Novela TV",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedCarpetTV.pl",
+   "nom": "Red Carpet TV",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Red Carpet",
+    "TOREDCARPET"
+   ]
+  },
+  {
+   "id": "RomanceTV.pl",
+   "nom": "Romance TV",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Romance"
+   ]
+  },
+  {
+   "id": "SkyShowtime2.pl",
+   "nom": "SkyShowtime 2",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Sky ShowTime 2"
+   ]
+  },
+  {
+   "id": "Adventure.pl",
+   "nom": "Adventure",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Adventure HD",
+    "ADVENTURE TV",
+    "Adventure TV (Polish)"
+   ]
+  },
+  {
+   "id": "ActiveFamily.pl",
+   "nom": "Active Family",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.pl",
+   "nom": "Love Nature",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.pl",
+   "nom": "Crime + Investigation",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Crime and Investigation",
+    "Crime & Investigation"
+   ]
+  },
+  {
+   "id": "TeenNick.pl",
+   "nom": "TeenNick",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MiniMiniPlus.pl",
+   "nom": "MiniMini+",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "canalplus",
+   "alias": [
+    "MiniMini"
+   ]
+  },
+  {
+   "id": "TopKids.pl",
+   "nom": "Top Kids",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "USA TOP KIDS"
+   ]
+  },
+  {
+   "id": "TVPABC2.pl",
+   "nom": "TVP ABC 2",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPHistoria2.pl",
+   "nom": "TVP Historia 2",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPKultura2.pl",
+   "nom": "TVP Kultura 2",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPWorld.pl",
+   "nom": "TVP World",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "iTVN.pl",
+   "nom": "iTVN",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "iTVNExtra.pl",
+   "nom": "iTVN Extra",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatNewsPolityka.pl",
+   "nom": "Polsat News Polityka",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CIPolsat.pl",
+   "nom": "CI Polsat",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation Polsat",
+    "C+PL POLSAT CRIME & INVESTIGATION FHD"
+   ]
+  },
+  {
+   "id": "Superstacja.pl",
+   "nom": "Superstacja",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOkazje.pl",
+   "nom": "TV Okazje",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBNPolska.pl",
+   "nom": "TBN Polska",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TBN Poland"
+   ]
+  },
+  {
+   "id": "NickMusic.pl",
+   "nom": "Nick Music",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTrwam.pl",
+   "nom": "TV Trwam",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRWAM",
+    "TRWAM TV"
+   ]
+  },
+  {
+   "id": "EWTNPolska.pl",
+   "nom": "EWTN Polska",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "nSportPlus.pl",
+   "nom": "nSport+",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "nSport"
+   ]
+  },
+  {
+   "id": "WaterPlanet.pl",
+   "nom": "Water Planet",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WATER PLANET TV",
+    "C+PLWATERPLANETTV",
+    "Wateranet"
+   ]
+  },
+  {
+   "id": "FX.pl",
+   "nom": "FX",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX"
+   ],
+   "alias": [
+    "C+PL FX HD",
+    "FX RAW PL-VIP"
+   ]
+  },
+  {
+   "id": "Lifetime.pl",
+   "nom": "Lifetime",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatTrueCrime.pl",
+   "nom": "Viasat True Crime",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travelxp.pl",
+   "nom": "Travelxp",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Travel XP"
+   ]
+  },
+  {
+   "id": "TVTZgorzelec.pl",
+   "nom": "TVT Zgorzelec",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTorun.pl",
+   "nom": "TV Torun",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKujawy.pl",
+   "nom": "TV Kujawy",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RemontyTV.pl",
+   "nom": "Remonty TV",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPNauka.pl",
+   "nom": "TVP Nauka",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViDocTV.pl",
+   "nom": "ViDoc TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ViDoc TV 4K [uq 4k]"
+   ]
+  },
+  {
+   "id": "JuniorMusic.pl",
+   "nom": "Junior Music",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "4FunKids.pl",
+   "nom": "4 Fun Kids",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "KapitanBombaTV.pl",
+   "nom": "Kapitan Bomba TV",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "KAPITAN BOMBA"
+   ]
+  },
+  {
+   "id": "TelewizjaBiznesowa.pl",
+   "nom": "Telewizja Biznesowa",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolfZone.pl",
+   "nom": "Golf Zone",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlfaTVP.pl",
+   "nom": "Alfa TVP",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "13tv.pl",
+   "nom": "13.tv",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KabaretTV.pl",
+   "nom": "Kabaret TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "dlaCiebietv.pl",
+   "nom": "dlaCiebie.tv",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DLA CIEBIE"
+   ]
+  },
+  {
+   "id": "AntenaHD.pl",
+   "nom": "Antena",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ANTENA TV"
+   ]
+  },
+  {
+   "id": "KanalZEROTV.pl",
+   "nom": "Kanal ZERO TV",
+   "categorie": "Pologne › Info",
+   "bouquet": "general",
+   "alias": [
+    "ZERO"
+   ]
+  },
+  {
+   "id": "TVCSuper.pl",
+   "nom": "TVC Super",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPWilno.pl",
+   "nom": "TVP Wilno",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "EmocjeTV.pl",
+   "nom": "Emocje.TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPParlament.pl",
+   "nom": "TVP Parlament",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVP PARLAMENT SENAT"
+   ]
+  },
+  {
+   "id": "PolsatReality.pl",
+   "nom": "Polsat Reality",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolsatX.pl",
+   "nom": "Polsat X",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicBoxPolska.pl",
+   "nom": "Music Box Polska",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMBOXPlusOne.pl",
+   "nom": "FILMBOX+ One",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATMRozrywka.pl",
+   "nom": "ATM Rozrywka",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ATM ROZRYWKA TV"
+   ]
+  },
+  {
+   "id": "SzlagierTV.pl",
+   "nom": "Szlagier TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pogoda24TV.pl",
+   "nom": "Pogoda24 TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographicWild.pl",
+   "nom": "National Geographic Wild",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedCarpetTVInternational.pl",
+   "nom": "Red Carpet TV International",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MixtapeTV.pl",
+   "nom": "Mixtape TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MIXTAPE"
+   ]
+  },
+  {
+   "id": "PolsatFilm2.pl",
+   "nom": "Polsat Film 2",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMBOXPlusHits.pl",
+   "nom": "FILMBOX+ Hits",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMBOXPlusFestival.pl",
+   "nom": "FILMBOX+ Festival",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMBOXPlusEmotion.pl",
+   "nom": "FILMBOX+ Emotion",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMBOXPlusComedy.pl",
+   "nom": "FILMBOX+ Comedy",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BelsatTV.pl",
+   "nom": "Belsat TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BELSAT"
+   ]
+  },
+  {
+   "id": "TwojaTV.pl",
+   "nom": "Twoja.TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVASTA.pl",
+   "nom": "TV ASTA",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMazowsze.pl",
+   "nom": "TV Mazowsze",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKStella.pl",
+   "nom": "TVK Stella",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SferaTV.pl",
+   "nom": "Sfera TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PorucznikKaburaTV.pl",
+   "nom": "Porucznik Kabura TV",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperExpressTV.pl",
+   "nom": "Super Express TV",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Echo24.pl",
+   "nom": "Echo24",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Polsat1.pl",
+   "nom": "Polsat 1",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PolSat 1 (Polish)"
+   ]
+  },
+  {
+   "id": "PolsatSport1.pl",
+   "nom": "Polsat Sport 1",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "polsat-sport",
+   "alias": []
+  },
+  {
+   "id": "CanalPlus4KUltraHD.pl",
+   "nom": "Canal+ 4K Ultra",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ 4K HDR UHD (EXCLUS)",
+    "CANAL+ POLAND UHD PULTRA",
+    "Canal+4K Ultra HD Online"
+   ]
+  },
+  {
+   "id": "TopMoviesPolska.pl",
+   "nom": "Top Movies Polska",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "PolsatSportNews.pl",
+   "nom": "Polsat Sport News",
+   "categorie": "Pologne › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TOTV.pl",
+   "nom": "TO!TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ParamountNetwork.pl",
+   "nom": "Paramount Network",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NutaGold.pl",
+   "nom": "Nuta Gold",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "JAZZ.pl",
+   "nom": "JAZZ",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Euronews.pl",
+   "nom": "Euronews",
+   "categorie": "Pologne › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTVClassic.pl",
+   "nom": "MTV Classic",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.pl",
+   "nom": "MTV Rocks",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.pl",
+   "nom": "VH1",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VH1 TV",
+    "VH1 European"
+   ]
+  },
+  {
+   "id": "DiscoveryWorld.pl",
+   "nom": "Discovery World",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniversalTV.pl",
+   "nom": "Universal TV",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Universal"
+   ]
+  },
+  {
+   "id": "TraceUrban.pl",
+   "nom": "Trace Urban",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightNetwork.pl",
+   "nom": "Fight Network",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionBox.pl",
+   "nom": "FashionBox",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "360TuneBox.pl",
+   "nom": "360 TuneBox",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "360TUNEBOX  RAW [SKY]"
+   ]
+  },
+  {
+   "id": "VIPExplore.pl",
+   "nom": "VIP Explore",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "V Explore",
+    "EXPLORE HD"
+   ]
+  },
+  {
+   "id": "EWTN.pl",
+   "nom": "EWTN",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyShowtime1.pl",
+   "nom": "SkyShowtime 1",
+   "categorie": "Pologne › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZN3.pl",
+   "nom": "DAZN 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN4.pl",
+   "nom": "DAZN 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN5.pl",
+   "nom": "DAZN 5",
+   "categorie": "Pologne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN6.pl",
+   "nom": "DAZN 6",
+   "categorie": "Pologne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN7.pl",
+   "nom": "DAZN 7",
+   "categorie": "Pologne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN9.pl",
+   "nom": "DAZN 9",
+   "categorie": "Pologne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN10.pl",
+   "nom": "DAZN 10",
+   "categorie": "Pologne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN11.pl",
+   "nom": "DAZN 11",
+   "categorie": "Pologne › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "2x2.pl",
+   "nom": "2x2",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "4FUNGoldHits.pl",
+   "nom": "4FUN Gold Hits",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusExtra8.pl",
+   "nom": "Canal+ Extra 8",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": []
+  },
+  {
+   "id": "CanalPlusExtra9.pl",
+   "nom": "Canal+ Extra 9",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus",
+   "alias": []
+  },
+  {
+   "id": "CloutMMA.pl",
+   "nom": "Clout MMA",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizi.pl",
+   "nom": "Dizi",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DuckTVPlus.pl",
+   "nom": "Duck TV Plus",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESport.pl",
+   "nom": "E-Sport",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport3.pl",
+   "nom": "Eurosport 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport4.pl",
+   "nom": "Eurosport 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport5.pl",
+   "nom": "Eurosport 5",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport6.pl",
+   "nom": "Eurosport 6",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport7.pl",
+   "nom": "Eurosport 7",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport8.pl",
+   "nom": "Eurosport 8",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport9.pl",
+   "nom": "Eurosport 9",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Filmax.pl",
+   "nom": "Filmax",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMAX4K"
+   ]
+  },
+  {
+   "id": "InUltra.pl",
+   "nom": "InUltra",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "LubelskaTV.pl",
+   "nom": "Lubelska TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lubelska TV (Polish)"
+   ]
+  },
+  {
+   "id": "NovaAction.pl",
+   "nom": "Nova Action",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimeFight.pl",
+   "nom": "Prime Fight",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportowaTV.pl",
+   "nom": "Sportowa TV",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "LATIN SPORTOWA TV",
+    "LATIN SPORTOWA TV S"
+   ]
+  },
+  {
+   "id": "WTK.pl",
+   "nom": "WTK",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "1LigaKana1.pl",
+   "nom": "1 Liga Kanał 1",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "1LigaKana2.pl",
+   "nom": "1 Liga Kanał 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "1LigaKana3.pl",
+   "nom": "1 Liga Kanał 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "2LigaKana1.pl",
+   "nom": "2 Liga Kanał 1",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "2LigaKana2.pl",
+   "nom": "2 Liga Kanał 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "2LigaKana3.pl",
+   "nom": "2 Liga Kanał 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "2LigaKana4.pl",
+   "nom": "2 Liga Kanał 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "2LigaKana5.pl",
+   "nom": "2 Liga Kanał 5",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "2LigaKana6.pl",
+   "nom": "2 Liga Kanał 6",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElevenOnline1.pl",
+   "nom": "Eleven Online 1",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline2.pl",
+   "nom": "Eleven Online 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline3.pl",
+   "nom": "Eleven Online 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline4.pl",
+   "nom": "Eleven Online 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline5.pl",
+   "nom": "Eleven Online 5",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline6.pl",
+   "nom": "Eleven Online 6",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline7.pl",
+   "nom": "Eleven Online 7",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline8.pl",
+   "nom": "Eleven Online 8",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline9.pl",
+   "nom": "Eleven Online 9",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenOnline10.pl",
+   "nom": "Eleven Online 10",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "EmocjeTV2.pl",
+   "nom": "Emocje TV 2",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EmocjeTV3.pl",
+   "nom": "Emocje TV 3",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EmocjeTV4.pl",
+   "nom": "Emocje TV 4",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LubuskaTVHoryzont.pl",
+   "nom": "Lubuska.TV Horyzont",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNNauka.pl",
+   "nom": "TVN Nauka",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPAlfa.pl",
+   "nom": "TVP Alfa",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNCzasnaSlub.pl",
+   "nom": "TVN Czas na Ślub",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNKryminalnie.pl",
+   "nom": "TVN Kryminalnie",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNKulinarnePodroze.pl",
+   "nom": "TVN Kulinarne Podróże",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNKultoweSeriale.pl",
+   "nom": "TVN Kultowe Seriale",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNMilionerzy.pl",
+   "nom": "TVN Milionerzy",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNMomentyPrawdy.pl",
+   "nom": "TVN Momenty Prawdy",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNMoto.pl",
+   "nom": "TVN Moto",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNPatrol.pl",
+   "nom": "TVN Patrol",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TVN PATROL ONLINE"
+   ]
+  },
+  {
+   "id": "TVNPoranaShow.pl",
+   "nom": "TVN Pora na Show",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TVN PORA NA SHOW ONLINE"
+   ]
+  },
+  {
+   "id": "TVNPrawoiZycie.pl",
+   "nom": "TVN Prawo i Życie",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNRajskaMiosc.pl",
+   "nom": "TVN Rajska Miłość",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVN RAJSKA MILOSC"
+   ]
+  },
+  {
+   "id": "TVNRewolucjewKuchni.pl",
+   "nom": "TVN Rewolucje w Kuchni",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNSzpitalneHistorie.pl",
+   "nom": "TVN Szpitalne Historie",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNSerialeoKobietach.pl",
+   "nom": "TVN Seriale o Kobietach",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVN SERIAL O KOBIETACH"
+   ]
+  },
+  {
+   "id": "TVNSzkoaZycia.pl",
+   "nom": "TVN Szkoła Życia",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVN SZKOLA ZYCIA",
+    "TVN SZKOLA AYCIA"
+   ]
+  },
+  {
+   "id": "TVNTalkShow.pl",
+   "nom": "TVN Talk-Show",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNTelenowele.pl",
+   "nom": "TVN Telenowele",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNUsterka.pl",
+   "nom": "TVN Usterka",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNWDomu.pl",
+   "nom": "TVN W Domu",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNZyciejakwBajce.pl",
+   "nom": "TVN Życie jak w Bajce",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrjngoWesterny.pl",
+   "nom": "Grjngo Westerny",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Moconomy.pl",
+   "nom": "Moconomy",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DISCOVERYTURBOXTRA.pl",
+   "nom": "DISCOVERY TURBO XTRA",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY TURBO XTRA (DTX)",
+    "VIP TURBO XTRA POLAND RAW"
+   ]
+  },
+  {
+   "id": "ULTRATV.pl",
+   "nom": "ULTRA TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bollywood.pl",
+   "nom": "Bollywood",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "InsightTV.pl",
+   "nom": "Insight TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.pl",
+   "nom": "Fashion TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Historia.pl",
+   "nom": "História",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "News24.pl",
+   "nom": "News24",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DolceVitaTV.pl",
+   "nom": "Dolce Vita TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "F1TVViaPlay1.pl",
+   "nom": "F1 TV ViaPlay 1",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ElevenSports.pl",
+   "nom": "Eleven Sports",
+   "categorie": "Pologne › Sport",
+   "bouquet": "eleven",
+   "alias": [
+    "ELEVEN"
+   ]
+  },
+  {
+   "id": "FightTime.pl",
+   "nom": "Fight Time",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaplayPolskaKSW.pl",
+   "nom": "Viaplay Polska KSW",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "viaplay",
+   "alias": [
+    "KSW"
+   ]
+  },
+  {
+   "id": "ESportTelewizja.pl",
+   "nom": "E-Sport Telewizja",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountNetworkPolska.pl",
+   "nom": "Paramount Network Polska",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlus.pl",
+   "nom": "Canal+",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "ViasatEpicDrama.pl",
+   "nom": "Viasat Epic Drama",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCReallity.pl",
+   "nom": "TVC Reallity",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlFajerTV1.pl",
+   "nom": "Al Fajer TV 1",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalDiscovery.pl",
+   "nom": "Canal Discovery",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "DanceTV.pl",
+   "nom": "Dance TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedCarpetTVInternatiol.pl",
+   "nom": "Red Carpet TV Internatiol",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DomoTV.pl",
+   "nom": "Domo TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DOMO HD"
+   ]
+  },
+  {
+   "id": "TelewizjaTVT.pl",
+   "nom": "Telewizja TVT",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVT"
+   ]
+  },
+  {
+   "id": "TVJOJPlus1.pl",
+   "nom": "TV JOJ Plus 1",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CANALPlusDomoPolska.pl",
+   "nom": "CANAL+ Domo Polska",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "Canal.pl",
+   "nom": "Canal",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CANALPlusDiscovery.pl",
+   "nom": "CANAL+ Discovery",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "TVNMeteo.pl",
+   "nom": "TVN Meteo",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UltraTV.pl",
+   "nom": "UltraTV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPodz.pl",
+   "nom": "TVP Łódź",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPWrocaw.pl",
+   "nom": "TVP Wrocław",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPWarszawa.pl",
+   "nom": "TVP Warszawa",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPSzczecin.pl",
+   "nom": "TVP Szczecin",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPRzeszow.pl",
+   "nom": "TVP Rzeszów",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPPoznan.pl",
+   "nom": "TVP Poznań",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPOlsztyn.pl",
+   "nom": "TVP Olsztyn",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPLublin.pl",
+   "nom": "TVP Lublin",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPKrakow.pl",
+   "nom": "TVP Kraków",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPKielce.pl",
+   "nom": "TVP Kielce",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPKatowice.pl",
+   "nom": "TVP Katowice",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPGorzowWielkopolski.pl",
+   "nom": "TVP Gorzów Wielkopolski",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPGdansk.pl",
+   "nom": "TVP Gdańsk",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPBydgoszcz.pl",
+   "nom": "TVP Bydgoszcz",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPBiaystok.pl",
+   "nom": "TVP Białystok",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelewizjaRepublika.pl",
+   "nom": "Telewizja Republika",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antyradio.pl",
+   "nom": "Antyradio",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKTAGONTV.pl",
+   "nom": "OKTAGON.TV",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GROMDATV.pl",
+   "nom": "GROMDA.TV",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "WielkopolskaTV.pl",
+   "nom": "Wielkopolska TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBoleslawiec.pl",
+   "nom": "TV Boleslawiec",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NATGEOPlay.pl",
+   "nom": "NAT GEO Play",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel13.pl",
+   "nom": "Channel 13",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Channel 13 (Polish)"
+   ]
+  },
+  {
+   "id": "TVP3Gorzow.pl",
+   "nom": "TVP3 Gorzow",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "History2Polska.pl",
+   "nom": "History 2 Polska",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCCbeebiesPolska.pl",
+   "nom": "BBC Cbeebies Polska",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRegio.pl",
+   "nom": "TV Regio",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVJaslo.pl",
+   "nom": "TV Jaslo",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRegionalna.pl",
+   "nom": "TV Regionalna",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRegionalnaZary.pl",
+   "nom": "TV Regionalna Zary",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "M2OTV.pl",
+   "nom": "M2O TV",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VevoMexicano.pl",
+   "nom": "Vevo Mexicano",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VevoCountry.pl",
+   "nom": "Vevo Country",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo90S.pl",
+   "nom": "Vevo 90'S",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo80S.pl",
+   "nom": "Vevo 80'S",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo70S.pl",
+   "nom": "Vevo 70'S",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vevo2K.pl",
+   "nom": "Vevo 2K",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VivaRussia.pl",
+   "nom": "Viva Russia",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XSPORT.pl",
+   "nom": "X-SPORT",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BobasyTV.pl",
+   "nom": "Bobasy TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RoyalWorldTV.pl",
+   "nom": "Royal World TV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBiznesowa.pl",
+   "nom": "TV Biznesowa",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadiopartyKanaGowny.pl",
+   "nom": "Radioparty Kanał Główny",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "WarnerTVPolska.pl",
+   "nom": "Warner TV Polska",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FameMMA.pl",
+   "nom": "Fame MMA",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimeMMA.pl",
+   "nom": "Prime MMA",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "PRIME MMA 1"
+   ]
+  },
+  {
+   "id": "XtremeTV.pl",
+   "nom": "Xtreme TV",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HighLeague6.pl",
+   "nom": "High League 6",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "HIGH LEAGUE"
+   ]
+  },
+  {
+   "id": "TVPNA.pl",
+   "nom": "TVP NA",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FunBox.pl",
+   "nom": "FunBox",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TTV FUNBOX UHD"
+   ]
+  },
+  {
+   "id": "SciencePoland.pl",
+   "nom": "Science Poland",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SciFiPolska.pl",
+   "nom": "SciFi Polska",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaVinciPolska.pl",
+   "nom": "Da Vinci Polska",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMCPolska.pl",
+   "nom": "AMC Polska",
+   "categorie": "Pologne › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusKuchniaPlus.pl",
+   "nom": "Canal+ Kuchnia+",
+   "categorie": "Pologne › Divertissement",
+   "bouquet": "canalplus",
+   "alias": [
+    "CANAL+ KUCHINA"
+   ]
+  },
+  {
+   "id": "RedTopTV.pl",
+   "nom": "Red Top TV",
+   "categorie": "Pologne › Sport",
+   "bouquet": "general",
+   "alias": [
+    "RED TOP"
+   ]
+  },
+  {
+   "id": "TheBlazeTV.pl",
+   "nom": "TheBlaze TV",
+   "categorie": "Pologne › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusExtra10.pl",
+   "nom": "Canal+ Extra 10",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra11.pl",
+   "nom": "Canal+ Extra 11",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra12.pl",
+   "nom": "Canal+ Extra 12",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra13.pl",
+   "nom": "Canal+ Extra 13",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra14.pl",
+   "nom": "Canal+ Extra 14",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra15.pl",
+   "nom": "Canal+ Extra 15",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra16.pl",
+   "nom": "Canal+ Extra 16",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra17.pl",
+   "nom": "Canal+ Extra 17",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CanalPlusExtra18.pl",
+   "nom": "Canal+ Extra 18",
+   "categorie": "Pologne › Sport",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "CTV.pl",
+   "nom": "CTV",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JuniorChannel.pl",
+   "nom": "Junior Channel",
+   "categorie": "Pologne › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Museum4K.pl",
+   "nom": "Museum 4K",
+   "categorie": "Pologne › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "MUSEUM4K"
+   ]
+  },
+  {
+   "id": "MusicBoxClassic.pl",
+   "nom": "Music Box Classic",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SejmRP.pl",
+   "nom": "Sejm RP",
+   "categorie": "Pologne › Info",
+   "bouquet": "general",
+   "alias": [
+    "C+PL SEJM RP FHD"
+   ]
+  },
+  {
+   "id": "TVPHD.pl",
+   "nom": "TVP HD",
+   "categorie": "Pologne › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "C+PL TVP",
+    "VIP TVP RAW",
+    "TVP RAW PL-VIP"
+   ]
+  },
+  {
+   "id": "VIVAPolska.pl",
+   "nom": "VIVA Polska",
+   "categorie": "Pologne › Musique",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "TVP3.pl@Bialystok",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Białystok",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Białystok",
+    "TVP 3 Bialystok",
+    "TVP3 Bialystok"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Bydgoszcz",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Bydgoszcz",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Bydgoszcz"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Gdansk",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Gdańsk",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Gdańsk",
+    "TVP 3 Gdansk",
+    "TVP3 Gdansk"
+   ]
+  },
+  {
+   "id": "TVP3.pl@GorzowWielkopolski",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Gorzów Wielkopolski",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Gorzów Wielkopolski",
+    "TVP 3 Gorzow Wielkopolski",
+    "TVP3 Gorzow Wielkopolski",
+    "TVP 3 GORZÓW WIELKOPOLSK"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Katowice",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Katowice",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Katowice"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Kielce",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Kielce",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Kielce"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Krakow",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Kraków",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Kraków",
+    "TVP 3 Krakow",
+    "TVP3 Krakow"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Lublin",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Lublin",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Lublin"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Lodz",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Łódź",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Łódź",
+    "TVP 3 Lodz",
+    "TVP3 Lodz"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Olsztyn",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Olsztyn",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Olsztyn"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Opole",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Opole",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Opole",
+    "TVP OPOLE"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Poznan",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Poznań",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Poznań",
+    "TVP 3 Poznan",
+    "TVP3 Poznan"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Rzeszow",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Rzeszów",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Rzeszów",
+    "TVP 3 Rzeszow",
+    "TVP3 Rzeszow",
+    "C+PL TVP 3 RZESZA3W"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Szczecin",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Szczecin",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Szczecin"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Warszawa",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Warszawa",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Warszawa"
+   ]
+  },
+  {
+   "id": "TVP3.pl@Wroclaw",
+   "parent": "TVP3.pl",
+   "nom": "TVP3 Wrocław",
+   "bouquet": "general",
+   "alias": [
+    "TVP 3 Wrocław",
+    "TVP 3 Wroclaw",
+    "TVP3 Wroclaw"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,555 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "HK",
+ "nom": "Hong Kong",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Hong Kong. Une ligne est cherchée ici quand sa liste porte « HK » ou « HONG KONG ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "now-sports",
+   "nom": "Now Sports"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "spotv",
+   "nom": "SPOTV"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "nowSports7.hk",
+   "nom": "now Sports 7",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW SPORTS 7 637",
+    "NOW SPORTS 7 637 HK"
+   ]
+  },
+  {
+   "id": "nowSports6.hk",
+   "nom": "now Sports 6",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW SPORTS 6 636",
+    "NOW SPORTS 6 636 HK"
+   ]
+  },
+  {
+   "id": "nowSports5.hk",
+   "nom": "now Sports 5",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW SPORTS 5 635",
+    "NOW SPORTS 5 635 HK"
+   ]
+  },
+  {
+   "id": "nowSports4.hk",
+   "nom": "now Sports 4",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW SPORTS 4 634",
+    "NOW SPORTS 4 634 HK"
+   ]
+  },
+  {
+   "id": "nowSports3.hk",
+   "nom": "now Sports 3",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK Now Sports 3",
+    "(UHD TEST) (HK) Now Sports 3 UHD/4K",
+    "HK NOW SPORTS 3 633",
+    "NOW SPORTS 3 633 HK"
+   ]
+  },
+  {
+   "id": "nowSports.hk",
+   "nom": "now Sports",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "Pearl.hk",
+   "nom": "Pearl",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVB PEARL"
+   ]
+  },
+  {
+   "id": "PhoenixHongKongChannel.hk",
+   "nom": "Phoenix Hong Kong Channel",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PHOENIX HK CHANNEL",
+    "(CAN) Phoenix Hong Kong Channel"
+   ]
+  },
+  {
+   "id": "HKSTV.hk",
+   "nom": "HKSTV",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hong Kong Satellite TV"
+   ]
+  },
+  {
+   "id": "nowGolf2.hk",
+   "nom": "now Golf 2",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW GOLF 2 683",
+    "NOW GOLF 2 683 HK"
+   ]
+  },
+  {
+   "id": "nowSportsPrime.hk",
+   "nom": "now Sports Prime",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "Now HK Now Sports Prime",
+    "HK NOW SPORTS PRIME 630",
+    "NOW SPORTS PRIME 630 HK"
+   ]
+  },
+  {
+   "id": "nowSportsPlus.hk",
+   "nom": "now Sports Plus",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW SPORTS PLUS 680",
+    "NOW SPORTS PLUS 680 HK"
+   ]
+  },
+  {
+   "id": "nowSportsPremierLeague6.hk",
+   "nom": "now Sports Premier League 6",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK- NOW SPORTS PL 6 HD"
+   ]
+  },
+  {
+   "id": "nowSportsPremierLeague5.hk",
+   "nom": "now Sports Premier League 5",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK- NOW SPORTS PL 5 HD"
+   ]
+  },
+  {
+   "id": "nowSportsPremierLeague4.hk",
+   "nom": "now Sports Premier League 4",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK- NOW SPORTS PL 4 HD"
+   ]
+  },
+  {
+   "id": "nowSportsPremierLeague3.hk",
+   "nom": "now Sports Premier League 3",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK- NOW SPORTS PL 3 HD"
+   ]
+  },
+  {
+   "id": "nowSportsPremierLeague2.hk",
+   "nom": "now Sports Premier League 2",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK- NOW SPORTS PL 2 HD"
+   ]
+  },
+  {
+   "id": "nowSportsPremierLeague1.hk",
+   "nom": "now Sports Premier League 1",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW SPORTS PL 1 FHD"
+   ]
+  },
+  {
+   "id": "nowSportsPremierLeagueTV.hk",
+   "nom": "now Sports Premier League TV",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "NOW SPORTS PREMIER LEAGUE"
+   ]
+  },
+  {
+   "id": "nowSports2.hk",
+   "nom": "now Sports 2",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "(UHD TEST) (HK) Now Sports 2 UHD/4K",
+    "HK NOW SPORTS 2 632",
+    "NOW SPORTS 2 632 HK"
+   ]
+  },
+  {
+   "id": "nowSports1.hk",
+   "nom": "now Sports 1",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "(UHD TEST) (HK) Now Sports 1 UHD/4K",
+    "HK NOW SPORTS 1 631",
+    "NOW SPORTS 1 631 HK"
+   ]
+  },
+  {
+   "id": "PhoenixChineseChannel.hk",
+   "nom": "Phoenix Chinese Channel",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PHOENIX CHINESE"
+   ]
+  },
+  {
+   "id": "NowPremierSports1.hk",
+   "nom": "Now Premier Sports 1",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "TVB.hk",
+   "nom": "TVB",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVB1.hk",
+   "nom": "TVB 1",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBChinese.hk",
+   "nom": "TVB Chinese",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBDrama.hk",
+   "nom": "TVB Drama",
+   "categorie": "Hong Kong › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBEntertainmentNews.hk",
+   "nom": "TVB Entertainment News",
+   "categorie": "Hong Kong › Info",
+   "bouquet": "general",
+   "alias": [
+    "TVB E NEWS"
+   ]
+  },
+  {
+   "id": "TVBe.hk",
+   "nom": "TVBe",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NowPremierSports2.hk",
+   "nom": "Now Premier Sports 2",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowPremierSports3.hk",
+   "nom": "Now Premier Sports 3",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowPremierSports4.hk",
+   "nom": "Now Premier Sports 4",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowPremierSports5.hk",
+   "nom": "Now Premier Sports 5",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowPremierSports6.hk",
+   "nom": "Now Premier Sports 6",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowPremierSports7.hk",
+   "nom": "Now Premier Sports 7",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowSportsEPL.hk",
+   "nom": "Now Sports EPL",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "HKIBC.hk",
+   "nom": "HKIBC",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.hk",
+   "nom": "CCTV-4",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINSports5.hk",
+   "nom": "beIN Sports 5",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "HK BEIN SPORTS 5 645",
+    "BEIN SPORTS 5 645 HK"
+   ]
+  },
+  {
+   "id": "beINSports4.hk",
+   "nom": "beIN Sports 4",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "HK BEIN SPORTS 4 644",
+    "BEIN SPORTS 4 644 HK"
+   ]
+  },
+  {
+   "id": "beINSports3.hk",
+   "nom": "beIN Sports 3",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "HK BEIN SPORTS 3 643",
+    "BEIN SPORTS 3 643 HK"
+   ]
+  },
+  {
+   "id": "beINSports2.hk",
+   "nom": "beIN Sports 2",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "HK BEIN SPORTS 2 639",
+    "BEIN SPORTS 2 639 HK"
+   ]
+  },
+  {
+   "id": "beINSports1.hk",
+   "nom": "beIN Sports 1",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "HK BEIN SPORTS 1 638",
+    "BEIN SPORTS 1 638 HK"
+   ]
+  },
+  {
+   "id": "NowHKSPOTV2.hk",
+   "nom": "NowHK SPOTV 2",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "NowHKSPOTV.hk",
+   "nom": "NowHK SPOTV",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "NowHKSportsPlus.hk",
+   "nom": "NowHK Sports Plus",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowHKSports2.hk",
+   "nom": "Now HK Sports 2",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowHKSports1.hk",
+   "nom": "Now HK Sports 1",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NOWSportsPremierePR.hk",
+   "nom": "NOW Sports Premiere PR",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "Cctv1.hk",
+   "nom": "Cctv 1",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PhoenixNews.hk",
+   "nom": "Phoenix News",
+   "categorie": "Hong Kong › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "EastNetTV.hk",
+   "nom": "East Net TV",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOWAstroCricket.hk",
+   "nom": "NOW Astro Cricket",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "IdealChannel.hk",
+   "nom": "Ideal Channel",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOWPremierSports.hk",
+   "nom": "NOW Premier Sports",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "Now HK Now Premier Sports"
+   ]
+  },
+  {
+   "id": "NOWPremierSports8.hk",
+   "nom": "NOW Premier Sports 8",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports"
+  },
+  {
+   "id": "NowSports616.hk",
+   "nom": "Now Sports 616",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "Now HK Now Sports ᵁᴴᴰ 616"
+   ]
+  },
+  {
+   "id": "NowSports617.hk",
+   "nom": "Now Sports 617",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "Now HK Now Sports ᵁᴴᴰ 617"
+   ]
+  },
+  {
+   "id": "NowGolf3.hk",
+   "nom": "now Golf 3",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW GOLF 3 684",
+    "NOW GOLF 3 684 HK",
+    "HK NOWHK GOLF 3 FHD"
+   ]
+  },
+  {
+   "id": "NowSports681.hk",
+   "nom": "now Sports 681",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOW HK SPORTS 681 FHD"
+   ]
+  },
+  {
+   "id": "BeINSports6.hk",
+   "nom": "beIN Sports 6",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "HK NOWHK BEIN 6 FHD",
+    "HK- BEIN SPORTS 6 HD",
+    "HK BEIN SPORTS 6 646",
+    "BEIN SPORTS 6 646 HK"
+   ]
+  },
+  {
+   "id": "NowSports688.hk",
+   "nom": "now Sports 688",
+   "categorie": "Hong Kong › Sport",
+   "bouquet": "now-sports",
+   "alias": [
+    "HK NOWHK SPORTS 688 FHD"
+   ]
+  },
+  {
+   "id": "RTHK31.hk",
+   "nom": "RTHK 31",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HK- RTHK31"
+   ]
+  },
+  {
+   "id": "YaoCaiFinanceStation.hk",
+   "nom": "Yao Cai Finance Station",
+   "categorie": "Hong Kong › Info",
+   "bouquet": "general",
+   "alias": [
+    "HK- YAO CAI FINANCE STATION"
+   ]
+  },
+  {
+   "id": "NowJelli.hk",
+   "nom": "Now Jelli",
+   "categorie": "Hong Kong › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

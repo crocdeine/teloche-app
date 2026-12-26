@@ -1,0 +1,1715 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "ZA",
+ "nom": "Afrique du Sud",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Afrique du Sud, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Afrique du Sud : SABC, e.tv et chaînes du bouquet DStv (M-Net, SuperSport…). La mention « DStv » des listes est retirée. Une ligne est cherchée ici quand le pays de sa liste est l'Afrique du Sud (« ZA| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "dstv",
+   "nom": "DStv"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "SABC1.za",
+   "nom": "SABC 1",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SABC1"
+   ]
+  },
+  {
+   "id": "SABC2.za",
+   "nom": "SABC 2",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SABC2"
+   ]
+  },
+  {
+   "id": "SABC3.za",
+   "nom": "SABC 3",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SABC3"
+   ]
+  },
+  {
+   "id": "etv.za",
+   "nom": "e.tv",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "eTV",
+    "ETV"
+   ]
+  },
+  {
+   "id": "eExtra.za",
+   "nom": "eExtra",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "eTV Extra"
+   ]
+  },
+  {
+   "id": "1KZNTV.za",
+   "nom": "1KZN TV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "1KZN"
+   ]
+  },
+  {
+   "id": "CapeTownTV.za",
+   "nom": "Cape Town TV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GauTV.za",
+   "nom": "GauTV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Gau TV"
+   ]
+  },
+  {
+   "id": "LesothoTV.za",
+   "nom": "Lesotho TV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SABCNews.za",
+   "nom": "SABC News",
+   "categorie": "Afrique du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "eNCA.za",
+   "nom": "eNCA",
+   "categorie": "Afrique du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewzroomAfrika.za",
+   "nom": "Newzroom Afrika",
+   "categorie": "Afrique du Sud › Info",
+   "bouquet": "general",
+   "alias": [
+    "NewZoom Afrika"
+   ]
+  },
+  {
+   "id": "BusinessDayTV.za",
+   "nom": "Business Day TV",
+   "categorie": "Afrique du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParliamentaryService.za",
+   "nom": "Parliamentary Service",
+   "categorie": "Afrique du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNet.za",
+   "nom": "M-Net",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "MNet"
+   ]
+  },
+  {
+   "id": "MzansiMagic.za",
+   "nom": "Mzansi Magic",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "MzansiWethu.za",
+   "nom": "Mzansi Wethu",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "MzansiBioskop.za",
+   "nom": "Mzansi Bioskop",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "MzansiMagicMusic.za",
+   "nom": "Mzansi Magic Music",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "MZANSI MUSIC"
+   ]
+  },
+  {
+   "id": "AfricaMagicFamily.za",
+   "nom": "Africa Magic Family",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "AfricaMagicEpic.za",
+   "nom": "Africa Magic Epic",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "kykNET.za",
+   "nom": "kykNET",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "KykNet"
+   ]
+  },
+  {
+   "id": "kykNETNou.za",
+   "nom": "kykNET Nou",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "kykNETandkie.za",
+   "nom": "kykNET & kie",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "kykNET Kie",
+    "KykNet Kie",
+    "KYKNET AND KIE"
+   ]
+  },
+  {
+   "id": "MNetMovies1.za",
+   "nom": "M-Net Movies 1",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "MNet Movies 1"
+   ]
+  },
+  {
+   "id": "MNetMovies2.za",
+   "nom": "M-Net Movies 2",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "MNet Movies 2"
+   ]
+  },
+  {
+   "id": "MNetMovies3.za",
+   "nom": "M-Net Movies 3",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "MNet Movies 3"
+   ]
+  },
+  {
+   "id": "MNetMovies4.za",
+   "nom": "M-Net Movies 4",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "MNet Movies 4"
+   ]
+  },
+  {
+   "id": "ChannelO.za",
+   "nom": "Channel O",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "Channel 0"
+   ]
+  },
+  {
+   "id": "MojaLove.za",
+   "nom": "Moja Love",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "IgnitionTV.za",
+   "nom": "Ignition TV",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general",
+   "alias": [
+    "Ignition",
+    "DSTV GNITION"
+   ]
+  },
+  {
+   "id": "eMovies.za",
+   "nom": "eMovies",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general",
+   "alias": [
+    "e Movies"
+   ]
+  },
+  {
+   "id": "eMoviesExtra.za",
+   "nom": "eMovies Extra",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general",
+   "alias": [
+    "e Movies Extra",
+    "DSTV M-NET EXTRA"
+   ]
+  },
+  {
+   "id": "eToonz.za",
+   "nom": "eToonz",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "StudioUniversal.za",
+   "nom": "Studio Universal",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniversalTV.za",
+   "nom": "Universal TV",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general",
+   "alias": [
+    "GENERAL UNIVERSAL TV",
+    "UNIVERSAL TV B",
+    "UNIVERSAL TV (C)"
+   ]
+  },
+  {
+   "id": "MovieRoom.za",
+   "nom": "Movie Room",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "Via.za",
+   "nom": "Via",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rok.za",
+   "nom": "Rok",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dumisa.za",
+   "nom": "Dumisa",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mindset.za",
+   "nom": "Mindset",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general",
+   "alias": [
+    "Mindset Kids"
+   ]
+  },
+  {
+   "id": "OneGospel.za",
+   "nom": "One Gospel",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "EmmanuelTV.za",
+   "nom": "Emmanuel TV",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "Soundcity.za",
+   "nom": "Soundcity",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general",
+   "alias": [
+    "Sound City"
+   ]
+  },
+  {
+   "id": "SpiceTV.za",
+   "nom": "Spice TV",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarLife.za",
+   "nom": "Star Life",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheHomeChannel.za",
+   "nom": "The Home Channel",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "RealTime.za",
+   "nom": "Real Time",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperSportGrandstand.za",
+   "nom": "SuperSport Grandstand",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Grandstand",
+    "SS GRANDSTAND HD",
+    "SUPER SPORT GRANDSTAND HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportPremierLeague.za",
+   "nom": "SuperSport Premier League",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "SuperSport PL",
+    "SUPER PREMIER LEAGUE",
+    "UG SS Premier League Africa",
+    "SUPERSPORT",
+    "SUPERSPORTS",
+    "DSTV SUPERSPORT EPL"
+   ]
+  },
+  {
+   "id": "SuperSportPSL.za",
+   "nom": "SuperSport PSL",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Psl",
+    "SUPER SPORT PSL HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportLaLiga.za",
+   "nom": "SuperSport LaLiga",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "SuperSports Liga",
+    "SuperSport Liga",
+    "SUPER SPORT LALIGA HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportFootball.za",
+   "nom": "SuperSport Football",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Football",
+    "SS FOOTBALL HD",
+    "SUPER FOOTBALL",
+    "UG SS Football Africa",
+    "SUPER SPORT FOOTBALL HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportRugby.za",
+   "nom": "SuperSport Rugby",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Rugby",
+    "Premier Rugby",
+    "SS RUGBY HD",
+    "SUPER SPORT RUGBY HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportCricket.za",
+   "nom": "SuperSport Cricket",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Cricket",
+    "CR ZA SUPERSPORT CRICKET HD",
+    "SUPER SPORT CRICKET HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportGolf.za",
+   "nom": "SuperSport Golf",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Golf",
+    "SUPER SPORT GOLF HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportTennis.za",
+   "nom": "SuperSport Tennis",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Tennis",
+    "SS TENNIS HD",
+    "SUPER SPORT TENNIS HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportMotorsport.za",
+   "nom": "SuperSport Motorsport",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Motorsport",
+    "SuperSport Motosport",
+    "SS MOTORSPORTS HD",
+    "SUPER SPORT MOTORSPORT HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportAction.za",
+   "nom": "SuperSport Action",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Action",
+    "SUPER SPORT ACTION HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportBlitz.za",
+   "nom": "SuperSport Blitz",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Blitz",
+    "SS BLITZ"
+   ]
+  },
+  {
+   "id": "SuperSportVariety1.za",
+   "nom": "SuperSport Variety 1",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Variety 1",
+    "UG SS Variety 1 Africa",
+    "SS VARIETY 1 HD",
+    "SUPER SPORT VARIETY 1 HD MATCH TIME",
+    "DSTV SS VARIETY"
+   ]
+  },
+  {
+   "id": "SuperSportVariety2.za",
+   "nom": "SuperSport Variety 2",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Variety 2",
+    "SS VARIETY 2 HD",
+    "SUPER SPORT VARIETY 2 HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportVariety3.za",
+   "nom": "SuperSport Variety 3",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Variety 3",
+    "SS VARIETY 3 HD",
+    "SUPER SPORT VARIETY 3 HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportVariety4.za",
+   "nom": "SuperSport Variety 4",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "Supersports Variety 4",
+    "SS VARIETY 4 HD",
+    "ZW SS Variety 4 Africa",
+    "SUPER SPORT VARIETY 4 HD MATCH TIME"
+   ]
+  },
+  {
+   "id": "SuperSportMaximo1.za",
+   "nom": "SuperSport Maximo 1",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "SUPERSPORTS MAXIMO 1"
+   ]
+  },
+  {
+   "id": "ESPN.za",
+   "nom": "ESPN",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "DSTV ESPN 1 HD",
+    "ESPN 1 AFRICA",
+    "ESPN 1 HD DSTV"
+   ]
+  },
+  {
+   "id": "ESPN2.za",
+   "nom": "ESPN 2",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN2"
+   ]
+  },
+  {
+   "id": "TraceUrban.za",
+   "nom": "Trace Urban",
+   "categorie": "Afrique du Sud › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceAfrica.za",
+   "nom": "Trace Africa",
+   "categorie": "Afrique du Sud › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVBase.za",
+   "nom": "MTV Base",
+   "categorie": "Afrique du Sud › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.za",
+   "nom": "HBO",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.za",
+   "nom": "HBO 2",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.za",
+   "nom": "HBO 3",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.za",
+   "nom": "Cinemax",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.za",
+   "nom": "Cinemax 2",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.za",
+   "nom": "AXN",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.za",
+   "nom": "AXN Black",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.za",
+   "nom": "AXN White",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.za",
+   "nom": "AXN Spin",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.za",
+   "nom": "AMC",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.za",
+   "nom": "Epic Drama",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.za",
+   "nom": "FilmBox",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.za",
+   "nom": "FilmBox Premium",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.za",
+   "nom": "FilmBox Extra",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.za",
+   "nom": "FilmBox Family",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.za",
+   "nom": "FilmBox Action",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.za",
+   "nom": "FilmBox Stars",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.za",
+   "nom": "Viasat History",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.za",
+   "nom": "Viasat Explore",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.za",
+   "nom": "Viasat Nature",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.za",
+   "nom": "National Geographic",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "KR NATGEO"
+   ]
+  },
+  {
+   "id": "NatGeoWild.za",
+   "nom": "Nat Geo Wild",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild",
+    "C+AF NATIONAL GEOGRAPHIC WILD"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.za",
+   "nom": "Discovery Channel",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "TAN DISCOVERY AFRICA",
+    "DISCOVERY AFRICA RAW",
+    "DISCOVERYCHANNELEN"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.za",
+   "nom": "Discovery Science",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.za",
+   "nom": "Investigation Discovery",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "TAN ID",
+    "AZID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.za",
+   "nom": "Animal Planet",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.za",
+   "nom": "TLC",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.za",
+   "nom": "History",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.za",
+   "nom": "History 2",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.za",
+   "nom": "BBC Earth",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.za",
+   "nom": "Travel Channel",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.za",
+   "nom": "Food Network",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.za",
+   "nom": "24Kitchen",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.za",
+   "nom": "Da Vinci",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.za",
+   "nom": "Fishing & Hunting",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.za",
+   "nom": "Auto Motor Sport",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.za",
+   "nom": "Golf Channel",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.za",
+   "nom": "Eurosport 1",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.za",
+   "nom": "Eurosport 2",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.za",
+   "nom": "Cartoon Network",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.za",
+   "nom": "Cartoonito",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.za",
+   "nom": "Boomerang",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BLOOMERANG THAI"
+   ]
+  },
+  {
+   "id": "Nickelodeon.za",
+   "nom": "Nickelodeon",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "C+AF NICKELODEON"
+   ]
+  },
+  {
+   "id": "NickJr.za",
+   "nom": "Nick Jr.",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.za",
+   "nom": "Nicktoons",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.za",
+   "nom": "Disney Channel",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.za",
+   "nom": "Disney Junior",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr",
+    "C+AF DISNEY JUNIOR"
+   ]
+  },
+  {
+   "id": "Minimax.za",
+   "nom": "Minimax",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.za",
+   "nom": "JimJam",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam",
+    "JIMJAM KIDS"
+   ]
+  },
+  {
+   "id": "BabyTV.za",
+   "nom": "Baby TV",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.za",
+   "nom": "MTV",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.za",
+   "nom": "Comedy Central",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.za",
+   "nom": "CBS Reality",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.za",
+   "nom": "E! Entertainment",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "AfricaMagicHausa.za",
+   "nom": "Africa Magic Hausa",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "VIP - MAGIC HAUSA",
+    "MAGIC HAUSA"
+   ]
+  },
+  {
+   "id": "AfricaMagicYoruba.za",
+   "nom": "Africa Magic Yoruba",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "AfricaMagicIgbo.za",
+   "nom": "Africa Magic Igbo",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "VIP - MAGIC IGBO",
+    "MAGIC IGBO"
+   ]
+  },
+  {
+   "id": "MaishaMagicBongo.za",
+   "nom": "Maisha Magic Bongo",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "VIP - MAGIC BONGO",
+    "MAGIC BONGO"
+   ]
+  },
+  {
+   "id": "AfricaMagicShowcase.za",
+   "nom": "Africa Magic Showcase",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "Magic Showcase",
+    "AFR MAGIC SHOWCASE"
+   ]
+  },
+  {
+   "id": "SuperSportFootballPlus.za",
+   "nom": "SuperSport Football Plus",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportSchools.za",
+   "nom": "SuperSport Schools",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "DSTV SUPERSPORTS SCHOOL"
+   ]
+  },
+  {
+   "id": "SuperSportWWE.za",
+   "nom": "SuperSport WWE",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "SS WWE"
+   ]
+  },
+  {
+   "id": "TNTAfrica.za",
+   "nom": "TNT Africa",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeZonke.za",
+   "nom": "Zee Zonke",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TshwaneTV.za",
+   "nom": "Tshwane TV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SowetoTV.za",
+   "nom": "Soweto TV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MpumaKapaTV.za",
+   "nom": "Mpuma Kapa TV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bay TV"
+   ]
+  },
+  {
+   "id": "HilaalTV.za",
+   "nom": "Hilaal TV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "INXPrime.za",
+   "nom": "iNX Prime",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBNAfrica.za",
+   "nom": "TBN Africa",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FAITH TBN AFRICA",
+    "SAF - TBN HD"
+   ]
+  },
+  {
+   "id": "Racing240.za",
+   "nom": "Racing 240",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNBCAfrica.za",
+   "nom": "CNBC Africa",
+   "categorie": "Afrique du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperSportOTT2.za",
+   "nom": "SuperSport OTT 2",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportOTT3.za",
+   "nom": "SuperSport OTT 3",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportOTT4.za",
+   "nom": "SuperSport OTT 4",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportOTT5.za",
+   "nom": "SuperSport OTT 5",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportOTT6.za",
+   "nom": "SuperSport OTT 6",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportOTT7.za",
+   "nom": "SuperSport OTT 7",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportOTT8.za",
+   "nom": "SuperSport OTT 8",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportAfrica1.za",
+   "nom": "SuperSport Africa 1",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportAfrica2.za",
+   "nom": "SuperSport Africa 2",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportMaximo2.za",
+   "nom": "SuperSport Máximo 2",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "SUPERSPORTS MAXIMO 2 LIGA INGLESA"
+   ]
+  },
+  {
+   "id": "SuperSportPlay.za",
+   "nom": "SuperSport Play",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SABCSport.za",
+   "nom": "SABC Sport",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SABC Sports"
+   ]
+  },
+  {
+   "id": "SABCLehae.za",
+   "nom": "SABC Lehae",
+   "categorie": "Afrique du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneZed.za",
+   "nom": "OneZed",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "general",
+   "alias": [
+    "OneZed Zambia"
+   ]
+  },
+  {
+   "id": "ZambeziMagic.za",
+   "nom": "Zambezi Magic",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "AkwaabaMagicAbusua.za",
+   "nom": "Akwaaba Magic Abusua",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "BigBrotherNaija.za",
+   "nom": "Big Brother Naija",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "BigBrotherMzansi.za",
+   "nom": "Big Brother Mzansi",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "AfricaMagicUrban.za",
+   "nom": "Africa Magic Urban",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "VIP - MAGIC URBAN",
+    "MAGIC URBAN"
+   ]
+  },
+  {
+   "id": "FliekNET.za",
+   "nom": "fliekNET",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "BETAfrica.za",
+   "nom": "BET Africa",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeWorldAfrica.za",
+   "nom": "Zee World Africa",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FaithAfrica.za",
+   "nom": "Faith Africa",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSJustice.za",
+   "nom": "CBS Justice",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VIP CBS JUSTICE OFFLINE"
+   ]
+  },
+  {
+   "id": "RomanzaPlusAfrica.za",
+   "nom": "Romanza+ Africa",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "IC - ROMANZA+ AFRICA TV FHD"
+   ]
+  },
+  {
+   "id": "PeoplesWeather.za",
+   "nom": "People’s Weather",
+   "categorie": "Afrique du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNetEast.za",
+   "nom": "M-Net East",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "1max.za",
+   "nom": "1max",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelemundoAfrica.za",
+   "nom": "Telemundo Africa",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "1Magic.za",
+   "nom": "1Magic",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJrAfrica.za",
+   "nom": "Nick Jr. Africa",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESPN2Africa.za",
+   "nom": "ESPN 2 Africa",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNAfrica.za",
+   "nom": "ESPN Africa",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 1"
+   ]
+  },
+  {
+   "id": "SWITCHDONChannel109.za",
+   "nom": "SWITCH'D ON Channel 109",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DSTV SWITCHD ON 109",
+    "SWITCHON",
+    "SWITCHD ON 109"
+   ]
+  },
+  {
+   "id": "KykNetLekker.za",
+   "nom": "KykNet Lekker!",
+   "categorie": "Afrique du Sud › Musique",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "ZeeWorld.za",
+   "nom": "Zee World",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "CrimePlusInvestigation.za",
+   "nom": "Crime + Investigation",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation"
+   ]
+  },
+  {
+   "id": "DiscoveryFamily.za",
+   "nom": "Discovery Family",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.za",
+   "nom": "HGTV",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DreamWorks.za",
+   "nom": "DreamWorks",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCLifestyle.za",
+   "nom": "BBC Lifestyle",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "GENERAL BBC LIFESTYLE"
+   ]
+  },
+  {
+   "id": "BBCBrit.za",
+   "nom": "BBC Brit",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DW.za",
+   "nom": "DW",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Deutsche Welle",
+    "DW ENGLISH HD",
+    "DSTV AZAM DW ENGLISH"
+   ]
+  },
+  {
+   "id": "CCTV4.za",
+   "nom": "CCTV-4",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RT.za",
+   "nom": "RT",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Russia Today"
+   ]
+  },
+  {
+   "id": "KIX.za",
+   "nom": "KIX",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoonbugKids.za",
+   "nom": "Moonbug Kids",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Moonbug"
+   ]
+  },
+  {
+   "id": "CuriosityChannel.za",
+   "nom": "Curiosity Channel",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Curiosity Stream",
+    "UGA CURIOSITY",
+    "UGANDA CURIOSITY"
+   ]
+  },
+  {
+   "id": "Daystar.za",
+   "nom": "Daystar",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MEO DAYSTAR E",
+    "MEO DAYSTAR I"
+   ]
+  },
+  {
+   "id": "Telemundo.za",
+   "nom": "Telemundo",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tlnovelas.za",
+   "nom": "Tlnovelas",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TLNOVLES"
+   ]
+  },
+  {
+   "id": "RTPInternacional.za",
+   "nom": "RTP Internacional",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NDTV24x7.za",
+   "nom": "NDTV 24x7",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NDTV 247"
+   ]
+  },
+  {
+   "id": "WildEarth.za",
+   "nom": "WildEarth",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PBSKids.za",
+   "nom": "PBS Kids",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EVAPlus.za",
+   "nom": "eVA+",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DSTV EVA+"
+   ]
+  },
+  {
+   "id": "MNetME.za",
+   "nom": "M-Net ME",
+   "categorie": "Afrique du Sud › M-Net",
+   "bouquet": "dstv",
+   "alias": [
+    "DSTV ME HD",
+    "SAF - ME"
+   ]
+  },
+  {
+   "id": "ITVNetworks.za",
+   "nom": "iTV Networks",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DSTV ITV HD",
+    "ITV"
+   ]
+  },
+  {
+   "id": "SuperSport10.za",
+   "nom": "SuperSport 10",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "VIP - SUPERSPORT 10 FHD",
+    "AFRICA SUPERSPORT 10 HD"
+   ]
+  },
+  {
+   "id": "SuperSportPlay3.za",
+   "nom": "SuperSport Play 3",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "DSTV SUPERSPORT PLAY 3 HD"
+   ]
+  },
+  {
+   "id": "SuperSportPlay4.za",
+   "nom": "SuperSport Play 4",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "DSTV SUPERSPORT PLAY 4 HD"
+   ]
+  },
+  {
+   "id": "SuperSportPlay5.za",
+   "nom": "SuperSport Play 5",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "DSTV SUPERSPORT PLAY 5 HD"
+   ]
+  },
+  {
+   "id": "SuperSportPlay6.za",
+   "nom": "SuperSport Play 6",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "DSTV SUPERSPORT PLAY 6 HD"
+   ]
+  },
+  {
+   "id": "TVNAfrica.za",
+   "nom": "TVN Africa",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DSTV TVN AFRICA"
+   ]
+  },
+  {
+   "id": "UTV.za",
+   "nom": "UTV",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DSTV AZAM UTV"
+   ]
+  },
+  {
+   "id": "TBN.za",
+   "nom": "TBN",
+   "categorie": "Afrique du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperSport8.za",
+   "nom": "Supersport 8",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv",
+   "alias": [
+    "VIP - SUPERSPORT 8 FHD",
+    "AFRICA SUPERSPORT 8 HD"
+   ]
+  },
+  {
+   "id": "MNETMoviesActionAfrica.za",
+   "nom": "M-NET Movies Action Africa",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "MNETMoviesActionPlusAfrica.za",
+   "nom": "M-NET Movies ACTION+ Africa",
+   "categorie": "Afrique du Sud › Marques internationales",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "EthiopiaSupersportLiyu2.za",
+   "nom": "Ethiopia Supersport Liyu 2",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  },
+  {
+   "id": "SuperSportVariety.za",
+   "nom": "SUPERSPORT Variety",
+   "categorie": "Afrique du Sud › Sport",
+   "bouquet": "dstv"
+  }
+ ],
+ "editions": []
+}

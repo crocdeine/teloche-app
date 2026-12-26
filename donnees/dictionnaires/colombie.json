@@ -1,0 +1,1136 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CO",
+ "nom": "Colombie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Colombie, Wikipédia)"
+ ],
+ "explication": "Chaînes colombiennes. Une ligne est cherchée ici quand sa liste porte « CO », « COL » ou « COLOMBIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "win-sports",
+   "nom": "Win Sports"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "claro",
+   "nom": "Claro Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Caracol.co",
+   "nom": "Caracol",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Caracol TV",
+    "Caracol Televisión",
+    "CARACOL OPC. 4",
+    "CARACOL OPC. 3",
+    "CARACOL OPC. 1",
+    "CARACOL OPC. 5",
+    "DSH CARACOL",
+    "MXC CARACOL"
+   ]
+  },
+  {
+   "id": "Caracol2.co",
+   "nom": "Caracol 2",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CARACOL HD2"
+   ]
+  },
+  {
+   "id": "CaracolInternacional.co",
+   "nom": "Caracol Internacional",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Caracol International",
+    "Caracol TV Internacional",
+    "CARACOL INT"
+   ]
+  },
+  {
+   "id": "RCN.co",
+   "nom": "RCN",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCN TV",
+    "RCN Televisión",
+    "RCN OPC 2",
+    "RCN OPC 3",
+    "RCN #1"
+   ]
+  },
+  {
+   "id": "RCN2.co",
+   "nom": "RCN 2",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCN HD2"
+   ]
+  },
+  {
+   "id": "RCNNovelas.co",
+   "nom": "RCN Novelas",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCN TELENOVELAS",
+    "CLARO EC RCN TELENOVELAS"
+   ]
+  },
+  {
+   "id": "CanalUno.co",
+   "nom": "Canal Uno",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 1",
+    "CANAL 1 COLOMBIA"
+   ]
+  },
+  {
+   "id": "SenalColombia.co",
+   "nom": "Señal Colombia",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Senal Colombia",
+    "SEÑAL COLOMBIANA",
+    "SENAL"
+   ]
+  },
+  {
+   "id": "CanalInstitucional.co",
+   "nom": "Canal Institucional",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Señal Institucional"
+   ]
+  },
+  {
+   "id": "CanalCapital.co",
+   "nom": "Canal Capital",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL CAPITAL COLOMBIA",
+    "CHI CANAL CAPITAL"
+   ]
+  },
+  {
+   "id": "CityTV.co",
+   "nom": "City TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Citytv Bogotá",
+    "CityTV"
+   ]
+  },
+  {
+   "id": "Cosmovision.co",
+   "nom": "Cosmovisión",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cosmovision",
+    "COOSMOVISION"
+   ]
+  },
+  {
+   "id": "Trece.co",
+   "nom": "Trece",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal Trece",
+    "Trece TV"
+   ]
+  },
+  {
+   "id": "Teleantioquia.co",
+   "nom": "Teleantioquia",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tele Antioquia",
+    "Teleantoquia",
+    "TELEANTIOQUIA OPC.2"
+   ]
+  },
+  {
+   "id": "Telemedellin.co",
+   "nom": "Telemedellín",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telemedellin",
+    "Tele Medellin"
+   ]
+  },
+  {
+   "id": "Telecafe.co",
+   "nom": "Telecafé",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telecafe"
+   ]
+  },
+  {
+   "id": "Telepacifico.co",
+   "nom": "Telepacífico",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telepacifico",
+    "Telepacífico TV",
+    "TELEPACIFICO COLOMBIA"
+   ]
+  },
+  {
+   "id": "Telecaribe.co",
+   "nom": "Telecaribe",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELECARIBE HD COLOMBIA"
+   ]
+  },
+  {
+   "id": "CaliTV.co",
+   "nom": "Cali TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zoom.co",
+   "nom": "Zoom",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zoom Canal Universitario",
+    "Zoom TV"
+   ]
+  },
+  {
+   "id": "TVAgro.co",
+   "nom": "TV Agro",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CableNoticias.co",
+   "nom": "Cable Noticias",
+   "categorie": "Colombie › Information",
+   "bouquet": "general",
+   "alias": [
+    "CableNoticias",
+    "Cable Noticias Colombia"
+   ]
+  },
+  {
+   "id": "NTN24.co",
+   "nom": "NTN24",
+   "categorie": "Colombie › Information",
+   "bouquet": "general",
+   "alias": [
+    "NTN 24",
+    "NUESTRA TELE NOTICIAS 24",
+    "HN NTN 24 HD"
+   ]
+  },
+  {
+   "id": "WinSports.co",
+   "nom": "Win Sports",
+   "categorie": "Colombie › Sport",
+   "bouquet": "win-sports",
+   "alias": [
+    "WinSports",
+    "Win Sport",
+    "Win Sports Colombia",
+    "WIN SPORTS OPC2",
+    "CHL WIN SPORTS FHD"
+   ]
+  },
+  {
+   "id": "WinSportsPlus.co",
+   "nom": "Win Sports+",
+   "categorie": "Colombie › Sport",
+   "bouquet": "win-sports",
+   "alias": [
+    "WinSports Plus",
+    "Win Sports Plus",
+    "Win Sport Plus",
+    "WIN SPORTS+ OPC. 1",
+    "WIN SPORTS+ OPC. 2",
+    "WIN SPORTS+ OPC. 3",
+    "WIN SPORTS PLUS OPC.2"
+   ]
+  },
+  {
+   "id": "DirecTVSports.co",
+   "nom": "DirecTV Sports",
+   "categorie": "Colombie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DirecTV Sports 1",
+    "DSports"
+   ]
+  },
+  {
+   "id": "DirecTVSports2.co",
+   "nom": "DirecTV Sports 2",
+   "categorie": "Colombie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DSports 2"
+   ]
+  },
+  {
+   "id": "ClaroSports.co",
+   "nom": "Claro Sports",
+   "categorie": "Colombie › Sport",
+   "bouquet": "claro"
+  },
+  {
+   "id": "NoticiasRCN.co",
+   "nom": "Noticias RCN",
+   "categorie": "Colombie › Information",
+   "bouquet": "general",
+   "alias": [
+    "RCN Noticias"
+   ]
+  },
+  {
+   "id": "RCNPlus.co",
+   "nom": "RCN+",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCN+ USA"
+   ]
+  },
+  {
+   "id": "CanalTRO.co",
+   "nom": "Canal TRO",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRO",
+    "CLARO CO TRO COLOMBIA"
+   ]
+  },
+  {
+   "id": "LaKalle.co",
+   "nom": "La Kalle",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABNTelevision.co",
+   "nom": "ABN Televisión",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Avivamiento ABN",
+    "Avivamiento TV",
+    "ABN AVIVAMIENTO"
+   ]
+  },
+  {
+   "id": "UAOPlay.co",
+   "nom": "UAO Play",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UAO Play +"
+   ]
+  },
+  {
+   "id": "RCNNuestraTeleInternacional.co",
+   "nom": "RCN Nuestra Tele Internacional",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCN Internacional",
+    "RCN Nuestra Tele",
+    "RCN International",
+    "LATIN NUESTRA TELE",
+    "USA LATIN NUESTRA TELE HD",
+    "LATIN NUESTRA TELE A",
+    "LATIN NUESTRA TELE S",
+    "NUESTRA TELE FHD (S)",
+    "LATIN NUESTRA_TELE F",
+    "NUESTRA TELE RAW",
+    "RCNNUESTRATELEZTV"
+   ]
+  },
+  {
+   "id": "TVGracia.co",
+   "nom": "TV Gracia",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTVBarranquilla.co",
+   "nom": "CTV Barranquilla",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal2Cali.co",
+   "nom": "Canal 2 (Cali)",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 2"
+   ]
+  },
+  {
+   "id": "CanalCCali.co",
+   "nom": "Canal C (Cali)",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuramTV.co",
+   "nom": "Suram TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalVisionDorada.co",
+   "nom": "Canal Visión Dorada",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VISIÓN DORADA"
+   ]
+  },
+  {
+   "id": "TelemusicaTV.co",
+   "nom": "Telemúsica TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telemúsica"
+   ]
+  },
+  {
+   "id": "WinSports1.co",
+   "nom": "Win Sports 1",
+   "categorie": "Colombie › Sport",
+   "bouquet": "win-sports",
+   "alias": [
+    "WINSPOETS 1"
+   ]
+  },
+  {
+   "id": "WinSports2.co",
+   "nom": "Win Sports 2",
+   "categorie": "Colombie › Sport",
+   "bouquet": "win-sports",
+   "alias": [
+    "WINSPOETS 2"
+   ]
+  },
+  {
+   "id": "WinSports3.co",
+   "nom": "Win Sports 3",
+   "categorie": "Colombie › Sport",
+   "bouquet": "win-sports",
+   "alias": [
+    "WINSPOETS 3"
+   ]
+  },
+  {
+   "id": "RCNMas.co",
+   "nom": "RCN Mas",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCN MAS TV"
+   ]
+  },
+  {
+   "id": "WinPlusFutbol.co",
+   "nom": "Win+ Futbol",
+   "categorie": "Colombie › Sport",
+   "bouquet": "win-sports"
+  },
+  {
+   "id": "ElTiempoTV.co",
+   "nom": "El Tiempo TV",
+   "categorie": "Colombie › Information",
+   "bouquet": "general",
+   "alias": [
+    "El Tiempo"
+   ]
+  },
+  {
+   "id": "Cristovision.co",
+   "nom": "Cristovision",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MundoMas.co",
+   "nom": "Mundo Mas",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalC.co",
+   "nom": "Canal C",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleAmiga.co",
+   "nom": "Tele Amiga",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuenisimaRadioTV.co",
+   "nom": "Buenisima Radio TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeveColombia.co",
+   "nom": "TeveColombia",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TuUniversoTV.co",
+   "nom": "Tu Universo TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Noticiero90Minutos.co",
+   "nom": "Noticiero 90 Minutos",
+   "categorie": "Colombie › Information",
+   "bouquet": "general",
+   "alias": [
+    "90 MINUTOS"
+   ]
+  },
+  {
+   "id": "FrecuenciaFTV.co",
+   "nom": "Frecuencia F TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FRECUENCIA F"
+   ]
+  },
+  {
+   "id": "CNCSantanderdeQuilichao.co",
+   "nom": "CNC Santander de Quilichao",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSantaMartaTV.co",
+   "nom": "Canal Santa Marta TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL SANTA MARTA"
+   ]
+  },
+  {
+   "id": "RCNXtra.co",
+   "nom": "RCN Xtra",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MiGenteTV.co",
+   "nom": "Mi Gente TV",
+   "categorie": "Colombie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "(TO) Mi Gente",
+    "ME GENTE HD",
+    "MIGENTE"
+   ]
+  },
+  {
+   "id": "PrimeraPaginaTv.co",
+   "nom": "Primera Página Tv",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadiolaTV.co",
+   "nom": "Radiola TV",
+   "categorie": "Colombie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleantioquia2.co",
+   "nom": "Teleantioquia 2",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSports1.co",
+   "nom": "Fox Sports 1",
+   "categorie": "Colombie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "FOX SPORTS 1 COLOMBIA"
+   ]
+  },
+  {
+   "id": "DiscoveryKids.co",
+   "nom": "Discovery Kids",
+   "categorie": "Colombie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CO DISCOVERY KIDS CHANNEL"
+   ]
+  },
+  {
+   "id": "DiscoveryHomeAndHealth.co",
+   "nom": "Discovery Home & Health",
+   "categorie": "Colombie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOPlus.co",
+   "nom": "HBO Plus",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "Tooncast.co",
+   "nom": "Tooncast",
+   "categorie": "Colombie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemundo.co",
+   "nom": "Telemundo",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMovies.co",
+   "nom": "Sony Movies",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.co",
+   "nom": "HGTV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOPop.co",
+   "nom": "HBO Pop",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMundi.co",
+   "nom": "HBO Mundi",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "EWTN.co",
+   "nom": "EWTN",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal13.co",
+   "nom": "Canal 13",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5.co",
+   "nom": "TV5",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.co",
+   "nom": "TCM",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CO TCM COLOMBIA"
+   ]
+  },
+  {
+   "id": "DisneyXD.co",
+   "nom": "Disney XD",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NetTV.co",
+   "nom": "Net TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Espn5HD.co",
+   "nom": "Espn 5HD",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "espn"
+  },
+  {
+   "id": "Espn6HD.co",
+   "nom": "Espn 6HD",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "espn"
+  },
+  {
+   "id": "DiscoveryHAndH.co",
+   "nom": "Discovery H&H",
+   "categorie": "Colombie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Capital.co",
+   "nom": "Capital",
+   "categorie": "Colombie › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "DWAmerika.co",
+   "nom": "DW Amerika",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARO EC DW AMERIKA"
+   ]
+  },
+  {
+   "id": "VEPlusTV.co",
+   "nom": "VE Plus TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVFamilia.co",
+   "nom": "TV Familia",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telehit.co",
+   "nom": "Telehit",
+   "categorie": "Colombie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HeadlineNews.co",
+   "nom": "Headline News",
+   "categorie": "Colombie › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmAndArts.co",
+   "nom": "Film And Arts",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CLARO FILM AND ARTS HD"
+   ]
+  },
+  {
+   "id": "DWChannel.co",
+   "nom": "DW Channel",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CarasTV.co",
+   "nom": "Caras TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalInfantil.co",
+   "nom": "Canal Infantil",
+   "categorie": "Colombie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalIberoamericano.co",
+   "nom": "Canal Iberoamericano",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalClaro.co",
+   "nom": "Canal Claro",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CANAL CLARO HD",
+    "CLARO EC CANAL CLARO",
+    "CLAROTV"
+   ]
+  },
+  {
+   "id": "AXNChannel.co",
+   "nom": "AXN Channel",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClarotvSportsLatam.co",
+   "nom": "Clarotv Sports Latam",
+   "categorie": "Colombie › Sport",
+   "bouquet": "claro"
+  },
+  {
+   "id": "Cinemaplus.co",
+   "nom": "Cinemaplus",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Espn2Latinoamerica.co",
+   "nom": "Espn 2 Latinoamerica",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ClarotvCinema.co",
+   "nom": "Clarotv Cinema",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalClarotv.co",
+   "nom": "Canal Clarotv",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANTENA3.co",
+   "nom": "ANTENA3",
+   "categorie": "Colombie › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSoccerPlus.co",
+   "nom": "Fox Soccer Plus",
+   "categorie": "Colombie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "DiscoveryCivilization.co",
+   "nom": "Discovery Civilization",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSports1MX.co",
+   "nom": "Fox Sports 1 MX",
+   "categorie": "Colombie › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "VO FOX SPORTS 1 MX HD"
+   ]
+  },
+  {
+   "id": "CanalCaracol.co",
+   "nom": "Canal Caracol",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CLAROFOXSports3MX.co",
+   "nom": "CLARO-FOX Sports 3 MX",
+   "categorie": "Colombie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "CLAROFOXSports3.co",
+   "nom": "CLARO-FOX Sports 3",
+   "categorie": "Colombie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "AmordiscoTV.co",
+   "nom": "Amordisco TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalAlpaVision.co",
+   "nom": "Canal Alpa Visión",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTrecePlus.co",
+   "nom": "Canal Trece Plus",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EL TRECE PLUS ᵛᶦᵖ"
+   ]
+  },
+  {
+   "id": "CanalMemoriasTV.co",
+   "nom": "Canal Memorias TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCityTVBogota.co",
+   "nom": "Canal City TV Bogota",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalATN.co",
+   "nom": "Canal ATN",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4Satel.co",
+   "nom": "Canal 4 Satel",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalMundoMAS.co",
+   "nom": "Canal Mundo MAS",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCNCTulua.co",
+   "nom": "Canal CNC Tuluá",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCNCMonteria.co",
+   "nom": "Canal CNC Montería",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCNCMedellin.co",
+   "nom": "Canal CNC Medellin",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCNC.co",
+   "nom": "Canal CNC",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSenal.co",
+   "nom": "Canal Señal",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL SEÑAL COLOMBIA"
+   ]
+  },
+  {
+   "id": "CanalTeleamiga.co",
+   "nom": "Canal Teleamiga",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal2Alpavision.co",
+   "nom": "Canal 2 Alpavision",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClaroSports2Colombia.co",
+   "nom": "Claro Sports 2 Colombia",
+   "categorie": "Colombie › Sport",
+   "bouquet": "claro",
+   "alias": [
+    "CLARO SPORTS 2 LATINOAMERICA"
+   ]
+  },
+  {
+   "id": "FoxSports2Colombia.co",
+   "nom": "Fox Sports 2 Colombia",
+   "categorie": "Colombie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "FoxSports3Colombia.co",
+   "nom": "Fox Sports 3 Colombia",
+   "categorie": "Colombie › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "Tropicales.co",
+   "nom": "Tropicales",
+   "categorie": "Colombie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClaroSportsLatam.co",
+   "nom": "Claro Sports Latam",
+   "categorie": "Colombie › Sport",
+   "bouquet": "claro"
+  },
+  {
+   "id": "H2.co",
+   "nom": "H2",
+   "categorie": "Colombie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MeGusta.co",
+   "nom": "Me Gusta",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicaUrbana.co",
+   "nom": "Musica Urbana",
+   "categorie": "Colombie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinLimite.co",
+   "nom": "Sin Limite",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RCN5.co",
+   "nom": "RCN 5",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RCN CANAL 5"
+   ]
+  },
+  {
+   "id": "CaracolNovelas.co",
+   "nom": "Caracol Novelas",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal2Yopal.co",
+   "nom": "Canal 2 Yopal",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalMax.co",
+   "nom": "Canal Max",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalViveTV.co",
+   "nom": "Canal Vive TV",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoticiasCaracol.co",
+   "nom": "Noticias Caracol",
+   "categorie": "Colombie › Information",
+   "bouquet": "general",
+   "alias": [
+    "CARACOL NOTICIAS"
+   ]
+  },
+  {
+   "id": "ET24.co",
+   "nom": "ET24",
+   "categorie": "Colombie › Information",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CO ET24"
+   ]
+  },
+  {
+   "id": "HermandadSalsera.co",
+   "nom": "Hermandad Salsera",
+   "categorie": "Colombie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NetsTelevision.co",
+   "nom": "Nets Televisión",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedPlusNoticias.co",
+   "nom": "Red+ Noticias",
+   "categorie": "Colombie › Information",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CO RED MAS COLOMBIA",
+    "REDMAS"
+   ]
+  },
+  {
+   "id": "TheFilmZone.co",
+   "nom": "The Film Zone",
+   "categorie": "Colombie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleislas.co",
+   "nom": "Teleislas",
+   "categorie": "Colombie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tele Islas"
+   ]
+  }
+ ]
+}

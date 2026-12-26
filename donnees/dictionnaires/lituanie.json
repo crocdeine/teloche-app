@@ -1,0 +1,628 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "LT",
+ "nom": "Lituanie",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Lituanie, Wikipédia)"
+ ],
+ "explication": "Chaînes lituaniennes. Une ligne est cherchée ici quand sa liste porte « LT » ou « LITHUANIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "go3",
+   "nom": "Go3"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "setanta",
+   "nom": "Setanta Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "LRTTelevizija.lt",
+   "nom": "LRT Televizija",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LRT",
+    "LRT TV"
+   ]
+  },
+  {
+   "id": "LRTPlius.lt",
+   "nom": "LRT Plius",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LRT Plus",
+    "LRT+"
+   ]
+  },
+  {
+   "id": "LRTLituanica.lt",
+   "nom": "LRT Lituanica",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3.lt",
+   "nom": "TV3",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 3",
+    "TV3 Lietuva"
+   ]
+  },
+  {
+   "id": "TV6.lt",
+   "nom": "TV6",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 6"
+   ]
+  },
+  {
+   "id": "TV8.lt",
+   "nom": "TV8",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 8",
+    "TV8 Lietuva"
+   ]
+  },
+  {
+   "id": "TV1.lt",
+   "nom": "TV1",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 1"
+   ]
+  },
+  {
+   "id": "LNK.lt",
+   "nom": "LNK",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTV.lt",
+   "nom": "BTV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "2TV.lt",
+   "nom": "2TV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InfoTV.lt",
+   "nom": "Info TV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Info"
+   ]
+  },
+  {
+   "id": "LietuvosrytasTV.lt",
+   "nom": "Lietuvos rytas TV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lietuvos Rytas",
+    "Rytas",
+    "Rytas TV"
+   ]
+  },
+  {
+   "id": "DelfiTV.lt",
+   "nom": "Delfi TV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Delfi"
+   ]
+  },
+  {
+   "id": "Balticum.lt",
+   "nom": "Balticum",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BALTICUM TV"
+   ]
+  },
+  {
+   "id": "BalticumAuksinis.lt",
+   "nom": "Balticum Auksinis",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalticumPlatinum.lt",
+   "nom": "Balticum Platinum",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BATTICUM PLATINUM",
+    "BATICUM PLATINUM"
+   ]
+  },
+  {
+   "id": "Siauliutelevizija.lt",
+   "nom": "Šiaulių televizija",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Siauliu TV",
+    "Siauliu Televizija"
+   ]
+  },
+  {
+   "id": "Pingviniukas.lt",
+   "nom": "Pingviniukas",
+   "categorie": "Lituanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport1.lt",
+   "nom": "Sport1",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 1",
+    "Sport 1 Baltic"
+   ]
+  },
+  {
+   "id": "TV3Sport.lt",
+   "nom": "TV3 Sport",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3",
+   "alias": [
+    "3 SPORT"
+   ]
+  },
+  {
+   "id": "Go3Sport1.lt",
+   "nom": "Go3 Sport 1",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3",
+   "alias": [
+    "GO3 SPORTS 1"
+   ]
+  },
+  {
+   "id": "Go3Sport2.lt",
+   "nom": "Go3 Sport 2",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3",
+   "alias": [
+    "GO3 SPORTS 2"
+   ]
+  },
+  {
+   "id": "Go3Sport3.lt",
+   "nom": "Go3 Sport 3",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "PukasTV.lt",
+   "nom": "Pukas-TV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GNTV.lt",
+   "nom": "GNTV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarijampolesTV.lt",
+   "nom": "Marijampoles TV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MARIJAMPOLIS TV"
+   ]
+  },
+  {
+   "id": "Seimastiesiogiai.lt",
+   "nom": "Seimas tiesiogiai",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZvaigzdeTV.lt",
+   "nom": "Zvaigzde TV",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Žvaigždė"
+   ]
+  },
+  {
+   "id": "Nickelodeon.lt",
+   "nom": "Nickelodeon",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.lt",
+   "nom": "Nick Jr.",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nicktoons.lt",
+   "nom": "Nicktoons",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.lt",
+   "nom": "Eurosport 1",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport2.lt",
+   "nom": "Eurosport 2",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "History.lt",
+   "nom": "History",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "Cartoonito.lt",
+   "nom": "Cartoonito",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVHits.lt",
+   "nom": "MTV Hits",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MTV HITS EUROPE"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.lt",
+   "nom": "Investigation Discovery",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.lt",
+   "nom": "TLC",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.lt",
+   "nom": "Food Network",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.lt",
+   "nom": "Travel Channel",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.lt",
+   "nom": "Disney Channel",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.lt",
+   "nom": "Disney Junior",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.lt",
+   "nom": "National Geographic",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NATIONAL GEOGRAPHICS HD EUROPE"
+   ]
+  },
+  {
+   "id": "BBCNews.lt",
+   "nom": "BBC News",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.lt",
+   "nom": "Euronews",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DW.lt",
+   "nom": "DW",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.lt",
+   "nom": "Epic Drama",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.lt",
+   "nom": "JimJam",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaVinci.lt",
+   "nom": "Da Vinci",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.lt",
+   "nom": "Viasat Explore",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatHistory.lt",
+   "nom": "Viasat History",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatNature.lt",
+   "nom": "Viasat Nature",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VIASAT NATURE HD EUROPE"
+   ]
+  },
+  {
+   "id": "Travelxp.lt",
+   "nom": "Travelxp",
+   "categorie": "Lituanie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "3Sport2.lt",
+   "nom": "3 Sport 2",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "TV3Plus.lt",
+   "nom": "TV3 Plus",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "3PLUS",
+    "TV3+"
+   ]
+  },
+  {
+   "id": "Platinum.lt",
+   "nom": "Platinum",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Film.lt",
+   "nom": "TV3 Film",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "go3"
+  },
+  {
+   "id": "TV3Sport2.lt",
+   "nom": "TV3 Sport 2",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "TV1000East.lt",
+   "nom": "TV1000 East",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000RusskoeKino.lt",
+   "nom": "TV1000 Russkoe Kino",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV1000 RUSSIAN MOVIE",
+    "VIJU TV1000 RUSSIAN"
+   ]
+  },
+  {
+   "id": "SetantaSports1.lt",
+   "nom": "Setanta Sports 1",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "FightSports.lt",
+   "nom": "Fight Sports",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.lt",
+   "nom": "Animal Planet",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANIMAL PLANET FHD [LT-RU]"
+   ]
+  },
+  {
+   "id": "StarCinema.lt",
+   "nom": "Star Cinema",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TiJi.lt",
+   "nom": "TiJi",
+   "categorie": "Lituanie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSports2.lt",
+   "nom": "Setanta Sports 2",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "ViasatKino.lt",
+   "nom": "Viasat Kino",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKinoWorld.lt",
+   "nom": "Viasat Kino World",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FXChannelLT.lt",
+   "nom": "FX Channel LT",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FXLife.lt",
+   "nom": "FX Life",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsEN.lt",
+   "nom": "Euronews EN",
+   "categorie": "Lituanie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Sport1.lt",
+   "nom": "TV 3 Sport 1",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "TV3SportOpen.lt",
+   "nom": "TV3 Sport Open",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "TV8Lithuania.lt",
+   "nom": "TV8 Lithuania",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatHistoryEurope.lt",
+   "nom": "Viasat History Europe",
+   "categorie": "Lituanie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "GO3Sport4.lt",
+   "nom": "GO3 Sport 4",
+   "categorie": "Lituanie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "ViasatExploreEurope.lt",
+   "nom": "Viasat Explore Europe",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Duo6Baltic.lt",
+   "nom": "Duo 6 Baltic",
+   "categorie": "Lituanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Liuks.lt",
+   "nom": "Liuks!",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Duo5.lt",
+   "nom": "Duo 5",
+   "categorie": "Lituanie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Go3Films.lt",
+   "nom": "Go3 Films",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "go3",
+   "alias": [
+    "GO3 FILM"
+   ]
+  },
+  {
+   "id": "FashionAndLifestyle.lt",
+   "nom": "Fashion & Lifestyle",
+   "categorie": "Lituanie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FASHION AND LIFESTYLE"
+   ]
+  },
+  {
+   "id": "FilmzonePlus.lt",
+   "nom": "Filmzone+",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxBaltic.lt",
+   "nom": "FilmBox Baltic",
+   "categorie": "Lituanie › Cinéma et séries",
+   "bouquet": "general"
+  }
+ ]
+}

@@ -1,0 +1,868 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "BD",
+ "nom": "Bangladesh",
+ "mise_a_jour": "2026-12-22",
+ "sources": [
+  "Sites officiels des chaînes (Bangladesh)"
+ ],
+ "explication": "Chaînes du Bangladesh. Une ligne est cherchée ici quand sa liste porte « BD », ou quand son rayon est « BANGLA » ou « BENGALI » (avant l'Inde).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "AnandaTV.bd",
+   "nom": "Ananda TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Anando TV"
+   ]
+  },
+  {
+   "id": "BangladeshTelevision.bd",
+   "nom": "Bangladesh Television",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVWorld.bd",
+   "nom": "BTV World",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BijoyTV.bd",
+   "nom": "Bijoy TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bijoy"
+   ]
+  },
+  {
+   "id": "Channeli.bd",
+   "nom": "Channel i",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MohonaTV.bd",
+   "nom": "Mohona TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SATV.bd",
+   "nom": "SA TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BD SA TV"
+   ]
+  },
+  {
+   "id": "BoishakhiTV.bd",
+   "nom": "Boishakhi TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Boishakhi",
+    "BOISAKSHI TV"
+   ]
+  },
+  {
+   "id": "DeshTV.bd",
+   "nom": "Desh TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GaanBangla.bd",
+   "nom": "Gaan Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GAAN BANGLA-MUSIC",
+    "BD GAAN"
+   ]
+  },
+  {
+   "id": "AsianTV.bd",
+   "nom": "Asian TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Banglavision.bd",
+   "nom": "Banglavision",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyTV.bd",
+   "nom": "My TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NagorikTV.bd",
+   "nom": "Nagorik TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BanglaTV.bd",
+   "nom": "Bangla TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeeptoTV.bd",
+   "nom": "Deepto TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DEPTO TV",
+    "BD DEEPTO FHD",
+    "DEEPTO HD"
+   ]
+  },
+  {
+   "id": "EkusheyTelevision.bd",
+   "nom": "Ekushey Television",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EKUSHEY TV",
+    "EKUSHEY",
+    "EKUSHE TV"
+   ]
+  },
+  {
+   "id": "MaasrangaTelevision.bd",
+   "nom": "Maasranga Television",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAASRANGA",
+    "Maasranga TV",
+    "Maasaranga",
+    "MASRANGA TV"
+   ]
+  },
+  {
+   "id": "DBCNews.bd",
+   "nom": "DBC News",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndependentTelevision.bd",
+   "nom": "Independent Television",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": [
+    "INDEPENDENT NEWS",
+    "INDEPENDENT TV"
+   ]
+  },
+  {
+   "id": "JamunaTV.bd",
+   "nom": "Jamuna TV",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkattorTV.bd",
+   "nom": "Ekattor TV",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SomoyTV.bd",
+   "nom": "Somoy TV",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": [
+    "SOMOY NEWS",
+    "SOMOY NEWS TV"
+   ]
+  },
+  {
+   "id": "TSports.bd",
+   "nom": "T Sports",
+   "categorie": "Bangladesh › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MadaniChannelBangla.bd",
+   "nom": "Madani Channel Bangla",
+   "categorie": "Bangladesh › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MADANI TV BANGLA"
+   ]
+  },
+  {
+   "id": "News24.bd",
+   "nom": "News24",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovieBangla.bd",
+   "nom": "Movie Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNNBanglaTV.bd",
+   "nom": "CNN Bangla TV",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelS.bd",
+   "nom": "Channel S",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHANNEL S UK"
+   ]
+  },
+  {
+   "id": "ATNIslamicTV.bd",
+   "nom": "ATN Islamic TV",
+   "categorie": "Bangladesh › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNMusic.bd",
+   "nom": "ATN Music",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATN MUSIC TV"
+   ]
+  },
+  {
+   "id": "JagoNews24.bd",
+   "nom": "Jago News 24",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "DurontoTV.bd",
+   "nom": "Duronto TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalTelevision.bd",
+   "nom": "Global Television",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GaziTV.bd",
+   "nom": "Gazi TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SangsadTV.bd",
+   "nom": "Sangsad TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BAN SANGSAD BANGLA"
+   ]
+  },
+  {
+   "id": "BoishakhiTVPlus.bd",
+   "nom": "Boishakhi TV Plus",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVMusic.bd",
+   "nom": "RTV Music",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NexusTV.bd",
+   "nom": "Nexus TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel9.bd",
+   "nom": "Channel 9",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Channel24.bd",
+   "nom": "Channel 24",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": [
+    "Channl24"
+   ]
+  },
+  {
+   "id": "ATNNews.bd",
+   "nom": "ATN News",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ATNBangla.bd",
+   "nom": "ATN Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NTV.bd",
+   "nom": "NTV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTV.bd",
+   "nom": "BTV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOneUK.bd",
+   "nom": "TV One UK",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV ONE"
+   ]
+  },
+  {
+   "id": "TBN.bd",
+   "nom": "TBN",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hollywood.bd",
+   "nom": "Hollywood",
+   "categorie": "Bangladesh › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DESHITV.bd",
+   "nom": "DESHI TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DESHI TV [BAN]",
+    "BD DESHI"
+   ]
+  },
+  {
+   "id": "TimeTVUsa.bd",
+   "nom": "Time TV Usa",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonicNick.bd",
+   "nom": "Sonic Nick",
+   "categorie": "Bangladesh › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TaraNews.bd",
+   "nom": "Tara News",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsTime.bd",
+   "nom": "News Time",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": [
+    "News Time TV"
+   ]
+  },
+  {
+   "id": "24GhantaNews.bd",
+   "nom": "24 Ghanta News",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelSTV.bd",
+   "nom": "Channel S TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeBanCinema.bd",
+   "nom": "Zee Ban Cinema",
+   "categorie": "Bangladesh › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryBengali.bd",
+   "nom": "Discovery Bengali",
+   "categorie": "Bangladesh › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY HD BENGALI [BAN]"
+   ]
+  },
+  {
+   "id": "NANTV.bd",
+   "nom": "NAN TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JonmobhumiTV.bd",
+   "nom": "Jonmobhumi TV",
+   "categorie": "Bangladesh › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TimeTelevision.bd",
+   "nom": "Time Television",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": [
+    "Time TV"
+   ]
+  },
+  {
+   "id": "MillenniumTV.bd",
+   "nom": "Millennium TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MILLENNIUM TV [BAN]"
+   ]
+  },
+  {
+   "id": "IONTV.bd",
+   "nom": "ION TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TataSkyBangla.bd",
+   "nom": "Tata Sky Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelTT.bd",
+   "nom": "Channel TT",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "iTVUK.bd",
+   "nom": "iTV UK",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iTV UK [BAN]"
+   ]
+  },
+  {
+   "id": "JhankarTV.bd",
+   "nom": "Jhankar TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVAsia.bd",
+   "nom": "TV Asia",
+   "categorie": "Bangladesh › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUK.bd",
+   "nom": "TV UK",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IbtvUSA.bd",
+   "nom": "Ibtv USA",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RangTV.bd",
+   "nom": "Rang TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RANG TV [BAN]"
+   ]
+  },
+  {
+   "id": "NTVUK.bd",
+   "nom": "NTV UK",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTV UK [BAN]"
+   ]
+  },
+  {
+   "id": "DiscoveryBangla.bd",
+   "nom": "Discovery Bangla",
+   "categorie": "Bangladesh › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY BANGLA [BAN]"
+   ]
+  },
+  {
+   "id": "ColorsBanglaCinema.bd",
+   "nom": "Colors Bangla Cinema",
+   "categorie": "Bangladesh › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxLifeBangla.bd",
+   "nom": "Fox Life Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TataPlayBanglaCinema.bd",
+   "nom": "Tata Play Bangla Cinema",
+   "categorie": "Bangladesh › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "IslamTVEU.bd",
+   "nom": "Islam TV EU",
+   "categorie": "Bangladesh › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "IqraTVBangla.bd",
+   "nom": "Iqra TV Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "IQRA TV BANGLA [BAN]",
+    "BD IQRA BANGLA SD",
+    "BAN IQRA BANGLA EU",
+    "IQRA BANGLA EU BAN"
+   ]
+  },
+  {
+   "id": "QAZSport.bd",
+   "nom": "QAZ Sport",
+   "categorie": "Bangladesh › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HighNews.bd",
+   "nom": "High News",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sony8.bd",
+   "nom": "Sony 8",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVEU.bd",
+   "nom": "NTV EU",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshSonyTV.bd",
+   "nom": "Bangladesh Sony TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshNews24.bd",
+   "nom": "Bangladesh News 24",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshIqraTV.bd",
+   "nom": "Bangladesh Iqra TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshAljazeeraTV.bd",
+   "nom": "Bangladesh Aljazeera TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshZeeBangla.bd",
+   "nom": "Bangladesh Zee Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshStarJalsha.bd",
+   "nom": "Bangladesh Star Jalsha",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshPeaceTV.bd",
+   "nom": "Bangladesh Peace TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshChannel24.bd",
+   "nom": "Bangladesh Channel 24",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangladeshDBCNews.bd",
+   "nom": "Bangladesh DBC News",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagicBanglaTV.bd",
+   "nom": "Magic Bangla TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAGIC BANGLA TV [BAN]"
+   ]
+  },
+  {
+   "id": "PeaceTVBangla.bd",
+   "nom": "Peace TV Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PEACE TV BANGLA [BAN]"
+   ]
+  },
+  {
+   "id": "iONTVUK.bd",
+   "nom": "iON TV UK",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iON TV UK [BAN]"
+   ]
+  },
+  {
+   "id": "NTVBanglaEU.bd",
+   "nom": "NTV Bangla EU",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTV BANGLA EU [BAN]"
+   ]
+  },
+  {
+   "id": "NATGEOBengali.bd",
+   "nom": "NAT GEO Bengali",
+   "categorie": "Bangladesh › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTVONE.bd",
+   "nom": "UTV ONE",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BanglaETV.bd",
+   "nom": "Bangla ETV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BANGLA TV ETV"
+   ]
+  },
+  {
+   "id": "AmarBangla.bd",
+   "nom": "Amar Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNBanglaUSA.bd",
+   "nom": "ATN Bangla USA",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRBConnect.bd",
+   "nom": "NRB Connect",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnandaBarta.bd",
+   "nom": "Ananda Barta",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBN24.bd",
+   "nom": "TBN 24",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": [
+    "BD TBN 24-M"
+   ]
+  },
+  {
+   "id": "StarJalshaPlus.bd",
+   "nom": "Star Jalsha+",
+   "categorie": "Bangladesh › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV.bd",
+   "nom": "RTV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV BANGLA"
+   ]
+  },
+  {
+   "id": "Times24.bd",
+   "nom": "Times 24",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": [
+    "TIMES 24 TV"
+   ]
+  },
+  {
+   "id": "BongoMovies.bd",
+   "nom": "Bongo Movies",
+   "categorie": "Bangladesh › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FamilyTV.bd",
+   "nom": "Family TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVBangla.bd",
+   "nom": "NTV Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AamarTV.bd",
+   "nom": "Aamar TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BD BANGLADESH AAMAR"
+   ]
+  },
+  {
+   "id": "BhaiTV.bd",
+   "nom": "Bhai TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BD BHAI"
+   ]
+  },
+  {
+   "id": "CarinaTV.bd",
+   "nom": "Carina TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BD BANGLADESH CARINA TV OFFLINE"
+   ]
+  },
+  {
+   "id": "HRTS24.bd",
+   "nom": "HRTS 24",
+   "categorie": "Bangladesh › Information",
+   "bouquet": "general",
+   "alias": [
+    "BD HRTS 24"
+   ]
+  },
+  {
+   "id": "KhushbooBangla.bd",
+   "nom": "Khushboo Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BAN KHUSHBOO BANGLA"
+   ]
+  },
+  {
+   "id": "NandanTV.bd",
+   "nom": "Nandan TV",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BAN NANDAN TV HD"
+   ]
+  },
+  {
+   "id": "RTVPlus.bd",
+   "nom": "RTV Plus",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BD- RTV PLUS"
+   ]
+  },
+  {
+   "id": "SanandaBangla.bd",
+   "nom": "Sananda Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BD SANADA BANGLA"
+   ]
+  },
+  {
+   "id": "VoiceBangla.bd",
+   "nom": "Voice Bangla",
+   "categorie": "Bangladesh › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BAN VOICE BANGLA"
+   ]
+  }
+ ]
+}

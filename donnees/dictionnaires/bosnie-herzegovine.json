@@ -1,0 +1,1361 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "BA",
+ "nom": "Bosnie-Herzégovine",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Bosnie-Herzégovine. Une ligne est cherchée ici quand sa liste porte « BA » ou « BOSNIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "arena-sport",
+   "nom": "Arena Sport"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "BIRTV.ba",
+   "nom": "BIR TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OTVValentino.ba",
+   "nom": "OTV Valentino",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVVisoko.ba",
+   "nom": "RTV Visoko",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlternativnaTV.ba",
+   "nom": "Alternativna TV",
+   "categorie": "Bosnie-Herzégovine › Info",
+   "bouquet": "general",
+   "alias": [
+    "ALTERNATIVNA"
+   ]
+  },
+  {
+   "id": "RTRSplus.ba",
+   "nom": "RTRS plus",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTRS PLUS",
+    "YU RTRS PLUS"
+   ]
+  },
+  {
+   "id": "FACETV.ba",
+   "nom": "FACE TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FACE"
+   ]
+  },
+  {
+   "id": "NovaTV.ba",
+   "nom": "Nova TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOVA BH",
+    "Nova",
+    "BH NOVA BH GLAVNI"
+   ]
+  },
+  {
+   "id": "HayatPlus.ba",
+   "nom": "Hayat Plus",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HAYAT PLUS"
+   ]
+  },
+  {
+   "id": "Hayat.ba",
+   "nom": "Hayat",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HAYAT TV",
+    "Hayat BA",
+    "HAYAT",
+    "HAYAT BIH",
+    "AL HAYAT",
+    "DZ AL HAYAT TV",
+    "ALG HAYAT"
+   ]
+  },
+  {
+   "id": "Federalnatelevizija.ba",
+   "nom": "Federalna televizija",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FEDERALNA TV",
+    "FEDERALNA TV [ FTV ]"
+   ]
+  },
+  {
+   "id": "OKanal.ba",
+   "nom": "O Kanal",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "O KANAL TV"
+   ]
+  },
+  {
+   "id": "TatabradaTV.ba",
+   "nom": "Tatabrada TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tatabrada"
+   ]
+  },
+  {
+   "id": "RTVZenica.ba",
+   "nom": "RTV Zenica",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV ZENICA",
+    "BH ZENICA RTV"
+   ]
+  },
+  {
+   "id": "CityTV.ba",
+   "nom": "City TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CITY TV",
+    "BA CITY TV Test"
+   ]
+  },
+  {
+   "id": "BNMusic.ba",
+   "nom": "BN Music",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MUSIC BN AF-"
+   ]
+  },
+  {
+   "id": "HayatMusic.ba",
+   "nom": "Hayat Music",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HAYAT MUSIC BOX"
+   ]
+  },
+  {
+   "id": "HayatFolk.ba",
+   "nom": "Hayat Folk",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HAYAT FOLK BOX"
+   ]
+  },
+  {
+   "id": "N1.ba",
+   "nom": "N1",
+   "categorie": "Bosnie-Herzégovine › Info",
+   "bouquet": "general",
+   "alias": [
+    "N1 BIH",
+    "N1 BH",
+    "BH N1 VIP RAW",
+    "BIH N1 BOSNA",
+    "N1 BA B"
+   ]
+  },
+  {
+   "id": "Kanal6.ba",
+   "nom": "Kanal 6",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANAL 6 HD BIH"
+   ]
+  },
+  {
+   "id": "OKanalPlus.ba",
+   "nom": "O Kanal Plus",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ELTA1HD.ba",
+   "nom": "ELTA 1",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ELTA TV",
+    "ELTA"
+   ]
+  },
+  {
+   "id": "BHT1.ba",
+   "nom": "BHT 1",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BHT 1 (REZERVNI)",
+    "BH BHT FHD",
+    "BHT",
+    "BA BHT",
+    "BIH BHT"
+   ]
+  },
+  {
+   "id": "RTV7Tuzla.ba",
+   "nom": "RTV 7 Tuzla",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV7 TUZLA"
+   ]
+  },
+  {
+   "id": "TVPodrinje.ba",
+   "nom": "TV Podrinje",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PODRINJE",
+    "RTV PODRINJE",
+    "PODRINJE TV"
+   ]
+  },
+  {
+   "id": "BNTV.ba",
+   "nom": "BN TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BA Bn",
+    "BIH- BN HD"
+   ]
+  },
+  {
+   "id": "Shoptel.ba",
+   "nom": "Shoptel",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVBPK.ba",
+   "nom": "RTV BPK",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PROTV.ba",
+   "nom": "PRO TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HercegTV.ba",
+   "nom": "Herceg TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVLukavac.ba",
+   "nom": "RTV Lukavac",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PosavinaTV.ba",
+   "nom": "Posavina TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTVIgman.ba",
+   "nom": "MTV Igman",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MTV IGMAN TV BIH"
+   ]
+  },
+  {
+   "id": "RTVBugojno.ba",
+   "nom": "RTV Bugojno",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV BUGOJNO"
+   ]
+  },
+  {
+   "id": "Televizija5.ba",
+   "nom": "Televizija 5",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "RTVCazin.ba",
+   "nom": "RTV Cazin",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Cazin"
+   ]
+  },
+  {
+   "id": "RTVSana.ba",
+   "nom": "RTV Sana",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "AlJazeeraBalkans.ba",
+   "nom": "Al Jazeera Balkans",
+   "categorie": "Bosnie-Herzégovine › Info",
+   "bouquet": "general",
+   "alias": [
+    "AL JAZEERA BALKAN",
+    "AL JEZZERA BALKANS",
+    "AL JAZEERA BALLKAN FHD",
+    "GOLD AL JAZEERA BALLKAN"
+   ]
+  },
+  {
+   "id": "ArenaSportPremium2BH.ba",
+   "nom": "Arena Sport Premium 2 BH",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT PREMIUM 2",
+    "Arena Sport Premium 2 FHD BA",
+    "ARENA 2 PREMIUM FHD BIH"
+   ]
+  },
+  {
+   "id": "ArenaSportPremium1BH.ba",
+   "nom": "Arena Sport Premium 1 BH",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT PREMIUM 1",
+    "Arena Sport Premium 1 FHD BA",
+    "ARENA 1 PREMIUM FHD BIH"
+   ]
+  },
+  {
+   "id": "HemaTV.ba",
+   "nom": "Hema TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "SevdahTV.ba",
+   "nom": "Sevdah TV",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SEVDAH"
+   ]
+  },
+  {
+   "id": "RTVUSK.ba",
+   "nom": "RTV USK",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV USK"
+   ]
+  },
+  {
+   "id": "IzvornaTV.ba",
+   "nom": "Izvorna TV",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Izvorna TV F"
+   ]
+  },
+  {
+   "id": "AlfaTV.ba",
+   "nom": "Alfa TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "RTVHB.ba",
+   "nom": "RTV HB",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ArenaSport6BH.ba",
+   "nom": "Arena Sport 6 BH",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 6",
+    "ARENA SPORT 6 HD BIH"
+   ]
+  },
+  {
+   "id": "ArenaSport5BH.ba",
+   "nom": "Arena Sport 5 BH",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 5",
+    "ARENA SPORT 5 PREMIER LIGA",
+    "ARENA SPORT 5 HD BIH"
+   ]
+  },
+  {
+   "id": "ArenaSport4.ba",
+   "nom": "Arena Sport 4",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 4 HD BIH"
+   ]
+  },
+  {
+   "id": "ArenaSport3.ba",
+   "nom": "Arena Sport 3",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 3 HD BIH"
+   ]
+  },
+  {
+   "id": "ArenaSport2.ba",
+   "nom": "Arena Sport 2",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 2 HD BIH"
+   ]
+  },
+  {
+   "id": "RTVTK.ba",
+   "nom": "RTV TK",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TK",
+    "BIH- TK",
+    "BH TK TUZLA",
+    "RTV TK TUZLA (BIH)"
+   ]
+  },
+  {
+   "id": "NTVICKakanj.ba",
+   "nom": "NTV IC Kakanj",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NEONTV.ba",
+   "nom": "NEON TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ArenaSport1.ba",
+   "nom": "Arena Sport 1",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 1 BIH"
+   ]
+  },
+  {
+   "id": "TVSimic.ba",
+   "nom": "TV Simic",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SIMIC TV"
+   ]
+  },
+  {
+   "id": "TVAlfaSarajevo.ba",
+   "nom": "TV Alfa Sarajevo",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALFA TV SARAJEVO"
+   ]
+  },
+  {
+   "id": "AliTV.ba",
+   "nom": "Ali TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaFight.ba",
+   "nom": "Arena Fight",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ATVBanjaLuka.ba",
+   "nom": "ATV Banja Luka",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BN2.ba",
+   "nom": "BN 2",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BN 2 TV"
+   ]
+  },
+  {
+   "id": "BNSat.ba",
+   "nom": "BN Sat",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraExclusive.ba",
+   "nom": "Dobra Exclusive",
+   "categorie": "Bosnie-Herzégovine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DOBRA EXLUSIVE"
+   ]
+  },
+  {
+   "id": "FTV.ba",
+   "nom": "FTV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HAHATV.ba",
+   "nom": "HAHA TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hayat2.ba",
+   "nom": "Hayat 2",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hayat TV 2"
+   ]
+  },
+  {
+   "id": "HITBrcko.ba",
+   "nom": "HIT Brčko",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HIT TELEVIZIJA BRCKO",
+    "HIT TV Brcko",
+    "HIT TV BRCKO (BIH)",
+    "HIT BRCKO TV"
+   ]
+  },
+  {
+   "id": "K3Prnjavor.ba",
+   "nom": "K3 Prnjavor",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MekaTV.ba",
+   "nom": "Meka TV",
+   "categorie": "Bosnie-Herzégovine › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TV Mekka",
+    "Mekka TV"
+   ]
+  },
+  {
+   "id": "OBN.ba",
+   "nom": "OBN",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OBN TV",
+    "YU OBN HD"
+   ]
+  },
+  {
+   "id": "RTVBIR.ba",
+   "nom": "RTV BIR",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVKrajina.ba",
+   "nom": "RTV Krajina",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVRoma.ba",
+   "nom": "RTV Roma",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVSlon.ba",
+   "nom": "RTV Slon",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVZivinice.ba",
+   "nom": "RTV Živinice",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV ZIVINCE"
+   ]
+  },
+  {
+   "id": "SeharaTV.ba",
+   "nom": "Sehara TV",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SEHARA",
+    "BH TV SEHARA HD",
+    "Tv Sehara"
+   ]
+  },
+  {
+   "id": "TV1.ba",
+   "nom": "TV1",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5.ba",
+   "nom": "TV5",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKakanj.ba",
+   "nom": "TV Kakanj",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BH KAKANJ HD"
+   ]
+  },
+  {
+   "id": "TVSarajevo.ba",
+   "nom": "TV Sarajevo",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BN1.ba",
+   "nom": "BN 1",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraSarajevo.ba",
+   "nom": "Dobra Sarajevo",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraSevdah.ba",
+   "nom": "Dobra Sevdah",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TVDOBRASEVDAH"
+   ]
+  },
+  {
+   "id": "DobraBalkanska.ba",
+   "nom": "Dobra Balkanska",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraCinema.ba",
+   "nom": "Dobra Cinema",
+   "categorie": "Bosnie-Herzégovine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "K3TV.ba",
+   "nom": "K3 TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BH K3 HD",
+    "BH K3 VIP RAW"
+   ]
+  },
+  {
+   "id": "OSMTV.ba",
+   "nom": "OSM TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrvaHercegovacka.ba",
+   "nom": "Prva Hercegovačka",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVPulsBrcko.ba",
+   "nom": "RTV Puls Brčko",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV PULS BRCKO BIH"
+   ]
+  },
+  {
+   "id": "TV5Islam.ba",
+   "nom": "TV 5 Islam",
+   "categorie": "Bosnie-Herzégovine › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVVogosca.ba",
+   "nom": "RTV Vogošća",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Vogošča"
+   ]
+  },
+  {
+   "id": "ELTA2.ba",
+   "nom": "ELTA 2",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVJata.ba",
+   "nom": "NTV Jata",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVIS.ba",
+   "nom": "RTV IS",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVJablanica.ba",
+   "nom": "RTV Jablanica",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVMaglaj.ba",
+   "nom": "RTV Maglaj",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVK3.ba",
+   "nom": "TV K3",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSA.ba",
+   "nom": "TVSA",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV SA RAW BA",
+    "BH TV SA VIP RAW",
+    "BA TV SA VIP RAW"
+   ]
+  },
+  {
+   "id": "B1TV.ba",
+   "nom": "B1 TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "B1 TV GRADACAC",
+    "BIH B1 GRADACAC",
+    "BH B1",
+    "MUSIC B1 GRADACAC",
+    "B1 Gradacac FHD BA"
+   ]
+  },
+  {
+   "id": "BDCTelevizija.ba",
+   "nom": "BDC Televizija",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBlagovijesti.ba",
+   "nom": "TV Blagovijesti",
+   "categorie": "Bosnie-Herzégovine › Religion",
+   "bouquet": "general",
+   "alias": [
+    "BLAGOVIJESTI TV"
+   ]
+  },
+  {
+   "id": "DobojTV.ba",
+   "nom": "Doboj TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HayatLoveBox.ba",
+   "nom": "Hayat Love Box",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HayatStiliZivot.ba",
+   "nom": "Hayat Stil i Život",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BIH- HAYAT STIL ZIVOT"
+   ]
+  },
+  {
+   "id": "HitTV.ba",
+   "nom": "Hit TV",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImperiaTV.ba",
+   "nom": "Imperia TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal5.ba",
+   "nom": "Kanal 5",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVArena.ba",
+   "nom": "NTV Arena",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKanalMusic.ba",
+   "nom": "O Kanal Music",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "O MUSIC"
+   ]
+  },
+  {
+   "id": "PosavskaTV.ba",
+   "nom": "Posavska TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "POSAVSKA TV (PTV)"
+   ]
+  },
+  {
+   "id": "RomaTV.ba",
+   "nom": "Roma TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVHercegBosne.ba",
+   "nom": "RTV Herceg-Bosne",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV HERCEG BOSNE (BiH)",
+    "RTV HERCEG BOSNA"
+   ]
+  },
+  {
+   "id": "RTVMir.ba",
+   "nom": "RTV Mir",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV Mir (BIH)"
+   ]
+  },
+  {
+   "id": "RTVMlava.ba",
+   "nom": "RTV Mlava",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TB1.ba",
+   "nom": "TB1",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TOKTV.ba",
+   "nom": "TOK TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7.ba",
+   "nom": "TV 7",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDuga.ba",
+   "nom": "TV Duga",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSandzak.ba",
+   "nom": "TV Sandžak",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTuzlanskogkantona.ba",
+   "nom": "TV Tuzlanskog kantona",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV TK"
+   ]
+  },
+  {
+   "id": "TVVisoko.ba",
+   "nom": "TV Visoko",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VikomTV.ba",
+   "nom": "Vikom TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIKOM"
+   ]
+  },
+  {
+   "id": "ARENAESPORT.ba",
+   "nom": "ARENA ESPORT",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "RTLLIVING.ba",
+   "nom": "RTL LIVING",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SUPERSTARTV2.ba",
+   "nom": "SUPERSTAR TV 2",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AGROTV.ba",
+   "nom": "AGRO TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV.ba",
+   "nom": "ATV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARENASPORT10.ba",
+   "nom": "ARENA SPORT 10",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ARENASPORT9.ba",
+   "nom": "ARENA SPORT 9",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ARENASPORT8.ba",
+   "nom": "ARENA SPORT 8",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ARENASPORT7.ba",
+   "nom": "ARENA SPORT 7",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "DIVA.ba",
+   "nom": "DIVA",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TKTV.ba",
+   "nom": "TK TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVEurope.ba",
+   "nom": "MTV Europe",
+   "categorie": "Bosnie-Herzégovine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatEpicDrama.ba",
+   "nom": "Viasat Epic Drama",
+   "categorie": "Bosnie-Herzégovine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKino.ba",
+   "nom": "Viasat Kino",
+   "categorie": "Bosnie-Herzégovine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLHrvatska.ba",
+   "nom": "RTL Hrvatska",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLHrvatska2.ba",
+   "nom": "RTL Hrvatska 2",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVAmna.ba",
+   "nom": "NTV Amna",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MojaTVInfo.ba",
+   "nom": "Moja TV Info",
+   "categorie": "Bosnie-Herzégovine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mytv.ba",
+   "nom": "Mytv",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "USKTV.ba",
+   "nom": "USK TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMLaktasi.ba",
+   "nom": "TV M Laktasi",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVHercegBosna.ba",
+   "nom": "TV Herceg Bosna",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SmartTV.ba",
+   "nom": "Smart TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SlonTVF.ba",
+   "nom": "Slon TV F",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVMostar.ba",
+   "nom": "RTV Mostar",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVBPKGorazde.ba",
+   "nom": "RTV BPK Gorazde",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BIH- GORAZDE LIVE"
+   ]
+  },
+  {
+   "id": "RTVBihac.ba",
+   "nom": "RTV Bihac",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MirTV.ba",
+   "nom": "Mir TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraSarajevskaTV.ba",
+   "nom": "Dobra Sarajevska TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BNVTV.ba",
+   "nom": "BNV TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BNNTV.ba",
+   "nom": "BNN TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "B1TVF.ba",
+   "nom": "B 1 TV F",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LUDZbunjenNormalanTV.ba",
+   "nom": "LUD Zbunjen Normalan TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LUD ZBUNJEN NORMALAN"
+   ]
+  },
+  {
+   "id": "Kanal6Travnik.ba",
+   "nom": "Kanal 6 Travnik",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Sarajevo.ba",
+   "nom": "TV 5 Sarajevo",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTuzlanskiKanton.ba",
+   "nom": "TV Tuzlanski Kanton",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LukavacTV.ba",
+   "nom": "Lukavac TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Lukavac HD BA"
+   ]
+  },
+  {
+   "id": "SlonTV.ba",
+   "nom": "Slon TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HercegTelevizija.ba",
+   "nom": "Herceg Televizija",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CityTVMostar.ba",
+   "nom": "City TV Mostar",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MojaTVSport.ba",
+   "nom": "Moja TV Sport",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SP MOJA TV SPORT (ARENA) ᴴᴰ BA"
+   ]
+  },
+  {
+   "id": "TVBPK.ba",
+   "nom": "TV BPK",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemaTV.ba",
+   "nom": "Cinema TV",
+   "categorie": "Bosnie-Herzégovine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MYTVBHT.ba",
+   "nom": "MY TV BHT",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MedineTV.ba",
+   "nom": "Medine TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaPremium2.ba",
+   "nom": "Arena Premium 2",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "BNBiH.ba",
+   "nom": "BN BiH",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HistorijaTV.ba",
+   "nom": "Historija TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BH HISTORIJA TV HD"
+   ]
+  },
+  {
+   "id": "ArenaSportPremium3BH.ba",
+   "nom": "Arena Sport Premium 3 BH",
+   "categorie": "Bosnie-Herzégovine › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA 3 PREMIUM FHD BIH"
+   ]
+  },
+  {
+   "id": "IslamTV.ba",
+   "nom": "Islam TV",
+   "categorie": "Bosnie-Herzégovine › Religion",
+   "bouquet": "general",
+   "alias": [
+    "BIH- ISLAM TV HD"
+   ]
+  },
+  {
+   "id": "TV101.ba",
+   "nom": "TV 101",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BIH- TV 101 HD"
+   ]
+  },
+  {
+   "id": "MedinaTV.ba",
+   "nom": "Medina TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Medina TV BA"
+   ]
+  },
+  {
+   "id": "OTVValentinoEtno.ba",
+   "nom": "OTV Valentino Etno",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OTV Valentino Etno BA"
+   ]
+  },
+  {
+   "id": "SuperMediaTV.ba",
+   "nom": "Super Media TV",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BH SUPER MEDIA TV HD"
+   ]
+  },
+  {
+   "id": "SlonExtra.ba",
+   "nom": "Slon Extra",
+   "categorie": "Bosnie-Herzégovine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Slon Extra HD BA"
+   ]
+  }
+ ]
+}

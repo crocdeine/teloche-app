@@ -1,0 +1,717 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "UY",
+ "nom": "Uruguay",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Uruguay, Wikipédia)"
+ ],
+ "explication": "Chaînes uruguayennes. Une ligne est cherchée ici quand sa liste porte « UY », « URU » ou « URUGUAY ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Canal4.uy",
+   "nom": "Canal 4",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Monte Carlo TV",
+    "Canal 4 UY"
+   ]
+  },
+  {
+   "id": "Canal10.uy",
+   "nom": "Canal 10",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Saeta",
+    "Canal 10 Uruguay"
+   ]
+  },
+  {
+   "id": "Canal12.uy",
+   "nom": "Canal 12",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Teledoce",
+    "Canal 12 Uruguay",
+    "CLAROCANAL12D"
+   ]
+  },
+  {
+   "id": "Canal5.uy",
+   "nom": "Canal 5",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TNU",
+    "Televisión Nacional del Uruguay",
+    "Television Nac. Uruguay"
+   ]
+  },
+  {
+   "id": "VTV.uy",
+   "nom": "VTV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VTV OPC. 2",
+    "VTV URUGUAY"
+   ]
+  },
+  {
+   "id": "VTVPlus.uy",
+   "nom": "VTV Plus",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VTV PLUS URUGUAY",
+    "VTV PLUS OPC. 2",
+    "VTV+",
+    "VTV + UR",
+    "URY VTV+"
+   ]
+  },
+  {
+   "id": "TVCiudad.uy",
+   "nom": "TV Ciudad",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV CIUDA"
+   ]
+  },
+  {
+   "id": "Canal4Paysandu.uy",
+   "nom": "Canal 4 Paysandú",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 4 Paysandu",
+    "Canal4 Paysandu",
+    "CLAROCANAL4PAYSANDUD"
+   ]
+  },
+  {
+   "id": "ArtigasTV.uy",
+   "nom": "Artigas TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Artigas Televisión",
+    "CLAROARTIGASTELEVISIOND"
+   ]
+  },
+  {
+   "id": "AV.uy",
+   "nom": "A+V",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "A&V",
+    "URY A&V",
+    "CLARO A&V D",
+    "Canal A+V",
+    "URY CANAL A+V HD",
+    "URUGUAY A&V"
+   ]
+  },
+  {
+   "id": "Canal8Salto.uy",
+   "nom": "Canal 8 Salto",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL8SALTOD"
+   ]
+  },
+  {
+   "id": "DuraznoTV.uy",
+   "nom": "Durazno TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARODURAZNOTVD"
+   ]
+  },
+  {
+   "id": "Canal11TreintayTres.uy",
+   "nom": "Canal 11 Treinta y Tres",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL11TREINTAYTRESD"
+   ]
+  },
+  {
+   "id": "Canal7Punta.uy",
+   "nom": "Canal 7 Punta",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL7PUNTAD"
+   ]
+  },
+  {
+   "id": "Canal9Telerocha.uy",
+   "nom": "Canal 9 Telerocha",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL9TELEROCHAD"
+   ]
+  },
+  {
+   "id": "1000xHoraTV.uy",
+   "nom": "1000xHora TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latin UY 1000XHora TV (D)",
+    "1000 HORA TV"
+   ]
+  },
+  {
+   "id": "LatinaTVPaysandu.uy",
+   "nom": "Latina TV Paysandú",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROLATINATVPAYSANDUD"
+   ]
+  },
+  {
+   "id": "Canal2SanCarlos.uy",
+   "nom": "Canal 2 San Carlos",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL2SANCARLOSD"
+   ]
+  },
+  {
+   "id": "Canal6Durazno.uy",
+   "nom": "Canal 6 Durazno",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL6DURAZNOD"
+   ]
+  },
+  {
+   "id": "Canal8Artigas.uy",
+   "nom": "Canal 8 Artigas",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL8ARTIGASD"
+   ]
+  },
+  {
+   "id": "CamaraRepresentantes.uy",
+   "nom": "Cámara de Representantes",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCAMARADEREPRESENTANTESD"
+   ]
+  },
+  {
+   "id": "Canal11LasPiedras.uy",
+   "nom": "Canal 11 Las Piedras",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL11LASPIEDRASD"
+   ]
+  },
+  {
+   "id": "Canal2VisionCanaria.uy",
+   "nom": "Canal 2 Visión Canaria",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL2VISIONCANARIAD"
+   ]
+  },
+  {
+   "id": "Canal4JuanLacaze.uy",
+   "nom": "Canal 4 Juan Lacaze",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL4JUANLACAZED"
+   ]
+  },
+  {
+   "id": "Canal8Durazno.uy",
+   "nom": "Canal 8 Durazno",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL8DURAZNOD"
+   ]
+  },
+  {
+   "id": "Canal8Rivera.uy",
+   "nom": "Canal 8 Rivera",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL8RIVERAD"
+   ]
+  },
+  {
+   "id": "FTC.uy",
+   "nom": "FTC",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Florida Televisora Color",
+    "CLAROFLORIDATELEVISORACOLORD"
+   ]
+  },
+  {
+   "id": "MaronasEntertainment.uy",
+   "nom": "Maroñas Entertainment",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROMARONASENTERTAINMENTD"
+   ]
+  },
+  {
+   "id": "PlazacanalTreintayTres.uy",
+   "nom": "Plazacanal 4",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Plazacanal Treinta y Tres",
+    "CLAROPLAZACANALTREINTAYTRESD"
+   ]
+  },
+  {
+   "id": "UruguayPresidencia.uy",
+   "nom": "Uruguay Presidencia",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROURUGUAYPRESIDENCIAD",
+    "PRESIDENCIA URUGUAY"
+   ]
+  },
+  {
+   "id": "ANPITV.uy",
+   "nom": "ANPI TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROANPITVD"
+   ]
+  },
+  {
+   "id": "Canal4Tacuarembo.uy",
+   "nom": "Canal 4 Tacuarembo",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL4TACUAREMBOD"
+   ]
+  },
+  {
+   "id": "PantallaIMPO.uy",
+   "nom": "Pantalla IMPO",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROPANTALLAIMPOD"
+   ]
+  },
+  {
+   "id": "Canal12Melo.uy",
+   "nom": "Canal 12 Melo",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCANAL12MELOD"
+   ]
+  },
+  {
+   "id": "Canal7PuntadelEste.uy",
+   "nom": "Canal 7 Punta del Este",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal8Mercedes.uy",
+   "nom": "Canal 8 Mercedes",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CardinalTV.uy",
+   "nom": "Cardinal TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Cardinal"
+   ]
+  },
+  {
+   "id": "RioUruguayTV.uy",
+   "nom": "Rio Uruguay TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARORIOURUGUAYTVD"
+   ]
+  },
+  {
+   "id": "Canal4Salto.uy",
+   "nom": "Canal 4 Salto",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTVFutbol.uy",
+   "nom": "VTV Futbol",
+   "categorie": "Uruguay › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FIXTV.uy",
+   "nom": "FIX TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UruguayNaturalTV.uy",
+   "nom": "Uruguay Natural TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CamaradeSenadores.uy",
+   "nom": "Camara de Senadores",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROCAMARADESENADORESD"
+   ]
+  },
+  {
+   "id": "CanalM.uy",
+   "nom": "Canal M",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TeleR.uy",
+   "nom": "Tele R",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLAROTELERD",
+    "Latin UY TELE R (D)"
+   ]
+  },
+  {
+   "id": "Canal11.uy",
+   "nom": "Canal 11",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 11 (Punta del Este)"
+   ]
+  },
+  {
+   "id": "DiscoveryHomeAndHealth.uy",
+   "nom": "Discovery Home & Health",
+   "categorie": "Uruguay › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryKids.uy",
+   "nom": "Discovery Kids",
+   "categorie": "Uruguay › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountNetwork.uy",
+   "nom": "Paramount Network",
+   "categorie": "Uruguay › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.uy",
+   "nom": "TCM",
+   "categorie": "Uruguay › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal11Treintraytres.uy",
+   "nom": "Canal 11 Treintra y tres",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 11 Treintra y tres UY"
+   ]
+  },
+  {
+   "id": "Rptv.uy",
+   "nom": "Rptv",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaTele12.uy",
+   "nom": "La Tele 12",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnpiTVSANRamon.uy",
+   "nom": "Anpi TV SAN Ramon",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Anpi TV San Ramon UY"
+   ]
+  },
+  {
+   "id": "Canal10Saeta.uy",
+   "nom": "Canal 10 Saeta",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4Montecarlo.uy",
+   "nom": "Canal 4 Montecarlo",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalDirecttv.uy",
+   "nom": "Canal Directtv",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CharruaTV.uy",
+   "nom": "Charrua TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DirecTV.uy",
+   "nom": "DirecTV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FloridaTelevision.uy",
+   "nom": "Florida Television",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MontecarloCanal4.uy",
+   "nom": "Montecarlo Canal 4",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "H2History.uy",
+   "nom": "H2 History",
+   "categorie": "Uruguay › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rdtv24HS.uy",
+   "nom": "Rdtv 24HS",
+   "categorie": "Uruguay › Info",
+   "bouquet": "general",
+   "alias": [
+    "CLARO RDTV 24HS D"
+   ]
+  },
+  {
+   "id": "Espn2ANDINA.uy",
+   "nom": "Espn 2 -ANDINA",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PY CLARO ESPN2 ANDINA"
+   ]
+  },
+  {
+   "id": "DIRECTVSportsUru.uy",
+   "nom": "DIRECTV Sports - Uru",
+   "categorie": "Uruguay › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIRECTVSportsArg.uy",
+   "nom": "DIRECTV Sports - Arg",
+   "categorie": "Uruguay › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VTVCanal35.uy",
+   "nom": "VTV Canal 35",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tele12.uy",
+   "nom": "Tele 12",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tele 12 UY"
+   ]
+  },
+  {
+   "id": "Floridatelevisioncolor.uy",
+   "nom": "Florida television color",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Florida television color UY"
+   ]
+  },
+  {
+   "id": "Canal8Rocha.uy",
+   "nom": "Canal 8 Rocha",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 8 Rocha UY"
+   ]
+  },
+  {
+   "id": "CanalUCL.uy",
+   "nom": "Canal UCL",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UCL",
+    "UCL UY"
+   ]
+  },
+  {
+   "id": "Canal2Lascano.uy",
+   "nom": "Canal 2 Lascano",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 2 Lascano UY",
+    "CLARO CANAL 2 LASCANO D"
+   ]
+  },
+  {
+   "id": "TelevisionNacional.uy",
+   "nom": "Television Nacional",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Television Nacional Uruguay (P)",
+    "URY TELEVISION NACIONAL URUGUAY P"
+   ]
+  },
+  {
+   "id": "MaronasTV.uy",
+   "nom": "Maroñas TV",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Auftv.uy",
+   "nom": "Auftv",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinecanalSur.uy",
+   "nom": "Cinecanal Sur",
+   "categorie": "Uruguay › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RAIInternationalSpanish.uy",
+   "nom": "RAI International Spanish",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4Chuy.uy",
+   "nom": "Canal 4 Chuy",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARO CANAL 4 CHUY D"
+   ]
+  },
+  {
+   "id": "Canal5NoticiasYDeportesColonia.uy",
+   "nom": "Canal 5 Noticias y Deportes Colonia",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalVivo.uy",
+   "nom": "Canal Vivo",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "URY CANAL VIVO HD"
+   ]
+  },
+  {
+   "id": "ElCanalDeLaRegionNoreste.uy",
+   "nom": "El Canal de la Región Noreste",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "URY EL CANAL DE LA REGION - NORESTE CANELONES"
+   ]
+  },
+  {
+   "id": "IVCNetworks.uy",
+   "nom": "IVC Networks",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "URY IVC NET HD"
+   ]
+  },
+  {
+   "id": "TVLPando.uy",
+   "nom": "TVL Pando",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARO TVL PANDO D"
+   ]
+  },
+  {
+   "id": "VeraPlus.uy",
+   "nom": "Vera+",
+   "categorie": "Uruguay › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UR VERA+ HD (SOLO CLIENTES ANTEL)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3316 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "RS",
+ "nom": "Serbie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Serbie, Wikipédia)"
+ ],
+ "explication": "Chaînes de Serbie : RTS, RTV, Prva, Pink et ses thématiques, Arena Sport. Une ligne est cherchée ici quand le pays de sa liste est la Serbie (« RS| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "pink",
+   "nom": "Pink"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "arena-sport",
+   "nom": "Arena Sport"
+  },
+  {
+   "id": "sport-klub",
+   "nom": "Sport Klub"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "RTS1.rs",
+   "nom": "RTS 1",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTS1"
+   ]
+  },
+  {
+   "id": "RTS2.rs",
+   "nom": "RTS 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTS2"
+   ]
+  },
+  {
+   "id": "RTS3.rs",
+   "nom": "RTS 3",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTS3"
+   ]
+  },
+  {
+   "id": "RTSSvet.rs",
+   "nom": "RTS Svet",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(TO) RTS Sat"
+   ]
+  },
+  {
+   "id": "RTV1.rs",
+   "nom": "RTV 1",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV Vojvodina 1",
+    "RTV 1 VOJVODINA",
+    "RT VOJVODINA 1",
+    "RT VOJVODINA 1 TV"
+   ]
+  },
+  {
+   "id": "RTV2.rs",
+   "nom": "RTV 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV Vojvodina 2",
+    "RT VOJVODINA 2",
+    "RT VOJVODINA 2 TV"
+   ]
+  },
+  {
+   "id": "Prva.rs",
+   "nom": "Prva",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prva TV",
+    "PRVA 1"
+   ]
+  },
+  {
+   "id": "PrvaPlus.rs",
+   "nom": "Prva Plus",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrvaMax.rs",
+   "nom": "Prva Max",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrvaKick.rs",
+   "nom": "Prva Kick",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrvaWorld.rs",
+   "nom": "Prva World",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pink.rs",
+   "nom": "Pink",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Pink",
+    "PINK 1"
+   ]
+  },
+  {
+   "id": "B92.rs",
+   "nom": "B92",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "B92 TV"
+   ]
+  },
+  {
+   "id": "HappyTV.rs",
+   "nom": "Happy TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Happy"
+   ]
+  },
+  {
+   "id": "StudioB.rs",
+   "nom": "Studio B",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "K1.rs",
+   "nom": "K1",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SR K1 VIP RAW",
+    "K1 VIP RAW"
+   ]
+  },
+  {
+   "id": "N1Srbija.rs",
+   "nom": "N1 Srbija",
+   "categorie": "Serbie › Info",
+   "bouquet": "general",
+   "alias": [
+    "N1",
+    "N1 INFO",
+    "N1 INFO SRB",
+    "SR N1 VIP RAW",
+    "N1 VIP RAW",
+    "N1 TV"
+   ]
+  },
+  {
+   "id": "BlicTV.rs",
+   "nom": "Blic TV",
+   "categorie": "Serbie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Blic"
+   ]
+  },
+  {
+   "id": "InformerTV.rs",
+   "nom": "Informer TV",
+   "categorie": "Serbie › Info",
+   "bouquet": "general",
+   "alias": [
+    "TV INFORMER"
+   ]
+  },
+  {
+   "id": "KurirTV.rs",
+   "nom": "Kurir TV",
+   "categorie": "Serbie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Kurir",
+    "KURRIR",
+    "Kurir TV RS"
+   ]
+  },
+  {
+   "id": "EuronewsSrbija.rs",
+   "nom": "Euronews Srbija",
+   "categorie": "Serbie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Euronews RS"
+   ]
+  },
+  {
+   "id": "ArenaSport1.rs",
+   "nom": "Arena Sport 1",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport2.rs",
+   "nom": "Arena Sport 2",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport3.rs",
+   "nom": "Arena Sport 3",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport4.rs",
+   "nom": "Arena Sport 4",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport5.rs",
+   "nom": "Arena Sport 5",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "RTSDrama.rs",
+   "nom": "RTS Drama",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSKolo.rs",
+   "nom": "RTS Kolo",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSMuzika.rs",
+   "nom": "RTS Muzika",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSTrezor.rs",
+   "nom": "RTS Trezor",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSZivot.rs",
+   "nom": "RTS Život",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RTS Zivot"
+   ]
+  },
+  {
+   "id": "PinkAction.rs",
+   "nom": "Pink Action",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkClassic.rs",
+   "nom": "Pink Classic",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkComedy.rs",
+   "nom": "Pink Comedy",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkExtra.rs",
+   "nom": "Pink Extra",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkFashion.rs",
+   "nom": "Pink Fashion",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink",
+   "alias": [
+    "Pink Fashion RS"
+   ]
+  },
+  {
+   "id": "PinkFilm.rs",
+   "nom": "Pink Film",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkHorror.rs",
+   "nom": "Pink Horror",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkKids.rs",
+   "nom": "Pink Kids",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkKuvar.rs",
+   "nom": "Pink Kuvar",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkMovies.rs",
+   "nom": "Pink Movies",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink",
+   "alias": [
+    "FILM PINK MOVIES TV",
+    "PNK MOVIES"
+   ]
+  },
+  {
+   "id": "PinkMusic.rs",
+   "nom": "Pink Music",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkPedia.rs",
+   "nom": "Pink Pedia",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkPlus.rs",
+   "nom": "Pink Plus",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkPremium.rs",
+   "nom": "Pink Premium",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink",
+   "alias": [
+    "Pink Premium RS"
+   ]
+  },
+  {
+   "id": "PinkReality.rs",
+   "nom": "Pink Reality",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkRomance.rs",
+   "nom": "Pink Romance",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkSerije.rs",
+   "nom": "Pink Serije",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkSoap.rs",
+   "nom": "Pink Soap",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkStyle.rs",
+   "nom": "Pink Style",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkSuperKids.rs",
+   "nom": "Pink Super Kids",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkThriller.rs",
+   "nom": "Pink Thriller",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink",
+   "alias": [
+    "Pink Thriller RS"
+   ]
+  },
+  {
+   "id": "PinkWorldCinema.rs",
+   "nom": "Pink World Cinema",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkZabava.rs",
+   "nom": "Pink Zabava",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink"
+  },
+  {
+   "id": "SuperstarTV.rs",
+   "nom": "Superstar TV",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SUPER STAR TV TEST"
+   ]
+  },
+  {
+   "id": "PalmaPlus.rs",
+   "nom": "Palma Plus",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV PALMA PLUS",
+    "Palma Plus TV"
+   ]
+  },
+  {
+   "id": "HramTV.rs",
+   "nom": "Hram TV",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV HRAM",
+    "TB XPAM"
+   ]
+  },
+  {
+   "id": "HBO.rs",
+   "nom": "HBO",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1",
+    "YU HBO 1 HD",
+    "HBO ADRIA"
+   ]
+  },
+  {
+   "id": "HBO2.rs",
+   "nom": "HBO 2",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2",
+    "YU HBO 2 HD"
+   ]
+  },
+  {
+   "id": "HBO3.rs",
+   "nom": "HBO 3",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.rs",
+   "nom": "Cinemax",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1",
+    "FILMSKI CinemaX TV"
+   ]
+  },
+  {
+   "id": "Cinemax2.rs",
+   "nom": "Cinemax 2",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.rs",
+   "nom": "AXN",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.rs",
+   "nom": "AXN Black",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.rs",
+   "nom": "AXN White",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.rs",
+   "nom": "AXN Spin",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.rs",
+   "nom": "AMC",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.rs",
+   "nom": "Epic Drama",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.rs",
+   "nom": "FilmBox",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.rs",
+   "nom": "FilmBox Premium",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.rs",
+   "nom": "FilmBox Extra",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.rs",
+   "nom": "FilmBox Family",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.rs",
+   "nom": "FilmBox Action",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.rs",
+   "nom": "FilmBox Stars",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.rs",
+   "nom": "Viasat History",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.rs",
+   "nom": "Viasat Explore",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.rs",
+   "nom": "Viasat Nature",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.rs",
+   "nom": "National Geographic",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "National Geo",
+    "NGC"
+   ]
+  },
+  {
+   "id": "NatGeoWild.rs",
+   "nom": "Nat Geo Wild",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild",
+    "NATIONAL GEO WILD",
+    "NGC Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.rs",
+   "nom": "Discovery Channel",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.rs",
+   "nom": "Discovery Science",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY SC"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.rs",
+   "nom": "Investigation Discovery",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "INVESTIGATION DISCOVERY ID",
+    "DOCU ID Discovery / Inv tigation Discovery HD (Ex-Yu)"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.rs",
+   "nom": "Animal Planet",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.rs",
+   "nom": "TLC",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DOCU TLC Discovery (Ex-Yu)"
+   ]
+  },
+  {
+   "id": "History.rs",
+   "nom": "History",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.rs",
+   "nom": "History 2",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2",
+    "HISTORY H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.rs",
+   "nom": "BBC Earth",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BBC EARHT"
+   ]
+  },
+  {
+   "id": "TravelChannel.rs",
+   "nom": "Travel Channel",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.rs",
+   "nom": "Food Network",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.rs",
+   "nom": "24Kitchen",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.rs",
+   "nom": "Da Vinci",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.rs",
+   "nom": "Fishing & Hunting",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.rs",
+   "nom": "Auto Motor Sport",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.rs",
+   "nom": "Golf Channel",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.rs",
+   "nom": "Eurosport 1",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport",
+    "EUROSPORT 1 RS"
+   ]
+  },
+  {
+   "id": "Eurosport2.rs",
+   "nom": "Eurosport 2",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT 2 RS"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.rs",
+   "nom": "Cartoon Network",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.rs",
+   "nom": "Cartoonito",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.rs",
+   "nom": "Boomerang",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.rs",
+   "nom": "Nickelodeon",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.rs",
+   "nom": "Nick Jr.",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.rs",
+   "nom": "Nicktoons",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nicktoons Kids HD BA"
+   ]
+  },
+  {
+   "id": "DisneyChannel.rs",
+   "nom": "Disney Channel",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.rs",
+   "nom": "Disney Junior",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.rs",
+   "nom": "Minimax",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.rs",
+   "nom": "JimJam",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.rs",
+   "nom": "Baby TV",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.rs",
+   "nom": "MTV",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.rs",
+   "nom": "Comedy Central",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.rs",
+   "nom": "CBS Reality",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.rs",
+   "nom": "E! Entertainment",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "SandzakTV.rs",
+   "nom": "Sandžak TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sandzak TV"
+   ]
+  },
+  {
+   "id": "KCN1.rs",
+   "nom": "KCN 1",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BA KCN 1",
+    "BH KCN 1 KOPERNIKUS HD"
+   ]
+  },
+  {
+   "id": "KCN2.rs",
+   "nom": "KCN 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KCN 2 MUSIC",
+    "BA KCN 2"
+   ]
+  },
+  {
+   "id": "KCN3.rs",
+   "nom": "KCN 3",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BH KCN 3 SVET PLUS HD"
+   ]
+  },
+  {
+   "id": "NovaS.rs",
+   "nom": "Nova S",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MlavaTV.rs",
+   "nom": "Mlava TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNoviPazar.rs",
+   "nom": "TV Novi Pazar",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Novi Pazar",
+    "Novi Pazar TV"
+   ]
+  },
+  {
+   "id": "GrandTV.rs",
+   "nom": "Grand TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Grand"
+   ]
+  },
+  {
+   "id": "Grand2.rs",
+   "nom": "Grand 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Grand 2 TV"
+   ]
+  },
+  {
+   "id": "TVIstok.rs",
+   "nom": "TV Istok",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Istok TV"
+   ]
+  },
+  {
+   "id": "DugaTV.rs",
+   "nom": "Duga TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AgroTV.rs",
+   "nom": "Agro TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Agro",
+    "Agro TV RS"
+   ]
+  },
+  {
+   "id": "Tanjug.rs",
+   "nom": "Tanjug",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tanjug TV",
+    "TV Tanjug"
+   ]
+  },
+  {
+   "id": "InsajderTV.rs",
+   "nom": "Insajder TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Insajder"
+   ]
+  },
+  {
+   "id": "Cinemania.rs",
+   "nom": "Cinemania",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTSPoletarac.rs",
+   "nom": "RTS Poletarac",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrvaFiles.rs",
+   "nom": "Prva Files",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Prva Files RS",
+    "PRVA FILES TEST"
+   ]
+  },
+  {
+   "id": "NovaM.rs",
+   "nom": "Nova M",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YU NOVA M HD"
+   ]
+  },
+  {
+   "id": "SOSKanal.rs",
+   "nom": "SOS Kanal",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SOS",
+    "SOS SRB"
+   ]
+  },
+  {
+   "id": "ArenaSport6.rs",
+   "nom": "Arena Sport 6",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 6 RS"
+   ]
+  },
+  {
+   "id": "ArenaSport7.rs",
+   "nom": "Arena Sport 7",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 7 RS"
+   ]
+  },
+  {
+   "id": "ArenaSport8.rs",
+   "nom": "Arena Sport 8",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 8 RS"
+   ]
+  },
+  {
+   "id": "ArenaSport9.rs",
+   "nom": "Arena Sport 9",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSport10.rs",
+   "nom": "Arena Sport 10",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "SportKlub1.rs",
+   "nom": "Sport Klub 1",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "SportKlub 1",
+    "SK 1",
+    "SPORT KLUB 1 RS"
+   ]
+  },
+  {
+   "id": "SportKlub2.rs",
+   "nom": "Sport Klub 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "SportKlub 2",
+    "SK 2",
+    "SPORT KLUB 2 RS"
+   ]
+  },
+  {
+   "id": "SportKlub3.rs",
+   "nom": "Sport Klub 3",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "SportKlub 3",
+    "SK 3",
+    "SPORT KLUB 3 RS"
+   ]
+  },
+  {
+   "id": "SportKlub4.rs",
+   "nom": "Sport Klub 4",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "SportKlub 4"
+   ]
+  },
+  {
+   "id": "SportKlub5.rs",
+   "nom": "Sport Klub 5",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "SportKlub 5"
+   ]
+  },
+  {
+   "id": "SportKlub6.rs",
+   "nom": "Sport Klub 6",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "sport-klub",
+   "alias": [
+    "SportKlub 6"
+   ]
+  },
+  {
+   "id": "BelleAmie.rs",
+   "nom": "Belle Amie",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV BELLE AMIE",
+    "BELLE AMI"
+   ]
+  },
+  {
+   "id": "Elitalive4.rs",
+   "nom": "Elita live 4",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ELITA 4 LIVE",
+    "ELITA10 LIVE 4"
+   ]
+  },
+  {
+   "id": "Elitalive3.rs",
+   "nom": "Elita live 3",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ELITA 3 LIVE",
+    "ELITA10 LIVE 3"
+   ]
+  },
+  {
+   "id": "Elitalive2.rs",
+   "nom": "Elita live 2",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ELITA 2 LIVE",
+    "ELITA10 LIVE 2"
+   ]
+  },
+  {
+   "id": "Elitalive1.rs",
+   "nom": "Elita live 1",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ELITA 1 LIVE",
+    "ELITA10 LIVE 1"
+   ]
+  },
+  {
+   "id": "NarodnaTV.rs",
+   "nom": "Narodna TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pikaboo.rs",
+   "nom": "Pikaboo",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YU PIKABOO"
+   ]
+  },
+  {
+   "id": "UNATV.rs",
+   "nom": "UNA TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Una"
+   ]
+  },
+  {
+   "id": "ToxicFolk.rs",
+   "nom": "Toxic Folk",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "X Toxic Folk"
+   ]
+  },
+  {
+   "id": "SUPERSTAR2.rs",
+   "nom": "SUPERSTAR 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SUPER STAR 2 TV",
+    "Superstar TV 2"
+   ]
+  },
+  {
+   "id": "SciFi.rs",
+   "nom": "Sci Fi",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Syfy",
+    "SR SCI FI VIP RAW",
+    "SCI FI VIP RAW",
+    "SCIFI SRPSKA",
+    "FILMSKI SciFi Max"
+   ]
+  },
+  {
+   "id": "RTVCityUb.rs",
+   "nom": "RTV City Ub",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PinkHits.rs",
+   "nom": "Pink Hits",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "TVMrezaMost.rs",
+   "nom": "TV Mreza Most",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MREZA MOST"
+   ]
+  },
+  {
+   "id": "IDJKids.rs",
+   "nom": "IDJKids",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HypeTV.rs",
+   "nom": "Hype TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Hype",
+    "MUSIC HYPE",
+    "HYPE 1"
+   ]
+  },
+  {
+   "id": "EuronewsSerbia.rs",
+   "nom": "Euronews Serbia",
+   "categorie": "Serbie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalkanTripTV.rs",
+   "nom": "Balkan Trip TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BALKAN TRIP"
+   ]
+  },
+  {
+   "id": "ZvezdaTV.rs",
+   "nom": "Zvezda TV",
+   "categorie": "Serbie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKraljevo.rs",
+   "nom": "TV Kraljevo",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV Kraljevo"
+   ]
+  },
+  {
+   "id": "ToxicTV.rs",
+   "nom": "Toxic TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "X TOXIC TV",
+    "BH TOXIC HD",
+    "MUSIC TOXIC",
+    "Toxic HD BA"
+   ]
+  },
+  {
+   "id": "SOSKanalPlus.rs",
+   "nom": "SOS Kanal Plus",
+   "categorie": "Serbie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVNoviPazar.rs",
+   "nom": "RTV Novi Pazar",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vesti.rs",
+   "nom": "Vesti",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedTV.rs",
+   "nom": "Red TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RED TV RS",
+    "RED TV (PINK 2)"
+   ]
+  },
+  {
+   "id": "CityPlay.rs",
+   "nom": "CityPlay",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BravoMusic.rs",
+   "nom": "Bravo Music",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaFight.rs",
+   "nom": "Arena Fight",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "Arena Fight RS"
+   ]
+  },
+  {
+   "id": "PinkSciFiFantasy.rs",
+   "nom": "Pink Sci-Fi & Fantasy",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink",
+   "alias": [
+    "Pink Sci-Fi",
+    "MO PINK SCFI&FANTASY",
+    "CG PINK SCFI&FANTASY RAW",
+    "PINK SCFI&FANTASY MNG"
+   ]
+  },
+  {
+   "id": "PinknRoll.rs",
+   "nom": "Pink n Roll",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink",
+   "alias": [
+    "PINK ROLL"
+   ]
+  },
+  {
+   "id": "PinkCrimeMystery.rs",
+   "nom": "Pink Crime & Mystery",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "pink",
+   "alias": [
+    "PINK CRIME & MYSETRY",
+    "Pink Crime & Mistery",
+    "PINK CRIME &amp; MYSTERY",
+    "PINK CRIME"
+   ]
+  },
+  {
+   "id": "IDJTV.rs",
+   "nom": "IDJTV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaEsport.rs",
+   "nom": "Arena Esport",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "Arena eSport SR"
+   ]
+  },
+  {
+   "id": "DexyTV.rs",
+   "nom": "Dexy TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioLolaTV.rs",
+   "nom": "Radio Lola TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RADIO LOLA",
+    "TV Radio Lola HD RS"
+   ]
+  },
+  {
+   "id": "TVKladovo.rs",
+   "nom": "TV Kladovo",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPirot.rs",
+   "nom": "TV Pirot",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MojaTV.rs",
+   "nom": "Moja TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaSeries.rs",
+   "nom": "Nova Series",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroCinema4.rs",
+   "nom": "Euro Cinema 4",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroCinema3.rs",
+   "nom": "Euro Cinema 3",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroCinema2.rs",
+   "nom": "Euro Cinema 2",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroCinema1.rs",
+   "nom": "Euro Cinema 1",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaSport1x2.rs",
+   "nom": "Arena Sport 1x2",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "PrvaLife.rs",
+   "nom": "Prva Life",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PRVA LIFE TV"
+   ]
+  },
+  {
+   "id": "TVKrusevac.rs",
+   "nom": "TV Krusevac",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV Krusevac"
+   ]
+  },
+  {
+   "id": "NovaSport.rs",
+   "nom": "Nova Sport",
+   "categorie": "Serbie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "NOVA SPORT SR"
+   ]
+  },
+  {
+   "id": "PinkFolk1.rs",
+   "nom": "Pink Folk 1",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "HappyReality1.rs",
+   "nom": "Happy Reality 1",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HAPPY REALITU 1"
+   ]
+  },
+  {
+   "id": "SuperSatTV.rs",
+   "nom": "Super Sat TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Super SAT"
+   ]
+  },
+  {
+   "id": "SUPERSTAR3.rs",
+   "nom": "SUPERSTAR 3",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Superstar TV 3"
+   ]
+  },
+  {
+   "id": "RTSKlasika.rs",
+   "nom": "RTS Klasika",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarLife.rs",
+   "nom": "Star Life",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Fox Life"
+   ],
+   "alias": [
+    "YU FOX LIFE"
+   ]
+  },
+  {
+   "id": "CineStarTV1.rs",
+   "nom": "CineStar TV 1",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR 1 FHD"
+   ]
+  },
+  {
+   "id": "TVMelos.rs",
+   "nom": "TV Melos",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Melos",
+    "RTV Melos"
+   ]
+  },
+  {
+   "id": "MojHappyzivot.rs",
+   "nom": "Moj Happy zivot",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HAPPY ZIVOT",
+    "Happy Zivot TV"
+   ]
+  },
+  {
+   "id": "InstaTV.rs",
+   "nom": "Insta TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INSTA"
+   ]
+  },
+  {
+   "id": "TVKragujevac.rs",
+   "nom": "TV Kragujevac",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Kraguljevac"
+   ]
+  },
+  {
+   "id": "RTVSumadija.rs",
+   "nom": "RTV Sumadija",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV SUMADIJA TV"
+   ]
+  },
+  {
+   "id": "RTSNauka.rs",
+   "nom": "RTS Nauka",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTS NAUKA TV"
+   ]
+  },
+  {
+   "id": "CineStarTV2.rs",
+   "nom": "CineStar TV 2",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ekovizija.rs",
+   "nom": "Eko vizija",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ECO VIZIJA"
+   ]
+  },
+  {
+   "id": "TVVranje.rs",
+   "nom": "TV Vranje",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLavPlus.rs",
+   "nom": "TV Lav Plus",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMost.rs",
+   "nom": "TV Most",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZelenaTVzdravlje.rs",
+   "nom": "Zelena TV zdravlje",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Koreni.rs",
+   "nom": "Koreni",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Koreni TV"
+   ]
+  },
+  {
+   "id": "TVRas.rs",
+   "nom": "TV Ras",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVJefimija.rs",
+   "nom": "TV Jefimija",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JEFIMIJA TV"
+   ]
+  },
+  {
+   "id": "DunavTV.rs",
+   "nom": "Dunav TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Dunav"
+   ]
+  },
+  {
+   "id": "SATTV.rs",
+   "nom": "SAT TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalkanTV.rs",
+   "nom": "Balkan TV",
+   "categorie": "Serbie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaSportAdrenalin.rs",
+   "nom": "Arena Sport Adrenalin",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "ArenaSportTenis.rs",
+   "nom": "Arena Sport Tenis",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA TENIS",
+    "ARENA TENNIS"
+   ]
+  },
+  {
+   "id": "ArenaSport5Premium.rs",
+   "nom": "Arena Sport 5 Premium",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT PREMIUM 5",
+    "ARENA 5 PREMIUM FHD SR",
+    "ARENA PREMIUM 5",
+    "ME ARENA PREMIUM 5 FHD",
+    "CG ARENA PREMIUM 5 RAW",
+    "ARENA PREMIUM 5 MNG",
+    "MO ARENA PREMIUM 5"
+   ]
+  },
+  {
+   "id": "ArenaSport4Premium.rs",
+   "nom": "Arena Sport 4 Premium",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT PREMIUM 4",
+    "ARENA 4 PREMIUM FHD SR",
+    "ARENA PREMIUM 4",
+    "ME ARENA PREMIUM 4 FHD",
+    "CG ARENA PREMIUM 4 RAW",
+    "ARENA PREMIUM 4 MNG",
+    "MO ARENA PREMIUM 4"
+   ]
+  },
+  {
+   "id": "ArenaSport3Premium.rs",
+   "nom": "Arena Sport 3 Premium",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT PREMIUM 3",
+    "ARENA PREMIUM 3",
+    "ARENA SPORT 3 PREMIUM RS",
+    "ARENA 3 PREMIUM FHD SR"
+   ]
+  },
+  {
+   "id": "ArenaSport2Premium.rs",
+   "nom": "Arena Sport 2 Premium",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 2 PREMIUM RS",
+    "ARENA 2 PREMIUM FHD SR"
+   ]
+  },
+  {
+   "id": "ArenaSport1Premium.rs",
+   "nom": "Arena Sport 1 Premium",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 1 PREMIUM RS",
+    "ARENA 1 PREMIUM FHD SR",
+    "ARENA SPORT PREMIUM 1 (SR) rec"
+   ]
+  },
+  {
+   "id": "ToxicRap.rs",
+   "nom": "Toxic Rap",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "X Toxic RAP"
+   ]
+  },
+  {
+   "id": "CineStarTVPremiere1.rs",
+   "nom": "CineStar TV Premiere 1",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPartizan.rs",
+   "nom": "TV Partizan",
+   "categorie": "Serbie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "PARTIZAN TV",
+    "Partizan",
+    "TV PARTIZAN HD SRB"
+   ]
+  },
+  {
+   "id": "TVLeskovac.rs",
+   "nom": "TV Leskovac",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SremskaTV.rs",
+   "nom": "Sremska TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TDIRadioTV.rs",
+   "nom": "TDI Radio TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TDI RADIO"
+   ]
+  },
+  {
+   "id": "RadioKarolinaTV.rs",
+   "nom": "Radio Karolina TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RADIO KAROLINA"
+   ]
+  },
+  {
+   "id": "Hype2.rs",
+   "nom": "Hype 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV HYPE 2",
+    "HYPE TV 2"
+   ]
+  },
+  {
+   "id": "TVDugaPlus.rs",
+   "nom": "TV Duga+",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV DUGA PLUS"
+   ]
+  },
+  {
+   "id": "TVDR.rs",
+   "nom": "TV DR",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVK23.rs",
+   "nom": "TV K23",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTrstenik.rs",
+   "nom": "TV Trstenik",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPozega.rs",
+   "nom": "TV Pozega",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeslaTV.rs",
+   "nom": "Tesla TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV TESLA"
+   ]
+  },
+  {
+   "id": "Kazbuka.rs",
+   "nom": "Kazbuka",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TimelessDiziChannel.rs",
+   "nom": "Timeless Dizi Channel",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HappyReality2.rs",
+   "nom": "Happy Reality 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HAPPY REALLITY 2"
+   ]
+  },
+  {
+   "id": "CineStarTVComedy.rs",
+   "nom": "CineStar TV Comedy",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR COMEDY",
+    "FILM CINESTAR COMEDY TV"
+   ]
+  },
+  {
+   "id": "TVCaribrod.rs",
+   "nom": "TV Caribrod",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV Caribrod RS"
+   ]
+  },
+  {
+   "id": "PesterTV.rs",
+   "nom": "Pester TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TVBor.rs",
+   "nom": "TV Bor",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV BOR"
+   ]
+  },
+  {
+   "id": "FrontTV.rs",
+   "nom": "Front TV",
+   "categorie": "Serbie › Info",
+   "bouquet": "general",
+   "alias": [
+    "TV FRONT"
+   ]
+  },
+  {
+   "id": "MTVHits.rs",
+   "nom": "MTV Hits",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.rs",
+   "nom": "MTV Dance",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.rs",
+   "nom": "VH1",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.rs",
+   "nom": "VH1 Classic",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.rs",
+   "nom": "Crime + Investigation",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation",
+    "Crime & Investigation Network",
+    "DOCU Crime Inv tigation (Ex-Yu)"
+   ]
+  },
+  {
+   "id": "DiscoveryWorld.rs",
+   "nom": "Discovery World",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTX.rs",
+   "nom": "DTX",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery DTX",
+    "Discovery Xtra",
+    "DOCU DTX Discovery Turbo Extra (Ex-Yu)"
+   ]
+  },
+  {
+   "id": "DiscoveryShowcase.rs",
+   "nom": "Discovery Showcase",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.rs",
+   "nom": "HGTV",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DOKU HGTV FINE LIVING TVHD"
+   ]
+  },
+  {
+   "id": "AlJazeera.rs",
+   "nom": "Al Jazeera",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightNetwork.rs",
+   "nom": "Fight Network",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBoxPlus.rs",
+   "nom": "FilmBox Plus",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travelxp.rs",
+   "nom": "Travelxp",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000.rs",
+   "nom": "TV 1000",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannel.rs",
+   "nom": "Star Channel",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX",
+    "FOX Channel"
+   ],
+   "alias": [
+    "Star",
+    "STAR VIP RAW",
+    "MO STAR",
+    "CG STAR RAW",
+    "STAR MNG"
+   ]
+  },
+  {
+   "id": "StarCrime.rs",
+   "nom": "Star Crime",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Crime"
+   ],
+   "alias": [
+    "YU FOX CRIME"
+   ]
+  },
+  {
+   "id": "StarMovies.rs",
+   "nom": "Star Movies",
+   "categorie": "Serbie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Movies"
+   ],
+   "alias": [
+    "YU FOX MOVIES",
+    "FILMSKI Fox Movi"
+   ]
+  },
+  {
+   "id": "Balkanika.rs",
+   "nom": "Balkanika",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Diva.rs",
+   "nom": "Diva",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FILMSKI Film Diva Srbija"
+   ]
+  },
+  {
+   "id": "DrFit.rs",
+   "nom": "Dr. Fit",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESP1.rs",
+   "nom": "ESP 1",
+   "categorie": "Serbie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESP2.rs",
+   "nom": "ESP 2",
+   "categorie": "Serbie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmKlubExtra.rs",
+   "nom": "Film Klub Extra",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FineLiving.rs",
+   "nom": "Fine Living",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HappyTVParovi.rs",
+   "nom": "Happy TV Parovi",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HAPPY TV PAROVI LIVE",
+    "PAROVI LIVE",
+    "HAPPY PAROVI 1",
+    "Happy ) Parovi Uzivo 24h Kanal 1",
+    "PAROVI 24",
+    "PAROVILIVEL1"
+   ]
+  },
+  {
+   "id": "K1TV.rs",
+   "nom": "K1 TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KafanskaTV.rs",
+   "nom": "Kafanska TV",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KAFANSKA"
+   ]
+  },
+  {
+   "id": "MasaiMedved.rs",
+   "nom": "Maša i Medved",
+   "categorie": "Serbie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "MASA I MEDVJED"
+   ]
+  },
+  {
+   "id": "MTVAdria.rs",
+   "nom": "MTV Adria",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pink2.rs",
+   "nom": "Pink 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "Pink3Info.rs",
+   "nom": "Pink 3 Info",
+   "categorie": "Serbie › Info",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkBravo.rs",
+   "nom": "Pink Bravo",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkFolk.rs",
+   "nom": "Pink Folk",
+   "categorie": "Serbie › Musique",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PlanetEarth.rs",
+   "nom": "Planet Earth",
+   "categorie": "Serbie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetaTV.rs",
+   "nom": "Planeta TV",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomaTV.rs",
+   "nom": "Roma TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLWorld.rs",
+   "nom": "RTL World",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportKlubFight.rs",
+   "nom": "Sport Klub Fight",
+   "categorie": "Serbie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "SportKlubGolf.rs",
+   "nom": "Sport Klub Golf",
+   "categorie": "Serbie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "WomanTV.rs",
+   "nom": "Woman TV",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "WOMAN",
+    "SL WOMAN",
+    "SLO WOMAN"
+   ]
+  },
+  {
+   "id": "AuroraTV.rs",
+   "nom": "Aurora TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElitaUzivo1.rs",
+   "nom": "Elita Uživo 1",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElitaUzivo2.rs",
+   "nom": "Elita Uživo 2",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElitaUzivo3.rs",
+   "nom": "Elita Uživo 3",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElitaUzivo4.rs",
+   "nom": "Elita Uživo 4",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrandNarodnaTV.rs",
+   "nom": "Grand Narodna TV",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HappyDrustvo.rs",
+   "nom": "Happy Društvo",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MOJ HAPPY DRUSTVO"
+   ]
+  },
+  {
+   "id": "HappyZemlja.rs",
+   "nom": "Happy Zemlja",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MOJ HAPPY ZEMLJA"
+   ]
+  },
+  {
+   "id": "Kanal6.rs",
+   "nom": "Kanal 6",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KuvoTV.rs",
+   "nom": "Kuvo TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsmaxBalkans.rs",
+   "nom": "Newsmax Balkans",
+   "categorie": "Serbie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NisTV.rs",
+   "nom": "Niš TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTBalkan.rs",
+   "nom": "RT Balkan",
+   "categorie": "Serbie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVOK.rs",
+   "nom": "RTV OK",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SlobodnaTV.rs",
+   "nom": "Slobodna TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TDCDiziTV.rs",
+   "nom": "TDC Dizi TV",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TDITV.rs",
+   "nom": "TDI TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergAdria.rs",
+   "nom": "Bloomberg Adria",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrandNostalgija.rs",
+   "nom": "Grand Nostalgija",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mojastrolog.rs",
+   "nom": "Moj astrolog",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MUZZIK.rs",
+   "nom": "MUZZIK",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MUZZIK TV"
+   ]
+  },
+  {
+   "id": "MuzzikFlashBack.rs",
+   "nom": "Muzzik FlashBack",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MuzzikMoba.rs",
+   "nom": "Muzzik Moba",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MuzzikPopStar.rs",
+   "nom": "Muzzik PopStar",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MuzzikRockAndRoll.rs",
+   "nom": "Muzzik Rock&Roll",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MG R&R"
+   ]
+  },
+  {
+   "id": "MuzzikSense.rs",
+   "nom": "Muzzik Sense",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaMax.rs",
+   "nom": "Nova Max",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UltrapulsTV.rs",
+   "nom": "Ultra puls TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVBap.rs",
+   "nom": "RTV Bap",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SandzackaTvMreza.rs",
+   "nom": "Sandzacka Tv Mreza",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TurizamTV.rs",
+   "nom": "Turizam TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Uzice.rs",
+   "nom": "TV 5 Uzice",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCentar.rs",
+   "nom": "TV Centar",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDiskos.rs",
+   "nom": "TV Diskos",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVHomolje.rs",
+   "nom": "TV Homolje",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVInfo24plus.rs",
+   "nom": "TV Info 24 plus",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKikinda.rs",
+   "nom": "TV Kikinda",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMag.rs",
+   "nom": "TV Mag",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vavoom.rs",
+   "nom": "Vavoom",
+   "categorie": "Serbie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Arena1x2.rs",
+   "nom": "Arena 1x2",
+   "categorie": "Serbie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "DoxTV.rs",
+   "nom": "Dox TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DOX"
+   ]
+  },
+  {
+   "id": "Grand1.rs",
+   "nom": "Grand 1",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KCNIstok.rs",
+   "nom": "KCN Istok",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KCNZapad.rs",
+   "nom": "KCN Zapad",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifeHoliday.rs",
+   "nom": "Life Holiday",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HappyMuzika.rs",
+   "nom": "Happy Muzika",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MOJ HAPPY MUZIKA"
+   ]
+  },
+  {
+   "id": "NovosadskaTV.rs",
+   "nom": "Novosadska TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOVOSADSKA",
+    "SR NOVOSADSKA TV VIP RAW"
+   ]
+  },
+  {
+   "id": "TVPiKanal.rs",
+   "nom": "TV Pi Kanal",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PI Kanal"
+   ]
+  },
+  {
+   "id": "PinkElita1.rs",
+   "nom": "Pink Elita 1",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkElita2.rs",
+   "nom": "Pink Elita 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkElita3.rs",
+   "nom": "Pink Elita 3",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkElita4.rs",
+   "nom": "Pink Elita 4",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "RTV101.rs",
+   "nom": "RTV 101",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVPancevo.rs",
+   "nom": "RTV Pančevo",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVRoma.rs",
+   "nom": "RTV Roma",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV ROMA TV"
+   ]
+  },
+  {
+   "id": "TopTVSrbija.rs",
+   "nom": "Top TV Srbija",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Top TV"
+   ]
+  },
+  {
+   "id": "TurizamPlus.rs",
+   "nom": "Turizam Plus",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TURIZAM PLUS TV",
+    "TURIZAM + TV"
+   ]
+  },
+  {
+   "id": "TVDankoSPlus.rs",
+   "nom": "TV Danko S Plus",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSumadija.rs",
+   "nom": "TV Šumadija",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZonaPlus.rs",
+   "nom": "Zona Plus",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Zona Plus TV"
+   ]
+  },
+  {
+   "id": "NTV.rs",
+   "nom": "NTV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTV.rs",
+   "nom": "B TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTVPremiere2.rs",
+   "nom": "CineStar TV Premiere 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTV.rs",
+   "nom": "VTV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Z1TV.rs",
+   "nom": "Z1 TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVMLAVA.rs",
+   "nom": "RTV MLAVA",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV MLAVA TV HD"
+   ]
+  },
+  {
+   "id": "RTRS.rs",
+   "nom": "RTRS",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YU RTRS"
+   ]
+  },
+  {
+   "id": "EXTRATV.rs",
+   "nom": "EXTRA TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALFATV.rs",
+   "nom": "ALFA TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOVA.rs",
+   "nom": "NOVA",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV NOVA",
+    "Nova Rs"
+   ]
+  },
+  {
+   "id": "RTVHN.rs",
+   "nom": "RTV HN",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GRADSKATV.rs",
+   "nom": "GRADSKA TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOVACINEMA.rs",
+   "nom": "NOVA CINEMA",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "B1TV.rs",
+   "nom": "B1 TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NtvJata.rs",
+   "nom": "Ntv Jata",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTV.rs",
+   "nom": "KTV",
+   "categorie": "Serbie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShraddhaTV.rs",
+   "nom": "Shraddha TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinestarTV.rs",
+   "nom": "Cinestar TV",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMSKI Cin tar TV (SR)"
+   ]
+  },
+  {
+   "id": "K1Televizija.rs",
+   "nom": "K1 Televizija",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGora7.rs",
+   "nom": "TV Gora 7",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGora6.rs",
+   "nom": "TV Gora 6",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HappyParoviTV2.rs",
+   "nom": "Happy Parovi TV 2",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVPalmaPlusJagodina.rs",
+   "nom": "TV Palma Plus Jagodina",
+   "categorie": "Serbie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MAGTV.rs",
+   "nom": "MAG TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BravoKidsTV.rs",
+   "nom": "Bravo Kids TV",
+   "categorie": "Serbie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "4STelevizija.rs",
+   "nom": "4S Televizija",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalkanNoviSadTV.rs",
+   "nom": "Balkan Novi Sad TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BeeTV.rs",
+   "nom": "Bee TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Bee TV (Pcelarstvo)"
+   ]
+  },
+  {
+   "id": "KTVZrenjanin.rs",
+   "nom": "KTV Zrenjanin",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVNis.rs",
+   "nom": "NTV Nis",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVBujanovac.rs",
+   "nom": "RTV Bujanovac",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVMirLeposavic.rs",
+   "nom": "RTV Mir Leposavic",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SATTVPozarevac.rs",
+   "nom": "SAT TV Požarevac",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkayTV.rs",
+   "nom": "Skay TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMostnetProkuplje.rs",
+   "nom": "TV Mostnet Prokuplje",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSkymusicSE.rs",
+   "nom": "TV Skymusic SE",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUpperaBalkan.rs",
+   "nom": "TV Uppera Balkan",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VlasotinceTV.rs",
+   "nom": "Vlasotince TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLkovac.rs",
+   "nom": "TV L kovac",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NiskaTelevizija.rs",
+   "nom": "Niska Televizija",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PancevoTV.rs",
+   "nom": "Pancevo TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVInsajder.rs",
+   "nom": "RTV Insajder",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUNA.rs",
+   "nom": "TV UNA",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVYUECO.rs",
+   "nom": "RTV YU ECO",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV24Info.rs",
+   "nom": "TV 24 Info",
+   "categorie": "Serbie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Family.rs",
+   "nom": "Family",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVZona.rs",
+   "nom": "TV Zona",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HypeCinema.rs",
+   "nom": "Hype Cinema",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ONATV.rs",
+   "nom": "ONA TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomaTVCinestar.rs",
+   "nom": "Roma TV Cinestar",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomaTVHitmusic.rs",
+   "nom": "Roma TV Hitmusic",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MojaTVSport.rs",
+   "nom": "Moja TV Sport",
+   "categorie": "Serbie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "YUTNTKids.rs",
+   "nom": "YU TNT Kids",
+   "categorie": "Serbie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "YUMiniTV.rs",
+   "nom": "YU Mini TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YUOKanal.rs",
+   "nom": "YU O Kanal",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVAdria.rs",
+   "nom": "TV Adria",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiziTV.rs",
+   "nom": "Dizi TV",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "YUTVHram.rs",
+   "nom": "YU TV Hram",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarActionAndThriller.rs",
+   "nom": "CineStar Action & Thriller",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "IdjtTV.rs",
+   "nom": "Idjt TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportKlubSpecial.rs",
+   "nom": "Sport Klub Special",
+   "categorie": "Serbie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "RTVAS.rs",
+   "nom": "RTV AS",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBAP.rs",
+   "nom": "TV BAP",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PremierLeagueTV.rs",
+   "nom": "Premier League TV",
+   "categorie": "Serbie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportKlubEsports.rs",
+   "nom": "Sport Klub Esports",
+   "categorie": "Serbie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "SportKlubEsport.rs",
+   "nom": "Sport Klub Esport",
+   "categorie": "Serbie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "RTVPalma.rs",
+   "nom": "RTV Palma",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VlasotineTV.rs",
+   "nom": "Vlasotine TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pink3.rs",
+   "nom": "Pink 3",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "pink"
+  },
+  {
+   "id": "Pink3Vesti.rs",
+   "nom": "Pink 3 Vesti",
+   "categorie": "Serbie › Info",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkMusic1.rs",
+   "nom": "Pink Music 1",
+   "categorie": "Serbie › Musique",
+   "bouquet": "pink"
+  },
+  {
+   "id": "GemLazarevac.rs",
+   "nom": "Gem Lazarevac",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GEM LAZAREVAC RS"
+   ]
+  },
+  {
+   "id": "KafanskoVece.rs",
+   "nom": "Kafansko Vece",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KAFANSKO VECE RS"
+   ]
+  },
+  {
+   "id": "KarolinaTV.rs",
+   "nom": "Karolina TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KAROLINA TV RS",
+    "KAROLINA"
+   ]
+  },
+  {
+   "id": "KCNJagodina.rs",
+   "nom": "KCN Jagodina",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KCN JAGODINA RS"
+   ]
+  },
+  {
+   "id": "KosovoiMetohijaTV2.rs",
+   "nom": "Kosovo i Metohija TV 2",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KOSOVO I METOHIJA TV 2 RS"
+   ]
+  },
+  {
+   "id": "MuzzikJeka.rs",
+   "nom": "Muzzik Jeka",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "JEKA"
+   ]
+  },
+  {
+   "id": "MuzzikRiviera.rs",
+   "nom": "Muzzik Riviera",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MuzzikWorldWide.rs",
+   "nom": "Muzzik World Wide",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MuzzikZZ.rs",
+   "nom": "Muzzik ZZ",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeslaVisionTV.rs",
+   "nom": "Tesla Vision TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PinkVesti.rs",
+   "nom": "Pink Vesti",
+   "categorie": "Serbie › Info",
+   "bouquet": "pink"
+  },
+  {
+   "id": "O2TV.rs",
+   "nom": "O2 TV",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "02 TV",
+    "YU O2"
+   ]
+  },
+  {
+   "id": "HiFiMusic.rs",
+   "nom": "Hi Fi Music",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HiFiEtno.rs",
+   "nom": "Hi Fi Etno",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HypeMuzika.rs",
+   "nom": "Hype Muzika",
+   "categorie": "Serbie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Hype Musika"
+   ]
+  },
+  {
+   "id": "Sinevizija724.rs",
+   "nom": "Sinevizija 7/24",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinevizijaDva724.rs",
+   "nom": "Sinevizija Dva 7/24",
+   "categorie": "Serbie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SINEVIZIJA ДВА 7/24"
+   ]
+  },
+  {
+   "id": "TV7.rs",
+   "nom": "TV 7",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVA.rs",
+   "nom": "TV A",
+   "categorie": "Serbie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MN TV A"
+   ]
+  },
+  {
+   "id": "QuranTV.rs",
+   "nom": "Quran TV",
+   "categorie": "Serbie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaKids2.rs",
+   "nom": "Nova Kids 2",
+   "categorie": "Serbie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nova Kids 2 HD RS"
+   ]
+  },
+  {
+   "id": "NovaKids.rs",
+   "nom": "Nova Kids",
+   "categorie": "Serbie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nova Kids HD RS"
+   ]
+  }
+ ],
+ "editions": []
+}

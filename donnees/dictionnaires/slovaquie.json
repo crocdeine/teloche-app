@@ -1,0 +1,376 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "SK",
+ "nom": "Slovaquie",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Slovaquie, Wikipédia)"
+ ],
+ "explication": "Chaînes slovaques. Une ligne est cherchée ici quand sa liste porte « SK » ou « SVK ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Jednotka.sk",
+   "nom": "Jednotka",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STV1",
+    "STV 1"
+   ]
+  },
+  {
+   "id": "Dvojka.sk",
+   "nom": "Dvojka",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STV2",
+    "STV 2"
+   ]
+  },
+  {
+   "id": "Markiza.sk",
+   "nom": "Markíza",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Markiza",
+    "Markiza"
+   ]
+  },
+  {
+   "id": "Doma.sk",
+   "nom": "Doma",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Doma"
+   ]
+  },
+  {
+   "id": "Dajto.sk",
+   "nom": "Dajto",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarkizaKrimi.sk",
+   "nom": "Markíza Krimi",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Markiza Krimi"
+   ]
+  },
+  {
+   "id": "JOJ.sk",
+   "nom": "JOJ",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV JOJ"
+   ]
+  },
+  {
+   "id": "JOJPlus.sk",
+   "nom": "JOJ Plus",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV JOJ Plus",
+    "SK- PLUS",
+    "SK- PLUS TV"
+   ]
+  },
+  {
+   "id": "JOJFamily.sk",
+   "nom": "JOJ Family",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV JOJ Family"
+   ]
+  },
+  {
+   "id": "WAU.sk",
+   "nom": "WAU",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JOJ WAU",
+    "TV JOJ WAU",
+    "Wau TV",
+    "SK- WAU PLUS"
+   ]
+  },
+  {
+   "id": "Jojko.sk",
+   "nom": "Jojko",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Senzi.sk",
+   "nom": "Senzi",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLux.sk",
+   "nom": "TV Lux",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Lux Live"
+   ]
+  },
+  {
+   "id": "TVRomana.sk",
+   "nom": "TV Romana",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CSRTV.sk",
+   "nom": "CSRTV",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VIOTV.sk",
+   "nom": "VIO TV",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleviziaMocenok.sk",
+   "nom": "Televizia Mocenok",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegioTV.sk",
+   "nom": "Regio TV",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifeTv.sk",
+   "nom": "LifeTv",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVStaraTura.sk",
+   "nom": "TV Stara Tura",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSkalica.sk",
+   "nom": "TV Skalica",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSen.sk",
+   "nom": "TV Sen",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVReduta.sk",
+   "nom": "TV Reduta",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRuzinov.sk",
+   "nom": "TV Ruzinov",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SK- TVR"
+   ]
+  },
+  {
+   "id": "TVMyjava.sk",
+   "nom": "TV Myjava",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLiptov.sk",
+   "nom": "TV Liptov",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBrezova.sk",
+   "nom": "TV Brezova",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JOJ24.sk",
+   "nom": "JOJ 24",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaSport1.sk",
+   "nom": "Arena Sport 1",
+   "categorie": "Slovaquie › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NickJr.sk",
+   "nom": "Nick Jr.",
+   "categorie": "Slovaquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr SK"
+   ]
+  },
+  {
+   "id": "Nicktoons.sk",
+   "nom": "Nicktoons",
+   "categorie": "Slovaquie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NickToons SK"
+   ]
+  },
+  {
+   "id": "ViasatSportPremium.sk",
+   "nom": "Viasat Sport Premium",
+   "categorie": "Slovaquie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Sport Premium SK"
+   ]
+  },
+  {
+   "id": "FashionTV.sk",
+   "nom": "Fashion TV",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNCZ.sk",
+   "nom": "AXN CZ",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HobbyTVCZ.sk",
+   "nom": "Hobby TV CZ",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVCZ.sk",
+   "nom": "MTV CZ",
+   "categorie": "Slovaquie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonCZ.sk",
+   "nom": "Nickelodeon CZ",
+   "categorie": "Slovaquie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "RajTV.sk",
+   "nom": "Raj TV",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TA3Televizia.sk",
+   "nom": "TA3 Televízia",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOsem.sk",
+   "nom": "TV Osem",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JojTV1.sk",
+   "nom": "Joj TV 1",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Klasik.sk",
+   "nom": "Klasik",
+   "categorie": "Slovaquie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Inkognito.sk",
+   "nom": "Inkognito",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SK- INKOGNITO"
+   ]
+  },
+  {
+   "id": "JOJKrimi.sk",
+   "nom": "JOJ Krimi",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SK JOJ KRIMI"
+   ]
+  },
+  {
+   "id": "Kukni.sk",
+   "nom": "Kukni",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SK- KUKNI"
+   ]
+  },
+  {
+   "id": "JOJPlus1.sk",
+   "nom": "JOJ +1",
+   "categorie": "Slovaquie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SK TV JOJ +1 HD"
+   ]
+  },
+  {
+   "id": "VH1Classic.sk",
+   "nom": "VH1 Classic",
+   "categorie": "Slovaquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SK VH1 CLASSIC SK"
+   ]
+  },
+  {
+   "id": "VH1.sk",
+   "nom": "VH1",
+   "categorie": "Slovaquie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SK VH1 SK"
+   ]
+  }
+ ]
+}

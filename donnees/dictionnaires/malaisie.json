@@ -1,0 +1,1957 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "MY",
+ "nom": "Malaisie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Malaisie, Wikipédia)"
+ ],
+ "explication": "Chaînes de Malaisie : publiques, Astro (malais, chinois, indien), câble asiatique. Une ligne est cherchée ici quand sa liste porte « MY| » (avec séparateur : « My Zen TV » reste française).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "astro",
+   "nom": "Astro"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "spotv",
+   "nom": "SPOTV"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TV1.my",
+   "nom": "TV1",
+   "categorie": "Malaisie › Publiques et privées",
+   "bouquet": "general",
+   "alias": [
+    "TV1 Malaysia"
+   ]
+  },
+  {
+   "id": "TV2.my",
+   "nom": "TV2",
+   "categorie": "Malaisie › Publiques et privées",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Malaysia"
+   ]
+  },
+  {
+   "id": "TV3.my",
+   "nom": "TV3",
+   "categorie": "Malaisie › Publiques et privées",
+   "bouquet": "general",
+   "alias": [
+    "TV3 Malaysia"
+   ]
+  },
+  {
+   "id": "TV9.my",
+   "nom": "TV9",
+   "categorie": "Malaisie › Publiques et privées",
+   "bouquet": "general",
+   "alias": [
+    "TV9 Malaysia"
+   ]
+  },
+  {
+   "id": "TVOkey.my",
+   "nom": "TV Okey",
+   "categorie": "Malaisie › Publiques et privées",
+   "bouquet": "general",
+   "alias": [
+    "TVOkey",
+    "MY TV Okey"
+   ]
+  },
+  {
+   "id": "NTV7.my",
+   "nom": "NTV7",
+   "categorie": "Malaisie › Publiques et privées",
+   "bouquet": "general",
+   "alias": [
+    "MY NTV7"
+   ]
+  },
+  {
+   "id": "8TV.my",
+   "nom": "8TV",
+   "categorie": "Malaisie › Publiques et privées",
+   "bouquet": "general",
+   "alias": [
+    "MY TV8"
+   ]
+  },
+  {
+   "id": "AstroAwani.my",
+   "nom": "Astro Awani",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Awani"
+   ]
+  },
+  {
+   "id": "AstroRia.my",
+   "nom": "Astro Ria",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroPrima.my",
+   "nom": "Astro Prima",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroOasis.my",
+   "nom": "Astro Oasis",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Oasis"
+   ]
+  },
+  {
+   "id": "AstroCitra.my",
+   "nom": "Astro Citra",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroRania.my",
+   "nom": "Astro Rania",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Rania"
+   ]
+  },
+  {
+   "id": "AstroAura.my",
+   "nom": "Astro Aura",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Aura"
+   ]
+  },
+  {
+   "id": "AstroVellithirai.my",
+   "nom": "Astro Vellithirai",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Vellithirai"
+   ]
+  },
+  {
+   "id": "AstroArena.my",
+   "nom": "Astro Arena",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Arena (D)",
+    "MY ARENA_HD_50FPS"
+   ]
+  },
+  {
+   "id": "AstroArena2.my",
+   "nom": "Astro Arena 2",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroCricket.my",
+   "nom": "Astro Cricket",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "MY ASTRO_CRICKET_50fps",
+    "RICKET SP",
+    "P SL ASTRO CRICKET"
+   ]
+  },
+  {
+   "id": "AstroFootball.my",
+   "nom": "Astro Football",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroSuperSport.my",
+   "nom": "Astro SuperSport",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "Astro SuperSport 1",
+    "Astro Sports 1",
+    "Astro SuperSports 1",
+    "MY Astro Supersport_50fps",
+    "MY Astro Supersport 1 (D)",
+    "MY Astro Supersport 1",
+    "SUPERSPORT 1 HD SP"
+   ]
+  },
+  {
+   "id": "AstroSuperSport2.my",
+   "nom": "Astro SuperSport 2",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "Astro Sports 2",
+    "Astro SuperSports 2",
+    "MY Astro Supersport 2_50fps",
+    "SUPERSPORT 2 HD SP"
+   ]
+  },
+  {
+   "id": "AstroSuperSport3.my",
+   "nom": "Astro SuperSport 3",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "Astro Sports 3",
+    "MY Astro Supersport 3_50fps",
+    "SUPERSPORT 3 HD SP",
+    "ASTROSUPERSPORTS3SP"
+   ]
+  },
+  {
+   "id": "AstroSuperSport4.my",
+   "nom": "Astro SuperSport 4",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "Astro Sports 4",
+    "MY Astro Supersport 4_50fps",
+    "ASTRO SUPERSPORTS 4",
+    "SUPERSPORT 4 HD SP"
+   ]
+  },
+  {
+   "id": "AstroPremierLeague.my",
+   "nom": "Astro Premier League",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "Astro Premier League 1"
+   ]
+  },
+  {
+   "id": "AstroPremierLeague2.my",
+   "nom": "Astro Premier League 2",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroPremierLeague3.my",
+   "nom": "Astro Premier League 3",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroPremierLeague4.my",
+   "nom": "Astro Premier League 4",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroTutorTVSMK.my",
+   "nom": "Astro Tutor TV SMK",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "TUTOR TV SMK",
+    "MY Astro Tutor TV SMK"
+   ]
+  },
+  {
+   "id": "TVBJade.my",
+   "nom": "TVB Jade",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "MY TVB Jade"
+   ]
+  },
+  {
+   "id": "TVBClassic.my",
+   "nom": "TVB Classic",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "MY TVB Classic"
+   ]
+  },
+  {
+   "id": "TVBXingHe.my",
+   "nom": "TVB Xing He",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "MY TVB Xing He"
+   ]
+  },
+  {
+   "id": "TVBSAsia.my",
+   "nom": "TVBS Asia",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "MY TVBS Asia"
+   ]
+  },
+  {
+   "id": "CTIAsia.my",
+   "nom": "CTI Asia",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "MY CTI Asia"
+   ]
+  },
+  {
+   "id": "StarVijay.my",
+   "nom": "Star Vijay",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "STAR VIJAY APAC",
+    "MY Star Vijay"
+   ]
+  },
+  {
+   "id": "SunTV.my",
+   "nom": "Sun TV",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "MY SUN TV"
+   ]
+  },
+  {
+   "id": "SunMusic.my",
+   "nom": "Sun Music",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "MY SUN Music",
+    "Sun Music TV",
+    "ASTROSUNMUSICTV"
+   ]
+  },
+  {
+   "id": "ZeeTamil.my",
+   "nom": "Zee Tamil",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "ZEE TAMIL APAC",
+    "MY ZEE Tamil"
+   ]
+  },
+  {
+   "id": "ColorsTamil.my",
+   "nom": "Colors Tamil",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "general",
+   "alias": [
+    "MY Colors Tamil"
+   ]
+  },
+  {
+   "id": "TVN.my",
+   "nom": "TVN",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNMovies.my",
+   "nom": "TVN Movies",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "general",
+   "alias": [
+    "MY tvN Movies"
+   ]
+  },
+  {
+   "id": "CelestialMovies.my",
+   "nom": "Celestial Movies",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "general",
+   "alias": [
+    "MY CELESTIAL",
+    "CELESTIAL"
+   ]
+  },
+  {
+   "id": "CelestialClassicMovies.my",
+   "nom": "Celestial Classic Movies",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "general",
+   "alias": [
+    "MY Celestial Classic Movies",
+    "CELESTIAL CLASSIC"
+   ]
+  },
+  {
+   "id": "Hits.my",
+   "nom": "Hits",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "general",
+   "alias": [
+    "MY Hits"
+   ]
+  },
+  {
+   "id": "HitsMovies.my",
+   "nom": "Hits Movies",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "general",
+   "alias": [
+    "MY Hits Movies"
+   ]
+  },
+  {
+   "id": "HitsNow.my",
+   "nom": "Hits Now",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "general",
+   "alias": [
+    "HITS Now TV 720p"
+   ]
+  },
+  {
+   "id": "DiscoveryAsia.my",
+   "nom": "Discovery Asia",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "general",
+   "alias": [
+    "MY DISCOVERY ASIA"
+   ]
+  },
+  {
+   "id": "SPOTV.my",
+   "nom": "SPOTV",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "SPOTV2.my",
+   "nom": "SPOTV 2",
+   "categorie": "Malaisie › Câble asiatique",
+   "bouquet": "spotv",
+   "alias": [
+    "MY SPOTV2"
+   ]
+  },
+  {
+   "id": "HBO.my",
+   "nom": "HBO",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.my",
+   "nom": "HBO 2",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.my",
+   "nom": "HBO 3",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.my",
+   "nom": "Cinemax",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1",
+    "MY Cinemax"
+   ]
+  },
+  {
+   "id": "Cinemax2.my",
+   "nom": "Cinemax 2",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.my",
+   "nom": "AXN",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.my",
+   "nom": "AXN Black",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.my",
+   "nom": "AXN White",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.my",
+   "nom": "AXN Spin",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.my",
+   "nom": "AMC",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.my",
+   "nom": "Epic Drama",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.my",
+   "nom": "FilmBox",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.my",
+   "nom": "FilmBox Premium",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.my",
+   "nom": "FilmBox Extra",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.my",
+   "nom": "FilmBox Family",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.my",
+   "nom": "FilmBox Action",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.my",
+   "nom": "FilmBox Stars",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.my",
+   "nom": "Viasat History",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.my",
+   "nom": "Viasat Explore",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.my",
+   "nom": "Viasat Nature",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.my",
+   "nom": "National Geographic",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.my",
+   "nom": "Nat Geo Wild",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.my",
+   "nom": "Discovery Channel",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.my",
+   "nom": "Discovery Science",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Discovery Science"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.my",
+   "nom": "Investigation Discovery",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.my",
+   "nom": "Animal Planet",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Animal Planet"
+   ]
+  },
+  {
+   "id": "TLC.my",
+   "nom": "TLC",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.my",
+   "nom": "History",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel",
+    "MY History"
+   ]
+  },
+  {
+   "id": "History2.my",
+   "nom": "History 2",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.my",
+   "nom": "BBC Earth",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY BBC Earth"
+   ]
+  },
+  {
+   "id": "TravelChannel.my",
+   "nom": "Travel Channel",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.my",
+   "nom": "Food Network",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Food Network"
+   ]
+  },
+  {
+   "id": "24Kitchen.my",
+   "nom": "24Kitchen",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.my",
+   "nom": "Da Vinci",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.my",
+   "nom": "Fishing & Hunting",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.my",
+   "nom": "Auto Motor Sport",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.my",
+   "nom": "Golf Channel",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY GOLF_CHANNEL_HD_50fps"
+   ]
+  },
+  {
+   "id": "Eurosport1.my",
+   "nom": "Eurosport 1",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport",
+    "MY Eurosport",
+    "EUROSPORTS"
+   ]
+  },
+  {
+   "id": "Eurosport2.my",
+   "nom": "Eurosport 2",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.my",
+   "nom": "Cartoon Network",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.my",
+   "nom": "Cartoonito",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.my",
+   "nom": "Boomerang",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Boomerang"
+   ]
+  },
+  {
+   "id": "Nickelodeon.my",
+   "nom": "Nickelodeon",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NICKELEDEON",
+    "MY Nickelodeon"
+   ]
+  },
+  {
+   "id": "NickJr.my",
+   "nom": "Nick Jr.",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "MY Nick JR"
+   ]
+  },
+  {
+   "id": "Nicktoons.my",
+   "nom": "Nicktoons",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.my",
+   "nom": "Disney Channel",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.my",
+   "nom": "Disney Junior",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr",
+    "MY Disney Junior"
+   ]
+  },
+  {
+   "id": "Minimax.my",
+   "nom": "Minimax",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.my",
+   "nom": "JimJam",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.my",
+   "nom": "Baby TV",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV",
+    "MY Baby TV"
+   ]
+  },
+  {
+   "id": "MTV.my",
+   "nom": "MTV",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.my",
+   "nom": "Comedy Central",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.my",
+   "nom": "CBS Reality",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.my",
+   "nom": "E! Entertainment",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "TVAlhijrah.my",
+   "nom": "TV Alhijrah",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MY TV Alhijrah",
+    "Al Hijrah"
+   ]
+  },
+  {
+   "id": "AstroWarna.my",
+   "nom": "Astro Warna",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "WARNA",
+    "WARNA HD ASTRO"
+   ]
+  },
+  {
+   "id": "AstroVaanavil.my",
+   "nom": "Astro Vaanavil",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroCeria.my",
+   "nom": "Astro Ceria",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "BernamaTV.my",
+   "nom": "Bernama TV",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BERNAMA",
+    "MY Bernama"
+   ]
+  },
+  {
+   "id": "DidikTVKPM.my",
+   "nom": "DidikTV KPM",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShowcaseMovies.my",
+   "nom": "Showcase Movies",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MY Showcase Movies"
+   ]
+  },
+  {
+   "id": "AstroAOD311.my",
+   "nom": "Astro AOD 311",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "MaahTV.my",
+   "nom": "Maah TV",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AwesomeTV.my",
+   "nom": "Awesome TV",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MY Awesome TV"
+   ]
+  },
+  {
+   "id": "TADAA.my",
+   "nom": "TA-DAA!",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PRIMEtime.my",
+   "nom": "PRIMEtime",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroXiaoTaiYang.my",
+   "nom": "Astro Xiao Tai Yang",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "XIAO TAI YANG",
+    "MY Astro Xiao Tai Yang"
+   ]
+  },
+  {
+   "id": "AstroTutorTVUPSR.my",
+   "nom": "Astro Tutor TV UPSR",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Tutor TV UPSR"
+   ]
+  },
+  {
+   "id": "AstroHuaHeeDai.my",
+   "nom": "Astro Hua Hee Dai",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Hua Hee Dai"
+   ]
+  },
+  {
+   "id": "AstroSuperSport5.my",
+   "nom": "Astro SuperSport 5",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Supersport 5_50fps"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.my",
+   "nom": "Crime + Investigation",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation",
+    "MY Crime Investigation"
+   ]
+  },
+  {
+   "id": "DiscoveryWorld.my",
+   "nom": "Discovery World",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.my",
+   "nom": "HGTV",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsianFoodNetwork.my",
+   "nom": "Asian Food Network",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountChannel.my",
+   "nom": "Paramount Channel",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Paramount",
+    "MY Paramount"
+   ]
+  },
+  {
+   "id": "DreamWorks.my",
+   "nom": "DreamWorks",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Dream Works"
+   ]
+  },
+  {
+   "id": "LoveNature.my",
+   "nom": "Love Nature",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Love Nature"
+   ]
+  },
+  {
+   "id": "BloombergTV.my",
+   "nom": "Bloomberg TV",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Bloomberg",
+    "MY Bloomberg TV"
+   ]
+  },
+  {
+   "id": "AlJazeera.my",
+   "nom": "Al Jazeera",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "V+ ALJAZEERA",
+    "ALJAZEERA VD",
+    "MY ALJAZEERA ASIA",
+    "ALJAZEERA ASIA"
+   ]
+  },
+  {
+   "id": "CNN.my",
+   "nom": "CNN",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNBC.my",
+   "nom": "CNBC",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY CNBC"
+   ]
+  },
+  {
+   "id": "BBCNews.my",
+   "nom": "BBC News",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBeebies.my",
+   "nom": "CBeebies",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.my",
+   "nom": "France 24",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DW.my",
+   "nom": "DW",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DW (DEUTSCH)"
+   ]
+  },
+  {
+   "id": "CCTV4.my",
+   "nom": "CCTV-4",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY CCTV4"
+   ]
+  },
+  {
+   "id": "KIX.my",
+   "nom": "KIX",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aniplus.my",
+   "nom": "Aniplus",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoonbugKids.my",
+   "nom": "Moonbug Kids",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Moonbug Kids"
+   ]
+  },
+  {
+   "id": "HBOHits.my",
+   "nom": "HBO Hits",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "MY HBO Hits"
+   ]
+  },
+  {
+   "id": "Lifetime.my",
+   "nom": "Lifetime",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Lifetime"
+   ]
+  },
+  {
+   "id": "WarnerTV.my",
+   "nom": "Warner TV",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Warner TV"
+   ]
+  },
+  {
+   "id": "ZeeCinema.my",
+   "nom": "Zee Cinema",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Zee Cinema (D)"
+   ]
+  },
+  {
+   "id": "SonyMax.my",
+   "nom": "Sony Max",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Colors.my",
+   "nom": "Colors",
+   "categorie": "Malaisie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Colors Hindi",
+    "MY Colors"
+   ]
+  },
+  {
+   "id": "beINSports1.my",
+   "nom": "beIN Sports 1",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sports",
+    "MY beIN Sports 50fps (D)",
+    "MY beIN Sports",
+    "BEIN SPORTS ENG 1"
+   ]
+  },
+  {
+   "id": "beINSports2.my",
+   "nom": "beIN Sports 2",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "MY beIN Sports 2 (D)"
+   ]
+  },
+  {
+   "id": "beINSports3.my",
+   "nom": "beIN Sports 3",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "MY beIN Sports 3 50fps (D)",
+    "MY beIN Sports 3"
+   ]
+  },
+  {
+   "id": "AstroAOD351.my",
+   "nom": "Astro AOD 351",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "AOD 351",
+    "MY Astro AOD 351"
+   ]
+  },
+  {
+   "id": "AstroAOD353.my",
+   "nom": "Astro AOD 353",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "AOD 353",
+    "MY Astro AOD 353"
+   ]
+  },
+  {
+   "id": "AstroBadminton.my",
+   "nom": "Astro Badminton",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroBadminton2.my",
+   "nom": "Astro Badminton 2",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroPremierLeague5.my",
+   "nom": "Astro Premier League 5",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroSportsPlus.my",
+   "nom": "Astro Sports Plus",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "BlueAntExtreme.my",
+   "nom": "Blue Ant Extreme",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Blue Ant Extreme Channel",
+    "Blue Ant Extreme Channel (C)"
+   ]
+  },
+  {
+   "id": "CNBCAsia.my",
+   "nom": "CNBC Asia",
+   "categorie": "Malaisie › Info",
+   "bouquet": "general",
+   "alias": [
+    "CNBC ASIA TV SD"
+   ]
+  },
+  {
+   "id": "HarvestTVArabia.my",
+   "nom": "Harvest TV Arabia",
+   "categorie": "Malaisie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "KPlus.my",
+   "nom": "K+",
+   "categorie": "Malaisie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "K PLUS",
+    "MY K+ D",
+    "KP K+ HD"
+   ]
+  },
+  {
+   "id": "TVBEntertainmentNews.my",
+   "nom": "TVB Entertainment News",
+   "categorie": "Malaisie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVS.my",
+   "nom": "TVS",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVS SARAWAK"
+   ]
+  },
+  {
+   "id": "WSport.my",
+   "nom": "W-Sport",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "W-SPORT CHANNEL"
+   ]
+  },
+  {
+   "id": "iQIYI.my",
+   "nom": "iQIYI",
+   "categorie": "Malaisie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ASTROIQIYI",
+    "MY iQIYI"
+   ]
+  },
+  {
+   "id": "AstroTVIQ.my",
+   "nom": "Astro TVIQ",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "eGGNetwork.my",
+   "nom": "eGG Network",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "EGG"
+   ]
+  },
+  {
+   "id": "DMAX.my",
+   "nom": "DMAX",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MY Dmax"
+   ]
+  },
+  {
+   "id": "One.my",
+   "nom": "One",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ONETV.my",
+   "nom": "ONE TV",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTV.my",
+   "nom": "KTV",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeTV.my",
+   "nom": "Zee TV",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MY Zee TV"
+   ]
+  },
+  {
+   "id": "HBOSignature.my",
+   "nom": "HBO Signature",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "hbo",
+   "alias": [
+    "MY HBO Signature (D)"
+   ]
+  },
+  {
+   "id": "beINSports5.my",
+   "nom": "beIN Sports 5",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "MY beIN Sports 5"
+   ]
+  },
+  {
+   "id": "beINSports4.my",
+   "nom": "beIN Sports 4",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "MY beIN Sports 4"
+   ]
+  },
+  {
+   "id": "AstroTutorTVSK.my",
+   "nom": "Astro Tutor TV SK",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Tutor TV SK"
+   ]
+  },
+  {
+   "id": "FOXMOVIES.my",
+   "nom": "FOX MOVIES",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTMAsean.my",
+   "nom": "RTM Asean",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ASTRORTMASEAN"
+   ]
+  },
+  {
+   "id": "RTMParmimenDewanNegara.my",
+   "nom": "RTM Parmimen Dewan Negara",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ASTRORTMPARMIMENDEWANNEGARA"
+   ]
+  },
+  {
+   "id": "RTMParmimenDewanRakyat.my",
+   "nom": "RTM Parmimen Dewan Rakyat",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ASTRORTMPARMIMENDEWANRAKYAT"
+   ]
+  },
+  {
+   "id": "WarnerBros.my",
+   "nom": "Warner Bros",
+   "categorie": "Malaisie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ASTROWARNERBROS"
+   ]
+  },
+  {
+   "id": "AstroBola3.my",
+   "nom": "Astro Bola 3",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "ASTROASTROBOLA3"
+   ]
+  },
+  {
+   "id": "Jazz.my",
+   "nom": "Jazz",
+   "categorie": "Malaisie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ASTROJAZZ"
+   ]
+  },
+  {
+   "id": "Gold.my",
+   "nom": "Gold",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ASTROGOLD"
+   ]
+  },
+  {
+   "id": "GNIXSports.my",
+   "nom": "GNIX Sports",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroGrandstand.my",
+   "nom": "Astro Grandstand",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "TVB.my",
+   "nom": "TVB 星河",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTMTV2.my",
+   "nom": "RTM TV 2",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTMTV1.my",
+   "nom": "RTM TV 1",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTBSukmaindera.my",
+   "nom": "RTB Sukmaindera",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BernamaNews.my",
+   "nom": "Bernama News",
+   "categorie": "Malaisie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RugbyPassTV.my",
+   "nom": "Rugby Pass TV",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "RUGBY PASS"
+   ]
+  },
+  {
+   "id": "DiscoverySCI.my",
+   "nom": "Discovery SCI",
+   "categorie": "Malaisie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SunTVApac.my",
+   "nom": "Sun TV Apac",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SUNTVAPACASTRO"
+   ]
+  },
+  {
+   "id": "AstroPremier.my",
+   "nom": "Astro Premier",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "WETV.my",
+   "nom": "WE TV",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroArenaBola1.my",
+   "nom": "Astro Arena Bola 1",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "ASTRO ARENA BOLA"
+   ]
+  },
+  {
+   "id": "AstroArenaBola2.my",
+   "nom": "Astro Arena Bola 2",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroBOO.my",
+   "nom": "Astro BOO",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "BBCCbeebies.my",
+   "nom": "BBC Cbeebies",
+   "categorie": "Malaisie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "MY BBC CBeebies"
+   ]
+  },
+  {
+   "id": "AstroTutorTV.my",
+   "nom": "Astro Tutor TV",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "TVBNews.my",
+   "nom": "TVB News",
+   "categorie": "Malaisie › Info",
+   "bouquet": "general",
+   "alias": [
+    "MY TVB News",
+    "(CAN) TVB News"
+   ]
+  },
+  {
+   "id": "SportsSPOTV.my",
+   "nom": "Sports SPO TV",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "spotv",
+   "alias": [
+    "MY Sports SPO TV"
+   ]
+  },
+  {
+   "id": "PhoenixNews.my",
+   "nom": "Phoenix News",
+   "categorie": "Malaisie › Info",
+   "bouquet": "general",
+   "alias": [
+    "MY Phoenix News"
+   ]
+  },
+  {
+   "id": "AstroPremier2.my",
+   "nom": "Astro Premier 2",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Premier 2"
+   ]
+  },
+  {
+   "id": "AstroPremier1.my",
+   "nom": "Astro Premier 1",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Premier 1"
+   ]
+  },
+  {
+   "id": "AstroArena1.my",
+   "nom": "Astro Arena 1",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro",
+   "alias": [
+    "MY Astro Arena 1"
+   ]
+  },
+  {
+   "id": "AstroASSP2.my",
+   "nom": "Astro ASSP2",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroSupersportPlus.my",
+   "nom": "Astro Supersport Plus",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroSupersport6.my",
+   "nom": "Astro Supersport 6",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "NATGEOAsia.my",
+   "nom": "NAT GEO Asia",
+   "categorie": "Malaisie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroSports.my",
+   "nom": "Astro Sports",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "Aura.my",
+   "nom": "Aura",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "AURA [ASTRO]"
+   ]
+  },
+  {
+   "id": "Awani.my",
+   "nom": "Awani",
+   "categorie": "Malaisie › Info",
+   "bouquet": "general",
+   "alias": [
+    "AWANI [ASTRO]"
+   ]
+  },
+  {
+   "id": "Oasis.my",
+   "nom": "Oasis",
+   "categorie": "Malaisie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "OASIS [ASTRO]"
+   ]
+  },
+  {
+   "id": "Rania.my",
+   "nom": "Rania",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RANIA [ASTRO]"
+   ]
+  },
+  {
+   "id": "OhK.my",
+   "nom": "Oh!K",
+   "categorie": "Malaisie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "OH!K [ASTRO]"
+   ]
+  },
+  {
+   "id": "Adithya.my",
+   "nom": "Adithya",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ADITHYA TV"
+   ]
+  },
+  {
+   "id": "AFN.my",
+   "nom": "AFN",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClassicMovies.my",
+   "nom": "Classic Movies",
+   "categorie": "Malaisie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CLASSIC MOVIES [ASTRO]",
+    "PUNJABI PUNJABI CLASSIC MOVIES HD"
+   ]
+  },
+  {
+   "id": "Vinmeen.my",
+   "nom": "Vinmeen",
+   "categorie": "Malaisie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VINMEEN [ASTRO]"
+   ]
+  },
+  {
+   "id": "Ceria.my",
+   "nom": "Ceria",
+   "categorie": "Malaisie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CERIA [ASTRO]"
+   ]
+  },
+  {
+   "id": "HuaHeeDai.my",
+   "nom": "Hua Hee Dai",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QuanJiaHD.my",
+   "nom": "Quan Jia HD",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ASTRO QJ"
+   ]
+  },
+  {
+   "id": "GoShop2.my",
+   "nom": "Go Shop 2",
+   "categorie": "Malaisie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boo.my",
+   "nom": "Boo",
+   "categorie": "Malaisie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroAEC.my",
+   "nom": "Astro AEC",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "astro"
+  },
+  {
+   "id": "AstroAOD352.my",
+   "nom": "Astro AOD 352",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "AOD 352",
+    "AOD 352 ASTRO"
+   ]
+  },
+  {
+   "id": "AstroAOD362.my",
+   "nom": "Astro AOD 362",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "MY ASTRO AOD 362",
+    "AOD 362"
+   ]
+  },
+  {
+   "id": "AstroAOD363.my",
+   "nom": "Astro AOD 363",
+   "categorie": "Malaisie › Astro",
+   "bouquet": "astro",
+   "alias": [
+    "AOD 363"
+   ]
+  },
+  {
+   "id": "BisnetAdventure.my",
+   "nom": "Bisnet Adventure",
+   "categorie": "Malaisie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "MY BISNET ADVENTURE D"
+   ]
+  },
+  {
+   "id": "GoShop.my",
+   "nom": "Go Shop",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoShop3.my",
+   "nom": "Go Shop 3",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoShop4.my",
+   "nom": "Go Shop 4",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedByHBO.my",
+   "nom": "Red by HBO",
+   "categorie": "Malaisie › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "MY HBO RED",
+    "HBO RED"
+   ]
+  },
+  {
+   "id": "OppaMania.my",
+   "nom": "Oppa Mania",
+   "categorie": "Malaisie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroShuangXing.my",
+   "nom": "Astro Shuang Xing",
+   "categorie": "Malaisie › Chinois et indiens",
+   "bouquet": "astro",
+   "alias": [
+    "SHUANG XING HD ASTRO"
+   ]
+  },
+  {
+   "id": "SukanRTM.my",
+   "nom": "Sukan RTM",
+   "categorie": "Malaisie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ASTRO SUKAN"
+   ]
+  },
+  {
+   "id": "TVBSNews.my",
+   "nom": "TVBS News",
+   "categorie": "Malaisie › Info",
+   "bouquet": "general",
+   "alias": [
+    "MY TVBS NEWS"
+   ]
+  }
+ ],
+ "editions": []
+}

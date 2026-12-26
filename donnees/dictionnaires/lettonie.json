@@ -1,0 +1,562 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "LV",
+ "nom": "Lettonie",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Lettonie, Wikipédia)"
+ ],
+ "explication": "Chaînes lettones. Une ligne est cherchée ici quand sa liste porte « LV » ou « LATVIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "go3",
+   "nom": "Go3"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "setanta",
+   "nom": "Setanta Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "LTV1.lv",
+   "nom": "LTV1",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LTV 1"
+   ]
+  },
+  {
+   "id": "LTV7.lv",
+   "nom": "LTV7",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LTV 7"
+   ]
+  },
+  {
+   "id": "TV3.lv",
+   "nom": "TV3",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 3",
+    "TV3 Latvija"
+   ]
+  },
+  {
+   "id": "TV3Life.lv",
+   "nom": "TV3 Life",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Mini.lv",
+   "nom": "TV3 Mini",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "3 MINI"
+   ]
+  },
+  {
+   "id": "TV6.lv",
+   "nom": "TV6",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 6"
+   ]
+  },
+  {
+   "id": "TV4.lv",
+   "nom": "TV4",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 4"
+   ]
+  },
+  {
+   "id": "TV24.lv",
+   "nom": "TV24",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 24"
+   ]
+  },
+  {
+   "id": "ReTV.lv",
+   "nom": "ReTV",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Re TV"
+   ]
+  },
+  {
+   "id": "STVPirma.lv",
+   "nom": "STV Pirmā",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "STV Pirma",
+    "STV"
+   ]
+  },
+  {
+   "id": "Kidzone.lv",
+   "nom": "Kidzone",
+   "categorie": "Lettonie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Kidzone TV",
+    "KIDZONE BALTIC"
+   ]
+  },
+  {
+   "id": "KidzoneMini.lv",
+   "nom": "Kidzone Mini",
+   "categorie": "Lettonie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Best4Sport.lv",
+   "nom": "Best4Sport",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Best4Sport TV"
+   ]
+  },
+  {
+   "id": "Best4Sport2.lv",
+   "nom": "Best4Sport 2",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Best4Sport TV 2"
+   ]
+  },
+  {
+   "id": "Go3SportOpen.lv",
+   "nom": "Go3 Sport Open",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "Go3Sport1.lv",
+   "nom": "Go3 Sport 1",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "Go3Sport2.lv",
+   "nom": "Go3 Sport 2",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "Go3Sport3.lv",
+   "nom": "Go3 Sport 3",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "TVNET.lv",
+   "nom": "TVNET",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Plus.lv",
+   "nom": "TV3 Plus",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "3 PLUS",
+    "TH3 PLUS"
+   ]
+  },
+  {
+   "id": "RENTVBaltic.lv",
+   "nom": "REN TV Baltic",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Nickelodeon.lv",
+   "nom": "Nickelodeon",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick"
+   ]
+  },
+  {
+   "id": "NickJr.lv",
+   "nom": "Nick Jr.",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.lv",
+   "nom": "Eurosport 1",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport2.lv",
+   "nom": "Eurosport 2",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "History.lv",
+   "nom": "History",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "MTVHits.lv",
+   "nom": "MTV Hits",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.lv",
+   "nom": "Animal Planet",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.lv",
+   "nom": "HGTV",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.lv",
+   "nom": "Food Network",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.lv",
+   "nom": "Travel Channel",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.lv",
+   "nom": "National Geographic",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NATIONAL GEOGRPAHIC"
+   ]
+  },
+  {
+   "id": "Euronews.lv",
+   "nom": "Euronews",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.lv",
+   "nom": "Epic Drama",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatHistory.lv",
+   "nom": "Viasat History",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatNature.lv",
+   "nom": "Viasat Nature",
+   "categorie": "Lettonie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "3Plus.lv",
+   "nom": "3+",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "8TV.lv",
+   "nom": "8TV",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "360TV.lv",
+   "nom": "360TV",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "360"
+   ]
+  },
+  {
+   "id": "Bolt.lv",
+   "nom": "Bolt",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTCInternational.lv",
+   "nom": "CTC International",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXDEU.lv",
+   "nom": "Disney XD EU",
+   "categorie": "Lettonie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Duo7.lv",
+   "nom": "Duo 7",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightSports.lv",
+   "nom": "Fight Sports",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FirstBalticChannel.lv",
+   "nom": "First Baltic Channel",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FIRST CHANNEL BALTIC"
+   ]
+  },
+  {
+   "id": "Go3Sport.lv",
+   "nom": "Go3 Sport",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "HuntingandFishing.lv",
+   "nom": "Hunting and Fishing",
+   "categorie": "Lettonie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "HUNTINGANDFISHINGTV"
+   ]
+  },
+  {
+   "id": "LNK.lv",
+   "nom": "LNK",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LRTTV.lv",
+   "nom": "LRT TV",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LRT"
+   ]
+  },
+  {
+   "id": "NickJrEU.lv",
+   "nom": "Nick Jr. EU",
+   "categorie": "Lettonie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTVBaltic.lv",
+   "nom": "NTV Baltic",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SetantaSports1.lv",
+   "nom": "Setanta Sports 1",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "SetantaSports2.lv",
+   "nom": "Setanta Sports 2",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "setanta"
+  },
+  {
+   "id": "Smartzone.lv",
+   "nom": "Smartzone",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOBX SMART ZONE"
+   ]
+  },
+  {
+   "id": "StarCinema.lv",
+   "nom": "Star Cinema",
+   "categorie": "Lettonie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000East.lv",
+   "nom": "TV1000 East",
+   "categorie": "Lettonie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000RusskoeKino.lv",
+   "nom": "TV1000 Russkoe Kino",
+   "categorie": "Lettonie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV1000 RUSSIAN MOVIE"
+   ]
+  },
+  {
+   "id": "TV3Films.lv",
+   "nom": "TV3 Films",
+   "categorie": "Lettonie › Cinéma et séries",
+   "bouquet": "go3"
+  },
+  {
+   "id": "TV3Sport2.lv",
+   "nom": "TV3 Sport 2",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "VH1Europe.lv",
+   "nom": "VH1 Europe",
+   "categorie": "Lettonie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV8.lv",
+   "nom": "TV8",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Sport.lv",
+   "nom": "TV3 Sport",
+   "categorie": "Lettonie › Sport",
+   "bouquet": "go3"
+  },
+  {
+   "id": "TV1.lv",
+   "nom": "TV1",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTV.lv",
+   "nom": "BTV",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographics.lv",
+   "nom": "National Geographics",
+   "categorie": "Lettonie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "LNT.lv",
+   "nom": "LNT",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LololTV.lv",
+   "nom": "Lolol TV",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latvijas Lolol TV"
+   ]
+  },
+  {
+   "id": "MuzikasVideoKanals.lv",
+   "nom": "Mūzikas Video Kanāls",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latvijas Mūzikas Video Kanāls"
+   ]
+  },
+  {
+   "id": "Pro100TV.lv",
+   "nom": "Pro100 TV",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latvijas Pro100 TV"
+   ]
+  },
+  {
+   "id": "TVJurmala.lv",
+   "nom": "TV Jūrmala",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latvijas TV Jurmala"
+   ]
+  },
+  {
+   "id": "VidusdaugavasTelevizija.lv",
+   "nom": "Vidusdaugavas Televīzija",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latvijas Vidusdaugavas Televīzija"
+   ]
+  },
+  {
+   "id": "Slagerkanals.lv",
+   "nom": "Šlāgerkanāls",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latvijas Šlāgerkanāls"
+   ]
+  },
+  {
+   "id": "TNTInternational.lv",
+   "nom": "TNT International",
+   "categorie": "Lettonie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Latvijas ТНТ Internationa"
+   ]
+  }
+ ]
+}

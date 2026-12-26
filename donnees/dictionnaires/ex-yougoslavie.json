@@ -1,0 +1,1607 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "EXYU",
+ "nom": "Ex-Yougoslavie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Ex-Yougoslavie, Wikipédia)"
+ ],
+ "explication": "Chaînes régionales de l'ex-Yougoslavie (Pink, Cinestar, versions Adria des marques internationales). Une ligne est cherchée ici quand sa liste porte « EXYU ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "pink",
+   "nom": "Pink"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "arena-sport",
+   "nom": "Arena Sport"
+  },
+  {
+   "id": "sport-klub",
+   "nom": "Sport Klub"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Pink.exyu",
+   "nom": "Pink",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "general",
+   "alias": [
+    "TV Pink",
+    "BA PINK VIP RAW"
+   ]
+  },
+  {
+   "id": "PinkPlus.exyu",
+   "nom": "Pink Plus",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkPremium.exyu",
+   "nom": "Pink Premium",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkReality.exyu",
+   "nom": "Pink Reality",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkSerije.exyu",
+   "nom": "Pink Serije",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkSoap.exyu",
+   "nom": "Pink Soap",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkFolk2.exyu",
+   "nom": "Pink Folk 2",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkHits2.exyu",
+   "nom": "Pink Hits 2",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkKoncert.exyu",
+   "nom": "Pink Koncert",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkRomance.exyu",
+   "nom": "Pink Romance",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkSuperKids.exyu",
+   "nom": "Pink Super Kids",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkWestern.exyu",
+   "nom": "Pink Western",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink",
+   "alias": [
+    "PINK WESTEREN"
+   ]
+  },
+  {
+   "id": "PinkWorld.exyu",
+   "nom": "Pink World",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkWorldCinema.exyu",
+   "nom": "Pink World Cinema",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkThriller.exyu",
+   "nom": "Pink Thriller",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkShow.exyu",
+   "nom": "Pink Show",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkStyle.exyu",
+   "nom": "Pink Style",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkPedia.exyu",
+   "nom": "Pink Pedia",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkFilm.exyu",
+   "nom": "Pink Film",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkKuvar.exyu",
+   "nom": "Pink Kuvar",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkExtra.exyu",
+   "nom": "Pink Extra",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkComedy.exyu",
+   "nom": "Pink Comedy",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkLOL.exyu",
+   "nom": "Pink LOL",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkClassic.exyu",
+   "nom": "Pink Classic",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkAction.exyu",
+   "nom": "Pink Action",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkKids.exyu",
+   "nom": "Pink Kids",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkMusic2.exyu",
+   "nom": "Pink Music 2",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkZabava.exyu",
+   "nom": "Pink Zabava",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkHorror.exyu",
+   "nom": "Pink Horror",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink",
+   "alias": [
+    "PINK HOROR"
+   ]
+  },
+  {
+   "id": "PinkHaha.exyu",
+   "nom": "Pink Haha",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink",
+   "alias": [
+    "PINK HA"
+   ]
+  },
+  {
+   "id": "PinkFamily.exyu",
+   "nom": "Pink Family",
+   "categorie": "Ex-Yougoslavie › Pink",
+   "bouquet": "pink",
+   "alias": [
+    "EX-YU PINK Family"
+   ]
+  },
+  {
+   "id": "CinestarPremiere1.exyu",
+   "nom": "Cinestar Premiere 1",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMSKI Cin tar Premiere 1"
+   ]
+  },
+  {
+   "id": "CinestarPremiere2.exyu",
+   "nom": "Cinestar Premiere 2",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR TV PREMIERE 2 FHD",
+    "FILMSKI Cin tar Premiere 2"
+   ]
+  },
+  {
+   "id": "CinestarFantasy.exyu",
+   "nom": "Cinestar Fantasy",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinestarActionTV.exyu",
+   "nom": "Cinestar Action TV",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Cinestar Action"
+   ]
+  },
+  {
+   "id": "KinoTV.exyu",
+   "nom": "Kino TV",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "M1Film.exyu",
+   "nom": "M1 Film",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlasikTV.exyu",
+   "nom": "Klasik TV",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarTV.exyu",
+   "nom": "Star TV",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "AXNAdria.exyu",
+   "nom": "AXN Adria",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMSat.exyu",
+   "nom": "DM Sat",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BH DM SAT HD",
+    "BIH- DM SAT"
+   ]
+  },
+  {
+   "id": "MiniTV.exyu",
+   "nom": "Mini TV",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hayatovci.exyu",
+   "nom": "Hayatovci",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoviRibolov.exyu",
+   "nom": "Lov i Ribolov",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "LOVE I RIBOLOV",
+    "LOV IN RIBOLOV",
+    "LOV & RIBOLOV"
+   ]
+  },
+  {
+   "id": "DokuTV.exyu",
+   "nom": "Doku TV",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.exyu",
+   "nom": "HBO",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1"
+   ]
+  },
+  {
+   "id": "HBO2.exyu",
+   "nom": "HBO 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2",
+    "HBO 2 SLO"
+   ]
+  },
+  {
+   "id": "HBO3.exyu",
+   "nom": "HBO 3",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3",
+    "HBO 3 SLO"
+   ]
+  },
+  {
+   "id": "Cinemax.exyu",
+   "nom": "Cinemax",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.exyu",
+   "nom": "Cinemax 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.exyu",
+   "nom": "AXN",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.exyu",
+   "nom": "AXN Black",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.exyu",
+   "nom": "AXN White",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.exyu",
+   "nom": "AXN Spin",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "AXN SPIN TV"
+   ]
+  },
+  {
+   "id": "AMC.exyu",
+   "nom": "AMC",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "SL AMC SL"
+   ]
+  },
+  {
+   "id": "EpicDrama.exyu",
+   "nom": "Epic Drama",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.exyu",
+   "nom": "FilmBox",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.exyu",
+   "nom": "FilmBox Premium",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.exyu",
+   "nom": "FilmBox Extra",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.exyu",
+   "nom": "FilmBox Family",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.exyu",
+   "nom": "FilmBox Action",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.exyu",
+   "nom": "FilmBox Stars",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars",
+    "FILMBOX STAR",
+    "FILMBOX STARS TV"
+   ]
+  },
+  {
+   "id": "ViasatHistory.exyu",
+   "nom": "Viasat History",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.exyu",
+   "nom": "Viasat Explore",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.exyu",
+   "nom": "Viasat Nature",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.exyu",
+   "nom": "National Geographic",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "NGC"
+   ]
+  },
+  {
+   "id": "NatGeoWild.exyu",
+   "nom": "Nat Geo Wild",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild",
+    "NGC Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.exyu",
+   "nom": "Discovery Channel",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "DISCOVERY CHANNEL SLO"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.exyu",
+   "nom": "Discovery Science",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.exyu",
+   "nom": "Investigation Discovery",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.exyu",
+   "nom": "Animal Planet",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.exyu",
+   "nom": "TLC",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FILM TLC TVHD"
+   ]
+  },
+  {
+   "id": "History.exyu",
+   "nom": "History",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.exyu",
+   "nom": "History 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2",
+    "History Channel 2",
+    "SL H2 HD",
+    "CG H2 RAW",
+    "H2 MNG",
+    "MO H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.exyu",
+   "nom": "BBC Earth",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.exyu",
+   "nom": "Travel Channel",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.exyu",
+   "nom": "Food Network",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.exyu",
+   "nom": "24Kitchen",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.exyu",
+   "nom": "Da Vinci",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.exyu",
+   "nom": "Fishing & Hunting",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.exyu",
+   "nom": "Auto Motor Sport",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.exyu",
+   "nom": "Golf Channel",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.exyu",
+   "nom": "Eurosport 1",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport",
+    "EUROSPORT 1 HD SLO"
+   ]
+  },
+  {
+   "id": "Eurosport2.exyu",
+   "nom": "Eurosport 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT 2 HD SLO"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.exyu",
+   "nom": "Cartoon Network",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.exyu",
+   "nom": "Cartoonito",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.exyu",
+   "nom": "Boomerang",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Boomerang TV",
+    "SL BOOMERANG SL"
+   ]
+  },
+  {
+   "id": "Nickelodeon.exyu",
+   "nom": "Nickelodeon",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NICKELODEON SR",
+    "NICKELDEON"
+   ]
+  },
+  {
+   "id": "NickJr.exyu",
+   "nom": "Nick Jr.",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "NICK JR SR"
+   ]
+  },
+  {
+   "id": "Nicktoons.exyu",
+   "nom": "Nicktoons",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NICKTOONS TV"
+   ]
+  },
+  {
+   "id": "DisneyChannel.exyu",
+   "nom": "Disney Channel",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "KIDS DISNEY TV"
+   ]
+  },
+  {
+   "id": "DisneyJunior.exyu",
+   "nom": "Disney Junior",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.exyu",
+   "nom": "Minimax",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.exyu",
+   "nom": "JimJam",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.exyu",
+   "nom": "Baby TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.exyu",
+   "nom": "MTV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MTVMUSIC"
+   ]
+  },
+  {
+   "id": "ComedyCentral.exyu",
+   "nom": "Comedy Central",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.exyu",
+   "nom": "CBS Reality",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.exyu",
+   "nom": "E! Entertainment",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "MTVHits.exyu",
+   "nom": "MTV Hits",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.exyu",
+   "nom": "MTV Rocks",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MTV Rock"
+   ]
+  },
+  {
+   "id": "VH1.exyu",
+   "nom": "VH1",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.exyu",
+   "nom": "VH1 Classic",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.exyu",
+   "nom": "Crime + Investigation",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation"
+   ]
+  },
+  {
+   "id": "DTX.exyu",
+   "nom": "DTX",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Turbo Xtra",
+    "Discovery Xtra"
+   ]
+  },
+  {
+   "id": "DiscoveryShowcase.exyu",
+   "nom": "Discovery Showcase",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Syfy.exyu",
+   "nom": "Syfy",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Sci Fi",
+    "SL SCIFI",
+    "FILM SCI FI TVHD"
+   ]
+  },
+  {
+   "id": "FightNetwork.exyu",
+   "nom": "Fight Network",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.exyu",
+   "nom": "Fashion TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DOCU FashionTV (FTV) Paris"
+   ]
+  },
+  {
+   "id": "Travelxp.exyu",
+   "nom": "Travelxp",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1000.exyu",
+   "nom": "TV 1000",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTV2.exyu",
+   "nom": "CineStar TV 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR 2 TV"
+   ]
+  },
+  {
+   "id": "StarChannel.exyu",
+   "nom": "Star Channel",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX",
+    "FOX Channel"
+   ]
+  },
+  {
+   "id": "StarLife.exyu",
+   "nom": "Star Life",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Life"
+   ]
+  },
+  {
+   "id": "StarCrime.exyu",
+   "nom": "Star Crime",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Crime"
+   ]
+  },
+  {
+   "id": "StarMovies.exyu",
+   "nom": "Star Movies",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX Movies"
+   ]
+  },
+  {
+   "id": "ArenaAdrenalin.exyu",
+   "nom": "Arena Adrenalin",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "BujrumTV.exyu",
+   "nom": "Bujrum TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraMuzicka.exyu",
+   "nom": "Dobra Muzička",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrvenaZvezdaTV.exyu",
+   "nom": "Crvena Zvezda TV",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FK CRVENA ZVEZDA TV"
+   ]
+  },
+  {
+   "id": "GlasDrine.exyu",
+   "nom": "Glas Drine",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "GLAS DRINE TV BIH"
+   ]
+  },
+  {
+   "id": "KCN3.exyu",
+   "nom": "KCN 3",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "M1FilmFamily.exyu",
+   "nom": "M1 Film Family",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MasaiMedo.exyu",
+   "nom": "Maša i Medo",
+   "categorie": "Ex-Yougoslavie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVAdria.exyu",
+   "nom": "MTV Adria",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pink2.exyu",
+   "nom": "Pink 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "pink",
+   "alias": [
+    "PINK 2 HD ( RED TV )"
+   ]
+  },
+  {
+   "id": "Pink3Info.exyu",
+   "nom": "Pink 3 Info",
+   "categorie": "Ex-Yougoslavie › Info",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkBH.exyu",
+   "nom": "Pink BH",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "PINK BIH",
+    "PINK MEDIA BH",
+    "BIH- PINK BH MEDIA"
+   ]
+  },
+  {
+   "id": "PinkBravo.exyu",
+   "nom": "Pink Bravo",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkFolk.exyu",
+   "nom": "Pink Folk",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkMedia.exyu",
+   "nom": "Pink Media",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "pink",
+   "alias": [
+    "PINK MEDIA M"
+   ]
+  },
+  {
+   "id": "SportKlubFight.exyu",
+   "nom": "Sport Klub Fight",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "SportKlubGolf.exyu",
+   "nom": "Sport Klub Golf",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "ToonKids.exyu",
+   "nom": "Toon Kids",
+   "categorie": "Ex-Yougoslavie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "YuPlanet.exyu",
+   "nom": "Yu Planet",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "YU PLANET TV"
+   ]
+  },
+  {
+   "id": "AgroRTV.exyu",
+   "nom": "Agro RTV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BNVTVSandzak.exyu",
+   "nom": "BNV TV Sandžak",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuenaLatina.exyu",
+   "nom": "Buena Latina",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BuenaEspanola.exyu",
+   "nom": "Buena Espanola",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraTV.exyu",
+   "nom": "Dobra TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraExclusive.exyu",
+   "nom": "Dobra Exclusive",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DOBRA EXLUSIVE"
+   ]
+  },
+  {
+   "id": "DobraPlus.exyu",
+   "nom": "Dobra Plus",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraSerije.exyu",
+   "nom": "Dobra Serije",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraSvadba.exyu",
+   "nom": "Dobra Svadba",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraTravel.exyu",
+   "nom": "Dobra Travel",
+   "categorie": "Ex-Yougoslavie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraTVIslamska.exyu",
+   "nom": "Dobra TV Islamska",
+   "categorie": "Ex-Yougoslavie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDobraSportska.exyu",
+   "nom": "TV Dobra Sportska",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDobraSrpska.exyu",
+   "nom": "TV Dobra Srpska",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Farma8.exyu",
+   "nom": "Farma 8",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FARMA 8 / NARODNA TV"
+   ]
+  },
+  {
+   "id": "M1FilmGold.exyu",
+   "nom": "M1 Film Gold",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PinkHits1.exyu",
+   "nom": "Pink Hits 1",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "pink"
+  },
+  {
+   "id": "SeharaTV.exyu",
+   "nom": "Sehara TV",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTKids.exyu",
+   "nom": "TNT Kids",
+   "categorie": "Ex-Yougoslavie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopSound.exyu",
+   "nom": "Top Sound",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNEsport1.exyu",
+   "nom": "MNE sport 1",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNEsport2.exyu",
+   "nom": "MNE sport 2",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MNEsport3.exyu",
+   "nom": "MNE sport 3",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioSTV.exyu",
+   "nom": "Radio S TV",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vavoom.exyu",
+   "nom": "Vavoom",
+   "categorie": "Ex-Yougoslavie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AuroraTV.exyu",
+   "nom": "Aurora TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImperiaTV.exyu",
+   "nom": "Imperia TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVJefimija.exyu",
+   "nom": "TV Jefimija",
+   "categorie": "Ex-Yougoslavie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "JEFIMIJA"
+   ]
+  },
+  {
+   "id": "MojaTVPremierLiga.exyu",
+   "nom": "Moja TV Premier Liga",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "MOJA TV TV Premier Liga BH"
+   ]
+  },
+  {
+   "id": "PickboxTV2.exyu",
+   "nom": "Pickbox TV 2",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PICK BOX 2 HD"
+   ]
+  },
+  {
+   "id": "SuperTVMedia.exyu",
+   "nom": "Super TV Media",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BH SUPER MEDIA TV HD",
+    "BH SUPER TV",
+    "BH SUPER TV MEDIA TUZLA VIP RAW",
+    "SUPER TV",
+    "BA SUPER TV MEDIA TUZLA VIP RAW",
+    "SUPER TV MEDIA TUZLA RAW BA"
+   ]
+  },
+  {
+   "id": "DoxTV.exyu",
+   "nom": "Dox TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaDocumentary.exyu",
+   "nom": "Nova Documentary",
+   "categorie": "Ex-Yougoslavie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopTV.exyu",
+   "nom": "Top TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CityTV.exyu",
+   "nom": "City TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMAKSION.exyu",
+   "nom": "FILM AKSION",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMTRILLER.exyu",
+   "nom": "FILM TRILLER",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOVACINEMA.exyu",
+   "nom": "NOVA CINEMA",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTCGPARLAMENTARNI.exyu",
+   "nom": "RTCG PARLAMENTARNI",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOVA.exyu",
+   "nom": "NOVA",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GRADSKATV.exyu",
+   "nom": "GRADSKA TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PLJEVLJATV.exyu",
+   "nom": "PLJEVLJA TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TELEVIZIJA7.exyu",
+   "nom": "TELEVIZIJA 7",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOLKPLUS.exyu",
+   "nom": "FOLK PLUS",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizi.exyu",
+   "nom": "Dizi",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DIZI (TURSKE SERIJE)",
+    "FILM DIZI (TURSKE SERIJE)"
+   ]
+  },
+  {
+   "id": "MTVClassic.exyu",
+   "nom": "MTV Classic",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARENASPORTS2.exyu",
+   "nom": "ARENA SPORTS 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORTS 2 FHD (SL)"
+   ]
+  },
+  {
+   "id": "ARENASPORTS1.exyu",
+   "nom": "ARENA SPORTS 1",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORTS 1 FHD (SL)"
+   ]
+  },
+  {
+   "id": "PLANETEARTH.exyu",
+   "nom": "PLANET EARTH",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SUPERSTARTV2.exyu",
+   "nom": "SUPER STAR TV 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FKPartizanTV.exyu",
+   "nom": "FK Partizan TV",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKino.exyu",
+   "nom": "Viasat Kino",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "VOXMusic.exyu",
+   "nom": "VOX Music",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MaryTVMedjugorje.exyu",
+   "nom": "Mary TV Medjugorje",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlsatTV.exyu",
+   "nom": "Alsat TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ValentinoTV.exyu",
+   "nom": "Valentino TV",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HITFMTV.exyu",
+   "nom": "HIT FM TV",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PinkInstaTV.exyu",
+   "nom": "Pink Insta TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "pink"
+  },
+  {
+   "id": "PinkRedTV.exyu",
+   "nom": "Pink Red TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "pink",
+   "alias": [
+    "PINKRED"
+   ]
+  },
+  {
+   "id": "SportKlubEsports.exyu",
+   "nom": "Sport Klub Esports",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "sport-klub"
+  },
+  {
+   "id": "Mytv.exyu",
+   "nom": "Mytv",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrandTV2.exyu",
+   "nom": "Grand TV 2",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Justmusicradio.exyu",
+   "nom": "Justmusicradio",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radiorabrovo.exyu",
+   "nom": "Radiorabrovo",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarEXYURetro.exyu",
+   "nom": "Star EX YU Retro",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarNarodna.exyu",
+   "nom": "Star Narodna",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DobraTVBosnjacka.exyu",
+   "nom": "Dobra TV Bosnjacka",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DOBRA BOSNJACKA"
+   ]
+  },
+  {
+   "id": "DobraTVCrnogorska.exyu",
+   "nom": "Dobra TV Crnogorska",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DOBRA CRNOGORSKA"
+   ]
+  },
+  {
+   "id": "DobraTVGoodInternational.exyu",
+   "nom": "Dobra TV Good International",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DOBRA GOOD INTERNATION",
+    "DOBRA GOOD INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "DobraTVMakedonska.exyu",
+   "nom": "Dobra TV Makedonska",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DOBRA MAKEDONSKA"
+   ]
+  },
+  {
+   "id": "SeharaFilm.exyu",
+   "nom": "Sehara Film",
+   "categorie": "Ex-Yougoslavie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILM SEHARA FILM TV",
+    "BIH- SEHARA FILM HD"
+   ]
+  },
+  {
+   "id": "NovaPremiumTV.exyu",
+   "nom": "Nova Premium TV",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaSportBiH1.exyu",
+   "nom": "Arena Sport BiH 1",
+   "categorie": "Ex-Yougoslavie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "Arena Sport BiH 1 BA",
+    "SP ARENA SPORT BIH 1 BA"
+   ]
+  },
+  {
+   "id": "ComedyCentralExtra.exyu",
+   "nom": "Comedy Central Extra",
+   "categorie": "Ex-Yougoslavie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FILMSKI Comedy Central Extra"
+   ]
+  },
+  {
+   "id": "MuzzikElectro.exyu",
+   "nom": "Muzzik Electro",
+   "categorie": "Ex-Yougoslavie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MUSIC Muzzik Electro"
+   ]
+  },
+  {
+   "id": "NovaDocumentary2.exyu",
+   "nom": "Nova Documentary 2",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nova Documentary 2 DOC"
+   ]
+  },
+  {
+   "id": "RTLDocumentary.exyu",
+   "nom": "RTL Documentary",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "RTL Documentary 4K DOC"
+   ]
+  },
+  {
+   "id": "BrainzTV.exyu",
+   "nom": "Brainz TV",
+   "categorie": "Ex-Yougoslavie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TV Brainz HD DOC"
+   ]
+  }
+ ],
+ "editions": []
+}

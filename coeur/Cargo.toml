@@ -1,0 +1,30 @@
+[package]
+name = "teloche-coeur"
+version = "0.1.0"
+edition = "2024"
+license = "MPL-2.0"
+publish = false
+
+[lib]
+name = "teloche_coeur"
+crate-type = ["lib", "staticlib"]
+
+[[bin]]
+name = "uniffi-bindgen"
+path = "src/bin/uniffi-bindgen.rs"
+required-features = ["bindgen"]
+
+[features]
+bindgen = ["uniffi/cli"]
+
+[dependencies]
+aws-lc-rs = { version = "=1.19.0", default-features = false }
+base64 = "=0.23.1"
+uniffi = { version = "=0.33.0", features = ["tokio"] }
+rusqlite = { version = "=0.43.0", features = ["bundled"] }
+serde_json = "=1.0.157"
+unicode-normalization = "=0.1.26"
+reqwest = "=0.13.5"
+tokio = { version = "=1.54.1", features = ["rt-multi-thread", "macros"] }
+quick-xml = "=0.42.0"
+flate2 = "=1.1.11"

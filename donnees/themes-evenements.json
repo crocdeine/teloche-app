@@ -1,0 +1,291 @@
+{
+  "_lisezmoi": "Thèmes des événements en direct (choisis le 2026-12-11). Règles générales, neutres : des mots qu'on trouve dans le nom des flux PPV. Un flux prend le PREMIER thème (dans l'ordre du fichier) dont un motif apparaît comme mot ou suite de mots ; d'où les sports précis avant le football générique. « defaut » : coché au premier choix. Un thème sans motifs ne sert qu'à regrouper.",
+  "themes": [
+    {
+      "id": "sport",
+      "nom": "Sport"
+    },
+    {
+      "id": "spectacles",
+      "nom": "Spectacles",
+      "motifs": [
+        "concert",
+        "festival",
+        "coachella",
+        "tomorrowland",
+        "live from"
+      ]
+    },
+    {
+      "id": "handball",
+      "parent": "sport",
+      "nom": "Handball",
+      "motifs": [
+        "handball",
+        "ehf",
+        "hbl",
+        "starligue"
+      ]
+    },
+    {
+      "id": "basket",
+      "parent": "sport",
+      "nom": "Basket",
+      "motifs": [
+        "nba",
+        "basket",
+        "basketball",
+        "ncaab",
+        "ncaam",
+        "euroleague",
+        "hoops",
+        "wnba",
+        "flohoops",
+        "basquetbol",
+        "baloncesto"
+      ]
+    },
+    {
+      "id": "hockey",
+      "parent": "sport",
+      "nom": "Hockey sur glace",
+      "motifs": [
+        "hockey",
+        "nhl",
+        "khl",
+        "qmjhl",
+        "ahl",
+        "shl",
+        "flohockey"
+      ]
+    },
+    {
+      "id": "foot-us",
+      "parent": "sport",
+      "nom": "Football américain",
+      "motifs": [
+        "nfl",
+        "ncaaf"
+      ]
+    },
+    {
+      "id": "rugby",
+      "parent": "sport",
+      "nom": "Rugby",
+      "motifs": [
+        "rugby",
+        "top 14",
+        "pro d2",
+        "nrl",
+        "six nations",
+        "champions cup"
+      ],
+      "defaut": true
+    },
+    {
+      "id": "tennis",
+      "parent": "sport",
+      "nom": "Tennis et padel",
+      "motifs": [
+        "tennis",
+        "atp",
+        "wta",
+        "padel",
+        "roland garros",
+        "wimbledon",
+        "us open",
+        "davis cup",
+        "utr"
+      ],
+      "defaut": true
+    },
+    {
+      "id": "moteur",
+      "parent": "sport",
+      "nom": "Sports mécaniques",
+      "motifs": [
+        "formula 1",
+        "formule 1",
+        "f1",
+        "f2",
+        "f3",
+        "motogp",
+        "moto2",
+        "moto3",
+        "nascar",
+        "indycar",
+        "indy nxt",
+        "rally",
+        "rallye",
+        "wrc",
+        "superbike",
+        "mxgp",
+        "grand prix",
+        "24h du mans",
+        "le mans"
+      ],
+      "defaut": true
+    },
+    {
+      "id": "combat",
+      "parent": "sport",
+      "nom": "Sports de combat",
+      "motifs": [
+        "ufc",
+        "boxing",
+        "boxe",
+        "mma",
+        "wrestling",
+        "wwe",
+        "aew",
+        "pfl",
+        "bellator",
+        "fight",
+        "grappling",
+        "flowrestling",
+        "flograppling",
+        "ring magazine",
+        "ibjjf"
+      ]
+    },
+    {
+      "id": "cyclisme",
+      "parent": "sport",
+      "nom": "Cyclisme",
+      "motifs": [
+        "cyclisme",
+        "cycling",
+        "cyclocross",
+        "cyclo cross",
+        "uci",
+        "tour de france",
+        "giro",
+        "vuelta",
+        "bikes"
+      ]
+    },
+    {
+      "id": "hiver",
+      "parent": "sport",
+      "nom": "Sports d'hiver",
+      "motifs": [
+        "ski",
+        "biathlon",
+        "snowboard",
+        "slalom",
+        "freestyle",
+        "ski jumping",
+        "saut a ski"
+      ]
+    },
+    {
+      "id": "cricket",
+      "parent": "sport",
+      "nom": "Cricket",
+      "motifs": [
+        "cricket",
+        "t20",
+        "odi",
+        "ipl"
+      ]
+    },
+    {
+      "id": "golf",
+      "parent": "sport",
+      "nom": "Golf",
+      "motifs": [
+        "golf",
+        "pga",
+        "lpga",
+        "ryder cup"
+      ]
+    },
+    {
+      "id": "foot",
+      "parent": "sport",
+      "nom": "Football"
+    },
+    {
+      "id": "foot-ldc",
+      "parent": "foot",
+      "nom": "Ligue des champions",
+      "motifs": [
+        "champions league",
+        "ligue des champions",
+        "ucl"
+      ],
+      "defaut": true
+    },
+    {
+      "id": "foot-europa",
+      "parent": "foot",
+      "nom": "Europa League et Conference League",
+      "motifs": [
+        "europa league",
+        "conference league",
+        "uel",
+        "uecl"
+      ],
+      "defaut": true
+    },
+    {
+      "id": "foot-france",
+      "parent": "foot",
+      "nom": "Ligue 1 et Ligue 2",
+      "motifs": [
+        "ligue 1",
+        "ligue 2",
+        "coupe de france"
+      ],
+      "defaut": true
+    },
+    {
+      "id": "foot-angleterre",
+      "parent": "foot",
+      "nom": "Premier League et championnats anglais",
+      "motifs": [
+        "premier league",
+        "epl",
+        "efl",
+        "championship",
+        "league one",
+        "league two",
+        "fa cup",
+        "carabao"
+      ]
+    },
+    {
+      "id": "foot-europe",
+      "parent": "foot",
+      "nom": "Liga, Serie A, Bundesliga",
+      "motifs": [
+        "la liga",
+        "laliga",
+        "serie a",
+        "bundesliga",
+        "eredivisie",
+        "liga portugal"
+      ]
+    },
+    {
+      "id": "foot-autres",
+      "parent": "foot",
+      "nom": "Autres matchs",
+      "motifs": [
+        "football",
+        "soccer",
+        "uefa",
+        "fifa",
+        "fc",
+        "cf",
+        "afc",
+        "real madrid",
+        "atletico",
+        "olympique",
+        "fussball",
+        "futbol",
+        "calcio"
+      ]
+    }
+  ]
+}

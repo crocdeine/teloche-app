@@ -1,0 +1,833 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "SI",
+ "nom": "Slovénie",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Slovénie, Wikipédia)"
+ ],
+ "explication": "Chaînes slovènes. Une ligne est cherchée ici quand sa liste porte « SI ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "arena-sport",
+   "nom": "Arena Sport"
+  },
+  {
+   "id": "sport-klub",
+   "nom": "Sport Klub"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "SLO1.si",
+   "nom": "SLO 1",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV SLO 1",
+    "TV Slovenija 1",
+    "SLOV1",
+    "SL SLOVENIJA 1 HD",
+    "SLO TV 1",
+    "MO SLO TV 1",
+    "CG SLO TV 1 RAW",
+    "SLO TV 1 MNG"
+   ]
+  },
+  {
+   "id": "SLO2.si",
+   "nom": "SLO 2",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV SLO 2",
+    "TV Slovenija 2",
+    "SLOV2",
+    "SLO TV 2"
+   ]
+  },
+  {
+   "id": "SLO3.si",
+   "nom": "SLO 3",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV SLO 3",
+    "TV Slovenija 3",
+    "SLOV3",
+    "SL SLOVENIJA 3 HD"
+   ]
+  },
+  {
+   "id": "POPTV.si",
+   "nom": "POP TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "POP Tv SLO"
+   ]
+  },
+  {
+   "id": "KanalA.si",
+   "nom": "Kanal A",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KANAL A SLO"
+   ]
+  },
+  {
+   "id": "PlanetTV.si",
+   "nom": "Planet TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Planet",
+    "PLANET TV SLO"
+   ]
+  },
+  {
+   "id": "Nova24TV.si",
+   "nom": "Nova24TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nova 24 TV",
+    "Nova 24",
+    "NOVA 24 TV SLO"
+   ]
+  },
+  {
+   "id": "POPBrio.si",
+   "nom": "POP Brio",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Brio",
+    "Brio TV",
+    "BRIO TV SLO",
+    "SLO BRIOSLO"
+   ]
+  },
+  {
+   "id": "POPKino.si",
+   "nom": "POP Kino",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kino",
+    "KINO TV",
+    "KINO TV SLO"
+   ]
+  },
+  {
+   "id": "POPOto.si",
+   "nom": "POP Oto",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Oto",
+    "OTOSLO"
+   ]
+  },
+  {
+   "id": "TVVeseljak.si",
+   "nom": "TV Veseljak",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VESELJAK"
+   ]
+  },
+  {
+   "id": "SportTV1.si",
+   "nom": "Sport TV 1",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORT TV 1 HD SLO",
+    "SL S 1"
+   ]
+  },
+  {
+   "id": "SportTV2.si",
+   "nom": "Sport TV 2",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORT TV 2 HD SLO",
+    "SL S 2"
+   ]
+  },
+  {
+   "id": "SportTV3.si",
+   "nom": "Sport TV 3",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORT TV 3 HD SLO"
+   ]
+  },
+  {
+   "id": "SportKlub1.si",
+   "nom": "SportKlub 1",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 1"
+   ]
+  },
+  {
+   "id": "SportKlub2.si",
+   "nom": "SportKlub 2",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 2"
+   ]
+  },
+  {
+   "id": "SportKlub3.si",
+   "nom": "SportKlub 3",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 3"
+   ]
+  },
+  {
+   "id": "SportKlub4.si",
+   "nom": "SportKlub 4",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "sport-klub",
+   "alias": [
+    "Sport Klub 4"
+   ]
+  },
+  {
+   "id": "CBSReality.si",
+   "nom": "CBS Reality",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.si",
+   "nom": "Minimax",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatHistory.si",
+   "nom": "Viasat History",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL V HISTORY"
+   ]
+  },
+  {
+   "id": "ViasatExplore.si",
+   "nom": "Viasat Explore",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.si",
+   "nom": "National Geographic",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NetTV.si",
+   "nom": "Net TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolicaTV.si",
+   "nom": "Golica TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLICA"
+   ]
+  },
+  {
+   "id": "CineStarTVPremiere2.si",
+   "nom": "CineStar TV Premiere 2",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3.si",
+   "nom": "TV3",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 3 MEDIAS",
+    "SLO TV 3"
+   ]
+  },
+  {
+   "id": "TVMaribor.si",
+   "nom": "TV Maribor",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELE M",
+    "TV MARIBOR SLO",
+    "SL TELE M SL"
+   ]
+  },
+  {
+   "id": "CineStarTV1.si",
+   "nom": "CineStar TV 1",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR 1"
+   ]
+  },
+  {
+   "id": "TVKoperCapodistria.si",
+   "nom": "TV Koper-Capodistria",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nova24TV2.si",
+   "nom": "Nova24TV 2",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVArena.si",
+   "nom": "TV Arena",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARENA TV"
+   ]
+  },
+  {
+   "id": "PlanetTV2.si",
+   "nom": "Planet TV 2",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PLANET 2 TV",
+    "PLANET 2 VIP RAW",
+    "PLANET2"
+   ]
+  },
+  {
+   "id": "ArenaEsport.si",
+   "nom": "Arena Esport",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA ESPORTS"
+   ]
+  },
+  {
+   "id": "RTSMaribor.si",
+   "nom": "RTS Maribor",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GOLDTV.si",
+   "nom": "GOLD TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD TV HD SLO"
+   ]
+  },
+  {
+   "id": "PlanetEva.si",
+   "nom": "Planet Eva",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PLANET PLUS"
+   ]
+  },
+  {
+   "id": "ArenaFight.si",
+   "nom": "Arena Fight",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "MMCTV.si",
+   "nom": "MMC TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineStarTVComedy.si",
+   "nom": "CineStar TV Comedy",
+   "categorie": "Slovénie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR COMEDY"
+   ]
+  },
+  {
+   "id": "CineStarTV2.si",
+   "nom": "CineStar TV 2",
+   "categorie": "Slovénie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CINESTAR 2"
+   ]
+  },
+  {
+   "id": "ArenaSport4.si",
+   "nom": "Arena Sport 4",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 4 HD SLO"
+   ]
+  },
+  {
+   "id": "ArenaSport3.si",
+   "nom": "Arena Sport 3",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORT 3 HD SLO"
+   ]
+  },
+  {
+   "id": "ArenaSport2.si",
+   "nom": "Arena Sport 2",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORTS 2",
+    "ARENA SPORT 2 HD SLO"
+   ]
+  },
+  {
+   "id": "ArenaSport1.si",
+   "nom": "Arena Sport 1",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA SPORTS 1",
+    "ARENA SPORT 1 HD SLO"
+   ]
+  },
+  {
+   "id": "EEntertainment.si",
+   "nom": "E! Entertainment",
+   "categorie": "Slovénie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "SL E SL"
+   ]
+  },
+  {
+   "id": "FashionTV.si",
+   "nom": "Fashion TV",
+   "categorie": "Slovénie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaPremium1.si",
+   "nom": "Arena Premium 1",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "arena-sport"
+  },
+  {
+   "id": "AktualTv.si",
+   "nom": "Aktual Tv",
+   "categorie": "Slovénie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SL TV AKTUAL"
+   ]
+  },
+  {
+   "id": "Exodus.si",
+   "nom": "Exodus",
+   "categorie": "Slovénie › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Exodus TV",
+    "TV EXODUS"
+   ]
+  },
+  {
+   "id": "FolxSlovenija.si",
+   "nom": "Folx Slovenija",
+   "categorie": "Slovénie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KoroskaTV.si",
+   "nom": "Koroska TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KristalTV.si",
+   "nom": "Kristal TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LjubljanaTV.si",
+   "nom": "Ljubljana TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL TV LJUBLJANA HD"
+   ]
+  },
+  {
+   "id": "MegafonTV.si",
+   "nom": "Megafon TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OronTV.si",
+   "nom": "Oron TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SavinjskaTV.si",
+   "nom": "Savinjska TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrzicTV.si",
+   "nom": "Trzic TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVAS.si",
+   "nom": "TV AS",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCelje.si",
+   "nom": "TV Celje",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGaleja.si",
+   "nom": "TV Galeja",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL GALEJA TV"
+   ]
+  },
+  {
+   "id": "TVIDEA.si",
+   "nom": "TV IDEA",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVnakupi.si",
+   "nom": "TV nakupi",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVZlatiZvoki.si",
+   "nom": "TV Zlati Zvoki",
+   "categorie": "Slovénie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VascomTV.si",
+   "nom": "Vascom TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vaskanal.si",
+   "nom": "Vas kanal",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vitel.si",
+   "nom": "Vitel",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AKanal.si",
+   "nom": "A Kanal",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KICTV.si",
+   "nom": "KIC TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nova24TV1.si",
+   "nom": "Nova24TV 1",
+   "categorie": "Slovénie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SIPTV.si",
+   "nom": "SIP TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PLANETEARTH.si",
+   "nom": "PLANET EARTH",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIVA.si",
+   "nom": "DIVA",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL DIVA SL"
+   ]
+  },
+  {
+   "id": "RTV1.si",
+   "nom": "RTV 1",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.si",
+   "nom": "HGTV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.si",
+   "nom": "Love Nature",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Love Nature RS"
+   ]
+  },
+  {
+   "id": "TV.si",
+   "nom": "TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL PE TV"
+   ]
+  },
+  {
+   "id": "VTV.si",
+   "nom": "VTV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ICONCERTS.si",
+   "nom": "ICONCERTS",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dizi.si",
+   "nom": "Dizi",
+   "categorie": "Slovénie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BLOOMBERGADRIA.si",
+   "nom": "BLOOMBERG ADRIA",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCFIRST.si",
+   "nom": "BBC FIRST",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO1.si",
+   "nom": "HBO 1",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HBO 1 SLO"
+   ]
+  },
+  {
+   "id": "DiscoveryIDX.si",
+   "nom": "Discovery IDX",
+   "categorie": "Slovénie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travel.si",
+   "nom": "Travel",
+   "categorie": "Slovénie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinestar.si",
+   "nom": "Cinestar",
+   "categorie": "Slovénie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3MSLO.si",
+   "nom": "TV3MSLO",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KolutTV.si",
+   "nom": "Kolut TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBeltinci.si",
+   "nom": "TV Beltinci",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radio1TV.si",
+   "nom": "Radio 1 TV",
+   "categorie": "Slovénie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatKino.si",
+   "nom": "Viasat Kino",
+   "categorie": "Slovénie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatEpicDrama.si",
+   "nom": "Viasat Epic Drama",
+   "categorie": "Slovénie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "VeseljakGolicaTV.si",
+   "nom": "Veseljak Golica TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatTrueCrime.si",
+   "nom": "Viasat True Crime",
+   "categorie": "Slovénie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUrslja.si",
+   "nom": "TV Urslja",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleMaribor.si",
+   "nom": "Tele Maribor",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperyachtTV.si",
+   "nom": "Superyacht TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KoperTV.si",
+   "nom": "Koper TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Koper",
+    "TV KOPER SLO"
+   ]
+  },
+  {
+   "id": "BOMTV.si",
+   "nom": "BOM TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BestTV.si",
+   "nom": "Best TV",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTVSL.si",
+   "nom": "Baby TV SL",
+   "categorie": "Slovénie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdriaMusicTV.si",
+   "nom": "Adria Music TV",
+   "categorie": "Slovénie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArenaSport1Premium.si",
+   "nom": "Arena Sport 1 Premium",
+   "categorie": "Slovénie › Sport",
+   "bouquet": "arena-sport",
+   "alias": [
+    "ARENA 1 PREMIUM FHD SLO",
+    "ARENA PREMIUM"
+   ]
+  },
+  {
+   "id": "AdriaOne1.si",
+   "nom": "Adria One 1",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL ADRIA ONE1 HD"
+   ]
+  },
+  {
+   "id": "PinkSi.si",
+   "nom": "Pink Si",
+   "categorie": "Slovénie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SL PINK S! HD"
+   ]
+  }
+ ]
+}

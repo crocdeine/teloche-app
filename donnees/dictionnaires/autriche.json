@@ -1,0 +1,1525 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "AT",
+ "nom": "Autriche",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Autriche, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Autriche : ORF et ses éditions régionales, chaînes privées, versions autrichiennes des chaînes allemandes, Sky Sport Austria. Une ligne est cherchée ici quand le pays de sa liste est l'Autriche (« AT| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "sky",
+   "nom": "Sky"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "ORF1.at",
+   "nom": "ORF 1",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ORF1",
+    "ORF eins",
+    "TTV ORF 1"
+   ]
+  },
+  {
+   "id": "ORF2.at",
+   "nom": "ORF 2",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ORF2",
+    "OORF 2K",
+    "ORF II"
+   ]
+  },
+  {
+   "id": "ORFIII.at",
+   "nom": "ORF III",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ORF 3",
+    "ORF3"
+   ]
+  },
+  {
+   "id": "ATV.at",
+   "nom": "ATV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATV2.at",
+   "nom": "ATV2",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV 2",
+    "ATV II"
+   ]
+  },
+  {
+   "id": "Puls4.at",
+   "nom": "Puls 4",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PULS 4",
+    "Puls4",
+    "PULS 4 4K Austria"
+   ]
+  },
+  {
+   "id": "ServusTV.at",
+   "nom": "ServusTV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Servus TV",
+    "SERVUS TV AUSTRIA"
+   ]
+  },
+  {
+   "id": "oe24TV.at",
+   "nom": "oe24.TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "oe24 TV",
+    "OE24",
+    "AUSTRIA 24 HD"
+   ]
+  },
+  {
+   "id": "Puls24.at",
+   "nom": "Puls 24",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PULS 24",
+    "PULS 24 4K AUSTRIA"
+   ]
+  },
+  {
+   "id": "Kronetv.at",
+   "nom": "Krone.tv",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Krone TV"
+   ]
+  },
+  {
+   "id": "KurierTV.at",
+   "nom": "Kurier TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "W24.at",
+   "nom": "W24",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Okto.at",
+   "nom": "Okto",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OKTO",
+    "Okto TV",
+    "Okto Eight"
+   ]
+  },
+  {
+   "id": "R9.at",
+   "nom": "R9",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "R9 OESTERREICH"
+   ]
+  },
+  {
+   "id": "ProSiebenAustria.at",
+   "nom": "ProSieben Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Pro7 Austria"
+   ]
+  },
+  {
+   "id": "Sat1Osterreich.at",
+   "nom": "Sat.1 Österreich",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sat 1 Austria",
+    "Sat.1 Austria",
+    "SAT 1 A"
+   ]
+  },
+  {
+   "id": "RTLAustria.at",
+   "nom": "RTL Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLZweiAustria.at",
+   "nom": "RTL Zwei Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL 2 Austria"
+   ]
+  },
+  {
+   "id": "SixxAustria.at",
+   "nom": "Sixx Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SIXX"
+   ]
+  },
+  {
+   "id": "ORFSportPlus.at",
+   "nom": "ORF Sport+",
+   "categorie": "Autriche › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ORF Sport Plus",
+    "ORF SPORT"
+   ]
+  },
+  {
+   "id": "SkySportAustria1.at",
+   "nom": "Sky Sport Austria 1",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport Austria",
+    "VIP SKY SPORT AUSTRIA 1 HD"
+   ]
+  },
+  {
+   "id": "SkySportAustria2.at",
+   "nom": "Sky Sport Austria 2",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "VIP SKY SPORT AUSTRIA 2 HD SPIELZEIT",
+    "SKY SPORT AUSTRIA 2 HD NUR WÄHREND DER SPIELE"
+   ]
+  },
+  {
+   "id": "SkySportAustria3.at",
+   "nom": "Sky Sport Austria 3",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "VIP SKY SPORT AUSTRIA 3 HD SPIELZEIT",
+    "SKY SPORT AUSTRIA 3 HD NUR WÄHREND DER SPIELE"
+   ]
+  },
+  {
+   "id": "SkySportAustria4.at",
+   "nom": "Sky Sport Austria 4",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "VIP SKY SPORT AUSTRIA 4 HD SPIELZEIT",
+    "SKY SPORT AUSTRIA 4 HD NUR WÄHREND DER SPIELE"
+   ]
+  },
+  {
+   "id": "SkySportAustria5.at",
+   "nom": "Sky Sport Austria 5",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT AUSTRIA 5 HD NUR WÄHREND DER SPIELE"
+   ]
+  },
+  {
+   "id": "SkySportAustria6.at",
+   "nom": "Sky Sport Austria 6",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT AUSTRIA 6 HD NUR WÄHREND DER SPIELE"
+   ]
+  },
+  {
+   "id": "SkySportAustria7.at",
+   "nom": "Sky Sport Austria 7",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT AUSTRIA 7 HD NUR WÄHREND DER SPIELE"
+   ]
+  },
+  {
+   "id": "MelodieTV.at",
+   "nom": "Melodie TV",
+   "categorie": "Autriche › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MELODIE TV NEU"
+   ]
+  },
+  {
+   "id": "KronehitTV.at",
+   "nom": "Kronehit TV",
+   "categorie": "Autriche › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Kronehit"
+   ]
+  },
+  {
+   "id": "HBO.at",
+   "nom": "HBO",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.at",
+   "nom": "HBO 2",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.at",
+   "nom": "HBO 3",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.at",
+   "nom": "Cinemax",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.at",
+   "nom": "Cinemax 2",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.at",
+   "nom": "AXN",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.at",
+   "nom": "AXN Black",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.at",
+   "nom": "AXN White",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.at",
+   "nom": "AXN Spin",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.at",
+   "nom": "AMC",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.at",
+   "nom": "Epic Drama",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.at",
+   "nom": "FilmBox",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.at",
+   "nom": "FilmBox Premium",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.at",
+   "nom": "FilmBox Extra",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.at",
+   "nom": "FilmBox Family",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.at",
+   "nom": "FilmBox Action",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.at",
+   "nom": "FilmBox Stars",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.at",
+   "nom": "Viasat History",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.at",
+   "nom": "Viasat Explore",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.at",
+   "nom": "Viasat Nature",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.at",
+   "nom": "National Geographic",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.at",
+   "nom": "Nat Geo Wild",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.at",
+   "nom": "Discovery Channel",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.at",
+   "nom": "Discovery Science",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.at",
+   "nom": "Investigation Discovery",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.at",
+   "nom": "Animal Planet",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.at",
+   "nom": "TLC",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TLC Austria"
+   ]
+  },
+  {
+   "id": "History.at",
+   "nom": "History",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.at",
+   "nom": "History 2",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.at",
+   "nom": "BBC Earth",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.at",
+   "nom": "Travel Channel",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.at",
+   "nom": "Food Network",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.at",
+   "nom": "24Kitchen",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.at",
+   "nom": "Da Vinci",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.at",
+   "nom": "Fishing & Hunting",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.at",
+   "nom": "Auto Motor Sport",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.at",
+   "nom": "Golf Channel",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.at",
+   "nom": "Eurosport 1",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.at",
+   "nom": "Eurosport 2",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.at",
+   "nom": "Cartoon Network",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.at",
+   "nom": "Cartoonito",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.at",
+   "nom": "Boomerang",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.at",
+   "nom": "Nickelodeon",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.at",
+   "nom": "Nick Jr.",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.at",
+   "nom": "Nicktoons",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.at",
+   "nom": "Disney Channel",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.at",
+   "nom": "Disney Junior",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.at",
+   "nom": "Minimax",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.at",
+   "nom": "JimJam",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.at",
+   "nom": "Baby TV",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.at",
+   "nom": "MTV",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "PLAY+ MTV AUSTRIA RAW"
+   ]
+  },
+  {
+   "id": "ComedyCentral.at",
+   "nom": "Comedy Central",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "COMEDY CENTRAL AUSTRIA"
+   ]
+  },
+  {
+   "id": "CBSReality.at",
+   "nom": "CBS Reality",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.at",
+   "nom": "E! Entertainment",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "SAT1GoldAustria.at",
+   "nom": "SAT.1 Gold Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2NO.at",
+   "nom": "ORF 2 NO",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportAustria8.at",
+   "nom": "Sky Sport Austria 8",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT AUSTRIA 8 HD NUR WÄHREND DER SPIELE"
+   ]
+  },
+  {
+   "id": "ProSiebenMaxxAustria.at",
+   "nom": "ProSieben Maxx Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TirolTV.at",
+   "nom": "Tirol TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TIROL"
+   ]
+  },
+  {
+   "id": "ORF2Europe.at",
+   "nom": "ORF 2 Europe",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ORF2E"
+   ]
+  },
+  {
+   "id": "MagentaHD.at",
+   "nom": "Magenta",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LandleTV.at",
+   "nom": "Landle TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LAOLA1TV.at",
+   "nom": "LAOLA1 TV",
+   "categorie": "Autriche › Sport",
+   "bouquet": "general",
+   "alias": [
+    "LAOLA 1"
+   ]
+  },
+  {
+   "id": "ArcadiaWorldHD.at",
+   "nom": "Arcadia World",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeinsTV.at",
+   "nom": "Teins TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "P3tv.at",
+   "nom": "P3tv",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FS1Salzburg.at",
+   "nom": "FS1 Salzburg",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DorfTV.at",
+   "nom": "Dorf TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "kabeleinsAustria.at",
+   "nom": "kabel eins Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KABEL 1 AUSTRIA"
+   ]
+  },
+  {
+   "id": "kabeleinsDokuAustria.at",
+   "nom": "kabel eins Doku Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KABEL 1 DOCU",
+    "KABEL1 DOCU AUSTRIA"
+   ]
+  },
+  {
+   "id": "BBCNews.at",
+   "nom": "BBC News",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.at",
+   "nom": "Euronews",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "AT&T EURONEWS RAW"
+   ]
+  },
+  {
+   "id": "France24.at",
+   "nom": "France 24",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FRANCE 24 (IN ENGLISH)",
+    "AT&T FRANCE 24 RAW"
+   ]
+  },
+  {
+   "id": "TV5Monde.at",
+   "nom": "TV5 Monde",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TV5 Monde Europe"
+   ]
+  },
+  {
+   "id": "FashionTV.at",
+   "nom": "Fashion TV",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "QVC.at",
+   "nom": "QVC",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportF1.at",
+   "nom": "Sky Sport F1",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportMix.at",
+   "nom": "Sky Sport Mix",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportGolf.at",
+   "nom": "Sky Sport Golf",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportTennis.at",
+   "nom": "Sky Sport Tennis",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyOne.at",
+   "nom": "Sky One",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyNature.at",
+   "nom": "Sky Nature",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyDocumentaries.at",
+   "nom": "Sky Documentaries",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCrime.at",
+   "nom": "Sky Crime",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaFamily.at",
+   "nom": "Sky Cinema Family",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaAction.at",
+   "nom": "Sky Cinema Action",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyAtlantic.at",
+   "nom": "Sky Atlantic",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "sky"
+  },
+  {
+   "id": "RTL.at",
+   "nom": "RTL",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLZwei.at",
+   "nom": "RTL Zwei",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "RTL 2"
+   ]
+  },
+  {
+   "id": "ntv.at",
+   "nom": "n-tv",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "NTV AUSTRIA HD"
+   ]
+  },
+  {
+   "id": "ONE.at",
+   "nom": "ONE",
+   "categorie": "Autriche › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "AT&T ONE TV RAW"
+   ]
+  },
+  {
+   "id": "123tv.at",
+   "nom": "123.tv",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPlusAction.at",
+   "nom": "Canal+ Action",
+   "categorie": "Autriche › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PLAY+ CANAL+ ACTION RAW"
+   ]
+  },
+  {
+   "id": "HitradioO3.at",
+   "nom": "Hitradio Ö3",
+   "categorie": "Autriche › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HITRADIO OE 3",
+    "Hitradio ?3"
+   ]
+  },
+  {
+   "id": "K19.at",
+   "nom": "K19",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KT1.at",
+   "nom": "KT1",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanoramaEllmau.at",
+   "nom": "Panorama Ellmau",
+   "categorie": "Autriche › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanoramaKitzbuhel.at",
+   "nom": "Panorama Kitzbühel",
+   "categorie": "Autriche › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rai1.at",
+   "nom": "Rai 1",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rai2.at",
+   "nom": "Rai 2",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rai3.at",
+   "nom": "Rai 3",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "rbb.at",
+   "nom": "rbb",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLupAustria.at",
+   "nom": "RTLup Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SRF1.at",
+   "nom": "SRF 1",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SFR 1"
+   ]
+  },
+  {
+   "id": "Streamstertv.at",
+   "nom": "Streamster.tv",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SWR.at",
+   "nom": "SWR",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSlovenija1.at",
+   "nom": "TV Slovenija 1",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "U1Tirol.at",
+   "nom": "U1 Tirol",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "U1 TIROL/ TIROLER HEIMAT"
+   ]
+  },
+  {
+   "id": "VOX.at",
+   "nom": "VOX",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VOX AUSTRIA HD",
+    "PLAY+ VOX AUSTRIA RAW",
+    "VOX TV"
+   ]
+  },
+  {
+   "id": "ZDF.at",
+   "nom": "ZDF",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZillertalTV.at",
+   "nom": "Zillertal TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSE.at",
+   "nom": "HSE",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "N24DokuAustria.at",
+   "nom": "N24 Doku Austria",
+   "categorie": "Autriche › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonAustria.at",
+   "nom": "Nickelodeon Austria",
+   "categorie": "Autriche › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICKELODEON AUSTRIA RAW [PLAY+]"
+   ]
+  },
+  {
+   "id": "TELE5Austria.at",
+   "nom": "TELE 5 Austria",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELE 5 AUSTRIA  RAW [PLAY+]"
+   ]
+  },
+  {
+   "id": "HopeChannelGerman.at",
+   "nom": "Hope Channel German",
+   "categorie": "Autriche › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HOPE TV"
+   ]
+  },
+  {
+   "id": "SkySport9.at",
+   "nom": "Sky Sport 9",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport8.at",
+   "nom": "Sky Sport 8",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport7.at",
+   "nom": "Sky Sport 7",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport6.at",
+   "nom": "Sky Sport 6",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport5.at",
+   "nom": "Sky Sport 5",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport4.at",
+   "nom": "Sky Sport 4",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport3.at",
+   "nom": "Sky Sport 3",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport2.at",
+   "nom": "Sky Sport 2",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySport1.at",
+   "nom": "Sky Sport 1",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "TV1.at",
+   "nom": "TV1",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV1 AUSTRIA"
+   ]
+  },
+  {
+   "id": "BTV.at",
+   "nom": "BTV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTV.at",
+   "nom": "K-TV",
+   "categorie": "Autriche › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVHits.at",
+   "nom": "MTV Hits",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.at",
+   "nom": "Love Nature",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LOVE NATURE RAW [PLAY+]"
+   ]
+  },
+  {
+   "id": "NickMusic.at",
+   "nom": "Nick Music",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NICK MUSIC RAW [PLAY+]"
+   ]
+  },
+  {
+   "id": "SkySportPremierLeague.at",
+   "nom": "Sky Sport Premier League",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportNews.at",
+   "nom": "Sky Sport News",
+   "categorie": "Autriche › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "TV1OOE.at",
+   "nom": "TV1 OOE",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyCinemaPremiere.at",
+   "nom": "Sky Cinema Premiere",
+   "categorie": "Autriche › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaFeelgood.at",
+   "nom": "Sky Cinema Feelgood",
+   "categorie": "Autriche › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaBlockbuster.at",
+   "nom": "Sky Cinema Blockbuster",
+   "categorie": "Autriche › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "ServustvOesterreich.at",
+   "nom": "Servustv Oesterreich",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Popuptv.at",
+   "nom": "Popuptv",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParlamentTVNationalRAT.at",
+   "nom": "Parlament TV National RAT",
+   "categorie": "Autriche › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVAktuellr.at",
+   "nom": "TV Aktuellr",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OKTV.at",
+   "nom": "OK-TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sat1TV.at",
+   "nom": "Sat 1 TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoTV.at",
+   "nom": "Go TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AustraliaChannel.at",
+   "nom": "Australia Channel",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RedBullTVMotorsport.at",
+   "nom": "Red Bull TV Motorsport",
+   "categorie": "Autriche › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Newsmax.at",
+   "nom": "Newsmax",
+   "categorie": "Autriche › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CMUSIC.at",
+   "nom": "C-MUSIC",
+   "categorie": "Autriche › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ServusTVOsterreich.at",
+   "nom": "Servus TV Österreich",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLSuper.at",
+   "nom": "RTL Super",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL SUPER AUSTRIA"
+   ]
+  },
+  {
+   "id": "JustCooking.at",
+   "nom": "Just Cooking",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JustFishingTV.at",
+   "nom": "Just Fishing TV",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StudioK19.at",
+   "nom": "Studio K19",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Naruto.at",
+   "nom": "Naruto",
+   "categorie": "Autriche › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CuriosityNow.at",
+   "nom": "Curiosity Now",
+   "categorie": "Autriche › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Serienklassiker.at",
+   "nom": "Serienklassiker",
+   "categorie": "Autriche › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TennisChannel.at",
+   "nom": "Tennis Channel",
+   "categorie": "Autriche › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Starparadies.at",
+   "nom": "Starparadies",
+   "categorie": "Autriche › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "ORF2.at@Burgenland",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Burgenland",
+   "alias": [
+    "ORF 2 B",
+    "ORF2 B",
+    "ORF2 Burgenland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2.at@Karnten",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Kärnten",
+   "alias": [
+    "ORF 2 K",
+    "ORF2 K",
+    "ORF2 Kärnten"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2.at@Niederosterreich",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Niederösterreich",
+   "alias": [
+    "ORF 2 N",
+    "ORF2 N",
+    "ORF2 Niederösterreich"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2.at@Oberosterreich",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Oberösterreich",
+   "alias": [
+    "ORF 2 OÖ",
+    "ORF2 Oberösterreich",
+    "ORF2 OÖ",
+    "ORF 2O"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2.at@Salzburg",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Salzburg",
+   "alias": [
+    "ORF 2 S",
+    "ORF2 S",
+    "ORF2 Salzburg"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2.at@Steiermark",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Steiermark",
+   "alias": [
+    "ORF 2 ST",
+    "ORF2 ST",
+    "ORF2 Steiermark"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2.at@Tirol",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Tirol",
+   "alias": [
+    "ORF 2 T",
+    "ORF2 T",
+    "ORF2 Tirol"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2.at@Vorarlberg",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Vorarlberg",
+   "alias": [
+    "ORF 2 V",
+    "ORF2 V",
+    "ORF2 Vorarlberg",
+    "ORF 2 Voralberg"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "ORF2.at@Wien",
+   "parent": "ORF2.at",
+   "nom": "ORF 2 Wien",
+   "alias": [
+    "ORF 2 W",
+    "ORF2 W",
+    "ORF2 Wien"
+   ],
+   "bouquet": "general"
+  }
+ ]
+}

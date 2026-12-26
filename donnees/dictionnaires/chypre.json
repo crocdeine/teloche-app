@@ -1,0 +1,427 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CY",
+ "nom": "Chypre",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Chypre, Wikipédia)"
+ ],
+ "explication": "Chaînes chypriotes. Une ligne est cherchée ici quand sa liste porte « CY ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "cytavision",
+   "nom": "Cytavision"
+  },
+  {
+   "id": "cablenet",
+   "nom": "Cablenet"
+  },
+  {
+   "id": "primetel",
+   "nom": "Primetel"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "RIK1.cy",
+   "nom": "RIK 1",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RIK1",
+    "CyBC 1",
+    "RIK",
+    "RIK 1 CYPRUS"
+   ]
+  },
+  {
+   "id": "RIK2.cy",
+   "nom": "RIK 2",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RIK2",
+    "CyBC 2",
+    "RIK GR2"
+   ]
+  },
+  {
+   "id": "RIKSat.cy",
+   "nom": "RIK Sat",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CyBC Sat"
+   ]
+  },
+  {
+   "id": "Omega.cy",
+   "nom": "Omega",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Omega TV",
+    "OMEGA CYPRUS"
+   ]
+  },
+  {
+   "id": "Sigma.cy",
+   "nom": "Sigma",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sigma TV"
+   ]
+  },
+  {
+   "id": "ANT1Cyprus.cy",
+   "nom": "ANT1 Cyprus",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANT 1",
+    "ANT1"
+   ]
+  },
+  {
+   "id": "AlphaCyprus.cy",
+   "nom": "Alpha Cyprus",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alpha",
+    "ALPHA TV CYPRUS",
+    "Alpha TV"
+   ]
+  },
+  {
+   "id": "CytavisionSports1.cy",
+   "nom": "Cytavision Sports 1",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "Cytavision Sport 1",
+    "CYTA VIZION SP1"
+   ]
+  },
+  {
+   "id": "CytavisionSports2.cy",
+   "nom": "Cytavision Sports 2",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "Cytavision Sport 2",
+    "CYTA VIZION SP2"
+   ]
+  },
+  {
+   "id": "CytavisionSports3.cy",
+   "nom": "Cytavision Sports 3",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "Cytavision Sport 3"
+   ]
+  },
+  {
+   "id": "CytavisionSports4.cy",
+   "nom": "Cytavision Sports 4",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "Cytavision Sport 4"
+   ]
+  },
+  {
+   "id": "CytavisionSports5.cy",
+   "nom": "Cytavision Sports 5",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "Cytavision Sport 5"
+   ]
+  },
+  {
+   "id": "CytavisionSports6.cy",
+   "nom": "Cytavision Sports 6",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "Cytavision Sport 6"
+   ]
+  },
+  {
+   "id": "CytavisionSports7.cy",
+   "nom": "Cytavision Sports 7",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "Cytavision Sport 7"
+   ]
+  },
+  {
+   "id": "CablenetSports1.cy",
+   "nom": "Cablenet Sports 1",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cablenet",
+   "alias": [
+    "Cablenet Sport 1",
+    "Cabelnet Sport 1",
+    "CABLENET SP1"
+   ]
+  },
+  {
+   "id": "CablenetSports2.cy",
+   "nom": "Cablenet Sports 2",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cablenet",
+   "alias": [
+    "Cablenet Sport 2",
+    "Cabelnet Sport 2"
+   ]
+  },
+  {
+   "id": "CablenetSports3.cy",
+   "nom": "Cablenet Sports 3",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cablenet",
+   "alias": [
+    "Cablenet Sport 3",
+    "Cabelnet Sport 3"
+   ]
+  },
+  {
+   "id": "CapitalTV.cy",
+   "nom": "Capital TV",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CAPITAL",
+    "CAPITAL CYPRUS"
+   ]
+  },
+  {
+   "id": "OMONOIATV.cy",
+   "nom": "OMONOIA TV",
+   "categorie": "Chypre › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimetelSports3.cy",
+   "nom": "Primetel Sports 3",
+   "categorie": "Chypre › Sport",
+   "bouquet": "primetel",
+   "alias": [
+    "PRIMETEL SPORT 3"
+   ]
+  },
+  {
+   "id": "PrimetelSports2.cy",
+   "nom": "Primetel Sports 2",
+   "categorie": "Chypre › Sport",
+   "bouquet": "primetel",
+   "alias": [
+    "PRIMETEL SPORT 2"
+   ]
+  },
+  {
+   "id": "CytavisionSports4K.cy",
+   "nom": "Cytavision Sports 4K",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "CYTAVISION SPORT"
+   ]
+  },
+  {
+   "id": "VerginaTVCyprus.cy",
+   "nom": "Vergina TV Cyprus",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VERGINA CYPRUS"
+   ]
+  },
+  {
+   "id": "CytavisionSports8.cy",
+   "nom": "Cytavision Sports 8",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision",
+   "alias": [
+    "CYTAVISION SPORT 8"
+   ]
+  },
+  {
+   "id": "MoviesBestHD.cy",
+   "nom": "Movies Best",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlusTV.cy",
+   "nom": "Plus TV",
+   "categorie": "Chypre › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PLUS"
+   ]
+  },
+  {
+   "id": "Nickelodeon.cy",
+   "nom": "Nickelodeon",
+   "categorie": "Chypre › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.cy",
+   "nom": "Eurosport 1",
+   "categorie": "Chypre › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport2.cy",
+   "nom": "Eurosport 2",
+   "categorie": "Chypre › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.cy",
+   "nom": "Cartoon Network",
+   "categorie": "Chypre › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.cy",
+   "nom": "Baby TV",
+   "categorie": "Chypre › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.cy",
+   "nom": "Disney Channel",
+   "categorie": "Chypre › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.cy",
+   "nom": "Disney Junior",
+   "categorie": "Chypre › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtraTV.cy",
+   "nom": "Extra TV",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EXTRA",
+    "EXTRA CYPRUS"
+   ]
+  },
+  {
+   "id": "One.cy",
+   "nom": "One",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ONE CYPRUS"
+   ]
+  },
+  {
+   "id": "VerginaTV.cy",
+   "nom": "Vergina TV",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VERGINA"
+   ]
+  },
+  {
+   "id": "PrimetelSports1.cy",
+   "nom": "Primetel Sports 1",
+   "categorie": "Chypre › Sport",
+   "bouquet": "primetel",
+   "alias": [
+    "PRIMETEL SPORT 1"
+   ]
+  },
+  {
+   "id": "Mega.cy",
+   "nom": "Mega",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ONETV.cy",
+   "nom": "ONE TV",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antena1.cy",
+   "nom": "Antena 1",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sat7Pars.cy",
+   "nom": "Sat 7 Pars",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ENAChannel.cy",
+   "nom": "ENA Channel",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTTV.cy",
+   "nom": "TRT TV",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT"
+   ]
+  },
+  {
+   "id": "KrhthTV.cy",
+   "nom": "Krhth TV",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Faros2TV.cy",
+   "nom": "Faros 2 TV",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CytavisionSportsPremierLeague.cy",
+   "nom": "Cytavision Sports Premier League",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision"
+  },
+  {
+   "id": "CytavisionSportPremiereLeague.cy",
+   "nom": "Cytavision Sport Premiere League",
+   "categorie": "Chypre › Sport",
+   "bouquet": "cytavision"
+  },
+  {
+   "id": "PlusCyprus.cy",
+   "nom": "Plus Cyprus",
+   "categorie": "Chypre › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

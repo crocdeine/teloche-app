@@ -1,0 +1,2359 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CAR",
+ "nom": "Caraïbes anglophones",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Caraïbes anglophones, Wikipédia)"
+ ],
+ "explication": "Chaînes des Caraïbes anglophones et néerlandophones (Jamaïque, Trinité-et-Tobago, Aruba, Curaçao, Bahamas). Une ligne est cherchée ici quand sa liste porte « CAR » ou « CARIB » ; « FR-CAR » reste l'outre-mer français. Les chaînes américaines de ces listes n'y sont pas.",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "rush",
+   "nom": "Rush Sports"
+  },
+  {
+   "id": "flow",
+   "nom": "Flow Sports"
+  },
+  {
+   "id": "sportsmax",
+   "nom": "SportsMax"
+  },
+  {
+   "id": "csport",
+   "nom": "CSport"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TVJ.car",
+   "nom": "TVJ",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general",
+   "alias": [
+    "Television Jamaica",
+    "TV Jamaica"
+   ]
+  },
+  {
+   "id": "TVJSportsNetwork.car",
+   "nom": "TVJ Sports Network",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general",
+   "alias": [
+    "TVJ Sports",
+    "TVJSN"
+   ]
+  },
+  {
+   "id": "CVMTV.car",
+   "nom": "CVM TV",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general",
+   "alias": [
+    "CVM",
+    "CVM JAMAICA",
+    "CVM JAMAICA V"
+   ]
+  },
+  {
+   "id": "RETV.car",
+   "nom": "RETV",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general",
+   "alias": [
+    "RE TV (OPT 2)"
+   ]
+  },
+  {
+   "id": "JNN.car",
+   "nom": "JNN",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general"
+  },
+  {
+   "id": "TTT.car",
+   "nom": "TTT",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "TTT Live",
+    "Trinidad and Tobago Television",
+    "TTT (TG)",
+    "TT TTT HD",
+    "TTT TRINIDAD"
+   ]
+  },
+  {
+   "id": "CNC3.car",
+   "nom": "CNC3",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "CNC 3 TRINIDAD",
+    "TT CNC3 HD"
+   ]
+  },
+  {
+   "id": "TV6.car",
+   "nom": "TV6",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "TV6 Trinidad",
+    "CCN TV6",
+    "TT TV6 UHD"
+   ]
+  },
+  {
+   "id": "IETV.car",
+   "nom": "IETV",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "ieTV (TG)"
+   ]
+  },
+  {
+   "id": "TVJaagriti.car",
+   "nom": "TV Jaagriti",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "Jaagriti TV",
+    "JAAGRIT",
+    "TV Jaagriti (TG)"
+   ]
+  },
+  {
+   "id": "IBN.car",
+   "nom": "IBN",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "IBN TV",
+    "IBN (TG)"
+   ]
+  },
+  {
+   "id": "SynergyTV.car",
+   "nom": "Synergy TV",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "SYNERGY",
+    "Synergy TV (TG)"
+   ]
+  },
+  {
+   "id": "GayelleTheCaribbean.car",
+   "nom": "Gayelle The Caribbean",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "Gayelle",
+    "Gayelle The Caribbean (TG)",
+    "FLOWGAYEL"
+   ]
+  },
+  {
+   "id": "TrinityTV.car",
+   "nom": "Trinity TV",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "Trinity TV (TG)",
+    "Trinity",
+    "TRINITY TV USA"
+   ]
+  },
+  {
+   "id": "FevaTV.car",
+   "nom": "Feva TV",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "Feva"
+   ]
+  },
+  {
+   "id": "Telecuracao.car",
+   "nom": "Telecuraçao",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "Telecuracao"
+   ]
+  },
+  {
+   "id": "TeleAruba.car",
+   "nom": "TeleAruba",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArubaTV.car",
+   "nom": "Aruba.TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "Aruba TV"
+   ]
+  },
+  {
+   "id": "ZNSTV.car",
+   "nom": "ZNS TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "ZNSTV Bahamas",
+    "ZNS"
+   ]
+  },
+  {
+   "id": "ZIZ.car",
+   "nom": "ZIZ",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "ZIZ TV",
+    "ZIZ TV FHD (KN)"
+   ]
+  },
+  {
+   "id": "NosPais.car",
+   "nom": "Nos Pais",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "CARIB NOS PAIS TV D"
+   ]
+  },
+  {
+   "id": "SmileChild.car",
+   "nom": "Smile Child",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaLaAction.car",
+   "nom": "CaLa Action",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "Cala Action"
+   ]
+  },
+  {
+   "id": "CaLaClassic.car",
+   "nom": "CaLa Classic",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "Cala Classic",
+    "Cala Classics"
+   ]
+  },
+  {
+   "id": "CaLaWeather.car",
+   "nom": "CaLa Weather",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "Cala Weather"
+   ]
+  },
+  {
+   "id": "FlowSports.car",
+   "nom": "Flow Sports",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "flow",
+   "alias": [
+    "Flow Sports 1",
+    "Flow Sports 1 (APP)",
+    "Flow Sports (APP)"
+   ]
+  },
+  {
+   "id": "FlowSports2.car",
+   "nom": "Flow Sports 2",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "flow"
+  },
+  {
+   "id": "RushSports.car",
+   "nom": "Rush Sports",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush",
+   "alias": [
+    "Rush Sports 1",
+    "Rush Sports (APP)",
+    "RUSH SPORT",
+    "CARIB RUSH FEEDS 2",
+    "CARIB RUSH FEEDS 3",
+    "CARIB RUSH FEEDS 4",
+    "CARIB RUSH FEEDS 5",
+    "CARIB RUSH FEEDS 6",
+    "CARIB RUSH SPORTS 4 APP",
+    "CARIB RUSH SPORTS 5 APP",
+    "CARIB RUSH SPORTS 6 APP"
+   ]
+  },
+  {
+   "id": "RushSports2.car",
+   "nom": "Rush Sports 2",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush",
+   "alias": [
+    "Rush Sports 2 (APP)"
+   ]
+  },
+  {
+   "id": "HBO.car",
+   "nom": "HBO",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.car",
+   "nom": "HBO 2",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "Cinemax.car",
+   "nom": "Cinemax",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "AXN.car",
+   "nom": "AXN",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.car",
+   "nom": "AMC",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.car",
+   "nom": "National Geographic",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "National Geographics"
+   ]
+  },
+  {
+   "id": "NatGeoWild.car",
+   "nom": "Nat Geo Wild",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.car",
+   "nom": "Discovery Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.car",
+   "nom": "Discovery Science",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.car",
+   "nom": "Investigation Discovery",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.car",
+   "nom": "Animal Planet",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.car",
+   "nom": "TLC",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.car",
+   "nom": "History",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.car",
+   "nom": "History 2",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.car",
+   "nom": "BBC Earth",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.car",
+   "nom": "Travel Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TRVL_CHANNEL"
+   ]
+  },
+  {
+   "id": "FoodNetwork.car",
+   "nom": "Food Network",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolfChannel.car",
+   "nom": "Golf Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.car",
+   "nom": "Cartoon Network",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.car",
+   "nom": "Cartoonito",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.car",
+   "nom": "Boomerang",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.car",
+   "nom": "Nickelodeon",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.car",
+   "nom": "Nick Jr.",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.car",
+   "nom": "Nicktoons",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.car",
+   "nom": "Disney Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.car",
+   "nom": "Disney Junior",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "BabyTV.car",
+   "nom": "Baby TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.car",
+   "nom": "MTV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.car",
+   "nom": "Comedy Central",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.car",
+   "nom": "E! Entertainment",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "AMP] E!"
+   ]
+  },
+  {
+   "id": "ESPN2Caribbean.car",
+   "nom": "ESPN2 Caribbean",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 2"
+   ]
+  },
+  {
+   "id": "ESPNCaribbean.car",
+   "nom": "ESPN Caribbean",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN"
+   ]
+  },
+  {
+   "id": "RushSports3.car",
+   "nom": "Rush Sports 3",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush",
+   "alias": [
+    "Rush Sports 3 (APP)"
+   ]
+  },
+  {
+   "id": "RushPrime.car",
+   "nom": "Rush Prime",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush",
+   "alias": [
+    "Rush Sports Prime"
+   ]
+  },
+  {
+   "id": "CaLaWesterns.car",
+   "nom": "CaLa Westerns",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CALA WESTERN"
+   ]
+  },
+  {
+   "id": "ParliamentChannel.car",
+   "nom": "Parliament Channel (Trinidad and Tobago)",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "Parliament Trinidad and Tobago",
+    "FLOWPARLIAMENTTT"
+   ]
+  },
+  {
+   "id": "CaribVision.car",
+   "nom": "CaribVision",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDirect13.car",
+   "nom": "TV Direct 13",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "TV Direct 13 Papiamento",
+    "DIRECT 13"
+   ]
+  },
+  {
+   "id": "SankhyaTV.car",
+   "nom": "Sankhya TV",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general"
+  },
+  {
+   "id": "TIN.car",
+   "nom": "TIN",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "TIN TV"
+   ]
+  },
+  {
+   "id": "TobagoUpdates.car",
+   "nom": "Tobago Updates Television",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "Tobago Updates"
+   ]
+  },
+  {
+   "id": "WESN.car",
+   "nom": "WESN",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeWorld.car",
+   "nom": "Zee World",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FLOW ZEE WORLD",
+    "ZEEWRLD"
+   ]
+  },
+  {
+   "id": "CBCTV8.car",
+   "nom": "CBC TV 8",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "MelloTV.car",
+   "nom": "Mello TV",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tempo.car",
+   "nom": "TEMPO Networks",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "NosTVBonaire.car",
+   "nom": "Nos TV Bonaire",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTMTV.car",
+   "nom": "Mercy and Truth Ministries TV",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general",
+   "alias": [
+    "MTM TV",
+    "MTM TV (JAMAICA)"
+   ]
+  },
+  {
+   "id": "Flow1.car",
+   "nom": "Flow 1",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "TTEN.car",
+   "nom": "TTEN",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "TTEN Trinidad",
+    "TTENTV"
+   ]
+  },
+  {
+   "id": "RealTV.car",
+   "nom": "Real TV (Trinidad and Tobago)",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4.car",
+   "nom": "TV4 (Trinidad and Tobago)",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmpliaTV.car",
+   "nom": "Amplia TV",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general"
+  },
+  {
+   "id": "ILTV.car",
+   "nom": "ILTV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "Island Luck TV"
+   ]
+  },
+  {
+   "id": "LoveTV.car",
+   "nom": "Love TV (Jamaica)",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general"
+  },
+  {
+   "id": "DancehallExtreme.car",
+   "nom": "Dancehall Extreme",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "Danchall Extreme",
+    "FLOW DANCHALL EXTREME"
+   ]
+  },
+  {
+   "id": "Anthem.car",
+   "nom": "Anthem",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "Anthem TV"
+   ]
+  },
+  {
+   "id": "PBCJamaicaTV.car",
+   "nom": "PBC Jamaica TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "PBC JAMAICA"
+   ]
+  },
+  {
+   "id": "JamaicaOnlineTV.car",
+   "nom": "Jamaica Online TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheIslamicNetwork.car",
+   "nom": "The Islamic Network",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "VAStudioTV.car",
+   "nom": "VA Studio TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "VA STUDIO"
+   ]
+  },
+  {
+   "id": "TeleSoleil.car",
+   "nom": "Tele Soleil",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleSignal.car",
+   "nom": "Tele Signal",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelePluriel.car",
+   "nom": "Tele Pluriel",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetHaitiTV.car",
+   "nom": "Planet Haiti TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "PLANET HAITI"
+   ]
+  },
+  {
+   "id": "NetalkoleTV.car",
+   "nom": "Netalkole TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "NETALKOLE",
+    "NETALKOLE CARIBBEAN"
+   ]
+  },
+  {
+   "id": "GISDominica.car",
+   "nom": "GIS Dominica",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleLouange.car",
+   "nom": "Tele Louange",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TelePacific.car",
+   "nom": "Tele Pacific",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "HaitiNewsChannel.car",
+   "nom": "Haiti News Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "HAITI NEWS TV"
+   ]
+  },
+  {
+   "id": "CanalBleu.car",
+   "nom": "Canal Bleu",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MTVIndia.car",
+   "nom": "MTV India",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BahamasParliament.car",
+   "nom": "Bahamas Parliament",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FLOWPARLIAMENTBAHAMAS"
+   ]
+  },
+  {
+   "id": "CalabashTV.car",
+   "nom": "Calabash TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CALA BASH"
+   ]
+  },
+  {
+   "id": "CCTV4.car",
+   "nom": "CCTV-4",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Citytv.car",
+   "nom": "Citytv",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CSport.car",
+   "nom": "C Sport",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "csport"
+  },
+  {
+   "id": "News18.car",
+   "nom": "News 18",
+   "categorie": "Caraïbes anglophones › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "DancehallReggae.car",
+   "nom": "Dancehall Reggae",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general",
+   "alias": [
+    "DENCEHALL REGGAE"
+   ]
+  },
+  {
+   "id": "DiscoveryHomeAndHealth.car",
+   "nom": "Discovery Home & Health",
+   "categorie": "Caraïbes anglophones › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryKids.car",
+   "nom": "Discovery Kids",
+   "categorie": "Caraïbes anglophones › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ESTV.car",
+   "nom": "ESTV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fame95FM.car",
+   "nom": "Fame 95 FM",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSoccerPlus.car",
+   "nom": "Fox Soccer Plus",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "fox-sports"
+  },
+  {
+   "id": "HBOCaribbean.car",
+   "nom": "HBO Caribbean",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOPlus.car",
+   "nom": "HBO Plus",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "IanAlleyneNetwork.car",
+   "nom": "Ian Alleyne Network",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParliamentChannel2.car",
+   "nom": "Parliament Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Power106FM.car",
+   "nom": "Power 106 FM",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RealTV2.car",
+   "nom": "Real TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Smile.car",
+   "nom": "Smile",
+   "categorie": "Caraïbes anglophones › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyEntertainmentTV.car",
+   "nom": "Sony Entertainment TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "SAF - SONY ENTERTAINMENT SD",
+    "DSTV SONY ENTERTAINMENT",
+    "SONY ENTERTAINMENT"
+   ]
+  },
+  {
+   "id": "TBN.car",
+   "nom": "TBN",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TBN TV"
+   ]
+  },
+  {
+   "id": "Tempo2.car",
+   "nom": "Tempo",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tooncast.car",
+   "nom": "Tooncast",
+   "categorie": "Caraïbes anglophones › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCarib.car",
+   "nom": "TV Carib",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TV CARIB (ST MAARTIN) BARBAOS"
+   ]
+  },
+  {
+   "id": "TV42.car",
+   "nom": "TV4",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "USANetwork.car",
+   "nom": "USA Network",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "USA"
+   ]
+  },
+  {
+   "id": "WarnerChannel.car",
+   "nom": "Warner Channel",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "WARNER BROTHERS",
+    "WARNER"
+   ]
+  },
+  {
+   "id": "WSVNFox.car",
+   "nom": "WSVN Fox",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaribbeanTVUSA.car",
+   "nom": "Caribbean TV USA",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DutchCaribbeanTV.car",
+   "nom": "Dutch Caribbean TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DCDUTCHCARIBBEAN"
+   ]
+  },
+  {
+   "id": "EnergiaTV.car",
+   "nom": "Energia TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuyanaTV.car",
+   "nom": "Guyana TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneCaribbeanTelevision.car",
+   "nom": "One Caribbean Television",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ONE CARIBBEAN"
+   ]
+  },
+  {
+   "id": "RushPlus.car",
+   "nom": "Rush Plus",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush",
+   "alias": [
+    "RUSH+ Sports"
+   ]
+  },
+  {
+   "id": "Rush2.car",
+   "nom": "Rush 2",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush"
+  },
+  {
+   "id": "ThinkCaribbeanTelevision.car",
+   "nom": "Think Caribbean Television",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "WINTV.car",
+   "nom": "WIN TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FlowGISDominica.car",
+   "nom": "Flow GIS Dominica",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FlowLoveTV.car",
+   "nom": "Flow Love TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BizzTV.car",
+   "nom": "Bizz TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportsMax.car",
+   "nom": "SportsMax",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "sportsmax",
+   "alias": [
+    "Sport Max 1",
+    "SPORTSMAX 1",
+    "SPORTSMAX TV HD",
+    "BEIN SPORTS MAX 4K"
+   ]
+  },
+  {
+   "id": "SportsMax2.car",
+   "nom": "SportsMax 2",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "sportsmax",
+   "alias": [
+    "SPORT MAX 2"
+   ]
+  },
+  {
+   "id": "TheParliamentaryChannel.car",
+   "nom": "The Parliamentary Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCARiBLatino.car",
+   "nom": "TVCARiB Latino",
+   "categorie": "Caraïbes anglophones › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "WPG10.car",
+   "nom": "WPG 10",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "WPG 10 (TG)"
+   ]
+  },
+  {
+   "id": "MAX.car",
+   "nom": "MAX",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBC.car",
+   "nom": "CBC",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "B4UMovies.car",
+   "nom": "B4U Movies",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TT - B4U MOVIES IND HD"
+   ]
+  },
+  {
+   "id": "Canal6.car",
+   "nom": "Canal 6",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SPORT2.car",
+   "nom": "SPORT 2",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportsMaxPlus.car",
+   "nom": "SportsMax+",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "sportsmax",
+   "alias": [
+    "SportsMax+ (S2)",
+    "SPORTS MAX PLUS"
+   ]
+  },
+  {
+   "id": "Viceland.car",
+   "nom": "Viceland",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HopeChannelGerman.car",
+   "nom": "Hope Channel German",
+   "categorie": "Caraïbes anglophones › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HOPE TV"
+   ]
+  },
+  {
+   "id": "Canal11.car",
+   "nom": "Canal 11",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayboyTV.car",
+   "nom": "PlayboyTV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Wbfs.car",
+   "nom": "Wbfs",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CARIB MY 33 WBFS MIAMI",
+    "CARIB CW 33 WBFS MIAMI",
+    "FLOWMY33"
+   ]
+  },
+  {
+   "id": "TV4TTO.car",
+   "nom": "TV4TTO",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarCh.car",
+   "nom": "Star Ch",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rush.car",
+   "nom": "Rush",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "rush",
+   "alias": [
+    "CARIB RUSH +"
+   ]
+  },
+  {
+   "id": "Grittvc.car",
+   "nom": "Grittvc",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaystarTV.car",
+   "nom": "Daystar TV",
+   "categorie": "Caraïbes anglophones › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cineche.car",
+   "nom": "Cineche",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cgtv.car",
+   "nom": "Cgtv",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCAmerica.car",
+   "nom": "BBC America",
+   "categorie": "Caraïbes anglophones › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Andtv.car",
+   "nom": "Andtv",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aetv.car",
+   "nom": "Aetv",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "AMP] A&E"
+   ]
+  },
+  {
+   "id": "ABSTV.car",
+   "nom": "ABS TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ABS TV (TG)",
+    "ABS TV (Antigua & Barbuda) (TG)",
+    "ABS TV (ANTIGUA & BARBUDA)",
+    "ABS TELEVISION"
+   ]
+  },
+  {
+   "id": "TheTurismChannelTV.car",
+   "nom": "The Turism Channel TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarPlus.car",
+   "nom": "Star Plus",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ktla.car",
+   "nom": "Ktla",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hypetv.car",
+   "nom": "Hypetv",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryCivilization.car",
+   "nom": "Discovery Civilization",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNNHeadlineNews.car",
+   "nom": "CNN Headline News",
+   "categorie": "Caraïbes anglophones › Info",
+   "bouquet": "general",
+   "alias": [
+    "CNN HEADLINE NEWS (HLN)",
+    "AMP CNN HEADLINE NEWS HLN",
+    "AMPHLNINT"
+   ]
+  },
+  {
+   "id": "4VEHTele.car",
+   "nom": "4VEH Tele",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LatinSupercanalCaribe.car",
+   "nom": "Latin Supercanal Caribe",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleContacto57.car",
+   "nom": "Tele Contacto 57",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReadyTV.car",
+   "nom": "Ready TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOSTV.car",
+   "nom": "NOS TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrenadaFamilyNetwork.car",
+   "nom": "Grenada Family Network",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalCatholicNetwork.car",
+   "nom": "Global Catholic Network",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChristianTV.car",
+   "nom": "Christian TV",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HOT7TV.car",
+   "nom": "HOT 7 TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CARIBBEAN HOT 7 HD"
+   ]
+  },
+  {
+   "id": "ZNSNetwork.car",
+   "nom": "ZNS Network",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ZNS NETWORK (OPT 2)"
+   ]
+  },
+  {
+   "id": "LatinCOTelecaribe.car",
+   "nom": "Latin CO Telecaribe",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HareKrsna.car",
+   "nom": "Hare Krsna",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrenadaGBNTV.car",
+   "nom": "Grenada GBN TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Espn3Caribbean.car",
+   "nom": "Espn 3 Caribbean",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "espn"
+  },
+  {
+   "id": "DiscoveryHomeAndHealth2.car",
+   "nom": "Discovery Home And Health",
+   "categorie": "Caraïbes anglophones › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSony.car",
+   "nom": "Canal Sony",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZEEONE.car",
+   "nom": "ZEE ONE",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVJSportsJamaica.car",
+   "nom": "TVJ Sports Jamaica",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVJJamaica.car",
+   "nom": "TVJ Jamaica",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuyanaIslamChannel.car",
+   "nom": "Guyana Islam Channel",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJRCaribbean.car",
+   "nom": "Nick JR Caribbean",
+   "categorie": "Caraïbes anglophones › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarComedy.car",
+   "nom": "Star Comedy",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bravo.car",
+   "nom": "Bravo",
+   "categorie": "Caraïbes anglophones › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BRAVO CARIBBEAN (NEXGEN)"
+   ]
+  },
+  {
+   "id": "BhaktiTV.car",
+   "nom": "Bhakti TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Bhakti TV (TG)"
+   ]
+  },
+  {
+   "id": "Onectv.car",
+   "nom": "Onectv",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "bMobileTV.car",
+   "nom": "bMobile TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelearubaChannel23.car",
+   "nom": "Telearuba Channel 23",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalDelSOL.car",
+   "nom": "Canal Del SOL",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleScoop.car",
+   "nom": "Tele Scoop",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmericaTV.car",
+   "nom": "America TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelearubaChannel49.car",
+   "nom": "Telearuba Channel 49",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfricanMovies1.car",
+   "nom": "African Movies 1",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MAVTVCaribbean.car",
+   "nom": "MAV TV Caribbean",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCCaribbean.car",
+   "nom": "TVC Caribbean",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BeachTV.car",
+   "nom": "Beach TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNCaribbean.car",
+   "nom": "AXN Caribbean",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "AXN CARIBBEAN (NEXGEN)"
+   ]
+  },
+  {
+   "id": "NickCaribbean.car",
+   "nom": "Nick Caribbean",
+   "categorie": "Caraïbes anglophones › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVCaraibes.car",
+   "nom": "RTV Caraibes",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cctn47.car",
+   "nom": "Cctn 47",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelSPacific.car",
+   "nom": "Channel S Pacific",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBNTVBVI.car",
+   "nom": "CBN TV BVI",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TT - CBN LIVE FHD"
+   ]
+  },
+  {
+   "id": "WsviTVWeather.car",
+   "nom": "Wsvi TV Weather",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaribbeanZIZTVChannel.car",
+   "nom": "Caribbean ZIZ TV Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRecuerdos.car",
+   "nom": "TV Recuerdos",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "IdentiteTeleCaraibes.car",
+   "nom": "Identité Télé Caraïbes",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CricketTVSky.car",
+   "nom": "Cricket TV Sky",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaribbeanTravelingNetwork.car",
+   "nom": "Caribbean Traveling Network",
+   "categorie": "Caraïbes anglophones › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTNTV.car",
+   "nom": "﻿ CTN TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "﻿ CTN TV (CW)"
+   ]
+  },
+  {
+   "id": "KidsAndTeensTvcarib.car",
+   "nom": "Kids & Teens Tvcarib",
+   "categorie": "Caraïbes anglophones › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCaribbean.car",
+   "nom": "TV Caribbean",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrinitasTVTrinidad.car",
+   "nom": "Trinitas TV Trinidad",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TENTV.car",
+   "nom": "TEN TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teleuniverso29.car",
+   "nom": "Teleuniverso 29",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telesistema11.car",
+   "nom": "Telesistema 11",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleMIXHits.car",
+   "nom": "Tele MIX Hits",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV7TV.car",
+   "nom": "RTV-7 TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "IslaTV.car",
+   "nom": "Isla TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nbtv.car",
+   "nom": "Nbtv",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NBCMiamiLA6.car",
+   "nom": "NBC Miami LA 6",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVCaribbean.car",
+   "nom": "MTV Caribbean",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MTV CARIBBEAN (NEXGEN)"
+   ]
+  },
+  {
+   "id": "NewsChannel.car",
+   "nom": "News Channel",
+   "categorie": "Caraïbes anglophones › Info",
+   "bouquet": "general",
+   "alias": [
+    "NEWS CHANNEL (HAITI)"
+   ]
+  },
+  {
+   "id": "HaitiTV24News.car",
+   "nom": "Haiti TV 24 News",
+   "categorie": "Caraïbes anglophones › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HaitiTV.car",
+   "nom": "Haiti TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "HT HAITI HD"
+   ]
+  },
+  {
+   "id": "HaitiTeleLouangeTV.car",
+   "nom": "Haiti Tele Louange TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HaitiTeleHirondelle.car",
+   "nom": "Haiti Tele Hirondelle",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HaitiKajouTV.car",
+   "nom": "Haiti Kajou TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fox8KHONTV.car",
+   "nom": "Fox 8 KHON-TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FlowUWITV.car",
+   "nom": "Flow UWI TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EnergiaTVAruba.car",
+   "nom": "Energia TV Aruba",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTMACaribbean.car",
+   "nom": "Canal TMA Caribbean",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rtjva.car",
+   "nom": "Rtjva",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Lntv.car",
+   "nom": "Lntv",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SOSDocteurTV.car",
+   "nom": "SOS Docteur TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Direct7TV.car",
+   "nom": "Direct 7 TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVTINTTogo.car",
+   "nom": "TVT INT Togo",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DBSTVSaintLucia.car",
+   "nom": "DBS TV Saint Lucia",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClassicArtsShowcase.car",
+   "nom": "Classic Arts Showcase",
+   "categorie": "Caraïbes anglophones › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Arts.car",
+   "nom": "Arts",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ARTS TV"
+   ]
+  },
+  {
+   "id": "Universal.car",
+   "nom": "Universal",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "UNIVERSAL TV"
+   ]
+  },
+  {
+   "id": "WWORNewYork.car",
+   "nom": "WWOR New York",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY 9 (WWOR) NEW YORK"
+   ]
+  },
+  {
+   "id": "WPBT.car",
+   "nom": "WPBT",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "WPBTDT4"
+   ]
+  },
+  {
+   "id": "TCN.car",
+   "nom": "TCN",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountChannel.car",
+   "nom": "Paramount Channel",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PARCHAN"
+   ]
+  },
+  {
+   "id": "IslamNetwork.car",
+   "nom": "Islam Network",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ISLAMNT"
+   ]
+  },
+  {
+   "id": "InspirationNetwork.car",
+   "nom": "Inspiration Network",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general",
+   "alias": [
+    "INSPINT"
+   ]
+  },
+  {
+   "id": "Gospel.car",
+   "nom": "Gospel",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GSPL"
+   ]
+  },
+  {
+   "id": "FightSD.car",
+   "nom": "FightSD",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Action.car",
+   "nom": "Action",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ACTN"
+   ]
+  },
+  {
+   "id": "GoalRush.car",
+   "nom": "Goal Rush",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GOAL RUSH (APP)"
+   ]
+  },
+  {
+   "id": "EntertainmentLA.car",
+   "nom": "Entertainment LA",
+   "categorie": "Caraïbes anglophones › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RushExtra3.car",
+   "nom": "Rush Extra 3",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush"
+  },
+  {
+   "id": "RushExtra4.car",
+   "nom": "Rush Extra 4",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush"
+  },
+  {
+   "id": "RushExtra5.car",
+   "nom": "Rush Extra 5",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush"
+  },
+  {
+   "id": "RushExtra6.car",
+   "nom": "Rush Extra 6",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush"
+  },
+  {
+   "id": "RushExtra7.car",
+   "nom": "Rush Extra 7",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "rush"
+  },
+  {
+   "id": "CNS.car",
+   "nom": "CNS",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CNS TV"
+   ]
+  },
+  {
+   "id": "DBS.car",
+   "nom": "DBS",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DBS TV"
+   ]
+  },
+  {
+   "id": "OAN.car",
+   "nom": "OAN",
+   "categorie": "Caraïbes anglophones › Info",
+   "bouquet": "general",
+   "alias": [
+    "OAN AMERICA NEWS |"
+   ]
+  },
+  {
+   "id": "CaribbeanGospel.car",
+   "nom": "Caribbean Gospel",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TropicalGroove.car",
+   "nom": "Tropical Groove",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general",
+   "alias": [
+    "AMP TROPICAL"
+   ]
+  },
+  {
+   "id": "SportsMaxCricket.car",
+   "nom": "SportsMax Cricket",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "sportsmax"
+  },
+  {
+   "id": "Cable12Bahamas.car",
+   "nom": "Cable 12 Bahamas",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CABLE 12 BAHAMAS ( OUR TV )"
+   ]
+  },
+  {
+   "id": "RTG.car",
+   "nom": "RTG",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaribbeanAdvantage.car",
+   "nom": "Caribbean Advantage",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoverthePalmBeaches.car",
+   "nom": "Discover the Palm Beaches",
+   "categorie": "Caraïbes anglophones › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CSportExtra4.car",
+   "nom": "CSport Extra 4",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "csport"
+  },
+  {
+   "id": "360TV.car",
+   "nom": "360 TV",
+   "categorie": "Caraïbes anglophones › Trinité-et-Tobago",
+   "bouquet": "general",
+   "alias": [
+    "TT - 360 TV - CHANNEL 14",
+    "360 TV Trinidad Channel 14"
+   ]
+  },
+  {
+   "id": "TMA.car",
+   "nom": "TMA",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "ANTILLEN TMA",
+    "HAITI TMA CARAIBES",
+    "TMA GUADALUPE"
+   ]
+  },
+  {
+   "id": "CSport2.car",
+   "nom": "CSport 2",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "csport",
+   "alias": [
+    "CARIB CSPORT 2"
+   ]
+  },
+  {
+   "id": "CSportExtra.car",
+   "nom": "CSport Extra",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "csport",
+   "alias": [
+    "CARIB CSPORT EXTRA",
+    "CARIB CSPORT EXTRA 2",
+    "CARIB CSPORT EXTRA 3",
+    "CARIB CSPORT EXTRA 5",
+    "CARIB CSPORT EXTRA 6",
+    "FLOWEXTRA8"
+   ]
+  },
+  {
+   "id": "CSportPlus.car",
+   "nom": "CSport Plus",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "csport",
+   "alias": [
+    "CARIB CSPORT PLUS"
+   ]
+  },
+  {
+   "id": "DirectMediaCuracao.car",
+   "nom": "Direct Media Curaçao",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxPremiumClassic.car",
+   "nom": "Fox Premium Classic",
+   "categorie": "Caraïbes anglophones › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSportsRacing.car",
+   "nom": "Fox Sports Racing",
+   "categorie": "Caraïbes anglophones › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "AMPFSR"
+   ]
+  },
+  {
+   "id": "FXCaribbean.car",
+   "nom": "FX Caribbean",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "FX CARIBBEAN (NEXGEN)"
+   ]
+  },
+  {
+   "id": "HaitiAfroVibes.car",
+   "nom": "Haïti Afro Vibes",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HillsongChannel.car",
+   "nom": "Hillsong Channel",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AMPHILLSONG"
+   ]
+  },
+  {
+   "id": "HTS.car",
+   "nom": "HTS",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general"
+  },
+  {
+   "id": "JamVision.car",
+   "nom": "Jam Vision",
+   "categorie": "Caraïbes anglophones › Jamaïque",
+   "bouquet": "general",
+   "alias": [
+    "CARIB JAM_VISION"
+   ]
+  },
+  {
+   "id": "JetTV.car",
+   "nom": "Jet TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "CARIB JET_TV"
+   ]
+  },
+  {
+   "id": "LittleGuyanaTV.car",
+   "nom": "Little Guyana TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "LITTLE GUYANA JM"
+   ]
+  },
+  {
+   "id": "NCNGuyana.car",
+   "nom": "NCN Guyana",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "NCN GUYANA WORLD"
+   ]
+  },
+  {
+   "id": "NTNGuyana.car",
+   "nom": "NTN Guyana",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "FLOWNTN",
+    "NTN"
+   ]
+  },
+  {
+   "id": "OhHaTV.car",
+   "nom": "Oh-Ha TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "CARIB OH-HA"
+   ]
+  },
+  {
+   "id": "PowerOfFaith.car",
+   "nom": "Power of Faith",
+   "categorie": "Caraïbes anglophones › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannel.car",
+   "nom": "Star Channel",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VamVidsAndMore.car",
+   "nom": "Vam Vid's & More",
+   "categorie": "Caraïbes anglophones › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "CARIB VAM VID'S & MORE",
+    "CARIB VAM VID'S & MORE D",
+    "VAM VID'S & MORE CW"
+   ]
+  },
+  {
+   "id": "YunaVision.car",
+   "nom": "Yuna Vision",
+   "categorie": "Caraïbes anglophones › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleturCaraibes.car",
+   "nom": "Télétur Caraïbes",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "﻿ TELETUR CARAIBES #2"
+   ]
+  },
+  {
+   "id": "NosIslaTV.car",
+   "nom": "Nos Isla TV",
+   "categorie": "Caraïbes anglophones › Autres îles",
+   "bouquet": "general",
+   "alias": [
+    "NOS ISLA TV CANAL 23"
+   ]
+  },
+  {
+   "id": "BounceTVCuracao.car",
+   "nom": "Bounce TV Curaçao",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ANT BOUNCE TV CURACAO"
+   ]
+  },
+  {
+   "id": "NOSBonaireTV.car",
+   "nom": "NOS Bonaire TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ANT NOS BONAIRE TV"
+   ]
+  },
+  {
+   "id": "NOSPaisTV.car",
+   "nom": "NOS Pais TV",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ANT NOS PAIS TV"
+   ]
+  },
+  {
+   "id": "RTV7.car",
+   "nom": "RTV-7",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ANT RTV-7"
+   ]
+  },
+  {
+   "id": "VAM.car",
+   "nom": "VAM",
+   "categorie": "Caraïbes anglophones › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ANT VAM"
+   ]
+  }
+ ],
+ "editions": []
+}

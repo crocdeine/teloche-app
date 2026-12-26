@@ -1,0 +1,3908 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "NL",
+ "nom": "Pays-Bas",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes néerlandaises (NPO, RTL Nederland, Talpa, Ziggo, omroepen régionaux, Wikipédia)"
+ ],
+ "explication": "Chaînes des Pays-Bas : publiques (NPO), privées, régionales (omroepen), thématiques et versions néerlandaises des marques internationales. Les flux de programmes (Videoland, Viaplay Xtra…) ne sont pas ici. Une ligne est cherchée ici quand le pays de sa liste est les Pays-Bas (« NL| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "viaplay",
+   "nom": "Viaplay"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO Max"
+  },
+  {
+   "id": "ziggo",
+   "nom": "Ziggo Sport"
+  },
+  {
+   "id": "film1",
+   "nom": "Film1"
+  },
+  {
+   "id": "canalplus",
+   "nom": "Canal+"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "regions",
+   "nom": "Régions"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "NPO1.nl",
+   "nom": "NPO 1",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPO1"
+   ]
+  },
+  {
+   "id": "NPO2.nl",
+   "nom": "NPO 2",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPO2"
+   ]
+  },
+  {
+   "id": "NPO3.nl",
+   "nom": "NPO 3",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NPO3"
+   ]
+  },
+  {
+   "id": "RTL4.nl",
+   "nom": "RTL 4",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL4"
+   ]
+  },
+  {
+   "id": "RTL5.nl",
+   "nom": "RTL 5",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL5"
+   ]
+  },
+  {
+   "id": "RTL7.nl",
+   "nom": "RTL 7",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL7"
+   ]
+  },
+  {
+   "id": "RTL8.nl",
+   "nom": "RTL 8",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTL8"
+   ]
+  },
+  {
+   "id": "SBS6.nl",
+   "nom": "SBS 6",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SBS6"
+   ]
+  },
+  {
+   "id": "Net5.nl",
+   "nom": "Net5",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Net 5"
+   ]
+  },
+  {
+   "id": "SBS9.nl",
+   "nom": "SBS 9",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SBS9"
+   ]
+  },
+  {
+   "id": "Veronica.nl",
+   "nom": "Veronica",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Veronica TV"
+   ]
+  },
+  {
+   "id": "BVN.nl",
+   "nom": "BVN",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BVN TV"
+   ]
+  },
+  {
+   "id": "Family7.nl",
+   "nom": "Family7",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Family 7"
+   ]
+  },
+  {
+   "id": "AT5.nl",
+   "nom": "AT5",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "AT5 Amsterdam"
+   ]
+  },
+  {
+   "id": "NHNieuws.nl",
+   "nom": "NH Nieuws",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "NH",
+    "NH Noord Holand TV",
+    "NH Noord Holland TV",
+    "RTV Noord-Holland",
+    "T2: NH",
+    "NH NEWS TV",
+    "NOORD HOLLAND (NH) FHD 50FPS"
+   ]
+  },
+  {
+   "id": "OmroepBrabant.nl",
+   "nom": "Omroep Brabant",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Omroep Brabant Televisie",
+    "Omroep Brabant TV"
+   ]
+  },
+  {
+   "id": "OmroepZeeland.nl",
+   "nom": "Omroep Zeeland",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepFlevoland.nl",
+   "nom": "Omroep Flevoland",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Omroep Flevoland TV"
+   ]
+  },
+  {
+   "id": "OmropFryslan.nl",
+   "nom": "Omrop Fryslân",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Omrop Fryslan",
+    "Omroep Fryslan",
+    "Omroep Friesland",
+    "Omroep Frysland",
+    "Friesland",
+    "OMROP FRYSLÂN / REGIONALE PUBLIEKE OMROEP",
+    "FRYSLAND"
+   ]
+  },
+  {
+   "id": "OmroepGelderland.nl",
+   "nom": "Omroep Gelderland",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Gelderland",
+    "GELDERLAND HD"
+   ]
+  },
+  {
+   "id": "RTVUtrecht.nl",
+   "nom": "RTV Utrecht",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Utrecht",
+    "RTL Utrecht",
+    "Regio TV Utrecht"
+   ]
+  },
+  {
+   "id": "RTVNoord.nl",
+   "nom": "RTV Noord",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Noord",
+    "RTL NOORD",
+    "NOORD HD"
+   ]
+  },
+  {
+   "id": "RTVDrenthe.nl",
+   "nom": "RTV Drenthe",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Drenthe",
+    "RTV DRENTHE / REGIONALE PUBLIEKE OMROEP"
+   ]
+  },
+  {
+   "id": "RTVOost.nl",
+   "nom": "RTV Oost",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Oost",
+    "Oost",
+    "RTL Oost",
+    "RTV Ooost"
+   ]
+  },
+  {
+   "id": "TVRijnmond.nl",
+   "nom": "TV Rijnmond",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV Rijnmond",
+    "Rijnmond",
+    "RTL Rijnmond"
+   ]
+  },
+  {
+   "id": "OmroepWest.nl",
+   "nom": "Omroep West",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV West",
+    "RTV West",
+    "RTL West"
+   ]
+  },
+  {
+   "id": "L1.nl",
+   "nom": "L1",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "L1 TV",
+    "L1 Limburg",
+    "L1mburg",
+    "L1 Limburg TV",
+    "L1mburg TV"
+   ]
+  },
+  {
+   "id": "TVEllef.nl",
+   "nom": "TV Ellef",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepPM.nl",
+   "nom": "Omroep PM",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "NPOPolitiekenNieuws.nl",
+   "nom": "NPO Politiek en Nieuws",
+   "categorie": "Pays-Bas › Info",
+   "bouquet": "general",
+   "alias": [
+    "NPO Politiek",
+    "NPO Nieuws",
+    "NPO Politiek / NPO Nieuws",
+    "NPO POLITIEK / NIEUWS",
+    "NPO Politiek.Best"
+   ]
+  },
+  {
+   "id": "RTLZ.nl",
+   "nom": "RTL Z",
+   "categorie": "Pays-Bas › Info",
+   "bouquet": "general",
+   "alias": [
+    "RTLZ"
+   ]
+  },
+  {
+   "id": "ZiggoSport.nl",
+   "nom": "Ziggo Sport",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo",
+   "alias": [
+    "Ziggo Sport 1",
+    "16K ZIGGO SPORT ULTRA + UHD"
+   ]
+  },
+  {
+   "id": "ZiggoSport2.nl",
+   "nom": "Ziggo Sport 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo",
+   "alias": [
+    "ZZIGGO SPORT 2"
+   ]
+  },
+  {
+   "id": "ZiggoSport3.nl",
+   "nom": "Ziggo Sport 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSport4.nl",
+   "nom": "Ziggo Sport 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSport5.nl",
+   "nom": "Ziggo Sport 5",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSport6.nl",
+   "nom": "Ziggo Sport 6",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSportGolf.nl",
+   "nom": "Ziggo Sport Golf",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSportRacing.nl",
+   "nom": "Ziggo Sport Racing",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSportVoetbal.nl",
+   "nom": "Ziggo Sport Voetbal",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSportDocu.nl",
+   "nom": "Ziggo Sport Docu",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSportSelect.nl",
+   "nom": "Ziggo Sport Select",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ESPN.nl",
+   "nom": "ESPN",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN 1",
+    "ESPN1",
+    "ESPN 1 Ziggo",
+    "16K ESPN 1 UHD"
+   ]
+  },
+  {
+   "id": "ESPN2.nl",
+   "nom": "ESPN 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN2",
+    "ESPN 2 Ziggo"
+   ]
+  },
+  {
+   "id": "ESPN3.nl",
+   "nom": "ESPN 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN3",
+    "ESPN 3 Ziggo"
+   ]
+  },
+  {
+   "id": "ESPN4.nl",
+   "nom": "ESPN 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN4",
+    "ESPN 4 Ziggo"
+   ]
+  },
+  {
+   "id": "ViaplayTV.nl",
+   "nom": "Viaplay TV",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viaplay"
+   ]
+  },
+  {
+   "id": "HorseandCountry.nl",
+   "nom": "Horse & Country",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Horse Country",
+    "Horse & Country TV",
+    "Horse Country TV",
+    "Horse and Country"
+   ]
+  },
+  {
+   "id": "Film1Premiere.nl",
+   "nom": "Film1 Premiere",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "film1",
+   "alias": [
+    "Film1 Premiere",
+    "Film1 Premier"
+   ]
+  },
+  {
+   "id": "Film1Action.nl",
+   "nom": "Film1 Action",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "film1"
+  },
+  {
+   "id": "Film1Drama.nl",
+   "nom": "Film1 Drama",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "film1"
+  },
+  {
+   "id": "Film1Family.nl",
+   "nom": "Film1 Family",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "film1"
+  },
+  {
+   "id": "RTLCrime.nl",
+   "nom": "RTL Crime",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLLounge.nl",
+   "nom": "RTL Lounge",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountNetwork.nl",
+   "nom": "Paramount Network",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Spike"
+   ],
+   "alias": [
+    "PARAMOUNT"
+   ]
+  },
+  {
+   "id": "StarChannel.nl",
+   "nom": "Star Channel",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general",
+   "anciens_noms": [
+    "Fox"
+   ],
+   "alias": [
+    "STAR",
+    "T2 STAR CHANNEL RAW"
+   ]
+  },
+  {
+   "id": "Filmbox.nl",
+   "nom": "Filmbox",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShortsTV.nl",
+   "nom": "ShortsTV",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Shorts TV",
+    "Shorts"
+   ]
+  },
+  {
+   "id": "HBO2.nl",
+   "nom": "HBO 2",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "BBCFirst.nl",
+   "nom": "BBC First",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BBC NL"
+   ]
+  },
+  {
+   "id": "ZiggoTV.nl",
+   "nom": "Ziggo TV",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "RTLTelekids.nl",
+   "nom": "RTL Telekids",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Telekids",
+    "Tele Kids 1"
+   ]
+  },
+  {
+   "id": "Nickelodeon.nl",
+   "nom": "Nickelodeon",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICKELODEON SPIKE",
+    "Nickelodeon / Spike Channel"
+   ]
+  },
+  {
+   "id": "NickJr.nl",
+   "nom": "Nick Jr.",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.nl",
+   "nom": "Nicktoons",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickMusic.nl",
+   "nom": "Nick Music",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.nl",
+   "nom": "Disney Channel",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VeronicaDisneyXD.nl",
+   "nom": "Veronica / Disney XD",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Veronica Disney XD",
+    "Veronica / DinseyXD",
+    "Veronica / Disney Junior"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.nl",
+   "nom": "Cartoon Network",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CARTOON NETWORK (WALLONIE)"
+   ]
+  },
+  {
+   "id": "Cartoonito.nl",
+   "nom": "Cartoonito",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.nl",
+   "nom": "Boomerang",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.nl",
+   "nom": "Baby TV",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "PebbleTV.nl",
+   "nom": "Pebble TV",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Pebble"
+   ]
+  },
+  {
+   "id": "NPOZapp.nl",
+   "nom": "NPO Zapp",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Zapp"
+   ]
+  },
+  {
+   "id": "Ketnet.nl",
+   "nom": "Ketnet",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.nl",
+   "nom": "Comedy Central",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ComedyCentralExtra.nl",
+   "nom": "Comedy Central Extra",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.nl",
+   "nom": "TLC",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.nl",
+   "nom": "24Kitchen",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "EEntertainment.nl",
+   "nom": "E! Entertainment",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "E",
+    "E Entertainement"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.nl",
+   "nom": "Investigation Discovery",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ID",
+    "Discovery ID",
+    "Discovery Investigation",
+    "VIP INVESTIGATION DICOVERY",
+    "T2: ID"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.nl",
+   "nom": "Crime+Investigation",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Crime & Investigation",
+    "Crime Investigation",
+    "CI Crime Investogation",
+    "CI Crime Investigation",
+    "Crime & Investigation Network",
+    "Crime lnvestigation",
+    "RIME+ INVESTIGATION HD PLAY+"
+   ]
+  },
+  {
+   "id": "HGTV.nl",
+   "nom": "HGTV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OUTtv.nl",
+   "nom": "OUTtv",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Out TV",
+    "OUT TV HD (FLAMAND)"
+   ]
+  },
+  {
+   "id": "BBCEntertainment.nl",
+   "nom": "BBC Entertainment",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VIP BBC ENTERTAINMENT HD"
+   ]
+  },
+  {
+   "id": "FashionTV.nl",
+   "nom": "Fashion TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FashionTV",
+    "Fashion"
+   ]
+  },
+  {
+   "id": "NPO1Extra.nl",
+   "nom": "NPO 1 Extra",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NPO EXTRA 1",
+    "NPO Best/Zapp Xtra"
+   ]
+  },
+  {
+   "id": "NPO2Extra.nl",
+   "nom": "NPO 2 Extra",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NPO EXTRA 2"
+   ]
+  },
+  {
+   "id": "OneWorld.nl",
+   "nom": "One World",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canvas.nl",
+   "nom": "Canvas",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "VRT CANVAS"
+   ]
+  },
+  {
+   "id": "BBCOne.nl",
+   "nom": "BBC One",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCTwo.nl",
+   "nom": "BBC Two",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.nl",
+   "nom": "Discovery Channel",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "DISCOVERY HD (FLAMAND)",
+    "DISCOVERY N"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.nl",
+   "nom": "Discovery Science",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discover Science"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.nl",
+   "nom": "Animal Planet",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.nl",
+   "nom": "National Geographic",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NGC",
+    "Nat Geo Channel",
+    "Nat Geographic",
+    "NATIONAL GEOGRAPHIC CHANNEL",
+    "National Geo",
+    "16K NATIONAL GEOGRAPHIC UHD",
+    "BEIN NAT GEOGRAPHIC HD"
+   ]
+  },
+  {
+   "id": "NatGeoWild.nl",
+   "nom": "Nat Geo Wild",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "NGC Wild",
+    "National Geographic Wild",
+    "Nat Geographic Wild",
+    "National Geo Wild"
+   ]
+  },
+  {
+   "id": "History.nl",
+   "nom": "History",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "LoveNature.nl",
+   "nom": "Love Nature",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CuriosityChannel.nl",
+   "nom": "Curiosity Channel",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV.nl",
+   "nom": "MTV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MTV NL RAW"
+   ]
+  },
+  {
+   "id": "MTVHits.nl",
+   "nom": "MTV Hits",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Xite.nl",
+   "nom": "Xite",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV538.nl",
+   "nom": "TV 538",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TV538",
+    "KIJK 538"
+   ]
+  },
+  {
+   "id": "Slam.nl",
+   "nom": "Slam!",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Slam",
+    "Slam TV",
+    "Slam FM",
+    "Slam! Live"
+   ]
+  },
+  {
+   "id": "100NLTV.nl",
+   "nom": "100% NL TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "100% NL",
+    "100NL",
+    "100% TV"
+   ]
+  },
+  {
+   "id": "192TV.nl",
+   "nom": "192TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "192 TV",
+    "192TV 60S 8K",
+    "192TV 70S 8K",
+    "192TV 80S 8K"
+   ]
+  },
+  {
+   "id": "StingrayDjazz.nl",
+   "nom": "Stingray Djazz",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Djazz"
+   ]
+  },
+  {
+   "id": "StingrayLiteTV.nl",
+   "nom": "Stingray Lite TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Lite TV",
+    "Stingray Lite"
+   ]
+  },
+  {
+   "id": "DanceTelevision.nl",
+   "nom": "Dance Television",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTrippin.nl",
+   "nom": "Dance Trippin",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NJAM.nl",
+   "nom": "NJAM",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.nl",
+   "nom": "Euronews",
+   "categorie": "Pays-Bas › Information",
+   "bouquet": "general",
+   "alias": [
+    "Euronews English"
+   ]
+  },
+  {
+   "id": "Eurosport1.nl",
+   "nom": "Eurosport 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT"
+   ]
+  },
+  {
+   "id": "Eurosport2.nl",
+   "nom": "Eurosport 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "ONS.nl",
+   "nom": "ONS",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ONS TV"
+   ]
+  },
+  {
+   "id": "TVOranje.nl",
+   "nom": "TV Oranje",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV7.nl",
+   "nom": "RTV 7",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV-7"
+   ]
+  },
+  {
+   "id": "ZiggoSportTennis.nl",
+   "nom": "Ziggo Sport Tennis",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "DreamWorks.nl",
+   "nom": "DreamWorks",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DreamWorks Channel"
+   ]
+  },
+  {
+   "id": "ViaplayTVPlus.nl",
+   "nom": "Viaplay TV+",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viaplay TV Plus"
+   ]
+  },
+  {
+   "id": "TeleKids2.nl",
+   "nom": "Tele Kids 2",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleKids3.nl",
+   "nom": "Tele Kids 3",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleKids4.nl",
+   "nom": "Tele Kids 4",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleKids5.nl",
+   "nom": "Tele Kids 5",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZiggoSportFree1.nl",
+   "nom": "Ziggo Sport Free 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSportFree2.nl",
+   "nom": "Ziggo Sport Free 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ZiggoSportExtra1.nl",
+   "nom": "Ziggo Sport Extra 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ViaplayXtra10.nl",
+   "nom": "Viaplay Xtra 10",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra11.nl",
+   "nom": "Viaplay Xtra 11",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra12.nl",
+   "nom": "Viaplay Xtra 12",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra13.nl",
+   "nom": "Viaplay Xtra 13",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra14.nl",
+   "nom": "Viaplay Xtra 14",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra15.nl",
+   "nom": "Viaplay Xtra 15",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra16.nl",
+   "nom": "Viaplay Xtra 16",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra17.nl",
+   "nom": "Viaplay Xtra 17",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra18.nl",
+   "nom": "Viaplay Xtra 18",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra19.nl",
+   "nom": "Viaplay Xtra 19",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra20.nl",
+   "nom": "Viaplay Xtra 20",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra21.nl",
+   "nom": "Viaplay Xtra 21",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra22.nl",
+   "nom": "Viaplay Xtra 22",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra23.nl",
+   "nom": "Viaplay Xtra 23",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra25.nl",
+   "nom": "Viaplay Xtra 25",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra26.nl",
+   "nom": "Viaplay Xtra 26",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra1.nl",
+   "nom": "Viaplay Xtra 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra2.nl",
+   "nom": "Viaplay Xtra 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra3.nl",
+   "nom": "Viaplay Xtra 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra4.nl",
+   "nom": "Viaplay Xtra 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra40.nl",
+   "nom": "Viaplay Xtra 40",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra43.nl",
+   "nom": "Viaplay Xtra 43",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra44.nl",
+   "nom": "Viaplay Xtra 44",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra48.nl",
+   "nom": "Viaplay Xtra 48",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra5.nl",
+   "nom": "Viaplay Xtra 5",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra6.nl",
+   "nom": "Viaplay Xtra 6",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra7.nl",
+   "nom": "Viaplay Xtra 7",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra8.nl",
+   "nom": "Viaplay Xtra 8",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra9.nl",
+   "nom": "Viaplay Xtra 9",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "ViaplayXtra24.nl",
+   "nom": "Viaplay Xtra 24",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra29.nl",
+   "nom": "Viaplay Xtra 29",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra49.nl",
+   "nom": "Viaplay Xtra 49",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra50.nl",
+   "nom": "Viaplay Xtra 50",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra63.nl",
+   "nom": "Viaplay Xtra 63",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra64.nl",
+   "nom": "Viaplay Xtra 64",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra65.nl",
+   "nom": "Viaplay Xtra 65",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra66.nl",
+   "nom": "Viaplay Xtra 66",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra67.nl",
+   "nom": "Viaplay Xtra 67",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra68.nl",
+   "nom": "Viaplay Xtra 68",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra69.nl",
+   "nom": "Viaplay Xtra 69",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra70.nl",
+   "nom": "Viaplay Xtra 70",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra71.nl",
+   "nom": "Viaplay Xtra 71",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra72.nl",
+   "nom": "Viaplay Xtra 72",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra73.nl",
+   "nom": "Viaplay Xtra 73",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra74.nl",
+   "nom": "Viaplay Xtra 74",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra75.nl",
+   "nom": "Viaplay Xtra 75",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra76.nl",
+   "nom": "Viaplay Xtra 76",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra77.nl",
+   "nom": "Viaplay Xtra 77",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra78.nl",
+   "nom": "Viaplay Xtra 78",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra79.nl",
+   "nom": "Viaplay Xtra 79",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra80.nl",
+   "nom": "Viaplay Xtra 80",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra81.nl",
+   "nom": "Viaplay Xtra 81",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra82.nl",
+   "nom": "Viaplay Xtra 82",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayXtra83.nl",
+   "nom": "Viaplay Xtra 83",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ESPNWatch10.nl",
+   "nom": "ESPN Watch 10",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch11.nl",
+   "nom": "ESPN Watch 11",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch12.nl",
+   "nom": "ESPN Watch 12",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch13.nl",
+   "nom": "ESPN Watch 13",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch14.nl",
+   "nom": "ESPN Watch 14",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch15.nl",
+   "nom": "ESPN Watch 15",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch16.nl",
+   "nom": "ESPN Watch 16",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch17.nl",
+   "nom": "ESPN Watch 17",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch18.nl",
+   "nom": "ESPN Watch 18",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch19.nl",
+   "nom": "ESPN Watch 19",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch20.nl",
+   "nom": "ESPN Watch 20",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch21.nl",
+   "nom": "ESPN Watch 21",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch22.nl",
+   "nom": "ESPN Watch 22",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch23.nl",
+   "nom": "ESPN Watch 23",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch24.nl",
+   "nom": "ESPN Watch 24",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch25.nl",
+   "nom": "ESPN Watch 25",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch26.nl",
+   "nom": "ESPN Watch 26",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch27.nl",
+   "nom": "ESPN Watch 27",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch28.nl",
+   "nom": "ESPN Watch 28",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch29.nl",
+   "nom": "ESPN Watch 29",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch30.nl",
+   "nom": "ESPN Watch 30",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch31.nl",
+   "nom": "ESPN Watch 31",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch32.nl",
+   "nom": "ESPN Watch 32",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch33.nl",
+   "nom": "ESPN Watch 33",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch34.nl",
+   "nom": "ESPN Watch 34",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch35.nl",
+   "nom": "ESPN Watch 35",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch36.nl",
+   "nom": "ESPN Watch 36",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch37.nl",
+   "nom": "ESPN Watch 37",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch38.nl",
+   "nom": "ESPN Watch 38",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch39.nl",
+   "nom": "ESPN Watch 39",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch40.nl",
+   "nom": "ESPN Watch 40",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch41.nl",
+   "nom": "ESPN Watch 41",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch42.nl",
+   "nom": "ESPN Watch 42",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch43.nl",
+   "nom": "ESPN Watch 43",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNWatch44.nl",
+   "nom": "ESPN Watch 44",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "HBOMaxSport1.nl",
+   "nom": "HBO Max Sport 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport10.nl",
+   "nom": "HBO Max Sport 10",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport11.nl",
+   "nom": "HBO Max Sport 11",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport12.nl",
+   "nom": "HBO Max Sport 12",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport13.nl",
+   "nom": "HBO Max Sport 13",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport15.nl",
+   "nom": "HBO Max Sport 15",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport16.nl",
+   "nom": "HBO Max Sport 16",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport17.nl",
+   "nom": "HBO Max Sport 17",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport18.nl",
+   "nom": "HBO Max Sport 18",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport19.nl",
+   "nom": "HBO Max Sport 19",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport2.nl",
+   "nom": "HBO Max Sport 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport20.nl",
+   "nom": "HBO Max Sport 20",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport21.nl",
+   "nom": "HBO Max Sport 21",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport22.nl",
+   "nom": "HBO Max Sport 22",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport23.nl",
+   "nom": "HBO Max Sport 23",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport24.nl",
+   "nom": "HBO Max Sport 24",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport3.nl",
+   "nom": "HBO Max Sport 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport4.nl",
+   "nom": "HBO Max Sport 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport5.nl",
+   "nom": "HBO Max Sport 5",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport6.nl",
+   "nom": "HBO Max Sport 6",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport7.nl",
+   "nom": "HBO Max Sport 7",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport8.nl",
+   "nom": "HBO Max Sport 8",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMaxSport9.nl",
+   "nom": "HBO Max Sport 9",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "ViaplayBundesliga1.nl",
+   "nom": "Viaplay Bundesliga 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 01"
+   ]
+  },
+  {
+   "id": "ViaplayBundesliga2.nl",
+   "nom": "Viaplay Bundesliga 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 02"
+   ]
+  },
+  {
+   "id": "ViaplayBundesliga3.nl",
+   "nom": "Viaplay Bundesliga 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 03"
+   ]
+  },
+  {
+   "id": "ViaplayBundesliga4.nl",
+   "nom": "Viaplay Bundesliga 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 04"
+   ]
+  },
+  {
+   "id": "ViaplayBundesliga5.nl",
+   "nom": "Viaplay Bundesliga 5",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 05"
+   ]
+  },
+  {
+   "id": "ViaplayBundesliga6.nl",
+   "nom": "Viaplay Bundesliga 6",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 06"
+   ]
+  },
+  {
+   "id": "ViaplayBundesliga7.nl",
+   "nom": "Viaplay Bundesliga 7",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 07"
+   ]
+  },
+  {
+   "id": "ViaplayBundesliga8.nl",
+   "nom": "Viaplay Bundesliga 8",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 08"
+   ]
+  },
+  {
+   "id": "ViaplayBundesliga9.nl",
+   "nom": "Viaplay Bundesliga 9",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Bundesliga 09"
+   ]
+  },
+  {
+   "id": "Viaplay2Bundesliga1.nl",
+   "nom": "Viaplay 2. Bundesliga 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIAPLAY BUNDESLIGA 2 - 1",
+    "VIA Bundesliga 2 - 1"
+   ]
+  },
+  {
+   "id": "Viaplay2Bundesliga2.nl",
+   "nom": "Viaplay 2. Bundesliga 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIAPLAY BUNDESLIGA 2 - 2",
+    "VIA Bundesliga 2 - 2"
+   ]
+  },
+  {
+   "id": "Viaplay2Bundesliga3.nl",
+   "nom": "Viaplay 2. Bundesliga 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIAPLAY BUNDESLIGA 2 - 3",
+    "VIA Bundesliga 2 - 3"
+   ]
+  },
+  {
+   "id": "Viaplay2Bundesliga4.nl",
+   "nom": "Viaplay 2. Bundesliga 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIAPLAY BUNDESLIGA 2 - 4",
+    "VIA Bundesliga 2 - 4"
+   ]
+  },
+  {
+   "id": "Viaplay2Bundesliga5.nl",
+   "nom": "Viaplay 2. Bundesliga 5",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIAPLAY BUNDESLIGA 2 - 5",
+    "VIA Bundesliga 2 - 5"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague1.nl",
+   "nom": "Viaplay Premier League 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 01"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague10.nl",
+   "nom": "Viaplay Premier League 10",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 10"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague2.nl",
+   "nom": "Viaplay Premier League 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 02"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague3.nl",
+   "nom": "Viaplay Premier League 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 03"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague4.nl",
+   "nom": "Viaplay Premier League 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 04"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague5.nl",
+   "nom": "Viaplay Premier League 5",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 05"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague6.nl",
+   "nom": "Viaplay Premier League 6",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 06"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague7.nl",
+   "nom": "Viaplay Premier League 7",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 07"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague8.nl",
+   "nom": "Viaplay Premier League 8",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 08"
+   ]
+  },
+  {
+   "id": "ViaplayPremierLeague9.nl",
+   "nom": "Viaplay Premier League 9",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIA Premier League 09"
+   ]
+  },
+  {
+   "id": "ViaplayHockey1.nl",
+   "nom": "Viaplay Hockey 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayHockey2.nl",
+   "nom": "Viaplay Hockey 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayHockey3.nl",
+   "nom": "Viaplay Hockey 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayHockey4.nl",
+   "nom": "Viaplay Hockey 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayHockey5.nl",
+   "nom": "Viaplay Hockey 5",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayHockey6.nl",
+   "nom": "Viaplay Hockey 6",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayHockey7.nl",
+   "nom": "Viaplay Hockey 7",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayHockey9.nl",
+   "nom": "Viaplay Hockey 9",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayDarts1.nl",
+   "nom": "Viaplay Darts 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayMMA2.nl",
+   "nom": "Viaplay MMA 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayF11.nl",
+   "nom": "Viaplay F1 1",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIAPLAY F1 LIVE KIJKEN 1"
+   ]
+  },
+  {
+   "id": "ViaplayF12.nl",
+   "nom": "Viaplay F1 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIAPLAY F1 LIVE KIJKEN 2"
+   ]
+  },
+  {
+   "id": "OmroepTilburg.nl",
+   "nom": "Omroep Tilburg",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "WOSTV.nl",
+   "nom": "WOS TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "WOS"
+   ]
+  },
+  {
+   "id": "DtvDenBosch.nl",
+   "nom": "Dtv Den Bosch",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ZuidWestdeBaronie.nl",
+   "nom": "ZuidWest de Baronie",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Breda NU",
+    "ORTS"
+   ]
+  },
+  {
+   "id": "1AlmereTV.nl",
+   "nom": "1Almere TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "1Twente.nl",
+   "nom": "1Twente",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "1Twente TV"
+   ]
+  },
+  {
+   "id": "A1Mediagroep.nl",
+   "nom": "A1 Mediagroep",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "A1 TV"
+   ]
+  },
+  {
+   "id": "BR6TV.nl",
+   "nom": "BR6 TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "BR6"
+   ]
+  },
+  {
+   "id": "LangstraatTV.nl",
+   "nom": "Langstraat TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LINQTV.nl",
+   "nom": "LINQ TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LOETV.nl",
+   "nom": "LOE TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "MeerTelevisie.nl",
+   "nom": "MeerTelevisie",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Meer TV"
+   ]
+  },
+  {
+   "id": "OmroepAlmereTV.nl",
+   "nom": "Omroep Almere TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Omroep Almere"
+   ]
+  },
+  {
+   "id": "SALTO1.nl",
+   "nom": "SALTO1",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "SALTO 1 (Amsterdam)",
+    "T2: SALTO 1 (AMSTERDAM)"
+   ]
+  },
+  {
+   "id": "DtvOss.nl",
+   "nom": "Dtv Oss",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OPENRotterdam.nl",
+   "nom": "OPEN Rotterdam",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVDordrecht.nl",
+   "nom": "TV Dordrecht",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV Dordrecht"
+   ]
+  },
+  {
+   "id": "UStad.nl",
+   "nom": "UStad",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepHorstaandeMaas.nl",
+   "nom": "Omroep Horst aan de Maas",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Horst aan de Maas"
+   ]
+  },
+  {
+   "id": "SRCTV.nl",
+   "nom": "SRC TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "1Achterhoek.nl",
+   "nom": "1Achterhoek",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "1Zwolle.nl",
+   "nom": "1Zwolle",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "AccentTV.nl",
+   "nom": "AccentTV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "AltenaTV.nl",
+   "nom": "Altena TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ATOSRTV.nl",
+   "nom": "ATOS RTV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ATOS"
+   ]
+  },
+  {
+   "id": "BeekTV.nl",
+   "nom": "Beek TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "CentraalPlus.nl",
+   "nom": "Centraal+",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Centraal+ TV"
+   ]
+  },
+  {
+   "id": "DitisHelmond.nl",
+   "nom": "Dit is Helmond",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LokaleOmroepDronten.nl",
+   "nom": "Lokale Omroep Dronten",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Dronten TV"
+   ]
+  },
+  {
+   "id": "Eemland1.nl",
+   "nom": "Eemland1",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Eemland"
+   ]
+  },
+  {
+   "id": "GL8Media.nl",
+   "nom": "GL8 Media",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "GouwestadTV.nl",
+   "nom": "Gouwestad TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Haarlem105TV.nl",
+   "nom": "Haarlem105 TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Haarlem105",
+    "Haarlem105 RTV"
+   ]
+  },
+  {
+   "id": "HalloGilzeRijen.nl",
+   "nom": "HalloGilzeRijen",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "HOiTV.nl",
+   "nom": "HOi TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "IJmond360.nl",
+   "nom": "IJmond360",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "IJmond360 TV"
+   ]
+  },
+  {
+   "id": "StudioKaagenBraassem.nl",
+   "nom": "Studio Kaag en Braassem",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Kaag en Braassem TV"
+   ]
+  },
+  {
+   "id": "Lokaal7.nl",
+   "nom": "Lokaal 7",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LONTV.nl",
+   "nom": "LON TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LOVETV.nl",
+   "nom": "L.O.V.E. TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "MidvlietTV.nl",
+   "nom": "Midvliet TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "MSV41.nl",
+   "nom": "MSV41",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "NashvilleTV.nl",
+   "nom": "NashvilleTV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVNoordoostpolder.nl",
+   "nom": "RTV Noordoostpolder",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Noordoostpolder TV"
+   ]
+  },
+  {
+   "id": "NOOSTV.nl",
+   "nom": "NOOS TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SALTO2.nl",
+   "nom": "SALTO2",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "XON.nl",
+   "nom": "XON",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Omroep 1 Vallei",
+    "OMROEP XON EDE HD 8ᴋ"
+   ]
+  },
+  {
+   "id": "OmroepArchipel.nl",
+   "nom": "Omroep Archipel",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepMAAT.nl",
+   "nom": "Omroep MAAT",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Omroep Assen TV",
+    "TV Aa en Hunze",
+    "Omroep Assen"
+   ]
+  },
+  {
+   "id": "OmroepBergenDal.nl",
+   "nom": "Omroep Berg en Dal",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepCastricum.nl",
+   "nom": "Omroep Castricum",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepDelft.nl",
+   "nom": "Omroep Delft",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepLingewaard.nl",
+   "nom": "Omroep Lingewaard",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepML5.nl",
+   "nom": "Omroep ML5",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepPeelRand.nl",
+   "nom": "Omroep PeelRand",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepPIM.nl",
+   "nom": "Omroep PIM",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepSudwest.nl",
+   "nom": "Omroep Súdwest",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepVeldhoven.nl",
+   "nom": "Omroep Veldhoven",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepVenray.nl",
+   "nom": "Omroep Venray",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVZulthe.nl",
+   "nom": "RTV Zulthe",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Omroep Zulthe TV"
+   ]
+  },
+  {
+   "id": "OmroepZVL.nl",
+   "nom": "Omroep ZVL",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OOGTV.nl",
+   "nom": "OOG TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OSURTV.nl",
+   "nom": "OSU RTV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "OSU TV"
+   ]
+  },
+  {
+   "id": "RTVMiddenGroningen.nl",
+   "nom": "RTV Midden-Groningen",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Regio FM TV"
+   ]
+  },
+  {
+   "id": "RN7.nl",
+   "nom": "RN7",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RPLTV.nl",
+   "nom": "RPL TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RPL Woerden"
+   ]
+  },
+  {
+   "id": "RTV80.nl",
+   "nom": "RTV80",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVApeldoorn.nl",
+   "nom": "RTV Apeldoorn",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVBorne.nl",
+   "nom": "RTV Borne",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVGO.nl",
+   "nom": "RTV GO!",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV GO! / GEMEENTE OLDAMBT / WINSCHOTEN BLAUWESTAD SCHEEMDA"
+   ]
+  },
+  {
+   "id": "RTVHollandsMidden.nl",
+   "nom": "RTV Hollands Midden",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVHorizon.nl",
+   "nom": "RTV Horizon",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVKrimpenerwaard.nl",
+   "nom": "RTV Krimpenerwaard",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVLansingerland.nl",
+   "nom": "RTV Lansingerland",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV Lansingerland Berkel en Rodenrijs",
+    "RTV LANGINGERLAND"
+   ]
+  },
+  {
+   "id": "RTVPapendrecht.nl",
+   "nom": "RTV Papendrecht",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVParkstad.nl",
+   "nom": "RTV Parkstad",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV Parkstad TV"
+   ]
+  },
+  {
+   "id": "RTVPurmerend.nl",
+   "nom": "RTV Purmerend",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVRijnstreek.nl",
+   "nom": "RTV Rijnstreek",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV RIJNSTREEK TV"
+   ]
+  },
+  {
+   "id": "RTVRondeVenen.nl",
+   "nom": "RTV Ronde Venen",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVSLOSSteenwijkerland.nl",
+   "nom": "RTV SLOS Steenwijkerland",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVSpannenburg.nl",
+   "nom": "RTV Spannenburg",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Salland1.nl",
+   "nom": "Salland1",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SIRISTV.nl",
+   "nom": "SIRIS TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SLOSSteenbergen.nl",
+   "nom": "SLOS Steenbergen",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "T2: SLOS (STEENBERGEN)"
+   ]
+  },
+  {
+   "id": "SOL2.nl",
+   "nom": "SOL2",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Studio040.nl",
+   "nom": "Studio040",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "StudioAlphenTV.nl",
+   "nom": "Studio Alphen TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "StudioRhedenTV.nl",
+   "nom": "Studio Rheden TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "STUDIO RHEDEN"
+   ]
+  },
+  {
+   "id": "TV350.nl",
+   "nom": "TV 350",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "TVAalsmeer.nl",
+   "nom": "TV Aalsmeer",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "RTVHattem.nl",
+   "nom": "RTV Hattem",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Hattem"
+   ]
+  },
+  {
+   "id": "RucphenRTV.nl",
+   "nom": "Rucphen RTV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV Krant Rucphen"
+   ]
+  },
+  {
+   "id": "ZFMInfobox.nl",
+   "nom": "ZFM Infobox",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ZO34.nl",
+   "nom": "ZO!34",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ZuidWestTV.nl",
+   "nom": "ZuidWest TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepZilt.nl",
+   "nom": "Omroep Zilt",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Omroep RSH",
+    "Omroep RSH Harlingen"
+   ]
+  },
+  {
+   "id": "OmroepVenlo.nl",
+   "nom": "Omroep Venlo",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "INPLUS.nl",
+   "nom": "INPLUS",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "1ZuidMaastricht.nl",
+   "nom": "1Zuid Maastricht",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV Maastricht"
+   ]
+  },
+  {
+   "id": "1ZuidHeuvelland.nl",
+   "nom": "1Zuid Heuvelland",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "3Heuvelland"
+   ]
+  },
+  {
+   "id": "CANALPlusAction2.nl",
+   "nom": "CANAL+ Action2",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "StoryZooFriends.nl",
+   "nom": "StoryZoo & Friends",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BEATTV.nl",
+   "nom": "BEATTV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BETTV"
+   ]
+  },
+  {
+   "id": "OmroepCentraalTV.nl",
+   "nom": "Omroep Centraal TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Centraal TV"
+   ]
+  },
+  {
+   "id": "HaaglandenTV.nl",
+   "nom": "Haaglanden TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LandsmeerTV.nl",
+   "nom": "Landsmeer TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "NHGooi.nl",
+   "nom": "NH Gooi",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "OmroepBestTV.nl",
+   "nom": "Omroep Best TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "OMROEP BEST"
+   ]
+  },
+  {
+   "id": "SchlagerTV.nl",
+   "nom": "SchlagerTV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TO SCHLAGER TV"
+   ]
+  },
+  {
+   "id": "Top40TV.nl",
+   "nom": "Top 40 TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Top 40"
+   ]
+  },
+  {
+   "id": "TwenteTV.nl",
+   "nom": "Twente TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "WeststellingwerfTV.nl",
+   "nom": "Weststellingwerf TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LokaleOmroepAmeland.nl",
+   "nom": "Lokale Omroep Ameland",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ViaplayXtra.nl",
+   "nom": "Viaplay Xtra",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viaplay Xtra F1",
+    "ZIGGO VIAPLAY XTRA F1"
+   ]
+  },
+  {
+   "id": "StrongmanChampionsLeague.nl",
+   "nom": "Strongman Champions League",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "IdeaalTV.nl",
+   "nom": "Ideaal TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "LelystadTV.nl",
+   "nom": "Lelystad TV",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "NOVO3.nl",
+   "nom": "NOVO3",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Vughtse Omroep"
+   ]
+  },
+  {
+   "id": "RTVNOF.nl",
+   "nom": "RTV NOF",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RTV Kanaal 30",
+    "RTV KANAAL 30 / ACHTKARSPELEN EN TYTSJERKSTERADIEL"
+   ]
+  },
+  {
+   "id": "QmusicKijkLive.nl",
+   "nom": "Qmusic Kijk Live",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioNLTV.nl",
+   "nom": "RadioNL TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RADIO NL"
+   ]
+  },
+  {
+   "id": "RTVNoordoostFriesland.nl",
+   "nom": "RTV Noordoost Friesland",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KempenTV.nl",
+   "nom": "KempenTV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "AAVISIE.nl",
+   "nom": "AAVISIE",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ML5TV.nl",
+   "nom": "ML5 TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LEOMiddelseTV.nl",
+   "nom": "LEO Middelse TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FeelGoodTV.nl",
+   "nom": "Feel Good TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTVOssBernheze.nl",
+   "nom": "DTV Oss & Bernheze",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DenHaagTV.nl",
+   "nom": "Den Haag TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BNRNieuwsradio.nl",
+   "nom": "BNR Nieuwsradio",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BNR NIEUWS RADIO 8"
+   ]
+  },
+  {
+   "id": "AssenTV.nl",
+   "nom": "Assen TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBS6Classics.nl",
+   "nom": "SBS6 Classics",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZFMZoetermeerTV.nl",
+   "nom": "ZFM Zoetermeer TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ZFM ZOETERMEER"
+   ]
+  },
+  {
+   "id": "WeertFMTV.nl",
+   "nom": "WeertFM TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "WEERT FM"
+   ]
+  },
+  {
+   "id": "TynaarloLokaalTV.nl",
+   "nom": "Tynaarlo Lokaal TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TYNAARLO LOKAAL"
+   ]
+  },
+  {
+   "id": "RTVArnhemTV.nl",
+   "nom": "RTV Arnhem TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTV ARNHEM"
+   ]
+  },
+  {
+   "id": "RadioAalsmeerTV.nl",
+   "nom": "Radio Aalsmeer TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RADIO AALSMEER"
+   ]
+  },
+  {
+   "id": "LokaleOmroepZeewolde.nl",
+   "nom": "Lokale Omroep Zeewolde",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVAmstelveen.nl",
+   "nom": "RTV Amstelveen",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RTV AMSTELVEEN HD 8",
+    "RTVA / AMSTELVEEN"
+   ]
+  },
+  {
+   "id": "VechtdalTV.nl",
+   "nom": "Vechtdal TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "StreekTV.nl",
+   "nom": "StreekTV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVSlingeland.nl",
+   "nom": "RTV Slingeland",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTV1.nl",
+   "nom": "RTV 1",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LansingerlandTV.nl",
+   "nom": "Lansingerland TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "INULTRA.nl",
+   "nom": "INULTRA",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "INTRAVEL.nl",
+   "nom": "INTRAVEL",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "VeronicaDisneyJr.nl",
+   "nom": "Veronica / Disney Jr.",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.nl",
+   "nom": "Disney Junior",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.nl",
+   "nom": "CBS Reality",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "DeltaTV.nl",
+   "nom": "Delta TV",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VH1Classic.nl",
+   "nom": "VH1 Classic",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.nl",
+   "nom": "Discovery World",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.nl",
+   "nom": "Food Network",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNews.nl",
+   "nom": "BBC News",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoonbugKids.nl",
+   "nom": "Moonbug Kids",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Moonbug"
+   ]
+  },
+  {
+   "id": "JimJam.nl",
+   "nom": "JimJam",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.nl",
+   "nom": "HBO",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO 1"
+   ]
+  },
+  {
+   "id": "HBO3.nl",
+   "nom": "HBO 3",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "Travelxp.nl",
+   "nom": "Travelxp",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeTV.nl",
+   "nom": "Zee TV",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeCinema.nl",
+   "nom": "Zee Cinema",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMax.nl",
+   "nom": "Sony Max",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Colors.nl",
+   "nom": "Colors",
+   "categorie": "Pays-Bas › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArubaTV.nl",
+   "nom": "Aruba TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EenTV.nl",
+   "nom": "EenTV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NHTV.nl",
+   "nom": "NHTV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVElburg.nl",
+   "nom": "RTV Elburg",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTV ELBERG"
+   ]
+  },
+  {
+   "id": "RTVZeewolde.nl",
+   "nom": "RTV Zeewolde",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XTVAruba.nl",
+   "nom": "X TV Aruba",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOSTVBonaire.nl",
+   "nom": "NOS TV Bonaire",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DenHaagTotaal.nl",
+   "nom": "Den Haag Totaal",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BrasaMusic.nl",
+   "nom": "Brasa Music",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SU - BRASA MUSIC"
+   ]
+  },
+  {
+   "id": "TeleAruba.nl",
+   "nom": "Tele Aruba",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloryKickboxing.nl",
+   "nom": "Glory Kickboxing",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayDocu2.nl",
+   "nom": "Play Docu 2",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayDrama1.nl",
+   "nom": "Play Drama 1",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayDrama2.nl",
+   "nom": "Play Drama 2",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayMisdaad1.nl",
+   "nom": "Play Misdaad 1",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayMisdaad2.nl",
+   "nom": "Play Misdaad 2",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaltoRazo.nl",
+   "nom": "Salto Razo",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZiggoSportTotaal.nl",
+   "nom": "Ziggo Sport Totaal",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo",
+   "alias": [
+    "ZIGGO SPORT TOTTAL"
+   ]
+  },
+  {
+   "id": "ARTE.nl",
+   "nom": "ARTE",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radio10TV.nl",
+   "nom": "Radio 10 TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZendervandeMaand.nl",
+   "nom": "Zender van de Maand",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hitzzz.nl",
+   "nom": "Hitzzz",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "OmroepVlaardingen.nl",
+   "nom": "Omroep Vlaardingen",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZiggoSportExtra.nl",
+   "nom": "Ziggo Sport Extra",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "Viceland.nl",
+   "nom": "Viceland",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOXCHANNEL.nl",
+   "nom": "FOX CHANNEL",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DenHaagFMTV.nl",
+   "nom": "Den Haag FM TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KlipkarTV.nl",
+   "nom": "Klipkar TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVNederland.nl",
+   "nom": "MTV Nederland",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TRTTurk.nl",
+   "nom": "TRT Türk",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TommyTV.nl",
+   "nom": "Tommy TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NoordHollandTV.nl",
+   "nom": "Noord Holland TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZiziggoSport4.nl",
+   "nom": "Ziziggo Sport 4",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "ViaplayF1Ziggo.nl",
+   "nom": "Viaplay F1 Ziggo",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "WildEarth.nl",
+   "nom": "Wild Earth",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaplayEnfusion.nl",
+   "nom": "Viaplay Enfusion",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ZiggoSport0.nl",
+   "nom": "Ziggo Sport 0",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  },
+  {
+   "id": "EdgeSports.nl",
+   "nom": "Edge Sports",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AfrobeatTVMusic.nl",
+   "nom": "Afrobeat TV Music",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV24Music.nl",
+   "nom": "MTV 24 Music",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVBrandNew.nl",
+   "nom": "MTV Brand New",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisSportTV3.nl",
+   "nom": "Vis Sport TV 3",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisSportTV2.nl",
+   "nom": "Vis Sport TV 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisSportTV.nl",
+   "nom": "Vis Sport TV",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKatwijk.nl",
+   "nom": "TV Katwijk",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GORTVMusic.nl",
+   "nom": "GO-RTV Music",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTVMaashors.nl",
+   "nom": "DTV Maashors",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cbbc.nl",
+   "nom": "Cbbc",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCFourCbeebies.nl",
+   "nom": "BBC Four Cbeebies",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Travel.nl",
+   "nom": "Travel",
+   "categorie": "Pays-Bas › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJazeeraEnglishNEWS.nl",
+   "nom": "Al Jazeera English NEWS",
+   "categorie": "Pays-Bas › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SinterklaasTV.nl",
+   "nom": "Sinterklaas TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVEnschedeFM.nl",
+   "nom": "TV Enschede FM",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "StadsradioDelft.nl",
+   "nom": "Stadsradio Delft",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVZwolleFM.nl",
+   "nom": "RTV Zwolle FM",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVZaanstreekZaanradio.nl",
+   "nom": "RTV Zaanstreek - Zaanradio",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVRoermond.nl",
+   "nom": "RTV Roermond",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVRidderkerk.nl",
+   "nom": "RTV Ridderkerk",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVLosser.nl",
+   "nom": "RTV Losser",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVKatwijk.nl",
+   "nom": "RTV Katwijk",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVBORGERODOORN.nl",
+   "nom": "RTV BORGER-ODOORN",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVBodegraven.nl",
+   "nom": "RTV Bodegraven",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVBaarn.nl",
+   "nom": "RTV Baarn",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVAlbrandswaard.nl",
+   "nom": "RTV Albrandswaard",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioHengeloTV.nl",
+   "nom": "Radio Hengelo TV",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Meerradio.nl",
+   "nom": "Meerradio",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HotradioHits.nl",
+   "nom": "Hotradio Hits",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hitradiolimburg.nl",
+   "nom": "Hitradiolimburg",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CANALPlus.nl",
+   "nom": "CANAL+",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "canalplus"
+  },
+  {
+   "id": "UFCTV8.nl",
+   "nom": "UFC TV 8ᴋ",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "WWETV8.nl",
+   "nom": "WWE TV 8ᴋ",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dctv.nl",
+   "nom": "Dctv",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NivoTV8.nl",
+   "nom": "Nivo TV 8ᴋ",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NIVO VOLENDAM"
+   ]
+  },
+  {
+   "id": "DTVNieuws.nl",
+   "nom": "DTV Nieuws",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XiteRock.nl",
+   "nom": "Xite Rock",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XiteGospel.nl",
+   "nom": "Xite Gospel",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "XiteClassicCountry.nl",
+   "nom": "Xite Classic Country",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RegioTV.nl",
+   "nom": "Regio TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GloryTV.nl",
+   "nom": "Glory TV",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCWorldService.nl",
+   "nom": "BBC World Service",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OckoBlack.nl",
+   "nom": "Ocko Black",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general",
+   "alias": [
+    "OCKO BLACK HD [PLAY+]"
+   ]
+  },
+  {
+   "id": "EspnZiggo.nl",
+   "nom": "Espn Ziggo",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "TweeTV.nl",
+   "nom": "Twee TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColorsRishteyTV.nl",
+   "nom": "Colors Rishtey TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVHoekscheWaard.nl",
+   "nom": "TV Hoeksche Waard",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "A1RegioTV.nl",
+   "nom": "A1 Regio TV",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyRadio.nl",
+   "nom": "SkyRadio",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARUBATVCanal49.nl",
+   "nom": "ARUBA.TV Canal 49",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO4.nl",
+   "nom": "HBO 4",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "PlaySciFi.nl",
+   "nom": "Play Sci-Fi",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HetRitmevandeAchterhoek.nl",
+   "nom": "Het Ritme van de Achterhoek",
+   "categorie": "Pays-Bas › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCThreeCBBC.nl",
+   "nom": "BBC Three CBBC",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "T2: BBC THREE / CBBC"
+   ]
+  },
+  {
+   "id": "BollenstreekOmroep.nl",
+   "nom": "Bollenstreek Omroep",
+   "categorie": "Pays-Bas › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentralFamily.nl",
+   "nom": "Comedy Central Family",
+   "categorie": "Pays-Bas › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO5.nl",
+   "nom": "HBO 5",
+   "categorie": "Pays-Bas › Cinéma et séries",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "OmroepLOVE.nl",
+   "nom": "Omroep L.O.V.E.",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "L.O.V.E. VOLENDAM"
+   ]
+  },
+  {
+   "id": "NPO101.nl",
+   "nom": "NPO 101",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NPOZappelin.nl",
+   "nom": "NPO Zappelin",
+   "categorie": "Pays-Bas › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Regio8.nl",
+   "nom": "Regio 8",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "REGION 8 HD 8ᴋ"
+   ]
+  },
+  {
+   "id": "TV11.nl",
+   "nom": "TV 11",
+   "categorie": "Pays-Bas › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "ZiggoSportExtra2.nl",
+   "nom": "Ziggo Sport Extra 2",
+   "categorie": "Pays-Bas › Sport",
+   "bouquet": "ziggo"
+  }
+ ],
+ "editions": []
+}

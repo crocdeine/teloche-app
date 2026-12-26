@@ -1,0 +1,739 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "AM",
+ "nom": "Arménie",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Arménie, Wikipédia)"
+ ],
+ "explication": "Chaînes arméniennes. Une ligne est cherchée ici quand sa liste porte « AM », « ARM » ou « ARMENIA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Armenia1.am",
+   "nom": "Armenia 1",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Armenia 1 TV",
+    "1TV Armenia",
+    "H1",
+    "ARM Public TV",
+    "H 1 PUBLIC",
+    "A1",
+    "H1 TV"
+   ]
+  },
+  {
+   "id": "ArmeniaTV.am",
+   "nom": "Armenia TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARMENIA TV EU",
+    "ARMENIA EURO",
+    "Armenia Tv Europe",
+    "USARMENIA",
+    "ARMENIA"
+   ]
+  },
+  {
+   "id": "KentronTV.am",
+   "nom": "Kentron TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kentron"
+   ]
+  },
+  {
+   "id": "ShantTV.am",
+   "nom": "Shant TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Shant"
+   ]
+  },
+  {
+   "id": "ShantPremium.am",
+   "nom": "Shant Premium",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHANT TV PREMIUM"
+   ]
+  },
+  {
+   "id": "ShantKids.am",
+   "nom": "Shant Kids",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShantSerial.am",
+   "nom": "Shant Serial",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShantMusic.am",
+   "nom": "Shant Music",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Shant TV Music"
+   ]
+  },
+  {
+   "id": "ATVArmenia.am",
+   "nom": "ATV Armenia",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV"
+   ]
+  },
+  {
+   "id": "AraratTV.am",
+   "nom": "Ararat TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ararat"
+   ]
+  },
+  {
+   "id": "YerkirMedia.am",
+   "nom": "Yerkir Media",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Erkir",
+    "Erkir Media",
+    "Yerkir",
+    "Erkir TV"
+   ]
+  },
+  {
+   "id": "Shoghakat.am",
+   "nom": "Shoghakat",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHOGHAKAT TV",
+    "SHOGHAKT",
+    "SHOWXAKAT",
+    "Shoghakart"
+   ]
+  },
+  {
+   "id": "H2.am",
+   "nom": "H2",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "H2 TV"
+   ]
+  },
+  {
+   "id": "FifthChannel.am",
+   "nom": "Fifth Channel",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Five TV",
+    "5 TV"
+   ]
+  },
+  {
+   "id": "NorHayastan.am",
+   "nom": "Nor Hayastan",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nor Hayastan TV"
+   ]
+  },
+  {
+   "id": "Dar21.am",
+   "nom": "Dar 21",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dar21 TV",
+    "Dar 21 TV"
+   ]
+  },
+  {
+   "id": "Armnews.am",
+   "nom": "Armnews",
+   "categorie": "Arménie › Information",
+   "bouquet": "general",
+   "alias": [
+    "Armenia News",
+    "ARM News",
+    "Armnews TV",
+    "ARMEINEA NEWS",
+    "ArmNews24 TV"
+   ]
+  },
+  {
+   "id": "SongTV.am",
+   "nom": "Song TV",
+   "categorie": "Arménie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVKinoman.am",
+   "nom": "ATV Kinoman",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVBazmocTV.am",
+   "nom": "ATV Bazmoc TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV BAZMOC"
+   ]
+  },
+  {
+   "id": "SONGTVArmenia.am",
+   "nom": "SONGTV Armenia",
+   "categorie": "Arménie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Armenia2.am",
+   "nom": "Armenia 2",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "A2"
+   ]
+  },
+  {
+   "id": "ATVTavaTV.am",
+   "nom": "ATV Tava TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATV TAVA"
+   ]
+  },
+  {
+   "id": "ATVFilmzone.am",
+   "nom": "ATV Filmzone",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FILMZONE",
+    "Filmzone TV"
+   ]
+  },
+  {
+   "id": "ArmeniaPremium.am",
+   "nom": "Armenia Premium",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARMENIA TV PREMIUM"
+   ]
+  },
+  {
+   "id": "FirstChannelNews.am",
+   "nom": "First Channel News",
+   "categorie": "Arménie › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AzatutyunTV.am",
+   "nom": "Azatutyun TV",
+   "categorie": "Arménie › Information",
+   "bouquet": "general",
+   "alias": [
+    "AZADOUTYOUNTV"
+   ]
+  },
+  {
+   "id": "FreshTV.am",
+   "nom": "Fresh TV",
+   "categorie": "Arménie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FortunaTV.am",
+   "nom": "Fortuna TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVHayTV.am",
+   "nom": "ATV Hay TV",
+   "categorie": "Arménie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ATV HAY"
+   ]
+  },
+  {
+   "id": "KentronTVInternational.am",
+   "nom": "Kentron TV International",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTV.am",
+   "nom": "MTV",
+   "categorie": "Arménie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TBN.am",
+   "nom": "TBN",
+   "categorie": "Arménie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "21TV.am",
+   "nom": "21TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AABCTV.am",
+   "nom": "AABC TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AABC"
+   ]
+  },
+  {
+   "id": "AmgaTV.am",
+   "nom": "Amga TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AMGA"
+   ]
+  },
+  {
+   "id": "ArmMusic.am",
+   "nom": "Arm Music",
+   "categorie": "Arménie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Armenia3.am",
+   "nom": "Armenia 3",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Armenia6.am",
+   "nom": "Armenia 6",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArmeniaTVPremium2.am",
+   "nom": "Armenia TV Premium 2",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArmenianPatriotic.am",
+   "nom": "Armenian Patriotic",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArmenianPublicTV.am",
+   "nom": "Armenian Public TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARMENIAN PUBLIC"
+   ]
+  },
+  {
+   "id": "ArmeniaComedy.am",
+   "nom": "Armenia Comedy",
+   "categorie": "Arménie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ARMENIEA COMEDY"
+   ]
+  },
+  {
+   "id": "ARTNShant.am",
+   "nom": "ARTN Shant",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARTN SHANT TV"
+   ]
+  },
+  {
+   "id": "ARTN.am",
+   "nom": "ARTN",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARTN-NET",
+    "ARTN Tv"
+   ]
+  },
+  {
+   "id": "AykTV.am",
+   "nom": "Ayk TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AYK"
+   ]
+  },
+  {
+   "id": "Bashde.am",
+   "nom": "Bashde",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "H3.am",
+   "nom": "H3",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "H3 AM"
+   ]
+  },
+  {
+   "id": "HayATV.am",
+   "nom": "Hay ATV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HighVisionTV.am",
+   "nom": "High Vision TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorizonTV.am",
+   "nom": "Horizon TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HayastanTVComedy.am",
+   "nom": "Hayastan TV Comedy",
+   "categorie": "Arménie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LalishTV.am",
+   "nom": "Lalish TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LiveNews.am",
+   "nom": "Live News",
+   "categorie": "Arménie › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "LuysTV.am",
+   "nom": "Luys TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LUYS AM",
+    "LUYSE TV"
+   ]
+  },
+  {
+   "id": "MOTV.am",
+   "nom": "MO TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanArmenianTV.am",
+   "nom": "PanArmenian TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PANARMENIA TV",
+    "Pan Armenia",
+    "PAN ARMENIAN"
+   ]
+  },
+  {
+   "id": "PremiumATV.am",
+   "nom": "Premium ATV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShantNews.am",
+   "nom": "Shant News",
+   "categorie": "Arménie › Information",
+   "bouquet": "general",
+   "alias": [
+    "SHANT NEWS HD AM",
+    "Shant TV News",
+    "Shant TV News ˢ"
+   ]
+  },
+  {
+   "id": "TavaATV.am",
+   "nom": "Tava ATV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TavaTV ˢ"
+   ]
+  },
+  {
+   "id": "VoiceofVan.am",
+   "nom": "Voice of Van",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YanTV.am",
+   "nom": "Yan TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "YAN"
+   ]
+  },
+  {
+   "id": "HayKino.am",
+   "nom": "Hay Kino",
+   "categorie": "Arménie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "HAY TV KINO"
+   ]
+  },
+  {
+   "id": "HayastanTV.am",
+   "nom": "Hayastan TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RushenMusic.am",
+   "nom": "Rushen Music",
+   "categorie": "Arménie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tuntunik.am",
+   "nom": "Tuntunik",
+   "categorie": "Arménie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "UPremium.am",
+   "nom": "U! Premium",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VivaroSport.am",
+   "nom": "Vivaro Sport",
+   "categorie": "Arménie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioVANTV.am",
+   "nom": "Radio VAN TV",
+   "categorie": "Arménie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "fmLratvakan.am",
+   "nom": "ᶠᵐ Lratvakan",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ᶠᵐ Lratvakan (RADIO)"
+   ]
+  },
+  {
+   "id": "JanTV.am",
+   "nom": "Jan TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JAN"
+   ]
+  },
+  {
+   "id": "HayTV.am",
+   "nom": "HayTV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "5TVArmenia.am",
+   "nom": "5TV Armenia",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FastSport2.am",
+   "nom": "Fast Sport 2",
+   "categorie": "Arménie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FastSport1.am",
+   "nom": "Fast Sport 1",
+   "categorie": "Arménie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "FAST SPORT"
+   ]
+  },
+  {
+   "id": "KentronTV1.am",
+   "nom": "Kentron TV1",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LratvakanRadio.am",
+   "nom": "Lratvakan Radio",
+   "categorie": "Arménie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Amedia1.am",
+   "nom": "Amedia 1",
+   "categorie": "Arménie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArmenianAmericanTV.am",
+   "nom": "Armenian American TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FirstChannel.am",
+   "nom": "First Channel",
+   "categorie": "Arménie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "OTVLebanon.am",
+   "nom": "OTV Lebanon",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "channel1.am",
+   "nom": "channel 1",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArmpubTV.am",
+   "nom": "Armpub TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BazmocTV.am",
+   "nom": "Bazmoc TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "USAArmeniaTV.am",
+   "nom": "USA Armenia TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "USA ARM",
+    "USARMENIA TV"
+   ]
+  },
+  {
+   "id": "ArmeniaTVPremium3.am",
+   "nom": "Armenia TV Premium 3",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "THTARM.am",
+   "nom": "THT ARM",
+   "categorie": "Arménie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "YeridasartoutianTsayne.am",
+   "nom": "Yeridasartoutian Tsayne",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Armenia5.am",
+   "nom": "Armenia 5",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARMENIA 5 TV"
+   ]
+  },
+  {
+   "id": "ArmenianVoiceOnline.am",
+   "nom": "Armenian Voice Online",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Premium1TV.am",
+   "nom": "Premium 1 TV",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBCSport2.am",
+   "nom": "SBC Sport 2",
+   "categorie": "Arménie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Khaghalik.am",
+   "nom": "Khaghalik",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Xaxaliq"
+   ]
+  },
+  {
+   "id": "YerevanNights.am",
+   "nom": "Yerevan Nights",
+   "categorie": "Arménie › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

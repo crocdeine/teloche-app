@@ -1,0 +1,1539 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "NO",
+ "nom": "Norvège",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes norvégiennes (NRK, TV 2, Wikipédia)"
+ ],
+ "explication": "Chaînes de Norvège : NRK et ses éditions régionales, TV 2, chaînes privées et versions norvégiennes des marques internationales. Une ligne est cherchée ici quand le pays de sa liste est la Norvège (« NO| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "viaplay",
+   "nom": "Viaplay"
+  },
+  {
+   "id": "tv2-sport",
+   "nom": "TV 2 Sport"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "VFilmPremiere.no",
+   "nom": "V Film Premiere",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Premiere"
+   ]
+  },
+  {
+   "id": "VFilmAction.no",
+   "nom": "V Film Action",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Action"
+   ]
+  },
+  {
+   "id": "VFilmHits.no",
+   "nom": "V Film Hits",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Hits"
+   ]
+  },
+  {
+   "id": "VFilmFamily.no",
+   "nom": "V Film Family",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Family"
+   ]
+  },
+  {
+   "id": "VSeries.no",
+   "nom": "V Series",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Series"
+   ]
+  },
+  {
+   "id": "VNature.no",
+   "nom": "V Nature",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Nature"
+   ]
+  },
+  {
+   "id": "VHistory.no",
+   "nom": "V History",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat History"
+   ]
+  },
+  {
+   "id": "VExplore.no",
+   "nom": "V Explore",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Explore",
+    "Viasat Explorer",
+    "V Explorer"
+   ]
+  },
+  {
+   "id": "VSportGolf.no",
+   "nom": "V Sport Golf",
+   "categorie": "Norvège › Viaplay",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Golf",
+    "V Golf"
+   ]
+  },
+  {
+   "id": "NRK1.no",
+   "nom": "NRK1",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NRK 1"
+   ]
+  },
+  {
+   "id": "NRK2.no",
+   "nom": "NRK2",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NRK 2"
+   ]
+  },
+  {
+   "id": "NRK3.no",
+   "nom": "NRK3",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NRK 3",
+    "NRK Super",
+    "NRK3 Super",
+    "NRK Super NRK3"
+   ]
+  },
+  {
+   "id": "TV2.no",
+   "nom": "TV 2",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2",
+    "TV 2 Direkte",
+    "TV2 Norge"
+   ]
+  },
+  {
+   "id": "TV3.no",
+   "nom": "TV3",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 3",
+    "TV3 Norge"
+   ]
+  },
+  {
+   "id": "TVNorge.no",
+   "nom": "TVNorge",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Norge"
+   ]
+  },
+  {
+   "id": "TV2Nyheter.no",
+   "nom": "TV 2 Nyheter",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Nyheter",
+    "TV 2 Nyhetskanalen",
+    "TV2 Nyhetskanalen"
+   ]
+  },
+  {
+   "id": "Stortinget.no",
+   "nom": "Stortinget",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Sport1.no",
+   "nom": "TV 2 Sport 1",
+   "categorie": "Norvège › Sport",
+   "bouquet": "tv2-sport",
+   "alias": [
+    "TV2 Sport 1",
+    "TV2 Sport",
+    "TV 2 Sport",
+    "TV 2 SPORT 1 NORWAY"
+   ]
+  },
+  {
+   "id": "TV2Sport2.no",
+   "nom": "TV 2 Sport 2",
+   "categorie": "Norvège › Sport",
+   "bouquet": "tv2-sport",
+   "alias": [
+    "TV2 Sport 2"
+   ]
+  },
+  {
+   "id": "TV2SportPremium.no",
+   "nom": "TV 2 Sport Premium",
+   "categorie": "Norvège › Sport",
+   "bouquet": "tv2-sport",
+   "alias": [
+    "TV2 Sport Premium",
+    "TV 2 Sport Premium 1",
+    "TV2 Sport Premium 1",
+    "TV2 SPORTS PREMIUM"
+   ]
+  },
+  {
+   "id": "TV2SportPremium2.no",
+   "nom": "TV 2 Sport Premium 2",
+   "categorie": "Norvège › Sport",
+   "bouquet": "tv2-sport",
+   "alias": [
+    "TV2 Sport Premium 2"
+   ]
+  },
+  {
+   "id": "EurosportNorge.no",
+   "nom": "Eurosport Norge",
+   "categorie": "Norvège › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport N"
+   ]
+  },
+  {
+   "id": "VSportPremierLeague.no",
+   "nom": "V Sport Premier League",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasport Premier League",
+    "VIASAT SPORT PREMIER LEAGUE"
+   ]
+  },
+  {
+   "id": "VSport1.no",
+   "nom": "V Sport 1",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasport 1",
+    "VIASPORT 1 NORGE"
+   ]
+  },
+  {
+   "id": "VSport2.no",
+   "nom": "V Sport 2",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasport 2",
+    "VIASPORT 2 NORGE",
+    "VIASAT SPORT 2"
+   ]
+  },
+  {
+   "id": "VSport3.no",
+   "nom": "V Sport 3",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasport 3",
+    "VIASPORT 3 NORGE",
+    "VIASAT SPORT 3"
+   ]
+  },
+  {
+   "id": "TV2Zebra.no",
+   "nom": "TV 2 Zebra",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Zebra"
+   ]
+  },
+  {
+   "id": "TV2Livsstil.no",
+   "nom": "TV 2 Livsstil",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV2 Livsstil"
+   ]
+  },
+  {
+   "id": "TV3Plus.no",
+   "nom": "TV3+",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV3 Plus"
+   ]
+  },
+  {
+   "id": "TV6.no",
+   "nom": "TV6",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TV 6"
+   ]
+  },
+  {
+   "id": "FEM.no",
+   "nom": "FEM",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MAX.no",
+   "nom": "MAX",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TVN MAX"
+   ]
+  },
+  {
+   "id": "VOX.no",
+   "nom": "VOX",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SFkanalen.no",
+   "nom": "SF-kanalen",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SF Kanalen"
+   ]
+  },
+  {
+   "id": "VGTV.no",
+   "nom": "VGTV",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "VG TV"
+   ]
+  },
+  {
+   "id": "Nickelodeon.no",
+   "nom": "Nickelodeon",
+   "categorie": "Norvège › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.no",
+   "nom": "Nick Jr.",
+   "categorie": "Norvège › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "Nick JR. B"
+   ]
+  },
+  {
+   "id": "Nicktoons.no",
+   "nom": "Nicktoons",
+   "categorie": "Norvège › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.no",
+   "nom": "Cartoon Network",
+   "categorie": "Norvège › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.no",
+   "nom": "Boomerang",
+   "categorie": "Norvège › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.no",
+   "nom": "Disney Channel",
+   "categorie": "Norvège › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.no",
+   "nom": "TLC",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TLC Norge"
+   ]
+  },
+  {
+   "id": "Matkanalen.no",
+   "nom": "Matkanalen",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Heim.no",
+   "nom": "Heim",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Heim TV"
+   ]
+  },
+  {
+   "id": "TVVisjonNorge.no",
+   "nom": "TV Visjon Norge",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Visjon Norge"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.no",
+   "nom": "Investigation Discovery",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ID",
+    "ID Investigation Discovery"
+   ]
+  },
+  {
+   "id": "BBCBrit.no",
+   "nom": "BBC Brit",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNordic.no",
+   "nom": "BBC Nordic",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.no",
+   "nom": "Discovery Channel",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.no",
+   "nom": "Discovery Science",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.no",
+   "nom": "Animal Planet",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.no",
+   "nom": "National Geographic",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo"
+   ]
+  },
+  {
+   "id": "NatGeoWild.no",
+   "nom": "Nat Geo Wild",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild"
+   ]
+  },
+  {
+   "id": "History.no",
+   "nom": "History",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "The History Channel"
+   ]
+  },
+  {
+   "id": "History2.no",
+   "nom": "History 2",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "Naturkanalen.no",
+   "nom": "Naturkanalen",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Naturkanal 1",
+    "NATUR 1 KANAL",
+    "NATURE KANAL 1"
+   ]
+  },
+  {
+   "id": "MTV.no",
+   "nom": "MTV",
+   "categorie": "Norvège › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.no",
+   "nom": "HBO",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.no",
+   "nom": "HBO 2",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.no",
+   "nom": "HBO 3",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.no",
+   "nom": "Cinemax",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.no",
+   "nom": "Cinemax 2",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.no",
+   "nom": "AXN",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.no",
+   "nom": "AXN Black",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.no",
+   "nom": "AXN White",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.no",
+   "nom": "AXN Spin",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.no",
+   "nom": "AMC",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.no",
+   "nom": "Epic Drama",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.no",
+   "nom": "FilmBox",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.no",
+   "nom": "FilmBox Premium",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.no",
+   "nom": "FilmBox Extra",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.no",
+   "nom": "FilmBox Family",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.no",
+   "nom": "FilmBox Action",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.no",
+   "nom": "FilmBox Stars",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "BBCEarth.no",
+   "nom": "BBC Earth",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.no",
+   "nom": "Travel Channel",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.no",
+   "nom": "Food Network",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.no",
+   "nom": "24Kitchen",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.no",
+   "nom": "Da Vinci",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.no",
+   "nom": "Fishing & Hunting",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.no",
+   "nom": "Auto Motor Sport",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.no",
+   "nom": "Golf Channel",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.no",
+   "nom": "Eurosport 1",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.no",
+   "nom": "Eurosport 2",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Cartoonito.no",
+   "nom": "Cartoonito",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.no",
+   "nom": "Disney Junior",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.no",
+   "nom": "Minimax",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.no",
+   "nom": "JimJam",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.no",
+   "nom": "Baby TV",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "ComedyCentral.no",
+   "nom": "Comedy Central",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.no",
+   "nom": "CBS Reality",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.no",
+   "nom": "E! Entertainment",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "E! Entertainment TV"
+   ]
+  },
+  {
+   "id": "VSportPlus.no",
+   "nom": "V Sport+",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "V Sport Plus",
+    "Viasport Plus",
+    "V SPORT PLUS LIVE",
+    "VIAPLAY V SPORT +",
+    "VIASAT SPORT PLUS"
+   ]
+  },
+  {
+   "id": "VSportPremierLeague1.no",
+   "nom": "V Sport Premier League 1",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIASAT SPORT PREMIER LEAGUE 1"
+   ]
+  },
+  {
+   "id": "VSportPremierLeague2.no",
+   "nom": "V Sport Premier League 2",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIASAT SPORT PREMIER LEAGUE 2"
+   ]
+  },
+  {
+   "id": "VSportPremierLeague3.no",
+   "nom": "V Sport Premier League 3",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIASAT SPORT PREMIER LEAGUE 3"
+   ]
+  },
+  {
+   "id": "VSportPremierLeague4.no",
+   "nom": "V Sport Premier League 4",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIASAT SPORT PREMIER LEAGUE 4"
+   ]
+  },
+  {
+   "id": "MotorvisionTV.no",
+   "nom": "Motorvision TV",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Motorvision"
+   ]
+  },
+  {
+   "id": "RikstotoDirekte.no",
+   "nom": "Rikstoto Direkte",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general",
+   "alias": [
+    "RIKSTOTO DIREKT"
+   ]
+  },
+  {
+   "id": "SkyShowtime1.no",
+   "nom": "SkyShowtime 1",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Sky ShowTime 1"
+   ]
+  },
+  {
+   "id": "SkyShowtime2.no",
+   "nom": "SkyShowtime 2",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Sky ShowTime 2"
+   ]
+  },
+  {
+   "id": "Kanal10.no",
+   "nom": "Kanal 10",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVVest.no",
+   "nom": "TV Vest",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVNord.no",
+   "nom": "TV Nord",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.no",
+   "nom": "Euronews",
+   "categorie": "Norvège › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVAgder.no",
+   "nom": "TV Agder",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVVestVestland.no",
+   "nom": "TV Vest Vestland",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVVestRogaland.no",
+   "nom": "TV Vest Rogaland",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bedehuskanalen.no",
+   "nom": "Bedehuskanalen",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal10Norway.no",
+   "nom": "Kanal 10 Norway",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "KANAL 10 NORGE"
+   ]
+  },
+  {
+   "id": "TronderTV.no",
+   "nom": "Tronder-TV",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TRØNDER TV"
+   ]
+  },
+  {
+   "id": "SunnmoreLIVE.no",
+   "nom": "Sunnmore LIVE",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SUNNMØRE LIVE"
+   ]
+  },
+  {
+   "id": "Frikanalen.no",
+   "nom": "Frikanalen",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOstfold.no",
+   "nom": "TV Ostfold",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TV ØSTFOLD"
+   ]
+  },
+  {
+   "id": "TVHaugaland.no",
+   "nom": "TV Haugaland",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FatstoneTV.no",
+   "nom": "Fatstone TV",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Viasat4.no",
+   "nom": "Viasat 4",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ViasatHockey.no",
+   "nom": "Viasat Hockey",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": []
+  },
+  {
+   "id": "MTVBase.no",
+   "nom": "MTV Base",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.no",
+   "nom": "Discovery World",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.no",
+   "nom": "Disney XD",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.no",
+   "nom": "Love Nature",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNews.no",
+   "nom": "BBC News",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24.no",
+   "nom": "France 24",
+   "categorie": "Norvège › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaLigaTV.no",
+   "nom": "LaLiga TV",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRKRogaland24.no",
+   "nom": "NRK Rogaland 24",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Stars.no",
+   "nom": "Stars",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Comedy.no",
+   "nom": "TV2 Comedy",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RikstotoDirekte1.no",
+   "nom": "Rikstoto Direkte 1",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RikstotoDirekte2.no",
+   "nom": "Rikstoto Direkte 2",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RikstotoDirekte3.no",
+   "nom": "Rikstoto Direkte 3",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RikstotoDirekte4.no",
+   "nom": "Rikstoto Direkte 4",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RikstotoDirekte5.no",
+   "nom": "Rikstoto Direkte 5",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RikstotoDirekte6.no",
+   "nom": "Rikstoto Direkte 6",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RikstotoDirekte7.no",
+   "nom": "Rikstoto Direkte 7",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "VSportLive2.no",
+   "nom": "V Sport Live 2",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSportLive3.no",
+   "nom": "V Sport Live 3",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSportLive4.no",
+   "nom": "V Sport Live 4",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSportLive5.no",
+   "nom": "V Sport Live 5",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSportPL1.no",
+   "nom": "V Sport PL 1",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSportPL2.no",
+   "nom": "V Sport PL 2",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSportPL3.no",
+   "nom": "V Sport PL 3",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSportPL4.no",
+   "nom": "V Sport PL 4",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "CanalMotor.no",
+   "nom": "Canal Motor",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.no",
+   "nom": "FOX",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4.no",
+   "nom": "TV4",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Hits.no",
+   "nom": "Hits",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HopeChannel.no",
+   "nom": "Hope Channel",
+   "categorie": "Norvège › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV1.no",
+   "nom": "TV1",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV2Sportskanalen.no",
+   "nom": "TV 2 Sportskanalen",
+   "categorie": "Norvège › Sport",
+   "bouquet": "tv2-sport"
+  },
+  {
+   "id": "TV2Sportkanalen.no",
+   "nom": "TV2 Sportkanalen",
+   "categorie": "Norvège › Sport",
+   "bouquet": "tv2-sport"
+  },
+  {
+   "id": "TV4Series.no",
+   "nom": "TV4 Series",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4First.no",
+   "nom": "TV4 First",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatSportUltra.no",
+   "nom": "Viasat Sport Ultra",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIASAT SPORT ULTRA FL"
+   ]
+  },
+  {
+   "id": "PLAYViaplayWar2.no",
+   "nom": "PLAY Viaplay War 2",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayWar1.no",
+   "nom": "PLAY Viaplay War 1",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayThriller2.no",
+   "nom": "PLAY Viaplay Thriller 2",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayThriller1.no",
+   "nom": "PLAY Viaplay Thriller 1",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplaySCIFI.no",
+   "nom": "PLAY Viaplay SCI-FI",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayRomantic2.no",
+   "nom": "PLAY Viaplay Romantic 2",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayRomantic1.no",
+   "nom": "PLAY Viaplay Romantic 1",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayDrama3.no",
+   "nom": "PLAY Viaplay Drama 3",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayDrama2.no",
+   "nom": "PLAY Viaplay Drama 2",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayDrama1.no",
+   "nom": "PLAY Viaplay Drama 1",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayAdventure2.no",
+   "nom": "PLAY Viaplay Adventure 2",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "PLAYViaplayAdventure1.no",
+   "nom": "PLAY Viaplay Adventure 1",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "SkySportsDartsULTRA.no",
+   "nom": "Sky Sports Darts ULTRA",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BILKanalenAutoMotor.no",
+   "nom": "BIL Kanalen Auto Motor",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManchesterUnitedTV.no",
+   "nom": "Manchester United TV",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FTV10HD.no",
+   "nom": "F TV10HD",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickelodeonEuropeUkraine.no",
+   "nom": "Nickelodeon Europe Ukraine",
+   "categorie": "Norvège › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4Star.no",
+   "nom": "TV4 Star",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VIASPORTPlus.no",
+   "nom": "VIASPORT+",
+   "categorie": "Norvège › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "EsportTV.no",
+   "nom": "Esport TV",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tvrge.no",
+   "nom": "Tvrge",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1Vestfold.no",
+   "nom": "NRK1 Vestfold",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1Ostlandet.no",
+   "nom": "NRK1 Ostlandet",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NRK1 ØSTLANDET"
+   ]
+  },
+  {
+   "id": "NRK1Tegnsprak.no",
+   "nom": "NRK1 Tegnsprak",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1Lydtekst.no",
+   "nom": "NRK1 Lydtekst",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK2Lydtekst.no",
+   "nom": "NRK2 Lydtekst",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK3Lydtekst.no",
+   "nom": "NRK3 Lydtekst",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rex.no",
+   "nom": "Rex",
+   "categorie": "Norvège › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "REX TV"
+   ]
+  },
+  {
+   "id": "Peis.no",
+   "nom": "Peis",
+   "categorie": "Norvège › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Akvarium.no",
+   "nom": "Akvarium",
+   "categorie": "Norvège › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "BilkanalenAutoMotorogSportTV.no",
+   "nom": "Bilkanalen Auto Motor og Sport TV",
+   "categorie": "Norvège › Sport",
+   "bouquet": "general",
+   "alias": [
+    "BALKANALEN AUTO MOTOR SPORT TV",
+    "BILKANALEN AUTO MOTOR OG SPORT"
+   ]
+  },
+  {
+   "id": "VCrime.no",
+   "nom": "V Crime",
+   "categorie": "Norvège › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "NRK1.no@Innlandet",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Innlandet",
+   "alias": [
+    "NRK 1 Innlandet"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@Midtnytt",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Midtnytt",
+   "alias": [
+    "NRK 1 Midtnytt"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@Nordland",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Nordland",
+   "alias": [
+    "NRK 1 Nordland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@Nordnytt",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Nordnytt",
+   "alias": [
+    "NRK 1 Nordnytt"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@Rogaland",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Rogaland",
+   "alias": [
+    "NRK 1 Rogaland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@MreogRomsdal",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Møre og Romsdal",
+   "alias": [
+    "NRK 1 Møre og Romsdal",
+    "NRK 1 MORE OG ROSMDAL",
+    "NRK1 MORE OG ROMSDAL"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@Srlandet",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Sørlandet",
+   "alias": [
+    "NRK 1 Sørlandet",
+    "NRK 1 SORLANDET"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@VestfoldogTelemark",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Vestfold og Telemark",
+   "alias": [
+    "NRK 1 Vestfold og Telemark"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@stlandssendingen",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Østlandssendingen",
+   "alias": [
+    "NRK 1 Østlandssendingen"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@Vestlandsrevyen",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Vestlandsrevyen",
+   "alias": [
+    "NRK 1 Vestlandsrevyen",
+    "NRK1 VESTLANDET"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@Trndelag",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Trøndelag",
+   "alias": [
+    "NRK 1 Trøndelag"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NRK1.no@TromsogFinnmark",
+   "parent": "NRK1.no",
+   "nom": "NRK1 Troms og Finnmark",
+   "alias": [
+    "NRK 1 Troms og Finnmark"
+   ],
+   "bouquet": "general"
+  }
+ ]
+}

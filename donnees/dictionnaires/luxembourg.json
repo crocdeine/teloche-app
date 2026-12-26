@@ -1,0 +1,124 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "LU",
+ "nom": "Luxembourg",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Luxembourg. Une ligne est cherchée ici quand sa liste porte « LU » ou « LUXEMBOURG ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "ChamberTV.lu",
+   "nom": "Chamber TV",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLZwee.lu",
+   "nom": "RTL Zwee",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MamerTV.lu",
+   "nom": "Mamer TV",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HesperTV.lu",
+   "nom": "Hesper TV",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "eldoTV.lu",
+   "nom": "eldo.TV",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DudelangeTV.lu",
+   "nom": "Dudelange TV",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLGold.lu",
+   "nom": "RTL Gold",
+   "categorie": "Luxembourg › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL.lu",
+   "nom": "RTL",
+   "categorie": "Luxembourg › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "RTL Luxembourg"
+   ]
+  },
+  {
+   "id": "TVLUX.lu",
+   "nom": "TV LUX",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EldoradioTV.lu",
+   "nom": "Eldoradio TV",
+   "categorie": "Luxembourg › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLToday.lu",
+   "nom": "RTL Today",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL2TeleLetzeburg.lu",
+   "nom": "RTL 2 Tele Letzeburg",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLLuxenburg.lu",
+   "nom": "RTL Luxenburg",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLLuxemburg.lu",
+   "nom": "RTL Luxemburg",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLLUX1.lu",
+   "nom": "RTL LUX 1",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLPlayLU.lu",
+   "nom": "RTL Play LU",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLTele.lu",
+   "nom": "RTL Tele",
+   "categorie": "Luxembourg › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

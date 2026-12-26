@@ -1,0 +1,4524 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "IT",
+ "nom": "Italie",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes italiennes (Rai, Mediaset, Sky Italia, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Italie : Rai, Mediaset, La7, Warner Bros. Discovery, Sky Italia et thématiques. Les flux de matchs (Sky Sport 251…, Sky Primafila) ne sont pas ici. Une ligne est cherchée ici quand le pays de sa liste est l'Italie (« IT| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "dazn",
+   "nom": "DAZN"
+  },
+  {
+   "id": "sky",
+   "nom": "Sky"
+  },
+  {
+   "id": "mediaset-infinity",
+   "nom": "Mediaset Infinity"
+  },
+  {
+   "id": "prime-video",
+   "nom": "Prime Video"
+  },
+  {
+   "id": "eleven",
+   "nom": "Eleven Sports"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Rai1.it",
+   "nom": "Rai 1",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rai Uno",
+    "RaiUno",
+    "MG RAI 1",
+    "ZAP RAI 1"
+   ]
+  },
+  {
+   "id": "Rai2.it",
+   "nom": "Rai 2",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rai Due",
+    "RaiDue",
+    "MG RAI 2"
+   ]
+  },
+  {
+   "id": "Rai3.it",
+   "nom": "Rai 3",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rai Tre",
+    "RaiTre",
+    "MG RAI 3"
+   ]
+  },
+  {
+   "id": "Rete4.it",
+   "nom": "Rete 4",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rete4",
+    "Rete Quattro"
+   ]
+  },
+  {
+   "id": "Canale5.it",
+   "nom": "Canale 5",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canale5"
+   ]
+  },
+  {
+   "id": "Italia1.it",
+   "nom": "Italia 1",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Italia1",
+    "Italia Uno"
+   ]
+  },
+  {
+   "id": "La7.it",
+   "nom": "La7",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La 7"
+   ]
+  },
+  {
+   "id": "TV8.it",
+   "nom": "TV8",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 8"
+   ]
+  },
+  {
+   "id": "Nove.it",
+   "nom": "Nove",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NOVE"
+   ]
+  },
+  {
+   "id": "Cielo.it",
+   "nom": "Cielo",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "20Mediaset.it",
+   "nom": "20 Mediaset",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "20Mediaset",
+    "Venti",
+    "Canale 20",
+    "MEDIASET 20"
+   ]
+  },
+  {
+   "id": "TV2000.it",
+   "nom": "TV2000",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 2000"
+   ]
+  },
+  {
+   "id": "RaiItalia.it",
+   "nom": "Rai Italia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DSTV RAI ITALIA HD",
+    "SAF - RAI ITALIA SD",
+    "VIP RAI",
+    "MXC RAI",
+    "CLARO CO RAI"
+   ]
+  },
+  {
+   "id": "RaiNews24.it",
+   "nom": "Rai News 24",
+   "categorie": "Italie › Info",
+   "bouquet": "general",
+   "alias": [
+    "RaiNews24",
+    "RaiNews 24",
+    "RAI News",
+    "MEO RAI NEWS"
+   ]
+  },
+  {
+   "id": "TGCom24.it",
+   "nom": "TGCom24",
+   "categorie": "Italie › Info",
+   "bouquet": "general",
+   "alias": [
+    "TGCOM 24",
+    "TgCom 24"
+   ]
+  },
+  {
+   "id": "SkyTG24.it",
+   "nom": "Sky TG24",
+   "categorie": "Italie › Info",
+   "bouquet": "general",
+   "alias": [
+    "SkyTG24",
+    "Sky TG 24"
+   ]
+  },
+  {
+   "id": "EuronewsItaliano.it",
+   "nom": "Euronews Italiano",
+   "categorie": "Italie › Info",
+   "bouquet": "general",
+   "alias": [
+    "Euronews Italian",
+    "EURONEWS ITA"
+   ]
+  },
+  {
+   "id": "TGNorba24.it",
+   "nom": "TG Norba 24",
+   "categorie": "Italie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RaiSport.it",
+   "nom": "Rai Sport",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Rai Sport HD",
+    "RaiSport"
+   ]
+  },
+  {
+   "id": "RaiSportPlus.it",
+   "nom": "Rai Sport+",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Rai Sport Plus",
+    "VIP RAI SPORT UNO PLUS HD"
+   ]
+  },
+  {
+   "id": "SkySportUno.it",
+   "nom": "Sky Sport Uno",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport 1",
+    "Sky Sports UNO"
+   ]
+  },
+  {
+   "id": "SkySportCalcio.it",
+   "nom": "Sky Sport Calcio",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Calcio",
+    "SKY SPORT SOLO CALCIO",
+    "SKY SPORT SERIE A",
+    "SKY SERIE A",
+    "VIP SKY SPORT CALCIO A HD"
+   ]
+  },
+  {
+   "id": "SkySportFootball.it",
+   "nom": "Sky Sport Football",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportArena.it",
+   "nom": "Sky Sport Arena",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Arena"
+   ]
+  },
+  {
+   "id": "SkySport24.it",
+   "nom": "Sky Sport 24",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport24",
+    "Sky Sports 24",
+    "SKY SPORT LIVE 24",
+    "Sky Sports 24 FHD (G)"
+   ]
+  },
+  {
+   "id": "SkySportF1.it",
+   "nom": "Sky Sport F1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport Formula 1",
+    "Sky Sports F1",
+    "SKY SPORTS FORMULA 1 IT"
+   ]
+  },
+  {
+   "id": "SkySportMotoGP.it",
+   "nom": "Sky Sport MotoGP",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sport Moto GP",
+    "Sky Sports MotoGP"
+   ]
+  },
+  {
+   "id": "SkySportNBA.it",
+   "nom": "Sky Sport NBA",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports NBA"
+   ]
+  },
+  {
+   "id": "SkySportTennis.it",
+   "nom": "Sky Sport Tennis",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Tennis"
+   ]
+  },
+  {
+   "id": "SkySportMax.it",
+   "nom": "Sky Sport Max",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Max"
+   ]
+  },
+  {
+   "id": "SkySportAction.it",
+   "nom": "Sky Sport Action",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportCollection.it",
+   "nom": "Sky Sport Collection",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Sportitalia.it",
+   "nom": "Sportitalia",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport Italia",
+    "SKY SPORT ITALIA",
+    "SPORT ITALIA+",
+    "VIP SI SPORT ITALIA 24",
+    "VIP SI SPORT ITALIA PRIMAVERA"
+   ]
+  },
+  {
+   "id": "SuperTennis.it",
+   "nom": "SuperTennis",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Super Tennis",
+    "SKY SUPER TENNIS"
+   ]
+  },
+  {
+   "id": "InterTV.it",
+   "nom": "Inter TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Inter Channel",
+    "INTER TV FHD (DZ)"
+   ]
+  },
+  {
+   "id": "MilanTV.it",
+   "nom": "Milan TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Milan Channel",
+    "SKY MILAN TV",
+    "SKY MILAN 4K"
+   ]
+  },
+  {
+   "id": "LazioStyleChannel.it",
+   "nom": "Lazio Style Channel",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Lazio Channel",
+    "SKY LAZIO"
+   ]
+  },
+  {
+   "id": "SkyUno.it",
+   "nom": "Sky Uno",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "SkyUno"
+   ]
+  },
+  {
+   "id": "SkyAtlantic.it",
+   "nom": "Sky Atlantic",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySerie.it",
+   "nom": "Sky Serie",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Series"
+   ]
+  },
+  {
+   "id": "SkyInvestigation.it",
+   "nom": "Sky Investigation",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaUno.it",
+   "nom": "Sky Cinema Uno",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaDue.it",
+   "nom": "Sky Cinema Due",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaAction.it",
+   "nom": "Sky Cinema Action",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaComedy.it",
+   "nom": "Sky Cinema Comedy",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaDrama.it",
+   "nom": "Sky Cinema Drama",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaFamily.it",
+   "nom": "Sky Cinema Family",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaRomance.it",
+   "nom": "Sky Cinema Romance",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaSuspense.it",
+   "nom": "Sky Cinema Suspense",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Suspence",
+    "SKY CINEMA SUSPANCE"
+   ]
+  },
+  {
+   "id": "SkyCinemaCollection.it",
+   "nom": "Sky Cinema Collection",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaUnoPlus24.it",
+   "nom": "Sky Cinema Uno +24",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Uno+24",
+    "SKY CINEMA UNO 24"
+   ]
+  },
+  {
+   "id": "SkyCinemaDuePlus24.it",
+   "nom": "Sky Cinema Due +24",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Cinema Due+24",
+    "SKY CINEMA DUE 24"
+   ]
+  },
+  {
+   "id": "RaiPremium.it",
+   "nom": "Rai Premium",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rai4.it",
+   "nom": "Rai 4",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Rai4"
+   ]
+  },
+  {
+   "id": "RaiMovie.it",
+   "nom": "Rai Movie",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "RaiMovie"
+   ]
+  },
+  {
+   "id": "Iris.it",
+   "nom": "Iris",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cine34.it",
+   "nom": "Cine34",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Cine 34"
+   ]
+  },
+  {
+   "id": "TopCrime.it",
+   "nom": "Top Crime",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Giallo.it",
+   "nom": "Giallo",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "La5.it",
+   "nom": "La5",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "La 5"
+   ]
+  },
+  {
+   "id": "MediasetExtra.it",
+   "nom": "Mediaset Extra",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MEDIA EXTRA"
+   ]
+  },
+  {
+   "id": "Italia2.it",
+   "nom": "Italia 2",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Italia2",
+    "VIP ITALIA 2 MEDIASET FHD",
+    "Mediaset 2",
+    "Mediaset Italia 2"
+   ]
+  },
+  {
+   "id": "Spike.it",
+   "nom": "Spike",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RaiGulp.it",
+   "nom": "Rai Gulp",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "RaiYoYo.it",
+   "nom": "Rai YoYo",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Rai Yoyo"
+   ]
+  },
+  {
+   "id": "Boing.it",
+   "nom": "Boing",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoingPlus.it",
+   "nom": "Boing Plus",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.it",
+   "nom": "Cartoonito",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CARTONITO"
+   ]
+  },
+  {
+   "id": "Frisbee.it",
+   "nom": "Frisbee",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "K2.it",
+   "nom": "K2",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Super.it",
+   "nom": "Super!",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Super"
+   ]
+  },
+  {
+   "id": "DeAKids.it",
+   "nom": "DeA Kids",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Dea Kids",
+    "Sky Dea Kids",
+    "KY DEAKIDS"
+   ]
+  },
+  {
+   "id": "DeAJunior.it",
+   "nom": "DeA Junior",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Dea Junior",
+    "SKY DEAJUNIOR"
+   ]
+  },
+  {
+   "id": "Nickelodeon.it",
+   "nom": "Nickelodeon",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "SKY NICKELODEON",
+    "Nicklodeon"
+   ]
+  },
+  {
+   "id": "NickJr.it",
+   "nom": "Nick Jr.",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.it",
+   "nom": "Cartoon Network",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "SKY CARTOON NETWORK"
+   ]
+  },
+  {
+   "id": "Boomerang.it",
+   "nom": "Boomerang",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "SKY BOOMERANG"
+   ]
+  },
+  {
+   "id": "BabyTV.it",
+   "nom": "Baby TV",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "RealTime.it",
+   "nom": "Real Time",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RealTime",
+    "SKY REAL TIME"
+   ]
+  },
+  {
+   "id": "FoodNetwork.it",
+   "nom": "Food Network",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SKY FOOD NETWORK"
+   ]
+  },
+  {
+   "id": "GamberoRosso.it",
+   "nom": "Gambero Rosso",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Gambero Rosso Channel"
+   ]
+  },
+  {
+   "id": "DMAX.it",
+   "nom": "DMAX",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorTrend.it",
+   "nom": "Motor Trend",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MotorTrend"
+   ]
+  },
+  {
+   "id": "ComedyCentral.it",
+   "nom": "Comedy Central",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SKY COMEDY CENTRAL"
+   ]
+  },
+  {
+   "id": "Blaze.it",
+   "nom": "Blaze",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.it",
+   "nom": "Crime+Investigation",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Crime + Investigation",
+    "Crime Investigation",
+    "CI Crime & Investigation",
+    "CI Crime+ Investigation",
+    "CI CRIME INV."
+   ]
+  },
+  {
+   "id": "QVC.it",
+   "nom": "QVC",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "QVC ITALIA HD"
+   ]
+  },
+  {
+   "id": "La7d.it",
+   "nom": "La7d",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "La 7d",
+    "La7 d"
+   ]
+  },
+  {
+   "id": "Rai5.it",
+   "nom": "Rai 5",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Rai5"
+   ]
+  },
+  {
+   "id": "RaiStoria.it",
+   "nom": "Rai Storia",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "RaiScuola.it",
+   "nom": "Rai Scuola",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Focus.it",
+   "nom": "Focus",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyArte.it",
+   "nom": "Sky Arte",
+   "categorie": "Italie › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyNature.it",
+   "nom": "Sky Nature",
+   "categorie": "Italie › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyDocumentaries.it",
+   "nom": "Sky Documentaries",
+   "categorie": "Italie › Découverte",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Documentari",
+    "SKY DOCUMENTARY"
+   ]
+  },
+  {
+   "id": "History.it",
+   "nom": "History",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Sky History",
+    "HISTORY CHANNEL"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.it",
+   "nom": "Discovery Channel",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "SKY DISCOVERY"
+   ]
+  },
+  {
+   "id": "CacciaePesca.it",
+   "nom": "Caccia e Pesca",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Caccia & Pesca",
+    "Pesca e Caccia",
+    "SKY PESCA E CACCIA"
+   ]
+  },
+  {
+   "id": "MTV.it",
+   "nom": "MTV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.it",
+   "nom": "VH1",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DeejayTV.it",
+   "nom": "Deejay TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "DeeJay TV"
+   ]
+  },
+  {
+   "id": "RTL1025.it",
+   "nom": "RTL 102.5",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RTL 1025",
+    "RTL 102.5 TV"
+   ]
+  },
+  {
+   "id": "RadioItaliaTV.it",
+   "nom": "Radio Italia TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Radio Italia"
+   ]
+  },
+  {
+   "id": "HBO.it",
+   "nom": "HBO",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.it",
+   "nom": "HBO 2",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.it",
+   "nom": "HBO 3",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.it",
+   "nom": "Cinemax",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.it",
+   "nom": "Cinemax 2",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.it",
+   "nom": "AXN",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.it",
+   "nom": "AXN Black",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.it",
+   "nom": "AXN White",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.it",
+   "nom": "AXN Spin",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.it",
+   "nom": "AMC",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.it",
+   "nom": "Epic Drama",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.it",
+   "nom": "FilmBox",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.it",
+   "nom": "FilmBox Premium",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.it",
+   "nom": "FilmBox Extra",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.it",
+   "nom": "FilmBox Family",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.it",
+   "nom": "FilmBox Action",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.it",
+   "nom": "FilmBox Stars",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.it",
+   "nom": "Viasat History",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.it",
+   "nom": "Viasat Explore",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.it",
+   "nom": "Viasat Nature",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.it",
+   "nom": "National Geographic",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.it",
+   "nom": "Nat Geo Wild",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.it",
+   "nom": "Discovery Science",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.it",
+   "nom": "Investigation Discovery",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.it",
+   "nom": "Animal Planet",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.it",
+   "nom": "TLC",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History2.it",
+   "nom": "History 2",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.it",
+   "nom": "BBC Earth",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.it",
+   "nom": "Travel Channel",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.it",
+   "nom": "24Kitchen",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.it",
+   "nom": "Da Vinci",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.it",
+   "nom": "Fishing & Hunting",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.it",
+   "nom": "Auto Motor Sport",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.it",
+   "nom": "Golf Channel",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.it",
+   "nom": "Eurosport 1",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport",
+    "SKY EUROSPORT 1",
+    "DAZN EUROSPORT 1"
+   ]
+  },
+  {
+   "id": "Eurosport2.it",
+   "nom": "Eurosport 2",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "SKY EUROSPORT 2",
+    "DAZN EUROSPORT 2"
+   ]
+  },
+  {
+   "id": "Nicktoons.it",
+   "nom": "Nicktoons",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.it",
+   "nom": "Disney Channel",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.it",
+   "nom": "Disney Junior",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.it",
+   "nom": "Minimax",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.it",
+   "nom": "JimJam",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "CBSReality.it",
+   "nom": "CBS Reality",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.it",
+   "nom": "E! Entertainment",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "SkySportCalcio1.it",
+   "nom": "Sky Sport Calcio 1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Calcio 1"
+   ]
+  },
+  {
+   "id": "SkySportCalcio2.it",
+   "nom": "Sky Sport Calcio 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Calcio 2"
+   ]
+  },
+  {
+   "id": "SkySportCalcio3.it",
+   "nom": "Sky Sport Calcio 3",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Calcio 3",
+    "SKY CALCIO 3 ˢ"
+   ]
+  },
+  {
+   "id": "SkySportCalcio4.it",
+   "nom": "Sky Sport Calcio 4",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Calcio 4"
+   ]
+  },
+  {
+   "id": "SkySportCalcio5.it",
+   "nom": "Sky Sport Calcio 5",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Calcio 5"
+   ]
+  },
+  {
+   "id": "SkySportCalcio6.it",
+   "nom": "Sky Sport Calcio 6",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Calcio 6"
+   ]
+  },
+  {
+   "id": "SkySportCalcio7.it",
+   "nom": "Sky Sport Calcio 7",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Calcio 7"
+   ]
+  },
+  {
+   "id": "SkySportGolf.it",
+   "nom": "Sky Sport Golf",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports Golf"
+   ]
+  },
+  {
+   "id": "SkySportMix.it",
+   "nom": "Sky Sport Mix",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports MIX"
+   ]
+  },
+  {
+   "id": "SkySportLegend.it",
+   "nom": "Sky Sport Legend",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports LEGEND"
+   ]
+  },
+  {
+   "id": "DAZN1.it",
+   "nom": "DAZN 1",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN Channel",
+    "VIP DAZN 1 ITA SERIE A HD",
+    "DAZN 1 SAT"
+   ]
+  },
+  {
+   "id": "DAZN2.it",
+   "nom": "DAZN 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN3.it",
+   "nom": "DAZN 3",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "TopCalcio24.it",
+   "nom": "Top Calcio 24",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ItalianFishingTV.it",
+   "nom": "Italian Fishing TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Italian Fishing"
+   ]
+  },
+  {
+   "id": "Videolina.it",
+   "nom": "Videolina",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIDEOLINA SARDEGNA",
+    "VIDEOLINA SARDEGNA (SARDEGNA)",
+    "Vidolina"
+   ]
+  },
+  {
+   "id": "PadrePioTV.it",
+   "nom": "Padre Pio TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PadrePio",
+    "Padre Pio"
+   ]
+  },
+  {
+   "id": "Alice.it",
+   "nom": "Alice",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alice TV"
+   ]
+  },
+  {
+   "id": "Uniresat.it",
+   "nom": "Uniresat",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RDSSocialTV.it",
+   "nom": "RDS Social TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClassTVModa.it",
+   "nom": "Class TV Moda",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyAdventure.it",
+   "nom": "Sky Adventure",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila1.it",
+   "nom": "Sky Primafila 1",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "SKY PRIMAEFILA PREMIERE 1"
+   ]
+  },
+  {
+   "id": "SkyPrimafila2.it",
+   "nom": "Sky Primafila 2",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila3.it",
+   "nom": "Sky Primafila 3",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "SKY PRIMAEFILA PREMIERE 3"
+   ]
+  },
+  {
+   "id": "SkyPrimafila4.it",
+   "nom": "Sky Primafila 4",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "SKY PRIMAEFILA PREMIERE 4"
+   ]
+  },
+  {
+   "id": "SkyPrimafila5.it",
+   "nom": "Sky Primafila 5",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila6.it",
+   "nom": "Sky Primafila 6",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "SKY PRIMAEFILA PREMIERE 6"
+   ]
+  },
+  {
+   "id": "SkyPrimafila7.it",
+   "nom": "Sky Primafila 7",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "SKY PRIMAEFILA PREMIERE 7"
+   ]
+  },
+  {
+   "id": "SkyPrimafila8.it",
+   "nom": "Sky Primafila 8",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila9.it",
+   "nom": "Sky Primafila 9",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila10.it",
+   "nom": "Sky Primafila 10",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCrime.it",
+   "nom": "Sky Crime",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Crime Investigation",
+    "SKY CRIME INVEST",
+    "SKY CRIME+INVESTIGATION"
+   ]
+  },
+  {
+   "id": "SkyInter.it",
+   "nom": "Sky Inter",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Inter TV"
+   ]
+  },
+  {
+   "id": "SkyNickJr.it",
+   "nom": "Sky Nick Jr.",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Nick Jr"
+   ]
+  },
+  {
+   "id": "ClassHorseTV.it",
+   "nom": "Class Horse TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Horse TV",
+    "Sky Horse TV"
+   ]
+  },
+  {
+   "id": "LaEffe.it",
+   "nom": "LaEffe",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Sky LaEffe"
+   ]
+  },
+  {
+   "id": "HGTV.it",
+   "nom": "HGTV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LazioTV.it",
+   "nom": "Lazio TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lazio TV (Lazio)"
+   ]
+  },
+  {
+   "id": "SportitaliaSolocalcio.it",
+   "nom": "Sportitalia Solocalcio",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIP SI SPORT ITALIA SOLO CALCIO"
+   ]
+  },
+  {
+   "id": "Twentyseven.it",
+   "nom": "Twentyseven",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "27 TWENTYSEVEN"
+   ]
+  },
+  {
+   "id": "KissKissTV.it",
+   "nom": "Kiss Kiss TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KISS KISS",
+    "Kiss Kiss TV (Campania)"
+   ]
+  },
+  {
+   "id": "AlmaTV.it",
+   "nom": "Alma TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radiofreccia.it",
+   "nom": "Radiofreccia",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RADIO FRECCIA TV"
+   ]
+  },
+  {
+   "id": "CanaleItalia.it",
+   "nom": "Canale Italia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySport256.it",
+   "nom": "Sky Sport 256",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 256"
+   ]
+  },
+  {
+   "id": "SkySport251.it",
+   "nom": "Sky Sport 251",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 251"
+   ]
+  },
+  {
+   "id": "MediasetItalia.it",
+   "nom": "Mediaset Italia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MEDIASET ITALI"
+   ]
+  },
+  {
+   "id": "SkySport257.it",
+   "nom": "Sky Sport 257",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 257"
+   ]
+  },
+  {
+   "id": "SkySport255.it",
+   "nom": "Sky Sport 255",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 255"
+   ]
+  },
+  {
+   "id": "SkySport254.it",
+   "nom": "Sky Sport 254",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 254"
+   ]
+  },
+  {
+   "id": "SkySport253.it",
+   "nom": "Sky Sport 253",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 253"
+   ]
+  },
+  {
+   "id": "SkySport252.it",
+   "nom": "Sky Sport 252",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 252"
+   ]
+  },
+  {
+   "id": "EsperiaTV.it",
+   "nom": "Esperia TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canale2Altamura.it",
+   "nom": "Canale 2 Altamura",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVQuiModena.it",
+   "nom": "TV Qui Modena",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7Benevento.it",
+   "nom": "TV7 Benevento",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTCTelecalabria.it",
+   "nom": "RTC Telecalabria",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReggioTV.it",
+   "nom": "ReggioTV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ReggioTV (Calabria)"
+   ]
+  },
+  {
+   "id": "RadioBirikinaTV.it",
+   "nom": "Radio Birikina TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Radio51TV.it",
+   "nom": "Radio 51 TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RADIO 51"
+   ]
+  },
+  {
+   "id": "RTL1025Traffic.it",
+   "nom": "RTL 102.5 Traffic",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL1025Napule.it",
+   "nom": "RTL 102.5 Napule",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL1025Disco.it",
+   "nom": "RTL 102.5 Disco",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL1025Caliente.it",
+   "nom": "RTL 102.5 Caliente",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL1025BroSis.it",
+   "nom": "RTL 102.5 Bro&Sis",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTL1025Best.it",
+   "nom": "RTL 102.5 Best",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioRadioTV.it",
+   "nom": "Radio Radio TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimaFree.it",
+   "nom": "Prima Free",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OrlerTV.it",
+   "nom": "Orler TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Odeon24.it",
+   "nom": "Odeon 24",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DonnaTV.it",
+   "nom": "Donna TV",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Deluxe139.it",
+   "nom": "Deluxe 139",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ClassCNBC.it",
+   "nom": "Class CNBC",
+   "categorie": "Italie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BomChannel.it",
+   "nom": "Bom Channel",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZonaDAZN.it",
+   "nom": "Zona DAZN",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN ZONA DAZN",
+    "DAZN ZONA"
+   ]
+  },
+  {
+   "id": "SkySportBasket.it",
+   "nom": "Sky Sport Basket",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Canale8.it",
+   "nom": "Canale 8",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CafeTV24.it",
+   "nom": "CafeTV24",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CafeTv 24 ( Veneto )"
+   ]
+  },
+  {
+   "id": "TeleVideoAgrigento.it",
+   "nom": "TeleVideo Agrigento",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVA Tele Video Agrigento (Sicilia)"
+   ]
+  },
+  {
+   "id": "Teleromagna.it",
+   "nom": "Teleromagna",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teletricolore.it",
+   "nom": "Teletricolore",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVRS.it",
+   "nom": "TVRS",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VeraTV.it",
+   "nom": "Vera TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleChiara.it",
+   "nom": "Tele Chiara",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TeleChiara (Veneto)"
+   ]
+  },
+  {
+   "id": "SophiaTV.it",
+   "nom": "Sophia TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EliveTVBrescia.it",
+   "nom": "Elive TV Brescia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AuroraArte.it",
+   "nom": "Aurora Arte",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Reteveneta.it",
+   "nom": "Reteveneta",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroIndieMusicChartTV.it",
+   "nom": "Euro Indie Music Chart TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "IcaroTV.it",
+   "nom": "Icaro TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioCapitalTV.it",
+   "nom": "Radio Capital TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioMonteCarloTV.it",
+   "nom": "Radio Monte Carlo TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RADIO MONTE CARLO"
+   ]
+  },
+  {
+   "id": "TrentinoTV.it",
+   "nom": "Trentino TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Trentino Tv (Trentino Alto Adige)"
+   ]
+  },
+  {
+   "id": "TeleQuattro.it",
+   "nom": "Tele Quattro",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyVoices.it",
+   "nom": "Sky Voices",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "AltoAdigeTV.it",
+   "nom": "AltoAdige TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AltoAdige TV  (Trentino Alto Adige)"
+   ]
+  },
+  {
+   "id": "EQUtv.it",
+   "nom": "EQUtv",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIP EQU"
+   ]
+  },
+  {
+   "id": "Primocanale.it",
+   "nom": "Primocanale",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Primocanale TV (Liguria)"
+   ]
+  },
+  {
+   "id": "LaCNews24.it",
+   "nom": "LaC News 24",
+   "categorie": "Italie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RaiWorldPremium.it",
+   "nom": "Rai World Premium",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TORAIWORLDPREMIUM"
+   ]
+  },
+  {
+   "id": "Canale7.it",
+   "nom": "Canale 7",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySport259.it",
+   "nom": "Sky Sport 259",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 259"
+   ]
+  },
+  {
+   "id": "SkySport258.it",
+   "nom": "Sky Sport 258",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Sports 258"
+   ]
+  },
+  {
+   "id": "TVAVicenza.it",
+   "nom": "TVA Vicenza",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tva Vicenza (Veneto)",
+    "VIP TVA VICENZA (VICENZA)"
+   ]
+  },
+  {
+   "id": "MTVMusic.it",
+   "nom": "MTV Music",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SKY MTV MUSIC"
+   ]
+  },
+  {
+   "id": "ZonaDAZN5.it",
+   "nom": "Zona DAZN 5",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "ZonaDAZN4.it",
+   "nom": "Zona DAZN 4",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "ZonaDAZN3.it",
+   "nom": "Zona DAZN 3",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "ZonaDAZN2.it",
+   "nom": "Zona DAZN 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "RadioNorbaTV.it",
+   "nom": "Radio Norba TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "La7Cinema.it",
+   "nom": "La7 Cinema",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyClassica.it",
+   "nom": "Sky Classica",
+   "categorie": "Italie › Musique",
+   "bouquet": "sky",
+   "alias": [
+    "CLASSICA",
+    "Classica Italia"
+   ]
+  },
+  {
+   "id": "Telemolise.it",
+   "nom": "Telemolise",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleMia.it",
+   "nom": "TeleMia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParolediVita.it",
+   "nom": "Parole di Vita",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "m2oTV.it",
+   "nom": "m2o TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "M2O"
+   ]
+  },
+  {
+   "id": "IuniorTV.it",
+   "nom": "Iunior TV",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroTV.it",
+   "nom": "Euro TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "51RadioTV.it",
+   "nom": "51 Radio TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopPlanet.it",
+   "nom": "Top Planet",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telenorba.it",
+   "nom": "Telenorba",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LombardiaTV.it",
+   "nom": "Lombardia TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LOMBARDIA"
+   ]
+  },
+  {
+   "id": "AntennaSicilia.it",
+   "nom": "Antenna Sicilia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanaleEuropaTV.it",
+   "nom": "Canale Europa TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANALE EUROPA"
+   ]
+  },
+  {
+   "id": "Canale21.it",
+   "nom": "Canale 21",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BikeChannel.it",
+   "nom": "Bike Channel",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BIKE SMART MOBILITY",
+    "Bike",
+    "STARZPLAY - BIKE HD"
+   ]
+  },
+  {
+   "id": "SkyPrimafila18.it",
+   "nom": "Sky Primafila 18",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila17.it",
+   "nom": "Sky Primafila 17",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila16.it",
+   "nom": "Sky Primafila 16",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila15.it",
+   "nom": "Sky Primafila 15",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila14.it",
+   "nom": "Sky Primafila 14",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila13.it",
+   "nom": "Sky Primafila 13",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila12.it",
+   "nom": "Sky Primafila 12",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyPrimafila11.it",
+   "nom": "Sky Primafila 11",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "WarnerTV.it",
+   "nom": "Warner TV",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VideoItalia.it",
+   "nom": "Video Italia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ParamountNetwork.it",
+   "nom": "Paramount Network",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PARAMOUNT CHANNEL",
+    "Paramount"
+   ]
+  },
+  {
+   "id": "PremiumStories.it",
+   "nom": "Premium Stories",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SKY PREMIUM STORIES"
+   ]
+  },
+  {
+   "id": "PremiumCrime.it",
+   "nom": "Premium Crime",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "SKY PREMIUM CRIME"
+   ]
+  },
+  {
+   "id": "PremiumAction.it",
+   "nom": "Premium Action",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "SKY PREMIUM ACTION"
+   ]
+  },
+  {
+   "id": "PremiumCinema1.it",
+   "nom": "Premium Cinema 1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "SKY PREMIUM CINEMA 1"
+   ]
+  },
+  {
+   "id": "DiscoveryTurbo.it",
+   "nom": "Discovery Turbo",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.it",
+   "nom": "Disney XD",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.it",
+   "nom": "Fashion TV",
+   "categorie": "Italie › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "A3Series.it",
+   "nom": "A3 Series",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canale10.it",
+   "nom": "Canale 10",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FailArmy.it",
+   "nom": "FailArmy",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FIFAPlus.it",
+   "nom": "FIFA+",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HSE24.it",
+   "nom": "HSE24",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MediaproChannel.it",
+   "nom": "Mediapro Channel",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MediasetTwentyseven.it",
+   "nom": "Mediaset Twentyseven",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NASATV.it",
+   "nom": "NASA TV",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeopleAreAwesome.it",
+   "nom": "People Are Awesome",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RDSTV.it",
+   "nom": "RDS TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RealityTV.it",
+   "nom": "Reality TV",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTP.it",
+   "nom": "RTP",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SanMarinoRTV.it",
+   "nom": "San Marino RTV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ACISportTV.it",
+   "nom": "ACI Sport TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SKY ACI SPORT TV"
+   ]
+  },
+  {
+   "id": "CacciaTV.it",
+   "nom": "Caccia TV",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "SKY CACCIA",
+    "CACCIA HD"
+   ]
+  },
+  {
+   "id": "DonnaTVSport.it",
+   "nom": "Donna TV Sport",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SKY DONNA TV SPORT"
+   ]
+  },
+  {
+   "id": "ExplorerTV.it",
+   "nom": "Explorer TV",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "SKY EXPLORER TV",
+    "SKY EXPLORER FHD"
+   ]
+  },
+  {
+   "id": "PescaTV.it",
+   "nom": "Pesca TV",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "SKY PESCA",
+    "PESCA FHD"
+   ]
+  },
+  {
+   "id": "Rete7.it",
+   "nom": "Rete 7",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SKY RETE 7"
+   ]
+  },
+  {
+   "id": "SkySport.it",
+   "nom": "Sky Sport",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportBar1.it",
+   "nom": "Sky Sport Bar 1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT BAR UNO"
+   ]
+  },
+  {
+   "id": "SkySportBar2.it",
+   "nom": "Sky Sport Bar 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT BAR DUE",
+    "Sky Sports BAR DUE"
+   ]
+  },
+  {
+   "id": "SkySportBarPrimeVideo.it",
+   "nom": "Sky Sport Bar Prime Video",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportMotori.it",
+   "nom": "Sky Sport Motori",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SPORT SOLO MOTORI"
+   ]
+  },
+  {
+   "id": "SportOutdoortv.it",
+   "nom": "SportOutdoor.tv",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SKY SPORTOUTDOOR.TV"
+   ]
+  },
+  {
+   "id": "SkySportPlus.it",
+   "nom": "Sky Sport Plus",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Sofytv.it",
+   "nom": "Sofy.tv",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportitaliaLive24.it",
+   "nom": "Sportitalia Live 24",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Spotlight.it",
+   "nom": "Spotlight",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperTVBrescia.it",
+   "nom": "Super TV Brescia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThePetCollective.it",
+   "nom": "The Pet Collective",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "WineTV.it",
+   "nom": "Wine TV",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "YamatoAnimation.it",
+   "nom": "Yamato Animation",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MySports1.it",
+   "nom": "MySports 1",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZNCombat.it",
+   "nom": "DAZN Combat",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNBilliardTV.it",
+   "nom": "DAZN Billiard TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNBoxingTV.it",
+   "nom": "DAZN Boxing TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNLacrosseTV.it",
+   "nom": "DAZN Lacrosse TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNMotoAmerica.it",
+   "nom": "DAZN Moto America",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNMotorVisionTV.it",
+   "nom": "DAZN MotorVision TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNNFLNetwork.it",
+   "nom": "DAZN NFL Network",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNPDCDarts.it",
+   "nom": "DAZN PDC Darts",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNPLLNetwork.it",
+   "nom": "DAZN PLL Network",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNPowersportsWorld.it",
+   "nom": "DAZN Powersports World",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNRedBullTV.it",
+   "nom": "DAZN Red Bull TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNUnbeaten.it",
+   "nom": "DAZN Unbeaten",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNMilanTV.it",
+   "nom": "DAZN Milan TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNInterTV.it",
+   "nom": "DAZN Inter TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn",
+   "alias": [
+    "DAZN INTER MILAN TV IT"
+   ]
+  },
+  {
+   "id": "DAZNACLCornholeTV.it",
+   "nom": "DAZN ACL Cornhole TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNMatchroomBoxing.it",
+   "nom": "DAZN Matchroom Boxing",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNPGATour.it",
+   "nom": "DAZN PGA Tour",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "KissKissNapoliTV.it",
+   "nom": "Kiss Kiss Napoli TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "KISS KISS NAPOLI"
+   ]
+  },
+  {
+   "id": "InfinityPlus1.it",
+   "nom": "Infinity+ 1",
+   "categorie": "Italie › Sport",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "INFINITY 1"
+   ]
+  },
+  {
+   "id": "InfinityPlus2.it",
+   "nom": "Infinity+ 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "INFINITY 2"
+   ]
+  },
+  {
+   "id": "InfinityPlus3.it",
+   "nom": "Infinity+ 3",
+   "categorie": "Italie › Sport",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "INFINITY 3"
+   ]
+  },
+  {
+   "id": "InfinityPlus4.it",
+   "nom": "Infinity+ 4",
+   "categorie": "Italie › Sport",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "INFINITY 4"
+   ]
+  },
+  {
+   "id": "InfinityPlus5.it",
+   "nom": "Infinity+ 5",
+   "categorie": "Italie › Sport",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "INFINITY 5"
+   ]
+  },
+  {
+   "id": "InfinityPlus6.it",
+   "nom": "Infinity+ 6",
+   "categorie": "Italie › Sport",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "INFINITY 6"
+   ]
+  },
+  {
+   "id": "PrimeVideo1.it",
+   "nom": "Prime Video 1",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo2.it",
+   "nom": "Prime Video 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo3.it",
+   "nom": "Prime Video 3",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo4.it",
+   "nom": "Prime Video 4",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo5.it",
+   "nom": "Prime Video 5",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo6.it",
+   "nom": "Prime Video 6",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo7.it",
+   "nom": "Prime Video 7",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo8.it",
+   "nom": "Prime Video 8",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo9.it",
+   "nom": "Prime Video 9",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo10.it",
+   "nom": "Prime Video 10",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo11.it",
+   "nom": "Prime Video 11",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "PrimeVideo12.it",
+   "nom": "Prime Video 12",
+   "categorie": "Italie › Sport",
+   "bouquet": "prime-video"
+  },
+  {
+   "id": "RadioLombardiaTV.it",
+   "nom": "Radio Lombardia TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyCalcio10.it",
+   "nom": "Sky Calcio 10",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCalcio11.it",
+   "nom": "Sky Calcio 11",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCollection.it",
+   "nom": "Sky Collection",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyVetrinaDAZN.it",
+   "nom": "Sky Vetrina DAZN",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "SportItaliaPlus.it",
+   "nom": "Sport Italia Plus",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleTicino.it",
+   "nom": "Tele Ticino",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telebimbi.it",
+   "nom": "Telebimbi",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telecolor.it",
+   "nom": "Telecolor",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopCalcio.it",
+   "nom": "Top Calcio",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "12TVParma.it",
+   "nom": "12 TV Parma",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntennaSud.it",
+   "nom": "Antenna Sud",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AntennaSudExtra.it",
+   "nom": "Antenna Sud Extra",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ByoBlu.it",
+   "nom": "ByoBlu",
+   "categorie": "Italie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CameradeiDeputati.it",
+   "nom": "Camera dei Deputati",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canale21Extra.it",
+   "nom": "Canale 21 Extra",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanaleItalia83.it",
+   "nom": "Canale Italia 83",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanaleItalia84.it",
+   "nom": "Canale Italia 84",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DonnaShopping.it",
+   "nom": "Donna Shopping",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Milanow.it",
+   "nom": "Milanow",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioItaliaTrendTV.it",
+   "nom": "Radio Italia Trend TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMKTVSciacca.it",
+   "nom": "RMK TV Sciacca",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperTVOristano.it",
+   "nom": "Super TV Oristano",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telefoggia.it",
+   "nom": "Telefoggia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telefriuli.it",
+   "nom": "Telefriuli",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV7Triveneta.it",
+   "nom": "TV7 Triveneta",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomaTV.it",
+   "nom": "Roma TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElevenSports3.it",
+   "nom": "Eleven Sports 3",
+   "categorie": "Italie › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenSports2.it",
+   "nom": "Eleven Sports 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "ElevenSports1.it",
+   "nom": "Eleven Sports 1",
+   "categorie": "Italie › Sport",
+   "bouquet": "eleven"
+  },
+  {
+   "id": "FOX.it",
+   "nom": "FOX",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NFLNetwork.it",
+   "nom": "NFL Network",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIP NFL NETWORK"
+   ]
+  },
+  {
+   "id": "Eurosport3.it",
+   "nom": "Eurosport 3",
+   "categorie": "Italie › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "VIP EUROSPORT 3"
+   ]
+  },
+  {
+   "id": "UninettunoUniversityTV.it",
+   "nom": "Uninettuno University TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "UTIUNI NETTUNO"
+   ]
+  },
+  {
+   "id": "MediasetItaliaDue.it",
+   "nom": "Mediaset Italia Due",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MediasetTgcom24.it",
+   "nom": "Mediaset Tgcom 24",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IrisMediaset.it",
+   "nom": "Iris Mediaset",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cine34Mediaset.it",
+   "nom": "Cine 34 Mediaset",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "RAI3Lombardia.it",
+   "nom": "RAI 3 Lombardia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MovieItalyChannel.it",
+   "nom": "Movie Italy Channel",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TOMOVIEITALYCHANNEL"
+   ]
+  },
+  {
+   "id": "Family.it",
+   "nom": "Family",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "JuventusTV.it",
+   "nom": "Juventus TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Juventus Channel"
+   ]
+  },
+  {
+   "id": "CanaleRedBullTV.it",
+   "nom": "Canale Red Bull TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "InterMilanTV.it",
+   "nom": "Inter Milan TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyUnoPlus.it",
+   "nom": "Sky Uno Plus",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaStories.it",
+   "nom": "Sky Cinema Stories",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaIllumination.it",
+   "nom": "Sky Cinema Illumination",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "TravelAndLiving.it",
+   "nom": "Travel & Living",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioKissKissTV.it",
+   "nom": "Radio Kiss Kiss TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "27Mediaset.it",
+   "nom": "27 Mediaset",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TerreEuganeeChannel.it",
+   "nom": "Terre Euganee Channel",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telecampione.it",
+   "nom": "Telecampione",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MariaVision.it",
+   "nom": "Maria Vision",
+   "categorie": "Italie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Malpensa24TV.it",
+   "nom": "Malpensa24 TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ItaliaSeraTV.it",
+   "nom": "Italia Sera TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DrPalmasTV.it",
+   "nom": "Dr. Palmas TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Automoto.it",
+   "nom": "Automoto",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryDmaxSportWWE.it",
+   "nom": "Discovery Dmax Sport WWE",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SKYMTV.it",
+   "nom": "SKY MTV",
+   "categorie": "Italie › Musique",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SportItaliaSoloMotori.it",
+   "nom": "Sport Italia Solo Motori",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Juwelo.it",
+   "nom": "Juwelo",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "JUWELO ITALIA"
+   ]
+  },
+  {
+   "id": "MediasetCine34.it",
+   "nom": "Mediaset Cine 34",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryK2.it",
+   "nom": "Discovery K2",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TorinoChannel.it",
+   "nom": "Torino Channel",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryGiallo.it",
+   "nom": "Discovery Giallo",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHGTVHomeGarden.it",
+   "nom": "Discovery HGTV Home Garden",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryDmax.it",
+   "nom": "Discovery Dmax",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryNove.it",
+   "nom": "Discovery Nove",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleCupole.it",
+   "nom": "TeleCupole",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TeleCupole  (Liguria)"
+   ]
+  },
+  {
+   "id": "Telegenova.it",
+   "nom": "Telegenova",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telegenova (Liguria)"
+   ]
+  },
+  {
+   "id": "TeleNord.it",
+   "nom": "TeleNord",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TeleNord (Liguria)"
+   ]
+  },
+  {
+   "id": "RadioLinean1TV.it",
+   "nom": "Radio Linea n1 TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Radio Linea n1 TV (Abruzzo)"
+   ]
+  },
+  {
+   "id": "ReteTvItalia.it",
+   "nom": "ReteTvItalia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ReteTvItalia (Abruzzo)"
+   ]
+  },
+  {
+   "id": "TeleSirio.it",
+   "nom": "TeleSirio",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TeleSirio (Abruzzo)"
+   ]
+  },
+  {
+   "id": "FMItaliaTV.it",
+   "nom": "FM Italia TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "FM Italia TV (Sicilia)"
+   ]
+  },
+  {
+   "id": "PrimaTVSicilia.it",
+   "nom": "Prima TV Sicilia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleibleaRagusa.it",
+   "nom": "Teleiblea Ragusa",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Teleiblea Ragusa (Sicilia)"
+   ]
+  },
+  {
+   "id": "TeleMisrettaTV.it",
+   "nom": "TeleMisretta TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TeleMisretta TV (Sicilia)"
+   ]
+  },
+  {
+   "id": "TeleRent7Gold.it",
+   "nom": "TeleRent 7Gold",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TeleRent 7Gold (Sicilia)"
+   ]
+  },
+  {
+   "id": "VideoStarTVCatania.it",
+   "nom": "Video Star TV Catania",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Video Star TV Catania (Sicilia)"
+   ]
+  },
+  {
+   "id": "Wltv.it",
+   "nom": "Wltv",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WLTV (Sicilia)"
+   ]
+  },
+  {
+   "id": "ZerounoTVMusic.it",
+   "nom": "Zerouno TV Music",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Zerouno TV Music (Sicilia)"
+   ]
+  },
+  {
+   "id": "CompanyTV.it",
+   "nom": "Company TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Company TV (Veneto)"
+   ]
+  },
+  {
+   "id": "LoveinVeniceTV.it",
+   "nom": "Love in Venice TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Love in Venice TV (Veneto)"
+   ]
+  },
+  {
+   "id": "Telebelluno.it",
+   "nom": "Telebelluno",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telebelluno (Veneto)"
+   ]
+  },
+  {
+   "id": "SudtirolTV.it",
+   "nom": "Südtirol TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SÜDTIROL TV (Trentino Alto Adige)"
+   ]
+  },
+  {
+   "id": "GranducatoTV.it",
+   "nom": "Granducato TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Granducato TV ( Toscana )"
+   ]
+  },
+  {
+   "id": "SienaTv.it",
+   "nom": "Siena Tv",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Siena Tv (Toscana)"
+   ]
+  },
+  {
+   "id": "TeleArenaSiena.it",
+   "nom": "Tele Arena Siena",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tele Arena Siena (Toscana)"
+   ]
+  },
+  {
+   "id": "TMWRadioTV.it",
+   "nom": "TMW Radio TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "TMW Radio TV (Toscana)"
+   ]
+  },
+  {
+   "id": "TVPrato.it",
+   "nom": "TV Prato",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Prato (Toscana)"
+   ]
+  },
+  {
+   "id": "GoldTV.it",
+   "nom": "Gold TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLD TV (Lazio)"
+   ]
+  },
+  {
+   "id": "ReteOroTV.it",
+   "nom": "Rete Oro TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rete Oro TV (Lazio)"
+   ]
+  },
+  {
+   "id": "ReteSoleTv.it",
+   "nom": "ReteSole Tv",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ReteSole Tv (Lazio)",
+    "ReteSole Tv (Umbria)"
+   ]
+  },
+  {
+   "id": "TeleTibur.it",
+   "nom": "TeleTibur",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TeleTibur (Lazio)"
+   ]
+  },
+  {
+   "id": "LaNuovaTV.it",
+   "nom": "La Nuova TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La Nuova TV (Basilicata)"
+   ]
+  },
+  {
+   "id": "DITV.it",
+   "nom": "DI-TV",
+   "categorie": "Italie › Info",
+   "bouquet": "general",
+   "alias": [
+    "DI-TV (Emilia Romagna)"
+   ]
+  },
+  {
+   "id": "RadioStudioDeltaTV.it",
+   "nom": "Radio Studio Delta TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Radio Studio Delta TV (Emilia Romagna)"
+   ]
+  },
+  {
+   "id": "Rete8VGATelerimini.it",
+   "nom": "Rete 8 VGA Telerimini",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Rete 8 VGA Telerimini (Emilia Romagna)"
+   ]
+  },
+  {
+   "id": "TelestenseFerrara.it",
+   "nom": "Telestense Ferrara",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telestense Ferrara (Emilia Romagna)"
+   ]
+  },
+  {
+   "id": "LaltroCorriereTV.it",
+   "nom": "L'altro Corriere TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "L'altro Corriere TV (Calabria)"
+   ]
+  },
+  {
+   "id": "PromoVideoTV.it",
+   "nom": "PromoVideo TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PromoVideo TV (Calabria)"
+   ]
+  },
+  {
+   "id": "Telejonio.it",
+   "nom": "Telejonio",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Telejonio (Calabria)"
+   ]
+  },
+  {
+   "id": "VideoTouringRadioTV.it",
+   "nom": "VideoTouring Radio TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "VideoTouring Radio TV (Calabria)"
+   ]
+  },
+  {
+   "id": "LabTV.it",
+   "nom": "Lab TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lab TV (Campania)"
+   ]
+  },
+  {
+   "id": "LiraTV.it",
+   "nom": "Lira TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Lira TV (Campania)"
+   ]
+  },
+  {
+   "id": "OraTV.it",
+   "nom": "Ora TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ora TV FHD  (Campania)"
+   ]
+  },
+  {
+   "id": "QuartoCanaleFlegreo.it",
+   "nom": "Quarto Canale Flegreo",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Quarto Canale Flegreo (Campania)"
+   ]
+  },
+  {
+   "id": "StileTV.it",
+   "nom": "Stile TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Stile TV (Campania)"
+   ]
+  },
+  {
+   "id": "TeleUniverso.it",
+   "nom": "Tele Universo",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tele Universo (Campania)"
+   ]
+  },
+  {
+   "id": "TRTTeleterniUmbriaPlus.it",
+   "nom": "TRT Teleterni Umbria +",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TRT Teleterni Umbria + (Umbria)"
+   ]
+  },
+  {
+   "id": "UmbriaTV.it",
+   "nom": "Umbria TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Umbria TV (Umbria)"
+   ]
+  },
+  {
+   "id": "Euronewsindiretta.it",
+   "nom": "Euronews in diretta",
+   "categorie": "Italie › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportPrimeVideo.it",
+   "nom": "Sky Sport Prime Video",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "RadioKissTV.it",
+   "nom": "Radio Kiss TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArteNetworkOrler.it",
+   "nom": "Arte Network Orler",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TartarugheNinjaChannel.it",
+   "nom": "Tartarughe Ninja Channel",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TOMEJerryChannel.it",
+   "nom": "TOM E Jerry Channel",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BingChannel.it",
+   "nom": "Bing Channel",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MondoTVKids.it",
+   "nom": "Mondo TV Kids",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "JuniorTV.it",
+   "nom": "Junior TV",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioIglesiasTV.it",
+   "nom": "Radio Iglesias TV",
+   "categorie": "Italie › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyMotoGP.it",
+   "nom": "Sky Moto GP",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "MediasetFocus.it",
+   "nom": "Mediaset Focus",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVSANMarino.it",
+   "nom": "RTV SAN Marino",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canale20Mediaset.it",
+   "nom": "Canale 20 Mediaset",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HomeGardenTVHgtv.it",
+   "nom": "Home Garden TV Hgtv",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mediaset1.it",
+   "nom": "Mediaset 1",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SKYLAF.it",
+   "nom": "SKY LAF",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Sicilia24TV.it",
+   "nom": "Sicilia 24 TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OndaTVSicilia.it",
+   "nom": "Onda TV Sicilia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportDelay.it",
+   "nom": "Sky Sport Delay",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "RaiWorld.it",
+   "nom": "Rai World",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrandeFratelloRegia1.it",
+   "nom": "Grande Fratello Regia 1",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "GRANDE FRATELL REGIA 1"
+   ]
+  },
+  {
+   "id": "GrandeFratelloRegia2.it",
+   "nom": "Grande Fratello Regia 2",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "GRANDE FRATELL REGIA 2"
+   ]
+  },
+  {
+   "id": "GrandeFratelloUnorafa.it",
+   "nom": "Grande Fratello Un'ora fa",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "GRANDE FRATELL UN ORA FA"
+   ]
+  },
+  {
+   "id": "FrisbeeMini.it",
+   "nom": "Frisbee Mini",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyPlusNature.it",
+   "nom": "Disney Plus Nature",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DAZNDirettaGolSerieA.it",
+   "nom": "DAZN Diretta Gol Serie A",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNDirettaGolSerieB.it",
+   "nom": "DAZN Diretta Gol Serie B",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZN1FastPlus.it",
+   "nom": "DAZN 1 Fast+",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNBoxingTV1.it",
+   "nom": "DAZN Boxing TV 1",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNBoxingTV2.it",
+   "nom": "DAZN Boxing TV 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNBoxingTV3.it",
+   "nom": "DAZN Boxing TV 3",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "DAZNBoxingTV4.it",
+   "nom": "DAZN Boxing TV 4",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "NFLDAZN.it",
+   "nom": "NFL DAZN",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "HighlightsSerieA.it",
+   "nom": "Highlights Serie A",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioKissKissItaliaTV.it",
+   "nom": "Radio Kiss Kiss Italia TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RADIO KISS KISS ITALIA TV (380P)"
+   ]
+  },
+  {
+   "id": "MSMotorTV.it",
+   "nom": "MS Motor TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIP MS MOTOR TV"
+   ]
+  },
+  {
+   "id": "VIPSISPORTITALIAPLUS.it",
+   "nom": "VIP SI SPORT ITALIA PLUS",
+   "categorie": "Italie › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelecolorCatania.it",
+   "nom": "Telecolor Catania",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP TELECOLOR CATANIA"
+   ]
+  },
+  {
+   "id": "DAZNSport2.it",
+   "nom": "DAZN Sport 2",
+   "categorie": "Italie › Sport",
+   "bouquet": "dazn"
+  },
+  {
+   "id": "Rai4K.it",
+   "nom": "Rai 4K",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(UHD TEST) (IT) Rai UHD/4K"
+   ]
+  },
+  {
+   "id": "NapoliInternational.it",
+   "nom": "Napoli International",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(TO) Napoli International"
+   ]
+  },
+  {
+   "id": "Marcopolo.it",
+   "nom": "Marcopolo",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "ALICE + MARCOPOLO"
+   ]
+  },
+  {
+   "id": "RTL1025News.it",
+   "nom": "RTL 102.5 News",
+   "categorie": "Italie › Info",
+   "bouquet": "general",
+   "alias": [
+    "102.5 NEWS"
+   ]
+  },
+  {
+   "id": "CentoundiciTV.it",
+   "nom": "Centoundici TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "111 Centoundici TV (Liguria)"
+   ]
+  },
+  {
+   "id": "2TVCampania.it",
+   "nom": "2TV Campania",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ITALIA 2 TV CAMPANE"
+   ]
+  },
+  {
+   "id": "248TV.it",
+   "nom": "248 TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "3TV.it",
+   "nom": "3 TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP ITALIA 3 TV"
+   ]
+  },
+  {
+   "id": "Antenna2.it",
+   "nom": "Antenna 2",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Antenna3.it",
+   "nom": "Antenna 3",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArteIN.it",
+   "nom": "ArteIN",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CalcioNapoli24TV.it",
+   "nom": "Calcio Napoli 24 TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIP CALCIO NAPOLI 24 TV"
+   ]
+  },
+  {
+   "id": "SenatoTV.it",
+   "nom": "Senato TV",
+   "categorie": "Italie › Info",
+   "bouquet": "general",
+   "alias": [
+    "CAMERA DEL SENATO"
+   ]
+  },
+  {
+   "id": "CarinaTV.it",
+   "nom": "Carina TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Carina TV (Basilicata)"
+   ]
+  },
+  {
+   "id": "CieloPlus1.it",
+   "nom": "Cielo +1",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CMM.it",
+   "nom": "CMM",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "M+ CMM HD"
+   ]
+  },
+  {
+   "id": "ComoTV.it",
+   "nom": "Como TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "COMO TV 01",
+    "COMO TV 02",
+    "COMO TV 03",
+    "COMO TV 04",
+    "COMO TV 05",
+    "COMO TV 06",
+    "COMO TV 07",
+    "COMO TV 08",
+    "COMO TV 09",
+    "COMO TV 10",
+    "COMO TV 11",
+    "COMO TV 12"
+   ]
+  },
+  {
+   "id": "MPlusComic.it",
+   "nom": "M+ Cómic",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "M+ M+ COMIC FHD"
+   ]
+  },
+  {
+   "id": "RadioTVSerieA.it",
+   "nom": "Radio TV Serie A",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DAZN RADIO TV SERIE A",
+    "VIP SERIE A RADIOTV"
+   ]
+  },
+  {
+   "id": "DMAXPlus1.it",
+   "nom": "DMAX +1",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Dmax +1"
+   ]
+  },
+  {
+   "id": "GialloPlus1.it",
+   "nom": "Giallo +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Giallo +1"
+   ]
+  },
+  {
+   "id": "NovePlus1.it",
+   "nom": "Nove +1",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Discovery Nove +1"
+   ]
+  },
+  {
+   "id": "EliteTVBrescia.it",
+   "nom": "Elite TV Brescia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP ELITE TV BRESCIA"
+   ]
+  },
+  {
+   "id": "Eurosport1Plus1.it",
+   "nom": "Eurosport 1 +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport2Plus1.it",
+   "nom": "Eurosport 2 +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport4.it",
+   "nom": "Eurosport 4",
+   "categorie": "Italie › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "VIP EUROSPORT 4 HD"
+   ]
+  },
+  {
+   "id": "Eurosport5.it",
+   "nom": "Eurosport 5",
+   "categorie": "Italie › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "VIP EUROSPORT 5 HD"
+   ]
+  },
+  {
+   "id": "Eurosport6.it",
+   "nom": "Eurosport 6",
+   "categorie": "Italie › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "VIP EUROSPORT 6 HD"
+   ]
+  },
+  {
+   "id": "FascinoTV.it",
+   "nom": "Fascino TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Fascino TV 157"
+   ]
+  },
+  {
+   "id": "HistoryPlus1.it",
+   "nom": "History +1",
+   "categorie": "Italie › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Il61.it",
+   "nom": "il61",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaTR3.it",
+   "nom": "La TR3",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "La Tr3 Marsala (Sicilia)"
+   ]
+  },
+  {
+   "id": "Lifestyle.it",
+   "nom": "Lifestyle",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManGa.it",
+   "nom": "Man-ga",
+   "categorie": "Italie › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cine34Plus1.it",
+   "nom": "Cine34 +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Mediaset Cine 34 +1"
+   ]
+  },
+  {
+   "id": "Moods.it",
+   "nom": "Moods",
+   "categorie": "Italie › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorRacingTV.it",
+   "nom": "Motor Racing TV",
+   "categorie": "Italie › Sport",
+   "bouquet": "general",
+   "alias": [
+    "VIP MOTORRACING TV"
+   ]
+  },
+  {
+   "id": "MTVPlus1.it",
+   "nom": "MTV +1",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTICanale271.it",
+   "nom": "NTI Canale 271",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTi Canale 271 FHD (Toscana)"
+   ]
+  },
+  {
+   "id": "OnAirItalia.it",
+   "nom": "OnAir Italia",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RadioBellaAndMonellaTV.it",
+   "nom": "Radio Bella & Monella TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RADIO BELLLA & MONELLA TV"
+   ]
+  },
+  {
+   "id": "RealTimePlus1.it",
+   "nom": "Real Time +1",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rete4Plus1.it",
+   "nom": "Rete 4 +1",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReteBiella.it",
+   "nom": "Rete Biella",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RMC101TV.it",
+   "nom": "RMC 101 TV",
+   "categorie": "Italie › Musique",
+   "bouquet": "general",
+   "alias": [
+    "RMC 101 TV Trapani musica (Sicilia)"
+   ]
+  },
+  {
+   "id": "SetTV.it",
+   "nom": "Set TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Set TV Canale 669 (Basilicata)"
+   ]
+  },
+  {
+   "id": "Sicilia242.it",
+   "nom": "Sicilia 242",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlazePlus1.it",
+   "nom": "Blaze +1",
+   "categorie": "Italie › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Sky Blaze +1"
+   ]
+  },
+  {
+   "id": "SkyCinemaActionPlus1.it",
+   "nom": "Sky Cinema Action +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaComedyPlus1.it",
+   "nom": "Sky Cinema Comedy +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaDramaPlus1.it",
+   "nom": "Sky Cinema Drama +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaDuePlus1.it",
+   "nom": "Sky Cinema Due +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaFamilyPlus1.it",
+   "nom": "Sky Cinema Family +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaRomancePlus1.it",
+   "nom": "Sky Cinema Romance +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaSciFiPlus1.it",
+   "nom": "Sky Cinema Sci-Fi +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaSuspensePlus1.it",
+   "nom": "Sky Cinema Suspense +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyCinemaUnoPlus1.it",
+   "nom": "Sky Cinema Uno +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyDocumentariesPlus1.it",
+   "nom": "Sky Documentaries +1",
+   "categorie": "Italie › Découverte",
+   "bouquet": "sky",
+   "alias": [
+    "Sky Documentari +1"
+   ]
+  },
+  {
+   "id": "SkyExplorerPlus1.it",
+   "nom": "Sky Explorer +1",
+   "categorie": "Italie › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyInvestigationPlus1.it",
+   "nom": "Sky Investigation +1",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkyNaturePlus1.it",
+   "nom": "Sky Nature +1",
+   "categorie": "Italie › Découverte",
+   "bouquet": "sky"
+  },
+  {
+   "id": "PremiumCinema1Plus24.it",
+   "nom": "Premium Cinema 1 +24",
+   "categorie": "Italie › Cinéma et séries",
+   "bouquet": "mediaset-infinity",
+   "alias": [
+    "SKY PREMIUM CINEMA 1 +24"
+   ]
+  },
+  {
+   "id": "SkySport24Plus1.it",
+   "nom": "Sky Sport 24 +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportActionPlus1.it",
+   "nom": "Sky Sport Action +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportArenaPlus1.it",
+   "nom": "Sky Sport Arena +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky",
+   "alias": [
+    "VIP SKY SPORT ARENA +1 HD"
+   ]
+  },
+  {
+   "id": "SkySportF1Plus1.it",
+   "nom": "Sky Sport F1 +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportFootballPlus1.it",
+   "nom": "Sky Sport Football +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportMotoGPPlus1.it",
+   "nom": "Sky Sport MotoGP +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportTennisPlus1.it",
+   "nom": "Sky Sport Tennis +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportUnoPlus1.it",
+   "nom": "Sky Sport Uno +1",
+   "categorie": "Italie › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SuperJ.it",
+   "nom": "Super J",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Super J HD (Abruzzo)"
+   ]
+  },
+  {
+   "id": "SuperSix.it",
+   "nom": "Super Six",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLN.it",
+   "nom": "TLN",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TLN HD (NA)"
+   ]
+  },
+  {
+   "id": "TR24.it",
+   "nom": "TR24",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "UraniaTV.it",
+   "nom": "Urania TV",
+   "categorie": "Italie › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Urania"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "SkyUno.it@Plus1",
+   "parent": "SkyUno.it",
+   "nom": "Sky Uno +1",
+   "bouquet": "sky"
+  },
+  {
+   "id": "Rai1.it@Plus1",
+   "parent": "Rai1.it",
+   "nom": "Rai 1 +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rai2.it@Plus1",
+   "parent": "Rai2.it",
+   "nom": "Rai 2 +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rai3.it@Plus1",
+   "parent": "Rai3.it",
+   "nom": "Rai 3 +1",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyAtlantic.it@Plus1",
+   "parent": "SkyAtlantic.it",
+   "nom": "Sky Atlantic +1",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySerie.it@Plus1",
+   "parent": "SkySerie.it",
+   "nom": "Sky Serie +1",
+   "bouquet": "sky",
+   "alias": [
+    "SKY SERIES +1"
+   ]
+  }
+ ]
+}

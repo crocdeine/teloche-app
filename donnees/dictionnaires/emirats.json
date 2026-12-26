@@ -1,0 +1,533 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "AE",
+ "nom": "Émirats arabes unis",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Émirats arabes unis, Wikipédia)"
+ ],
+ "explication": "Chaînes émiriennes. Une ligne est cherchée ici quand sa liste porte « AE » ou « UAE ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "osn",
+   "nom": "OSN"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "DubaiTV.ae",
+   "nom": "Dubai TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Dubai",
+    "DUBAI INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "DubaiOne.ae",
+   "nom": "Dubai One",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLF- EMIRATES DUBAI ONE"
+   ]
+  },
+  {
+   "id": "SamaDubai.ae",
+   "nom": "Sama Dubai",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLF- EMIRATES DUBAI SAMA"
+   ]
+  },
+  {
+   "id": "AlEmarat.ae",
+   "nom": "Al Emarat",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Abu Dhabi Emarat",
+    "Al Emarat TV",
+    "AL IMARAT TV"
+   ]
+  },
+  {
+   "id": "AbuDhabiTV.ae",
+   "nom": "Abu Dhabi TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Abu Dhabi",
+    "ABU DHABI AL EMARAT",
+    "ABU DHABY"
+   ]
+  },
+  {
+   "id": "NationalGeographicAbuDhabi.ae",
+   "nom": "National Geographic Abu Dhabi",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Abu Dhabi Nat Geo",
+    "Abu Dhabi National Geographic",
+    "NAT GEO ABU DHABI",
+    "NATIONAL GEO ABU DHABI",
+    "ABU DHABI NATIONAL GEO",
+    "Abu Dhabi Natioanl Geo",
+    "AD NATGEO",
+    "NAT. GEO. AD",
+    "JAWY-HD - NAT GEO AD SD",
+    "AD National Geo",
+    "DOC AD NATIONAL GEOGRAPHIC UHD",
+    "NATIONAL GEO AD",
+    "BEIN NATIONAL GEOGRAOHIC HD"
+   ]
+  },
+  {
+   "id": "DubaiRacing.ae",
+   "nom": "Dubai Racing",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Dubai Racing 1",
+    "Dubai Racing TV",
+    "DUBAI RACING 1 TV",
+    "Dubai Racin 1",
+    "GOLF- EMIRATES DUBAI RACIN 1 HD"
+   ]
+  },
+  {
+   "id": "DubaiRacing2.ae",
+   "nom": "Dubai Racing 2",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "DubaiSports2.ae",
+   "nom": "Dubai Sports 2",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DUBAI SPORT2"
+   ]
+  },
+  {
+   "id": "DubaiSports3.ae",
+   "nom": "Dubai Sports 3",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DUBAI SPORT 3"
+   ]
+  },
+  {
+   "id": "DubaiRacing3.ae",
+   "nom": "Dubai Racing 3",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "YasSports.ae",
+   "nom": "Yas Sports",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "YAS SPORT",
+    "STARZPLAY SPORTS YAS HD"
+   ]
+  },
+  {
+   "id": "SharjahSports.ae",
+   "nom": "Sharjah Sports",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SHARJAH SPORT",
+    "AL SHARJAH SPORT"
+   ]
+  },
+  {
+   "id": "DubaiZaman.ae",
+   "nom": "Dubai Zaman",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLF- EMIRATES DUBAI ZAMAN"
+   ]
+  },
+  {
+   "id": "NoorDubai.ae",
+   "nom": "Noor Dubai",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOLF- EMIRATES NOOR DUBAI"
+   ]
+  },
+  {
+   "id": "AjmanTV.ae",
+   "nom": "Ajman TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AJMAN"
+   ]
+  },
+  {
+   "id": "FujairahTV.ae",
+   "nom": "Fujairah TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AbuDhabiDrama.ae",
+   "nom": "Abu Dhabi Drama",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Baynounah.ae",
+   "nom": "Baynounah TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlDafrah.ae",
+   "nom": "Al Dafrah",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL DHAFRA",
+    "AL DAFRAH TV",
+    "DAFRAH",
+    "UAE DHAFRA FHD"
+   ]
+  },
+  {
+   "id": "AlQamarTV.ae",
+   "nom": "Al Qamar TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Qamar"
+   ]
+  },
+  {
+   "id": "AlAanTV.ae",
+   "nom": "Al Aan TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL AAN",
+    "SAUDIA ALAAN TV"
+   ]
+  },
+  {
+   "id": "AlYaumTV.ae",
+   "nom": "Al Yaum TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sharjah2.ae",
+   "nom": "Sharjah 2",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHARJAH 2 TV",
+    "SHARJAH TV 2"
+   ]
+  },
+  {
+   "id": "MBCPlusPower.ae",
+   "nom": "MBC+ Power",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MBC POWER",
+    "MBC POWER QHD"
+   ]
+  },
+  {
+   "id": "SharjahSports2.ae",
+   "nom": "Sharjah Sports 2",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SHARJAH SPORT 2"
+   ]
+  },
+  {
+   "id": "OSNNews.ae",
+   "nom": "OSN News",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "osn",
+   "alias": [
+    "OSN NEWS LIVE",
+    "NEWS",
+    "OSN NEWS F HD"
+   ]
+  },
+  {
+   "id": "OSNPopUp.ae",
+   "nom": "OSN Pop Up",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "osn"
+  },
+  {
+   "id": "AlYawm.ae",
+   "nom": "Al Yawm",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlWoustaTV.ae",
+   "nom": "Al Wousta TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OSNKidzone.ae",
+   "nom": "OSN Kidzone",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "osn",
+   "alias": [
+    "OSN KID ZONE TV",
+    "OSN Kids Zone"
+   ]
+  },
+  {
+   "id": "AbuDhabiSports3.ae",
+   "nom": "Abu Dhabi Sports 3",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ABU DHABI SPORT 3",
+    "ABU DHABI SPORTS 3+"
+   ]
+  },
+  {
+   "id": "AlShallalTV.ae",
+   "nom": "Al Shallal TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL SHALLAL"
+   ]
+  },
+  {
+   "id": "OSNFamily.ae",
+   "nom": "OSN Family",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "osn"
+  },
+  {
+   "id": "OSNW.ae",
+   "nom": "OSN W",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "osn"
+  },
+  {
+   "id": "CitrussTV.ae",
+   "nom": "Citruss TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YasTV.ae",
+   "nom": "Yas TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCPlusVariety.ae",
+   "nom": "MBC+ Variety",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MBC VARIETY",
+    "MBC VARIETY +",
+    "MY HD MBC VARIETY HD",
+    "VIP MBC VARIETY FHD",
+    "GOBX MBC VARIETY FHD"
+   ]
+  },
+  {
+   "id": "WeyyakSmashi.ae",
+   "nom": "Weyyak Smashi",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "WEYYAK SMASHI TV"
+   ]
+  },
+  {
+   "id": "WeyyakNawaem.ae",
+   "nom": "Weyyak Nawaem",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "WeyyakMix.ae",
+   "nom": "Weyyak Mix",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "WeyyakDrama.ae",
+   "nom": "Weyyak Drama",
+   "categorie": "Émirats › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "WeyyakAction.ae",
+   "nom": "Weyyak Action",
+   "categorie": "Émirats › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ADSportsAsia1.ae",
+   "nom": "AD Sports Asia 1",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "AD SPORT ASIA 1",
+    "AD ASIA 1",
+    "AD SPORT ASIA 1 HDⁿˣ",
+    "AD SPORT ASIA 1 HEVCⁿˣ",
+    "AD SPORT ASIA 1 HD (STZ)",
+    "AD SPORTS  1 ASIA",
+    "STARZPLAY AD SPORTS ASIA 1 HD"
+   ]
+  },
+  {
+   "id": "ADSportsAsia2.ae",
+   "nom": "AD Sports Asia 2",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "AD SPORT ASIA 2",
+    "AD ASIA 2",
+    "AD SPORT ASIA 2 HDⁿˣ",
+    "AD SPORT ASIA 2 HEVCⁿˣ",
+    "AD SPORT ASIA 2 HD (STZ)",
+    "AD SPORTS  2 ASIA",
+    "STARZPLAY AD SPORTS ASIA 2 HD"
+   ]
+  },
+  {
+   "id": "AlDafra.ae",
+   "nom": "Al Dafra",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "KUWAIT AL DAFRAH"
+   ]
+  },
+  {
+   "id": "StarzplaySports.ae",
+   "nom": "Starzplay Sports",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "STARZ PLAY SPORTSⁿˣ",
+    "STARZPLAY SPORT"
+   ]
+  },
+  {
+   "id": "ADSports3.ae",
+   "nom": "AD Sports 3",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "AD SPORT 3"
+   ]
+  },
+  {
+   "id": "ADSportsPremium1.ae",
+   "nom": "AD Sports Premium 1",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "AD Sport Premium 1",
+    "AD SPORTS 1 PREMIUM",
+    "AD SPORTS 1 PREMIUM 4K (STC)",
+    "AD SPORTS 1 PREMIUM HD (STZ)",
+    "AD SPORTS PREMIUM 1+",
+    "STARZPLAY AD SPORTS PREMIUM 1 HD",
+    "ABU DHABI SPORT PREMIUM 1 FHD (DOUBLE AUDIO)",
+    "STARZPLAY - ABU DHABI SPORTS 1 PREMIUM FHD",
+    "ABU DHABI SPORTS PREMIUM 1",
+    "M AD PREMIUM 1",
+    "STARZPLAY /AD PREMIER 1 FHD"
+   ]
+  },
+  {
+   "id": "ADSportsPremium2.ae",
+   "nom": "AD Sports Premium 2",
+   "categorie": "Émirats › Sport",
+   "bouquet": "general",
+   "alias": [
+    "AD Sport Premium 2",
+    "AD SPORTS 2 PREMIUM",
+    "AD SPORTS 2 PREMIUM 4K (STC)",
+    "AD SPORTS 2 PREMIUM HD (STZ)",
+    "AD SPORTS PREMIUM 2+",
+    "STARZPLAY AD SPORTS PREMIUM 2 HD",
+    "ABU DHABI SPORT PREMIUM 2 FHD (DOUBLE AUDIO)",
+    "STARZPLAY - ABU DHABI SPORTS 2 PREMIUM HD",
+    "ABU DHABI SPORTS PREMIUM 2",
+    "M AD PREMIUM 2",
+    "STARZPLAY /AD PREMIER 2 FHD"
+   ]
+  },
+  {
+   "id": "ZaadTV.ae",
+   "nom": "Zaad TV",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSharqia.ae",
+   "nom": "Al Sharqia",
+   "categorie": "Émirats › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHARQIA"
+   ]
+  }
+ ],
+ "editions": [
+  {
+   "id": "NationalGeographicAbuDhabiPlus2h.ae",
+   "parent": "NationalGeographicAbuDhabi.ae",
+   "nom": "National Geographic Abu Dhabi (+2 h)",
+   "alias": [
+    "NAT GEO ABU DHABI +2 HD"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographicAbuDhabiPlus4h.ae",
+   "parent": "NationalGeographicAbuDhabi.ae",
+   "nom": "National Geographic Abu Dhabi (+4 h)",
+   "alias": [
+    "NAT GEO ABU DHABI +4 HD"
+   ],
+   "bouquet": "general"
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "PA",
+ "nom": "Panama",
+ "mise_a_jour": "2026-12-22",
+ "sources": [
+  "Sites officiels des chaînes (Panama)"
+ ],
+ "explication": "Chaînes du Panama. Une ligne est cherchée ici quand sa liste porte « PA » ou « PANAMA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "cable-onda",
+   "nom": "Cable Onda Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Telemetro.pa",
+   "nom": "Telemetro",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEMETRO (PA)"
+   ]
+  },
+  {
+   "id": "TVMax.pa",
+   "nom": "TVMAX",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV MAX (PA)",
+    "PAN TV MAX 9 HD",
+    "PAN TV MAX 9 OPC.2"
+   ]
+  },
+  {
+   "id": "TVNPanama.pa",
+   "nom": "TVN (Panamá)",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TVN",
+    "TVN OPC. 2",
+    "PN TVN",
+    "TVN (PA)",
+    "PA TVN CANAL 2",
+    "TVN CANAL 2 PA"
+   ]
+  },
+  {
+   "id": "RPCTV.pa",
+   "nom": "RPC TV",
+   "categorie": "Panama › Sport",
+   "bouquet": "general",
+   "alias": [
+    "RPC",
+    "PA PANAMA RPC 4",
+    "PAN RPC 4"
+   ]
+  },
+  {
+   "id": "ECOTV.pa",
+   "nom": "ECO TV",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PANAMA ECO"
+   ]
+  },
+  {
+   "id": "DreikoTV.pa",
+   "nom": "Dreiko TV",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CableOndaSports.pa",
+   "nom": "Cable Onda Sports",
+   "categorie": "Panama › Sport",
+   "bouquet": "cable-onda"
+  },
+  {
+   "id": "HispaniaTV.pa",
+   "nom": "Hispania TV",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PA PANAMA HISPANIA"
+   ]
+  },
+  {
+   "id": "NexTVCanal21.pa",
+   "nom": "Nex TV Canal 21",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NEX CANAL 21"
+   ]
+  },
+  {
+   "id": "NEXTV.pa",
+   "nom": "NEX TV",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSWpkd.pa",
+   "nom": "CBS Wpkd",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGAmerica.pa",
+   "nom": "TVG América",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PA TVG"
+   ]
+  },
+  {
+   "id": "SERTV.pa",
+   "nom": "SER TV",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PA  SER TV [HD]"
+   ]
+  },
+  {
+   "id": "PanamaSERTV.pa",
+   "nom": "Panama SER TV",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "COSFCSports.pa",
+   "nom": "COS FC Sports",
+   "categorie": "Panama › Sport",
+   "bouquet": "cable-onda",
+   "alias": [
+    "PA COS FHD",
+    "PA COS FC"
+   ]
+  },
+  {
+   "id": "RadioTVAnconPA.pa",
+   "nom": "Radio TV Ancon PA",
+   "categorie": "Panama › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NextTV21.pa",
+   "nom": "Next TV 21",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CableOndaSportsFC.pa",
+   "nom": "Cable Onda Sports FC",
+   "categorie": "Panama › Sport",
+   "bouquet": "cable-onda"
+  },
+  {
+   "id": "CanalSony.pa",
+   "nom": "Canal Sony",
+   "categorie": "Panama › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CANAL SONY [PA]"
+   ]
+  },
+  {
+   "id": "DreykoTV.pa",
+   "nom": "Dreyko TV",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PA DREYKO TV HD"
+   ]
+  },
+  {
+   "id": "HosannaVision.pa",
+   "nom": "Hosanna Visión",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PA HOSANNA VISION HD",
+    "PA PANAMA HOSSANA",
+    "PA HOSSANA VISION HD"
+   ]
+  },
+  {
+   "id": "ClaroTV.pa",
+   "nom": "Claro TV",
+   "categorie": "Panama › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PAN CLARO TV PA HD"
+   ]
+  }
+ ]
+}

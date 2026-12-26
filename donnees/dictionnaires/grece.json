@@ -1,0 +1,3183 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "GR",
+ "nom": "Grèce",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes grecques (ERT, ESR, Wikipédia)"
+ ],
+ "explication": "Chaînes de Grèce : ERT, chaînes privées nationales, Nova et Cosmote TV. Une ligne est cherchée ici quand le pays de sa liste est la Grèce (« GR| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "nova",
+   "nom": "Nova"
+  },
+  {
+   "id": "magenta",
+   "nom": "Magenta (ex-Cosmote)"
+  },
+  {
+   "id": "ant1-plus",
+   "nom": "ANT1+"
+  },
+  {
+   "id": "sl-pass",
+   "nom": "Super League Pass"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "regions",
+   "nom": "Régions"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "ERT1.gr",
+   "nom": "ERT1",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ΕΡΤ1",
+    "EPT1",
+    "ERT 1",
+    "EPT 1 QHD",
+    "EPT GR1",
+    "ERT"
+   ]
+  },
+  {
+   "id": "ERT2.gr",
+   "nom": "ERT2",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ΕΡΤ2",
+    "EPT2",
+    "ERT 2",
+    "EPT 2 QHD",
+    "EPT GR2"
+   ]
+  },
+  {
+   "id": "ERT3.gr",
+   "nom": "ERT3",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ΕΡΤ3",
+    "EPT3",
+    "ERT 3",
+    "EPT 3 QHD",
+    "EPT GR3"
+   ]
+  },
+  {
+   "id": "ERTWorld.gr",
+   "nom": "ERT World",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EPT WORLD"
+   ]
+  },
+  {
+   "id": "Mega.gr",
+   "nom": "Mega",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Mega TV",
+    "Mega Channel",
+    "MEGA CHANNEL QHD"
+   ]
+  },
+  {
+   "id": "Ant1.gr",
+   "nom": "Ant1",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANT1",
+    "Antenna"
+   ]
+  },
+  {
+   "id": "Alpha.gr",
+   "nom": "Alpha",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Alpha TV",
+    "Alph",
+    "ALPHA QHD"
+   ]
+  },
+  {
+   "id": "Star.gr",
+   "nom": "Star",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Star Channel Greece",
+    "STAR QHD",
+    "Star Channel",
+    "Star Β.ΕΛΛΑΔΟΣ"
+   ]
+  },
+  {
+   "id": "Skai.gr",
+   "nom": "Skai",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SKAI",
+    "Skai TV",
+    "SKAI QHD",
+    "SKAI TILEORASI"
+   ]
+  },
+  {
+   "id": "Open.gr",
+   "nom": "Open",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Open Beyond",
+    "OPEN TV",
+    "Open Beyond TV",
+    "Open GRBeyond GRᵁᴴᴰ"
+   ]
+  },
+  {
+   "id": "MakedoniaTV.gr",
+   "nom": "Makedonia TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Makedonia"
+   ]
+  },
+  {
+   "id": "Action24.gr",
+   "nom": "Action 24",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Vouli.gr",
+   "nom": "Vouli",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Vouli TV",
+    "VOULI GRTV",
+    "ΒΟΥΛΗ ΤV",
+    "ΒΟΥΛΗ TV",
+    "ΒΟΥΛΗ",
+    "VOULI TILEORASI"
+   ]
+  },
+  {
+   "id": "ERTNews.gr",
+   "nom": "ERT News",
+   "categorie": "Grèce › Info",
+   "bouquet": "general",
+   "alias": [
+    "EPT News",
+    "ERTNews"
+   ]
+  },
+  {
+   "id": "ERTSports1.gr",
+   "nom": "ERT Sports 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ERT Sports",
+    "EPT SPORTS 1",
+    "ERT Sport"
+   ]
+  },
+  {
+   "id": "NovaSports1.gr",
+   "nom": "Nova Sports 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports 1",
+    "NOVA SPORT 1",
+    "NOVA SPORTS 1 SAT",
+    "NOVA SPORTS 1 RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSports2.gr",
+   "nom": "Nova Sports 2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports 2",
+    "NOVA SPORT 2",
+    "NOVA SPORTS 2 SAT",
+    "NOVA SPORTS 2 RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSports3.gr",
+   "nom": "Nova Sports 3",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports 3",
+    "NOVA SPORT 3",
+    "NOVA SPORTS 3 SAT",
+    "NOVA SPORTS 3 RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSports4.gr",
+   "nom": "Nova Sports 4",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports 4",
+    "NOVA SPORT 4",
+    "NOVA SPORTS 4 SAT",
+    "NOVA SPORTS 4 RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSports5.gr",
+   "nom": "Nova Sports 5",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports 5",
+    "NOVA SPORT 5",
+    "NOVA SPORTS 5 SAT",
+    "NOVA SPORTS 5 RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSports6.gr",
+   "nom": "Nova Sports 6",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports 6",
+    "NOVA SPORT 6",
+    "NOVA SPORTS 6 SAT",
+    "NOVA SPORTS 6 RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSportsPrime.gr",
+   "nom": "Nova Sports Prime",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports Prime",
+    "NOVA SPORT PRIME",
+    "NOVA SPORTS PRIME SAT",
+    "NOVA SPORTS PRIME RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSportsStart.gr",
+   "nom": "Nova Sports Start",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports Start",
+    "NOVA SPORT START",
+    "NOVA SPORTS START SAT",
+    "NOVA SPORTS START RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSportsNews.gr",
+   "nom": "Nova Sports News",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports News",
+    "NOVA SPORT NEWS",
+    "NOVA SPORTS NEWS RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSportsPremierLeague.gr",
+   "nom": "Nova Sports Premier League",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports Premier League",
+    "NOVA SPORTS PREMIERE LEAGUE EON",
+    "NOVA SPORTS PREMIER LEAGUE SAT",
+    "NOVA SPORT PREMIER LEAGUE"
+   ]
+  },
+  {
+   "id": "CosmoteSport1.gr",
+   "nom": "Cosmote Sport 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 1",
+    "OTESPORT 1",
+    "Magenta Sport 1"
+   ]
+  },
+  {
+   "id": "NovaCinema1.gr",
+   "nom": "Nova Cinema 1",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "nova",
+   "alias": [
+    "Novacinema 1",
+    "NOVA CINEMA 1HD",
+    "NOVACINEMA 1 B",
+    "GREECE NOVA CINEMA TV"
+   ]
+  },
+  {
+   "id": "NovaCinema2.gr",
+   "nom": "Nova Cinema 2",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "nova",
+   "alias": [
+    "Novacinema 2",
+    "NOVA CINEMA 2HD",
+    "NOVA CINEMA 2 B"
+   ]
+  },
+  {
+   "id": "NovaCinema3.gr",
+   "nom": "Nova Cinema 3",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "nova",
+   "alias": [
+    "Novacinema 3",
+    "NOVA CINEMA 3HD",
+    "NOVA CINEMA 3 B"
+   ]
+  },
+  {
+   "id": "NovaCinema4.gr",
+   "nom": "Nova Cinema 4",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "nova",
+   "alias": [
+    "Novacinema 4",
+    "NOVA CINEMA 4HD",
+    "NOVA CINEMA 4 B"
+   ]
+  },
+  {
+   "id": "NovaLife.gr",
+   "nom": "Nova Life",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "nova",
+   "alias": [
+    "Novalife"
+   ]
+  },
+  {
+   "id": "MegaCosmos.gr",
+   "nom": "Mega Cosmos",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "VillageCinema.gr",
+   "nom": "Village Cinema",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CosmoteSeries.gr",
+   "nom": "Cosmote Series",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta",
+   "alias": [
+    "OTE SERIES",
+    "COSMOTE SERIES B",
+    "COSMOTE SERIES A"
+   ]
+  },
+  {
+   "id": "Nickelodeon.gr",
+   "nom": "Nickelodeon",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nickeloden"
+   ]
+  },
+  {
+   "id": "DisneyChannel.gr",
+   "nom": "Disney Channel",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyJunior.gr",
+   "nom": "Disney Junior",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.gr",
+   "nom": "Boomerang",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.gr",
+   "nom": "Baby TV",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "TLC.gr",
+   "nom": "TLC",
+   "categorie": "Grèce › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.gr",
+   "nom": "Food Network",
+   "categorie": "Grèce › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.gr",
+   "nom": "Travel Channel",
+   "categorie": "Grèce › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Travel"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.gr",
+   "nom": "Discovery Channel",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.gr",
+   "nom": "Animal Planet",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "ANIMAL PLANET QHD"
+   ]
+  },
+  {
+   "id": "NationalGeographic.gr",
+   "nom": "National Geographic",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo"
+   ]
+  },
+  {
+   "id": "ViasatHistory.gr",
+   "nom": "Viasat History",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatNature.gr",
+   "nom": "Viasat Nature",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.gr",
+   "nom": "Viasat Explore",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.gr",
+   "nom": "History",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MadTV.gr",
+   "nom": "Mad TV",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MAD",
+    "OTE MAD"
+   ]
+  },
+  {
+   "id": "MadGreekz.gr",
+   "nom": "Mad Greekz",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MAD GREEK"
+   ]
+  },
+  {
+   "id": "ERTSports2.gr",
+   "nom": "ERT Sports 2",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "EPT SPORTS 2"
+   ]
+  },
+  {
+   "id": "ERTSports3.gr",
+   "nom": "ERT Sports 3",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "EPT SPORTS 3"
+   ]
+  },
+  {
+   "id": "NovaSportsExtra1.gr",
+   "nom": "Nova Sports Extra 1",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports Extra 1",
+    "NOVA SPORTS EXTRA 1 SAT",
+    "Nova Sport EXTRA 1",
+    "NOVA SPORTS EXTRA 1 RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSportsExtra2.gr",
+   "nom": "Nova Sports Extra 2",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports Extra 2",
+    "NOVA SPORTS EXTRA 2 SAT",
+    "Nova Sport EXTRA 2",
+    "NOVA SPORTS EXTRA 2 RAW EON"
+   ]
+  },
+  {
+   "id": "NovaSportsExtra3.gr",
+   "nom": "Nova Sports Extra 3",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "nova",
+   "alias": [
+    "Novasports Extra 3",
+    "NOVA SPORTS EXTRA 3 SAT",
+    "Nova Sport EXTRA 3",
+    "NOVA SPORTS EXTRA 3 RAW EON"
+   ]
+  },
+  {
+   "id": "DeltaTV.gr",
+   "nom": "Delta TV",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "NeaTV.gr",
+   "nom": "Nea TV",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "CretaTV.gr",
+   "nom": "Creta TV",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Kriti TV",
+    "Crete TV",
+    "Creta",
+    "TV CRETA",
+    "Κρήτη TV",
+    "KPHTH TV",
+    "Κρήτη TV [Kriti TV]"
+   ]
+  },
+  {
+   "id": "4E.gr",
+   "nom": "4E",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Tessera E"
+   ]
+  },
+  {
+   "id": "PlayTV.gr",
+   "nom": "Play TV",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Play"
+   ]
+  },
+  {
+   "id": "PanikTV.gr",
+   "nom": "Panik TV",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Panik"
+   ]
+  },
+  {
+   "id": "ArtTV.gr",
+   "nom": "Art TV",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "ART"
+   ]
+  },
+  {
+   "id": "MadViral.gr",
+   "nom": "Mad Viral",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.gr",
+   "nom": "Epic Drama",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.gr",
+   "nom": "TCM",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.gr",
+   "nom": "Investigation Discovery",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "Discovery ID",
+    "ID"
+   ]
+  },
+  {
+   "id": "EEntertainment.gr",
+   "nom": "E! Entertainment",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "NatGeoWild.gr",
+   "nom": "Nat Geo Wild",
+   "categorie": "Grèce › Compléments",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild"
+   ]
+  },
+  {
+   "id": "HBO.gr",
+   "nom": "HBO",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.gr",
+   "nom": "HBO 2",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.gr",
+   "nom": "HBO 3",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.gr",
+   "nom": "Cinemax",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.gr",
+   "nom": "Cinemax 2",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.gr",
+   "nom": "AXN",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.gr",
+   "nom": "AXN Black",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.gr",
+   "nom": "AXN White",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.gr",
+   "nom": "AXN Spin",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.gr",
+   "nom": "AMC",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.gr",
+   "nom": "FilmBox",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.gr",
+   "nom": "FilmBox Premium",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.gr",
+   "nom": "FilmBox Extra",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.gr",
+   "nom": "FilmBox Family",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.gr",
+   "nom": "FilmBox Action",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.gr",
+   "nom": "FilmBox Stars",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.gr",
+   "nom": "Discovery Science",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History2.gr",
+   "nom": "History 2",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.gr",
+   "nom": "BBC Earth",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.gr",
+   "nom": "24Kitchen",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.gr",
+   "nom": "Da Vinci",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.gr",
+   "nom": "Fishing & Hunting",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.gr",
+   "nom": "Auto Motor Sport",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.gr",
+   "nom": "Golf Channel",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.gr",
+   "nom": "Eurosport 1",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.gr",
+   "nom": "Eurosport 2",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.gr",
+   "nom": "Cartoon Network",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.gr",
+   "nom": "Cartoonito",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.gr",
+   "nom": "Nick Jr.",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.gr",
+   "nom": "Nicktoons",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.gr",
+   "nom": "Minimax",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.gr",
+   "nom": "JimJam",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "MTV.gr",
+   "nom": "MTV",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.gr",
+   "nom": "Comedy Central",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.gr",
+   "nom": "CBS Reality",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CosmoteCinema1.gr",
+   "nom": "Cosmote Cinema 1",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta",
+   "alias": [
+    "OTE CINEMA 1",
+    "OTE CINEMA 1HD",
+    "COSMOTE CINEMA 1 B",
+    "COSMOTE CINEMA 1 A"
+   ]
+  },
+  {
+   "id": "CosmoteCinema2.gr",
+   "nom": "Cosmote Cinema 2",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta",
+   "alias": [
+    "OTE CINEMA 2HD",
+    "OTE CINEMA 2",
+    "COSMOTE CINEMA 2 B",
+    "COSMOTE CINEMA 2 A"
+   ]
+  },
+  {
+   "id": "CosmoteCinema3.gr",
+   "nom": "Cosmote Cinema 3",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta",
+   "alias": [
+    "OTE CINEMA 3",
+    "OTE CINEMA 3HD",
+    "COSMOTE CINEMA 3 B",
+    "COSMOTE CINEMA 3 A"
+   ]
+  },
+  {
+   "id": "CosmoteHistory.gr",
+   "nom": "Cosmote History",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta",
+   "alias": [
+    "OTE HISTORY",
+    "OTE GRHISTORY GRFHD"
+   ]
+  },
+  {
+   "id": "CrimePlusInvestigation.gr",
+   "nom": "Crime + Investigation",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation",
+    "Crime and Investigation"
+   ]
+  },
+  {
+   "id": "CosmoteSport2.gr",
+   "nom": "Cosmote Sport 2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 2",
+    "OTESPORT 2",
+    "Magenta Sport 2"
+   ]
+  },
+  {
+   "id": "CosmoteSport3.gr",
+   "nom": "Cosmote Sport 3",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 3",
+    "OTESPORTS 3",
+    "Magenta Sport 3"
+   ]
+  },
+  {
+   "id": "CosmoteSport4.gr",
+   "nom": "Cosmote Sport 4",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 4",
+    "OTESPORTS 4",
+    "Magenta Sport 4"
+   ]
+  },
+  {
+   "id": "CosmoteSport5.gr",
+   "nom": "Cosmote Sport 5",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 5",
+    "OTESPORT 5",
+    "Magenta Sport 5"
+   ]
+  },
+  {
+   "id": "CosmoteSport6.gr",
+   "nom": "Cosmote Sport 6",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 6",
+    "OTESPORT 6",
+    "Magenta Sport 6",
+    "OSMOTE SPORTS 6"
+   ]
+  },
+  {
+   "id": "CosmoteSport7.gr",
+   "nom": "Cosmote Sport 7",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 7",
+    "OTESPORT 7",
+    "Magenta Sport 7"
+   ]
+  },
+  {
+   "id": "CosmoteSport8.gr",
+   "nom": "Cosmote Sport 8",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 8",
+    "OTESPORT 8",
+    "Magenta Sport 8"
+   ]
+  },
+  {
+   "id": "CosmoteSport9.gr",
+   "nom": "Cosmote Sport 9",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS 9",
+    "OTESPORT 9",
+    "Magenta Sport 9"
+   ]
+  },
+  {
+   "id": "TV100.gr",
+   "nom": "TV 100",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "TV100",
+    "TV GR100",
+    "TV100 SKG"
+   ]
+  },
+  {
+   "id": "AtticaTV.gr",
+   "nom": "Attica TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Attica"
+   ]
+  },
+  {
+   "id": "OneChannel.gr",
+   "nom": "One Channel",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "Kontra.gr",
+   "nom": "Kontra",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Kontra TV",
+    "Kontra Channel",
+    "KONTRA TV QHD"
+   ]
+  },
+  {
+   "id": "BestTV.gr",
+   "nom": "Best TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "HighTV.gr",
+   "nom": "High TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "EpsilonTV.gr",
+   "nom": "Epsilon TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Epsilon",
+    "E TV"
+   ]
+  },
+  {
+   "id": "IonianTV.gr",
+   "nom": "Ionian TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Ionian Channel"
+   ]
+  },
+  {
+   "id": "SamiakiTV.gr",
+   "nom": "Samiaki TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Samiaki",
+    "SAMAIKI TV"
+   ]
+  },
+  {
+   "id": "NRGTV.gr",
+   "nom": "NRG TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "AlertTV.gr",
+   "nom": "Alert TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Alert",
+    "ALERT CHANNEL"
+   ]
+  },
+  {
+   "id": "EpirusTV1.gr",
+   "nom": "Epirus TV1",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "EgnatiaTV.gr",
+   "nom": "Egnatia TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "EpilogesTV.gr",
+   "nom": "Epiloges TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SmileTV.gr",
+   "nom": "Smile TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Smile"
+   ]
+  },
+  {
+   "id": "StartTV.gr",
+   "nom": "Start TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Start"
+   ]
+  },
+  {
+   "id": "RIKSat.gr",
+   "nom": "RIK Sat",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "RIK SAT",
+    "RIK GRSAT",
+    "RIK SAT CYPRUS"
+   ]
+  },
+  {
+   "id": "AlphaSat.gr",
+   "nom": "Alpha Sat",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "ALPHA SAT INTERNATIONAL"
+   ]
+  },
+  {
+   "id": "EuronewsGreek.gr",
+   "nom": "Euronews Greek",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "Euronews",
+    "EURONEWS GREECE"
+   ]
+  },
+  {
+   "id": "XalastraTV.gr",
+   "nom": "Xalastra TV",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThrakiNetTV.gr",
+   "nom": "Thraki Net TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "THRAKI NET"
+   ]
+  },
+  {
+   "id": "CorfuChannel.gr",
+   "nom": "Corfu Channel",
+   "categorie": "Grèce › Info",
+   "bouquet": "general",
+   "alias": [
+    "CORFU TV"
+   ]
+  },
+  {
+   "id": "DiktyoTV.gr",
+   "nom": "Diktyo TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DIKTYO"
+   ]
+  },
+  {
+   "id": "AcheloosTV.gr",
+   "nom": "Acheloos TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AXELOOS TV",
+    "ACHELOS TV",
+    "AXELWOS",
+    "AXELWOS TV"
+   ]
+  },
+  {
+   "id": "CosmoteSportHighlights.gr",
+   "nom": "Cosmote Sport Highlights",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORTS HIGHLIGHT",
+    "OTESPORT HIGHLIGHT",
+    "COSMOTESPORTHIGHLIGHTSQHD"
+   ]
+  },
+  {
+   "id": "BarazaTVGreekMusicHits.gr",
+   "nom": "Baraza TV Greek Music Hits",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BARAZA TV GREEK HITS"
+   ]
+  },
+  {
+   "id": "ReloadPlay.gr",
+   "nom": "Reload Play",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RELOAD"
+   ]
+  },
+  {
+   "id": "Tilemousiki.gr",
+   "nom": "Tilemousiki",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NRG91.gr",
+   "nom": "NRG 91",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "NRG 91 TV HD"
+   ]
+  },
+  {
+   "id": "SportPlusTV.gr",
+   "nom": "SportPlus TV",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORT PLUS"
+   ]
+  },
+  {
+   "id": "AlfaDramas.gr",
+   "nom": "Alfa Dramas",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopChannel.gr",
+   "nom": "Top Channel",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVFilopoli.gr",
+   "nom": "TV Filopoli",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV FILOPOLI TV",
+    "TV FILIPOLI"
+   ]
+  },
+  {
+   "id": "VerginaTV.gr",
+   "nom": "Vergina TV",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovasportsExtra4.gr",
+   "nom": "Novasports Extra 4",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "NOVA SPORTS EXTRA 4 SAT",
+    "Nova Sport EXTRA 4",
+    "NOVA SPORTS EXTRA 4  RAW EON"
+   ]
+  },
+  {
+   "id": "FXLife.gr",
+   "nom": "FX Life",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FOX LIFE"
+   ]
+  },
+  {
+   "id": "SmilePlus.gr",
+   "nom": "Smile Plus",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "SMILE +"
+   ]
+  },
+  {
+   "id": "NickelodeonPlus.gr",
+   "nom": "Nickelodeon Plus",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "NICKELODEON+"
+   ]
+  },
+  {
+   "id": "GroovyTV.gr",
+   "nom": "Groovy TV",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "GROOVY",
+    "GROOVYCATCH",
+    "GRROVY"
+   ]
+  },
+  {
+   "id": "MadWorld.gr",
+   "nom": "Mad World",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlueSkyTV.gr",
+   "nom": "Blue Sky TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BLUE SKY"
+   ]
+  },
+  {
+   "id": "ZouglaTV.gr",
+   "nom": "Zougla TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZOUGLA"
+   ]
+  },
+  {
+   "id": "RISETV.gr",
+   "nom": "RISE TV",
+   "categorie": "Grèce › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "RISE",
+    "RISE GRTV"
+   ]
+  },
+  {
+   "id": "CosmoteSeriesMarathon.gr",
+   "nom": "Cosmote Series Marathon",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "TVKosmos.gr",
+   "nom": "TV Kosmos",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KOSMOS",
+    "KOSMOS TV"
+   ]
+  },
+  {
+   "id": "AeolosTV.gr",
+   "nom": "Aeolos TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FarosTV.gr",
+   "nom": "Faros TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MessatidaTV.gr",
+   "nom": "Messatida TV",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BarazaTVRelaxing.gr",
+   "nom": "Baraza TV Relaxing",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BARAZA RELAXING"
+   ]
+  },
+  {
+   "id": "RedMusic.gr",
+   "nom": "RedMusic",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Keedoo.gr",
+   "nom": "Keedoo",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "PameStoiximaRacing.gr",
+   "nom": "Pame Stoixima Racing",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Xplore.gr",
+   "nom": "Xplore",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "XPLORE CHANNEL"
+   ]
+  },
+  {
+   "id": "NetmaxTV.gr",
+   "nom": "Netmax TV",
+   "categorie": "Grèce › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NotioiTV.gr",
+   "nom": "Notioi TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GnomiTV.gr",
+   "nom": "Gnomi TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuroTV.gr",
+   "nom": "Euro TV",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Choice.gr",
+   "nom": "Choice",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHOICE TV"
+   ]
+  },
+  {
+   "id": "CenterTV.gr",
+   "nom": "Center TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel8.gr",
+   "nom": "Channel 8",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AigaioTV.gr",
+   "nom": "Aigaio TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstraTV.gr",
+   "nom": "Astra TV",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "FORMediaTV.gr",
+   "nom": "FORMedia TV",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "LepantoTV.gr",
+   "nom": "Lepanto TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LEPANTO"
+   ]
+  },
+  {
+   "id": "HlektraTV.gr",
+   "nom": "Hlektra TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KosTV.gr",
+   "nom": "Kos TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PellaTV.gr",
+   "nom": "Pella TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SyrosTV1.gr",
+   "nom": "Syros TV1",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PronewsTV.gr",
+   "nom": "Pronews TV",
+   "categorie": "Grèce › Info",
+   "bouquet": "general",
+   "alias": [
+    "PRO NEWS"
+   ]
+  },
+  {
+   "id": "NaftemporikiTV.gr",
+   "nom": "Naftemporiki TV",
+   "categorie": "Grèce › Info",
+   "bouquet": "general",
+   "alias": [
+    "NAFTEMPORIKI"
+   ]
+  },
+  {
+   "id": "MegaNews.gr",
+   "nom": "Mega News",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ERTNews2.gr",
+   "nom": "ERT News 2",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ERTCosmos.gr",
+   "nom": "ERT Cosmos",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LychnosTV.gr",
+   "nom": "Lychnos TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LYCHNOS",
+    "LYCHNOC TV"
+   ]
+  },
+  {
+   "id": "ExtraProNews.gr",
+   "nom": "Extra ProNews",
+   "categorie": "Grèce › Info",
+   "bouquet": "general",
+   "alias": [
+    "EXTRA CHANNEL",
+    "Extra TV"
+   ]
+  },
+  {
+   "id": "HellenicParliamentTV2.gr",
+   "nom": "Hellenic Parliament TV 2",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ΒΟΥΛΉ ΤΗΛΕΌΡΑΣΗ 2"
+   ]
+  },
+  {
+   "id": "BarazaTVDeepHouse.gr",
+   "nom": "Baraza TV Deep House",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Europe1.gr",
+   "nom": "Europe1",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "IoanninaTV.gr",
+   "nom": "Ioannina TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarKentrikisElladas.gr",
+   "nom": "Star Kentrikis Elladas",
+   "categorie": "Grèce › Info",
+   "bouquet": "general",
+   "alias": [
+    "STAR Κεντρικής Ελλάδας",
+    "STAR KENTRIKIS ELLADOS"
+   ]
+  },
+  {
+   "id": "ElladaTV.gr",
+   "nom": "Ellada TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MesogeiosTV.gr",
+   "nom": "Mesogeios TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel9.gr",
+   "nom": "Channel 9",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "GreekCinema.gr",
+   "nom": "Greek Cinema",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ERTKids.gr",
+   "nom": "ERT Kids",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "ERTFLIX KIDS"
+   ]
+  },
+  {
+   "id": "ERTMusic.gr",
+   "nom": "ERT Music",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ERTFLIX MUSIC"
+   ]
+  },
+  {
+   "id": "MTVHits.gr",
+   "nom": "MTV Hits",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.gr",
+   "nom": "HGTV",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightNetwork.gr",
+   "nom": "Fight Network",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DW.gr",
+   "nom": "DW",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Deutsche Welle"
+   ]
+  },
+  {
+   "id": "MoonbugKids.gr",
+   "nom": "Moonbug Kids",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.gr",
+   "nom": "Fashion TV",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorvisionTV.gr",
+   "nom": "Motorvision TV",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Motorvision",
+    "MOTOVISION CHANNEL"
+   ]
+  },
+  {
+   "id": "OutdoorChannel.gr",
+   "nom": "Outdoor Channel",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Outdoor",
+    "VT OUTDOOR HD"
+   ]
+  },
+  {
+   "id": "FX.gr",
+   "nom": "FX",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "anciens_noms": [
+    "FOX"
+   ]
+  },
+  {
+   "id": "4ETV.gr",
+   "nom": "4E TV",
+   "categorie": "Grèce › Religion",
+   "bouquet": "general",
+   "alias": [
+    "E4"
+   ]
+  },
+  {
+   "id": "ANT1Comedy.gr",
+   "nom": "ANT1 Comedy",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ANT1+ COMEDY",
+    "ANT1 COMMEDY"
+   ]
+  },
+  {
+   "id": "ANT1Drama.gr",
+   "nom": "ANT1 Drama",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ANT1+ DRAMA"
+   ]
+  },
+  {
+   "id": "ANT1PlusCombat.gr",
+   "nom": "ANT1+ Combat",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus"
+  },
+  {
+   "id": "ANT1PlusJustMusic.gr",
+   "nom": "ANT1+ Just Music",
+   "categorie": "Grèce › Musique",
+   "bouquet": "ant1-plus"
+  },
+  {
+   "id": "ANT1PlusSports1.gr",
+   "nom": "ANT1+ Sports 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus",
+   "alias": [
+    "ANT1+ SPORT 1",
+    "ANT1 SPORTS 1"
+   ]
+  },
+  {
+   "id": "ANT1PlusSports2.gr",
+   "nom": "ANT1+ Sports 2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus",
+   "alias": [
+    "ANT1+ SPORT 2",
+    "ANT1 SPORTS 2"
+   ]
+  },
+  {
+   "id": "ANT1PlusSports3.gr",
+   "nom": "ANT1+ Sports 3",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus",
+   "alias": [
+    "ANT1 SPORTS 3"
+   ]
+  },
+  {
+   "id": "BarazaTVMusicHits.gr",
+   "nom": "Baraza TV Music Hits",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BARAZA TV MUSIC HITS 1"
+   ]
+  },
+  {
+   "id": "BarazaTVDanceHits.gr",
+   "nom": "Baraza TV Dance Hits",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "BARAZA TV HD MUSIC DANCE HITS"
+   ]
+  },
+  {
+   "id": "GreekTVLondon.gr",
+   "nom": "Greek TV London",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HellenicTV.gr",
+   "nom": "Hellenic TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Hellenic"
+   ]
+  },
+  {
+   "id": "INPLUS.gr",
+   "nom": "INPLUS",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JustMusic.gr",
+   "nom": "Just Music",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaHistory.gr",
+   "nom": "Magenta History",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaSeries.gr",
+   "nom": "Magenta Series",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaSeriesMarathon.gr",
+   "nom": "Magenta Series Marathon",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaSportHighlights.gr",
+   "nom": "Magenta Sport Highlights",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "MAGENTA SPORT HIGHLIGHTS QHD"
+   ]
+  },
+  {
+   "id": "NetTVToronto.gr",
+   "nom": "Net TV Toronto",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewGreekTV.gr",
+   "nom": "New Greek TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NEW GREEK"
+   ]
+  },
+  {
+   "id": "NovaExtraSports1.gr",
+   "nom": "Nova Extra Sports 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "NovaExtraSports2.gr",
+   "nom": "Nova Extra Sports 2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "NovaSports24.gr",
+   "nom": "Nova Sports 24",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "NovaStars.gr",
+   "nom": "Nova Stars",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "nova"
+  },
+  {
+   "id": "RacingChannel.gr",
+   "nom": "Racing Channel",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVGold.gr",
+   "nom": "TV Gold",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport3.gr",
+   "nom": "Eurosport 3",
+   "categorie": "Grèce › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport4.gr",
+   "nom": "Eurosport 4",
+   "categorie": "Grèce › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport5.gr",
+   "nom": "Eurosport 5",
+   "categorie": "Grèce › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport6.gr",
+   "nom": "Eurosport 6",
+   "categorie": "Grèce › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport7.gr",
+   "nom": "Eurosport 7",
+   "categorie": "Grèce › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport8.gr",
+   "nom": "Eurosport 8",
+   "categorie": "Grèce › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Eurosport9.gr",
+   "nom": "Eurosport 9",
+   "categorie": "Grèce › Sport",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "AlphaPlus6h.gr",
+   "nom": "Alpha (+6 h)",
+   "categorie": "Grèce › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "GRALPHA +6H FHD"
+   ]
+  },
+  {
+   "id": "SkaiPlus6h.gr",
+   "nom": "Skai (+6 h)",
+   "categorie": "Grèce › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "GRSKAI +6H FHD"
+   ]
+  },
+  {
+   "id": "Ant1Plus6h.gr",
+   "nom": "Ant1 (+6 h)",
+   "categorie": "Grèce › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "GRANT 1 +6H FHD"
+   ]
+  },
+  {
+   "id": "ANT1Europe.gr",
+   "nom": "ANT1 Europe",
+   "categorie": "Grèce › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DionTV.gr",
+   "nom": "Dion TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DION TV THESSOLINIKI"
+   ]
+  },
+  {
+   "id": "AEKSLPass.gr",
+   "nom": "AEK SL Pass",
+   "categorie": "Grèce › Sport",
+   "bouquet": "sl-pass",
+   "alias": [
+    "AEK PASS"
+   ]
+  },
+  {
+   "id": "OlympiakosSLPass.gr",
+   "nom": "Olympiakos SL Pass",
+   "categorie": "Grèce › Sport",
+   "bouquet": "sl-pass"
+  },
+  {
+   "id": "PanathinaikosSLPass.gr",
+   "nom": "Panathinaikos SL Pass",
+   "categorie": "Grèce › Sport",
+   "bouquet": "sl-pass",
+   "alias": [
+    "PANATHINAIKOS PASS"
+   ]
+  },
+  {
+   "id": "BHMATV.gr",
+   "nom": "BHMA TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CannaliMusic.gr",
+   "nom": "Cannali Music",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CelebrityTravel.gr",
+   "nom": "Celebrity Travel",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Edgesport.gr",
+   "nom": "Edgesport",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkklisiaTV.gr",
+   "nom": "Ekklisia TV",
+   "categorie": "Grèce › Religion",
+   "bouquet": "general",
+   "alias": [
+    "EKKLHSIA TV"
+   ]
+  },
+  {
+   "id": "ERTSports4.gr",
+   "nom": "ERT Sports 4",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExtraTVCyprus.gr",
+   "nom": "Extra TV Cyprus",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreekTVAmerica.gr",
+   "nom": "Greek TV America",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorseRaces.gr",
+   "nom": "Horse Races",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "IpeirosTV.gr",
+   "nom": "Ipeiros TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HPEIROS TV"
+   ]
+  },
+  {
+   "id": "MagicTV.gr",
+   "nom": "Magic TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MessiniaTV.gr",
+   "nom": "Messinia TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NeaTVChania.gr",
+   "nom": "Nea TV Chania",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NEA TV XANIA"
+   ]
+  },
+  {
+   "id": "PlusCyprus.gr",
+   "nom": "Plus Cyprus",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimetelSports1.gr",
+   "nom": "Primetel Sports 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RIK2.gr",
+   "nom": "RIK 2",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RIK 2 CYPRUS"
+   ]
+  },
+  {
+   "id": "SigmaCyprus.gr",
+   "nom": "Sigma Cyprus",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LivesportsChannel.gr",
+   "nom": "Livesports Channel",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaExtraSports3.gr",
+   "nom": "Nova Extra Sports 3",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "NovaExtraSports4.gr",
+   "nom": "Nova Extra Sports 4",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "ViasatTrueCrime.gr",
+   "nom": "Viasat True Crime",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "MAKTV.gr",
+   "nom": "MAK TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaCinema1.gr",
+   "nom": "Magenta Cinema 1",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaCinema2.gr",
+   "nom": "Magenta Cinema 2",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaCinema3.gr",
+   "nom": "Magenta Cinema 3",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "FOXCHANNEL.gr",
+   "nom": "FOX CHANNEL",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CapitalTV.gr",
+   "nom": "Capital TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Capital"
+   ]
+  },
+  {
+   "id": "Action.gr",
+   "nom": "Action",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bollywood.gr",
+   "nom": "Bollywood",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SCIFI.gr",
+   "nom": "SCI-FI",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "One.gr",
+   "nom": "One",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NetTV.gr",
+   "nom": "Net TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Net"
+   ]
+  },
+  {
+   "id": "KissTV.gr",
+   "nom": "Kiss TV",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountNetwork.gr",
+   "nom": "Paramount Network",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PARAMOUNT"
+   ]
+  },
+  {
+   "id": "ONETV.gr",
+   "nom": "ONE TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodGrnetworkGrfhd.gr",
+   "nom": "Food Grnetwork Grfhd",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CosmoteCinema4.gr",
+   "nom": "Cosmote Cinema 4",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "CosmosteCinema4.gr",
+   "nom": "Cosmoste Cinema 4",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "GreekCinema4.gr",
+   "nom": "Greek Cinema 4",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreekCinema3.gr",
+   "nom": "Greek Cinema 3",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreekCinema1.gr",
+   "nom": "Greek Cinema 1",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "EdgeSports.gr",
+   "nom": "Edge Sports",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatGrhistory.gr",
+   "nom": "Viasat Grhistory",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ngtv.gr",
+   "nom": "Ngtv",
+   "categorie": "Grèce › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TONGTV"
+   ]
+  },
+  {
+   "id": "GreekSportsChannel.gr",
+   "nom": "Greek Sports Channel",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TOGREEKSPORTSCHANNEL"
+   ]
+  },
+  {
+   "id": "KidsTV.gr",
+   "nom": "Kids TV",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaSport.gr",
+   "nom": "Magenta Sport",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "NovaSports2League.gr",
+   "nom": "Nova Sports 2 League",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "NovaSports1League.gr",
+   "nom": "Nova Sports 1 League",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "LridaTV.gr",
+   "nom": "Lrida TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OTEGrmadGrtv.gr",
+   "nom": "OTE Grmad Grtv",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EurosportGR1.gr",
+   "nom": "Eurosport GR1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "eurosport",
+   "alias": [
+    "EUROSPORT GR1 GR"
+   ]
+  },
+  {
+   "id": "ERTGRWorld.gr",
+   "nom": "ERT GRWorld",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OPENBEYONDNews.gr",
+   "nom": "OPEN BEYOND News",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Omega.gr",
+   "nom": "Omega",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AgentaSportLeague4.gr",
+   "nom": "Agenta Sport League 4",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaCinemaAction.gr",
+   "nom": "Nova Cinema Action",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "nova"
+  },
+  {
+   "id": "ANT1PlusFightNetwork.gr",
+   "nom": "ANT1+ Fight Network",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "ant1-plus"
+  },
+  {
+   "id": "RythmosTV.gr",
+   "nom": "Rythmos TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KANALI1PEIRAIA.gr",
+   "nom": "KANALI1PEIRAIA",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Christianityradio.gr",
+   "nom": "Christianityradio",
+   "categorie": "Grèce › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "DCTV.gr",
+   "nom": "DC TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarvelTV.gr",
+   "nom": "Marvel TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Adventure.gr",
+   "nom": "Adventure",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Family.gr",
+   "nom": "Family",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Premiere.gr",
+   "nom": "Premiere",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Western.gr",
+   "nom": "Western",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "OTESportsHighlights.gr",
+   "nom": "OTE Sports Highlights",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "BoyahTV.gr",
+   "nom": "Boyah TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlfaSport.gr",
+   "nom": "Alfa Sport",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaSportLeague2.gr",
+   "nom": "Nova Sport League 2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "NovaSportLeague1.gr",
+   "nom": "Nova Sport League 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "BarazaTVGreekPop.gr",
+   "nom": "Baraza TV Greek Pop",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "DanceTV.gr",
+   "nom": "Dance TV",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BarazaTVClassicHits.gr",
+   "nom": "Baraza TV Classic Hits",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabySharkTV.gr",
+   "nom": "Baby Shark TV",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonClassics.gr",
+   "nom": "Cartoon Classics",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "WWETV.gr",
+   "nom": "WWE TV",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "4EHellasOrthodoxTV.gr",
+   "nom": "4E Hellas Orthodox TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EvriposTV.gr",
+   "nom": "Evripos TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RodopiTV.gr",
+   "nom": "Rodopi TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarKENT.gr",
+   "nom": "Star KENT.ΕΛΛΑΔΟΣ",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StentTV.gr",
+   "nom": "Stent TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GRDChannel.gr",
+   "nom": "GRD Channel",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GrecaTV.gr",
+   "nom": "Greca TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreekVoiceTV.gr",
+   "nom": "Greek Voice TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EDTV.gr",
+   "nom": "ED TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "France24News.gr",
+   "nom": "France 24 News",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChinaGlobalNews.gr",
+   "nom": "China Global News",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "EuronewsEN.gr",
+   "nom": "Euronews EN",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ERTNewsNohmatikh.gr",
+   "nom": "ERT News Nohmatikh",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ERTNews3.gr",
+   "nom": "ERT News 3",
+   "categorie": "Grèce › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dave.gr",
+   "nom": "Dave",
+   "categorie": "Grèce › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Alibi.gr",
+   "nom": "Alibi",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoyhahTV1.gr",
+   "nom": "Boyhah TV 1",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpirusTV.gr",
+   "nom": "Epirus TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IONIANTVloc.gr",
+   "nom": "IONIAN TVloc",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SyrosTV.gr",
+   "nom": "Syros TV",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatEpicDrama.gr",
+   "nom": "Viasat Epic Drama",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHistory.gr",
+   "nom": "Discovery History",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PadeltimeTV.gr",
+   "nom": "Padeltime TV",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovaSportsLeague2.gr",
+   "nom": "Nova Sports League 2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "NovaSportsLeague1.gr",
+   "nom": "Nova Sports League 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "RADIO1D.gr",
+   "nom": "RADIO1D",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ERTRodos.gr",
+   "nom": "ERT Rodos",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "99FMRADIO1.gr",
+   "nom": "99FM RADIO1",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NovasportsPrimeB2.gr",
+   "nom": "Novasports Prime B2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova"
+  },
+  {
+   "id": "Magenta.gr",
+   "nom": "Magenta",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaSportHL.gr",
+   "nom": "Magenta Sport HL",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "MAGENTA SPORT HL HD (B)"
+   ]
+  },
+  {
+   "id": "CosmoteSportHL.gr",
+   "nom": "Cosmote Sport HL",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE SPORT HL HD (B)"
+   ]
+  },
+  {
+   "id": "OdysseyNA.gr",
+   "nom": "Odyssey (NA)",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineKids2.gr",
+   "nom": "Cine Kids 2",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineKids3.gr",
+   "nom": "Cine Kids 3",
+   "categorie": "Grèce › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "MagentaSport1League.gr",
+   "nom": "Magenta Sport 1 League",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaSport2League.gr",
+   "nom": "Magenta Sport 2 League",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaSport3League.gr",
+   "nom": "Magenta Sport 3 League",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "MagentaSport4League.gr",
+   "nom": "Magenta Sport 4 League",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta"
+  },
+  {
+   "id": "SportFMTV1.gr",
+   "nom": "Sport FM TV 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportFMTV2.gr",
+   "nom": "Sport FM TV 2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportFMTV3.gr",
+   "nom": "Sport FM TV 3",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportFMTV4.gr",
+   "nom": "Sport FM TV 4",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportFMTV5.gr",
+   "nom": "Sport FM TV 5",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MadHitsViral.gr",
+   "nom": "Mad Hits Viral",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MAD HITS/VIRAAL"
+   ]
+  },
+  {
+   "id": "MadHits.gr",
+   "nom": "Mad Hits",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "OTE GRMAD GRHITS GRᵁᴴᴰ"
+   ]
+  },
+  {
+   "id": "Village.gr",
+   "nom": "Village",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VILLAGE TV"
+   ]
+  },
+  {
+   "id": "VillageWorld.gr",
+   "nom": "Village World",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EraSport.gr",
+   "nom": "Era Sport",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineThriller2.gr",
+   "nom": "Cine Thriller 2",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineDrama2.gr",
+   "nom": "Cine Drama 2",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineComedy1.gr",
+   "nom": "Cine Comedy 1",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineAction2.gr",
+   "nom": "Cine Action 2",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "NauticaChannel.gr",
+   "nom": "Nautica Channel",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANTSport1.gr",
+   "nom": "ANT Sport 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus"
+  },
+  {
+   "id": "ANTSport2.gr",
+   "nom": "ANT Sport 2",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus"
+  },
+  {
+   "id": "ANTSport3.gr",
+   "nom": "ANT Sport 3",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus"
+  },
+  {
+   "id": "CineGreekOld1.gr",
+   "nom": "Cine Greek Old 1",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CineGreekOld2.gr",
+   "nom": "Cine Greek Old 2",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANT1PlusF1.gr",
+   "nom": "ANT1+ F1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus",
+   "alias": [
+    "FORMULA 1 ANT1+"
+   ]
+  },
+  {
+   "id": "ANT1PlusFight.gr",
+   "nom": "ANT1+ Fight",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus"
+  },
+  {
+   "id": "ANT1Satellite.gr",
+   "nom": "ANT1 Satellite",
+   "categorie": "Grèce › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SP2 US GR ANT1 SATELLITE",
+    "ANT1SAT"
+   ]
+  },
+  {
+   "id": "GMC.gr",
+   "nom": "GMC",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general",
+   "alias": [
+    "(TO) GMC"
+   ]
+  },
+  {
+   "id": "AlfaTV.gr",
+   "nom": "Alfa TV",
+   "categorie": "Grèce › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ALFA"
+   ]
+  },
+  {
+   "id": "ANT1PlusFormula1.gr",
+   "nom": "ANT1+ Formula 1",
+   "categorie": "Grèce › Sport",
+   "bouquet": "ant1-plus"
+  },
+  {
+   "id": "OdysseyTV.gr",
+   "nom": "Odyssey TV",
+   "categorie": "Grèce › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ANT1ODYSSEY"
+   ]
+  },
+  {
+   "id": "BarazaDJMusic.gr",
+   "nom": "Baraza DJ Music",
+   "categorie": "Grèce › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CosmoteSport4K.gr",
+   "nom": "Cosmote Sport 4K",
+   "categorie": "Grèce › Sport",
+   "bouquet": "magenta",
+   "alias": [
+    "COSMOTE",
+    "COSMOTE SPORT 4K HDR (EXCLUSIVE)",
+    "GREECE COSMOTE SPORTS UHD 4K"
+   ]
+  },
+  {
+   "id": "DestinationGreece.gr",
+   "nom": "Destination Greece",
+   "categorie": "Grèce › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kriti1.gr",
+   "nom": "Kriti 1",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions",
+   "alias": [
+    "KPHTH 1"
+   ]
+  },
+  {
+   "id": "MegaPlus6H.gr",
+   "nom": "Mega +6H",
+   "categorie": "Grèce › Décalées de 6 h",
+   "bouquet": "general",
+   "alias": [
+    "MEGA CHANNEL +6H"
+   ]
+  },
+  {
+   "id": "NovaSports4K.gr",
+   "nom": "Nova Sports 4K",
+   "categorie": "Grèce › Sport",
+   "bouquet": "nova",
+   "alias": [
+    "GREECE NOVA SPORTS UHD 4K"
+   ]
+  },
+  {
+   "id": "PameStoixima.gr",
+   "nom": "Pame Stoixima",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PontosTV.gr",
+   "nom": "Pontos TV",
+   "categorie": "Grèce › Régions",
+   "bouquet": "regions"
+  },
+  {
+   "id": "SportFMTV6.gr",
+   "nom": "Sport FM TV 6",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportFMTV7.gr",
+   "nom": "Sport FM TV 7",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportFMTV8.gr",
+   "nom": "Sport FM TV 8",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportFMTV9.gr",
+   "nom": "Sport FM TV 9",
+   "categorie": "Grèce › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "OlympiacosSLPass.gr",
+   "nom": "Olympiacos SL Pass",
+   "categorie": "Grèce › Sport",
+   "bouquet": "sl-pass",
+   "alias": [
+    "OLYMPICOS PASS"
+   ]
+  }
+ ],
+ "editions": []
+}

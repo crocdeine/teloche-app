@@ -1,0 +1,1560 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "EG",
+ "nom": "Égypte",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Égypte, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Égypte : publiques (Nile), privées (DMC, ON, CBC, Al Nahar…), sport et religion. Une ligne est cherchée ici quand sa liste porte « EG ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "AlOula.eg",
+   "nom": "Al Oula",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "Egyptian TV",
+    "Channel 1 Egypt",
+    "AL AOULA"
+   ]
+  },
+  {
+   "id": "AlThanya.eg",
+   "nom": "Al Thanya",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "Althanya",
+    "Channel 2 Egypt"
+   ]
+  },
+  {
+   "id": "NileNews.eg",
+   "nom": "Nile News",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NileTV.eg",
+   "nom": "Nile TV",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "Nile TV International"
+   ]
+  },
+  {
+   "id": "NileCulture.eg",
+   "nom": "Nile Culture",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NileFamily.eg",
+   "nom": "Nile Family",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NileCinema.eg",
+   "nom": "Nile Cinema",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NileDrama.eg",
+   "nom": "Nile Drama",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NileLife.eg",
+   "nom": "Nile Life",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NileComedy.eg",
+   "nom": "Nile Comedy",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "NileSport.eg",
+   "nom": "Nile Sport",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "NILE SPORTS"
+   ]
+  },
+  {
+   "id": "MasperoZaman.eg",
+   "nom": "Maspero Zaman",
+   "categorie": "Égypte › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMC.eg",
+   "nom": "DMC",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "DMCDrama.eg",
+   "nom": "DMC Drama",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "DMC Drama TV"
+   ]
+  },
+  {
+   "id": "ON.eg",
+   "nom": "ON",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ON E",
+    "ON TV",
+    "ON TV E",
+    "ONE E"
+   ]
+  },
+  {
+   "id": "ONDrama.eg",
+   "nom": "ON Drama",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ON TV DRAMA",
+    "one drama",
+    "ON DRAMA EGYPTE",
+    "ONE DRAMA EGYPT"
+   ]
+  },
+  {
+   "id": "ONSport.eg",
+   "nom": "ON Sport",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ON Time Sports",
+    "ON TIME SPORT",
+    "ON SPORTS",
+    "ON Time Sports 1",
+    "ON Sport TV",
+    "ON TIME SPORT 1"
+   ]
+  },
+  {
+   "id": "ONSportPlus.eg",
+   "nom": "ON Sport Plus",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ON SPORTS PLUS"
+   ]
+  },
+  {
+   "id": "ONSportMax.eg",
+   "nom": "ON Sport Max",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ON SPORTS MAX",
+    "ONTIME SPORTS MAX"
+   ]
+  },
+  {
+   "id": "CBC.eg",
+   "nom": "CBC",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "CBC Egypt"
+   ]
+  },
+  {
+   "id": "CBCDrama.eg",
+   "nom": "CBC Drama",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBCSofra.eg",
+   "nom": "CBC Sofra",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBCExtraNews.eg",
+   "nom": "CBC Extra News",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Extra News"
+   ]
+  },
+  {
+   "id": "AlNahar.eg",
+   "nom": "Al Nahar",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Al Nahar One",
+    "EGYPT AL-NAHAR ONE",
+    "EGY- AL-NAHAR ONE",
+    "Al Nahar TV"
+   ]
+  },
+  {
+   "id": "AlNaharDrama.eg",
+   "nom": "Al Nahar Drama",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "EGYPT AL-NAHAR DRAMA"
+   ]
+  },
+  {
+   "id": "AlHayat.eg",
+   "nom": "Al Hayat",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Al Hayat TV",
+    "Al Hayah",
+    "ALHYAT",
+    "AL HAYAT EGYPT"
+   ]
+  },
+  {
+   "id": "AlHayatDrama.eg",
+   "nom": "Al Hayat Drama",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "SadaElBalad.eg",
+   "nom": "Sada El Balad",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Sada Al Balad"
+   ]
+  },
+  {
+   "id": "SadaElBaladDrama.eg",
+   "nom": "Sada El Balad Drama",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Sada Al Balad Drama"
+   ]
+  },
+  {
+   "id": "SadaElBaladPlus.eg",
+   "nom": "Sada El Balad+",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Sada El Balad Plus",
+    "SADA AL BALD PLUS"
+   ]
+  },
+  {
+   "id": "TenTV.eg",
+   "nom": "Ten TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMasriya.eg",
+   "nom": "Al Masriya",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Al Masriyah",
+    "Al Masria",
+    "Al Masriya TV",
+    "AL MASRIYA SAT",
+    "AL MASRIYA 1",
+    "EGYPT AL MASRYIA"
+   ]
+  },
+  {
+   "id": "AlQaheraNews.eg",
+   "nom": "Al Qahera News",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Qahera News"
+   ]
+  },
+  {
+   "id": "AlQaheraWalNas.eg",
+   "nom": "Al Qahera Wal Nas",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Al Kahera Wal Nas",
+    "AL KAHERA WE AL NASS",
+    "ALKAHERA WA ALNAS",
+    "EGY- AL KAHERA WAL NAS 1",
+    "AL KAHERA WAL NAS 1",
+    "AL KAHERA WAL NASS"
+   ]
+  },
+  {
+   "id": "AlShams.eg",
+   "nom": "Al Shams",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL SHAMS TV",
+    "AL SHAMIS"
+   ]
+  },
+  {
+   "id": "AlGhadTV.eg",
+   "nom": "Al Ghad TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Al Ghad",
+    "GHAD TV",
+    "Al Ghad ˢ"
+   ]
+  },
+  {
+   "id": "Mehwar.eg",
+   "nom": "Mehwar",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Al Mehwar",
+    "El Mehwar Channel",
+    "MEHWAR TV",
+    "ELMEHWAR TV",
+    "AL MEHWER",
+    "AL MEHWAR TV",
+    "EGYPT MEHWER",
+    "NEWS Mehwer"
+   ]
+  },
+  {
+   "id": "ElSharq.eg",
+   "nom": "El Sharq",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Elsharq TV"
+   ]
+  },
+  {
+   "id": "MekameleenTV.eg",
+   "nom": "Mekameleen TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MEKAMELEEN"
+   ]
+  },
+  {
+   "id": "WatanTV.eg",
+   "nom": "Watan TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCMasr.eg",
+   "nom": "MBC Masr",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MBC MASER"
+   ]
+  },
+  {
+   "id": "MBCMasr2.eg",
+   "nom": "MBC Masr 2",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MBC MASER 2",
+    "MBC Misr 2",
+    "GOBX MBC MASR 2",
+    "MYHD MBC MASR 2"
+   ]
+  },
+  {
+   "id": "PanoramaDrama1.eg",
+   "nom": "Panorama Drama 1",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanoramaDrama2.eg",
+   "nom": "Panorama Drama 2",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanoramaFilm.eg",
+   "nom": "Panorama Film",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanoramaFood.eg",
+   "nom": "Panorama Food",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "PANREAMA FOOD"
+   ]
+  },
+  {
+   "id": "CimaTV.eg",
+   "nom": "Cima TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "CIMA",
+    "(TO) Cima"
+   ]
+  },
+  {
+   "id": "MixBelAraby.eg",
+   "nom": "Mix Bel Araby",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "MixHollywood.eg",
+   "nom": "Mix Hollywood",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "MixOne.eg",
+   "nom": "Mix One",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "OneMovies.eg",
+   "nom": "One Movies",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "HyaTV.eg",
+   "nom": "Hya TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "EGYPT HYA",
+    "HYA"
+   ]
+  },
+  {
+   "id": "AlNas.eg",
+   "nom": "Al Nas",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL NASS TV"
+   ]
+  },
+  {
+   "id": "AzhariTV.eg",
+   "nom": "Azhari TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AZHARI"
+   ]
+  },
+  {
+   "id": "MisrQuranKareem.eg",
+   "nom": "Misr Quran Kareem",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MISR QUAN KAREEM",
+    "Masr Quran Kareem",
+    "ISLAM MISR QURAN KAREEM"
+   ]
+  },
+  {
+   "id": "NogoumFMTV.eg",
+   "nom": "Nogoum FM TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "MelodyClassic.eg",
+   "nom": "Melody Classic",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "FreeTVMusic.eg",
+   "nom": "Free TV Music",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlAhly.eg",
+   "nom": "Al Ahly",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Al Ahly TV",
+    "DZ AL AHLY TV"
+   ]
+  },
+  {
+   "id": "ZamalekSports.eg",
+   "nom": "Zamalek Sports",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Zamalek TV",
+    "Zamalek Sport"
+   ]
+  },
+  {
+   "id": "AlNadaTV.eg",
+   "nom": "Al Nada TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL NADA"
+   ]
+  },
+  {
+   "id": "SafaTV.eg",
+   "nom": "Safa TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "SAFA"
+   ]
+  },
+  {
+   "id": "AlSehaWalJamalTV.eg",
+   "nom": "Al Seha Wal Jamal TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ALSEHA WALJAMAL"
+   ]
+  },
+  {
+   "id": "AlKaheraWalNas2.eg",
+   "nom": "Al Kahera Wal Nas 2",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL KAHERA WAL NAS + 2",
+    "AL KAHERA WA ALNAS PLUS 2",
+    "AL KAHERA WA ALNAS 2",
+    "AL KAHERA WAL NASS 2"
+   ]
+  },
+  {
+   "id": "HudaTV.eg",
+   "nom": "Huda TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlfathSonnahTV.eg",
+   "nom": "Alfath Sonnah TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlfathTV.eg",
+   "nom": "Alfath TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ALFATEH TV"
+   ]
+  },
+  {
+   "id": "AlHadathAlyoum.eg",
+   "nom": "AlHadath Alyoum",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "EGY- AL HADATH TODAY"
+   ]
+  },
+  {
+   "id": "AlWathaeqya.eg",
+   "nom": "Al Wathaeqya",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL WATHAEQYA TV",
+    "AL WATHAIQIYA HD"
+   ]
+  },
+  {
+   "id": "AlfathAtfalTV.eg",
+   "nom": "Alfath Atfal TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL FATH ATFAL"
+   ]
+  },
+  {
+   "id": "FreeTV.eg",
+   "nom": "Free TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlShoub.eg",
+   "nom": "AlShoub",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ALSHOUB TV",
+    "AL SHAOUB TV"
+   ]
+  },
+  {
+   "id": "CookiesKids.eg",
+   "nom": "Cookies Kids",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "Madrasetna3.eg",
+   "nom": "Madrasetna 3",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "Madrasetna2.eg",
+   "nom": "Madrasetna 2",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MADRASTNA 2"
+   ]
+  },
+  {
+   "id": "PNCFood.eg",
+   "nom": "PNC Food",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "PNCFilm.eg",
+   "nom": "PNC Film",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "PNCDrama2.eg",
+   "nom": "PNC Drama 2",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "PNCDrama.eg",
+   "nom": "PNC Drama",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZilzalClassic.eg",
+   "nom": "Zilzal Classic",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "RotanaCinemaEgypt.eg",
+   "nom": "Rotana Cinema Egypt",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "Rotana Cinema EGY"
+   ]
+  },
+  {
+   "id": "MisrAlBalad.eg",
+   "nom": "Misr AlBalad",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MISR ELBALAD",
+    "MISR ELBALD"
+   ]
+  },
+  {
+   "id": "SadaElbalad2.eg",
+   "nom": "Sada Elbalad 2",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "SADA AL BALAD 2"
+   ]
+  },
+  {
+   "id": "ExtraLive.eg",
+   "nom": "Extra Live",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "NileEducationChannel.eg",
+   "nom": "Nile Education Channel",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "NILE EDUCATION"
+   ]
+  },
+  {
+   "id": "ElMoled.eg",
+   "nom": "El Moled",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "EL MOLD",
+    "EL MOLEED",
+    "Al Moled"
+   ]
+  },
+  {
+   "id": "Madrasetna1.eg",
+   "nom": "Madrasetna 1",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MADRASTNA 1"
+   ]
+  },
+  {
+   "id": "AlGhadAlAraby.eg",
+   "nom": "Al Ghad Al Araby",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMalakoot.eg",
+   "nom": "Al Malakoot",
+   "categorie": "Égypte › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Malakoot Sat",
+    "Al Malakoot Sat",
+    "AL MALAKOOT SAT-THE KINGDOM SAT",
+    "AL MALAKOOT (CHRISTIAN)",
+    "Al Malakoot Sat TV",
+    "THE KINGDOM (AL MALAKOOT SAT)"
+   ]
+  },
+  {
+   "id": "MelodyAflam.eg",
+   "nom": "Melody Aflam",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "TOMELODYAFLAM"
+   ]
+  },
+  {
+   "id": "NileLive.eg",
+   "nom": "Nile Live",
+   "categorie": "Égypte › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TEN.eg",
+   "nom": "TEN",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "WatanTVEgypt.eg",
+   "nom": "Watan TV Egypt",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlEskandaria.eg",
+   "nom": "Al Eskandaria",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL ASKANDARIA 5",
+    "ALASKANDRIA",
+    "ALASKANDRIA TV"
+   ]
+  },
+  {
+   "id": "AlDelta.eg",
+   "nom": "Al Delta",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL DELTA MASR 6",
+    "AL DELTA TV"
+   ]
+  },
+  {
+   "id": "AlKahera3.eg",
+   "nom": "Al Kahera 3",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL KAHERA 3 TV"
+   ]
+  },
+  {
+   "id": "AlKanal.eg",
+   "nom": "Al Kanal",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL KANAL MASR 4",
+    "ALKANAL TV"
+   ]
+  },
+  {
+   "id": "AlMdeehTV.eg",
+   "nom": "Al Mdeeh TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MDEEH",
+    "MDEEH TV",
+    "AL MADEEH TV"
+   ]
+  },
+  {
+   "id": "AlOulaMasr.eg",
+   "nom": "Al Oula Masr",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL OULA MASRIA",
+    "Oula Masr TV",
+    "AL OULA MASRIA QAF HD",
+    "AL OULA EGYPTE HD"
+   ]
+  },
+  {
+   "id": "AlShams2.eg",
+   "nom": "Al Shams 2",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlThania.eg",
+   "nom": "Al Thania",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ALTHANYA 2",
+    "AL THANYA EGYPTE"
+   ]
+  },
+  {
+   "id": "MClassic.eg",
+   "nom": "M Classic",
+   "categorie": "Égypte › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Madrasetna.eg",
+   "nom": "Madrasetna",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tebe.eg",
+   "nom": "Tebe",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "TEBE 8"
+   ]
+  },
+  {
+   "id": "AlMasriyaAirTV.eg",
+   "nom": "Al Masriya Air TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL MASRYIA AIR TV"
+   ]
+  },
+  {
+   "id": "CopticTVCTV.eg",
+   "nom": "Coptic TV CTV",
+   "categorie": "Égypte › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "DahabTV.eg",
+   "nom": "Dahab TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "NileenSport.eg",
+   "nom": "Nileen Sport",
+   "categorie": "Égypte › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PNCToday.eg",
+   "nom": "PNC Today",
+   "categorie": "Égypte › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Teba.eg",
+   "nom": "Teba",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlHayatMusalsalat.eg",
+   "nom": "Al Hayat Musalsalat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL HAYAT MUSLSALAT"
+   ]
+  },
+  {
+   "id": "AlNaharNour.eg",
+   "nom": "Al Nahar Nour",
+   "categorie": "Égypte › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlHayat2.eg",
+   "nom": "Al Hayat 2",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "Alwan.eg",
+   "nom": "Alwan",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "CSATTV.eg",
+   "nom": "C-SAT TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "CH3AlKahera.eg",
+   "nom": "CH3 Al Kahera",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "CH3 AL KAHERA TV",
+    "AL KAHERA",
+    "AlKahera TV"
+   ]
+  },
+  {
+   "id": "CH4AlKanal.eg",
+   "nom": "CH4 Al Kanal",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "CH5Alexandria.eg",
+   "nom": "CH5 Alexandria",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "CH5 AL ASKANDRIA"
+   ]
+  },
+  {
+   "id": "CH6AlDelta.eg",
+   "nom": "CH6 Al Delta",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "CH6 AL DELTA TV"
+   ]
+  },
+  {
+   "id": "CH7AlSaeed.eg",
+   "nom": "CH7 Al Saeed",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "CH7 AL SAEED TV",
+    "ALSA3EED"
+   ]
+  },
+  {
+   "id": "CH8Teba.eg",
+   "nom": "CH8 Teba",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "CH8 TEBA TV"
+   ]
+  },
+  {
+   "id": "DahabMusalsalat.eg",
+   "nom": "Dahab Musalsalat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DAHAB MOSALSALAT"
+   ]
+  },
+  {
+   "id": "DollyMusalsalat.eg",
+   "nom": "Dolly Musalsalat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DOLLY MOSALSALAT"
+   ]
+  },
+  {
+   "id": "DramaAlBadawya.eg",
+   "nom": "Drama Al Badawya",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "DRAMA AL BADAYA",
+    "DRAMA AL BADAWYA KW"
+   ]
+  },
+  {
+   "id": "ElOmdaAflam.eg",
+   "nom": "El Omda Aflam",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElOmdaAlYom.eg",
+   "nom": "El Omda Al Yom",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElOmdaCinema.eg",
+   "nom": "El Omda Cinema",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElOmdaDrama.eg",
+   "nom": "El Omda Drama",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElOmdaMusalsalat.eg",
+   "nom": "El Omda Musalsalat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "EL OMDA MOSALSALAT"
+   ]
+  },
+  {
+   "id": "ElzaeemCinema.eg",
+   "nom": "Elzaeem Cinema",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElzaeemDrama.eg",
+   "nom": "Elzaeem Drama",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MisrAlZeraeya.eg",
+   "nom": "Misr Al Zeraeya",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MISR AL ZERA3EYA"
+   ]
+  },
+  {
+   "id": "SukariyaDrama.eg",
+   "nom": "Sukariya Drama",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SukariyaHekayat.eg",
+   "nom": "Sukariya Hekayat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopDrama.eg",
+   "nom": "Top Drama",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "YallaMosar3a.eg",
+   "nom": "Yalla Mosar3a",
+   "categorie": "Égypte › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBCExtra.eg",
+   "nom": "CBC Extra",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "CBC XTRA"
+   ]
+  },
+  {
+   "id": "OscarTV.eg",
+   "nom": "Oscar TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarCinema1.eg",
+   "nom": "Star Cinema 1",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemaPRO.eg",
+   "nom": "Cinema PRO",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MIXTV.eg",
+   "nom": "MIX TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "MIX",
+    "OSN MIX HD"
+   ]
+  },
+  {
+   "id": "AlAsimaTV.eg",
+   "nom": "Al Asima TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALSAY3DATV.eg",
+   "nom": "ALSAY3DA TV",
+   "categorie": "Égypte › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlAhlySport.eg",
+   "nom": "Al Ahly Sport",
+   "categorie": "Égypte › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EgyptEducationChannel.eg",
+   "nom": "Egypt Education Channel",
+   "categorie": "Égypte › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CairoPlusCINEMA.eg",
+   "nom": "Cairo Plus CINEMA",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DahabDramaTV.eg",
+   "nom": "Dahab Drama TV",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "BeirutCinema.eg",
+   "nom": "Beirut Cinema",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxBeElarabyTV.eg",
+   "nom": "Fox Be Elaraby TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxHikayat.eg",
+   "nom": "Fox Hikayat",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlShashaCinema.eg",
+   "nom": "Al Shasha Cinema",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSukariyaCinema.eg",
+   "nom": "Al Sukariya Cinema",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "OntimeSportsPlus.eg",
+   "nom": "Ontime Sports Plus",
+   "categorie": "Égypte › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Panoramacinema.eg",
+   "nom": "Panorama cinema",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarCinema2.eg",
+   "nom": "Star Cinema 2",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MisrTV.eg",
+   "nom": "Misr TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlGhadMushreqTV.eg",
+   "nom": "Al Ghad Mushreq TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSukariyahAflam.eg",
+   "nom": "Al Sukariyah Aflam",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "PanoramaSeries.eg",
+   "nom": "Panorama Series",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlHorreyaTV.eg",
+   "nom": "Al Horreya TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL HORREYA TV (CHRISTIAN)",
+    "Al Horreya"
+   ]
+  },
+  {
+   "id": "AlHayah1.eg",
+   "nom": "Al Hayah 1",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlHayahSeries.eg",
+   "nom": "Al Hayah Series",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "4GCima.eg",
+   "nom": "4G Cima",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSaayda.eg",
+   "nom": "Al Saayda",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "ALSA3YDA"
+   ]
+  },
+  {
+   "id": "AppleDrama.eg",
+   "nom": "Apple Drama",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CairoPlusAlYoum.eg",
+   "nom": "Cairo Plus Al Youm",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "JokarHekayat.eg",
+   "nom": "Jokar Hekayat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL JOKAR HEKAYAT HD"
+   ]
+  },
+  {
+   "id": "JokarMosalsalat.eg",
+   "nom": "Jokar Mosalsalat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL JOKAR MOSALSALAT HD"
+   ]
+  },
+  {
+   "id": "AlKhalijTV.eg",
+   "nom": "Al Khalij TV",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general",
+   "alias": [
+    "AL KHALIJ"
+   ]
+  },
+  {
+   "id": "MadhAlNabi.eg",
+   "nom": "Madh Al Nabi",
+   "categorie": "Égypte › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MisrAlMostaqbal.eg",
+   "nom": "Misr Al Mostaqbal",
+   "categorie": "Égypte › Privées",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaaDrama.eg",
+   "nom": "Saa Drama",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL SA3AA DRAMA"
+   ]
+  },
+  {
+   "id": "ShashaAlwan.eg",
+   "nom": "Shasha Alwan",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL SHASHA ALWAN"
+   ]
+  },
+  {
+   "id": "ShashaDrama.eg",
+   "nom": "Shasha Drama",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL SHASHA DRAMA"
+   ]
+  },
+  {
+   "id": "ShashaFilm.eg",
+   "nom": "Shasha Film",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL SHASHA FILM"
+   ]
+  },
+  {
+   "id": "ShashaHekayat.eg",
+   "nom": "Shasha Hekayat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL SHASHA HEKAYAT"
+   ]
+  },
+  {
+   "id": "ShashaMosalsalat.eg",
+   "nom": "Shasha Mosalsalat",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "AL SHASHA MOSALSALAT"
+   ]
+  },
+  {
+   "id": "SukkariyaClassic.eg",
+   "nom": "Sukkariya Classic",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SUKARIYA CLASSIC"
+   ]
+  },
+  {
+   "id": "TopZaman.eg",
+   "nom": "Top Zaman",
+   "categorie": "Égypte › Cinéma et séries",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "AlNaharDrama12h.ar",
+   "parent": "AlNaharDrama.eg",
+   "nom": "Al Nahar Drama (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlNaharDrama8h.ar",
+   "parent": "AlNaharDrama.eg",
+   "nom": "Al Nahar Drama (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlNaharDrama4h.ar",
+   "parent": "AlNaharDrama.eg",
+   "nom": "Al Nahar Drama (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlNaharDrama2h.ar",
+   "parent": "AlNaharDrama.eg",
+   "nom": "Al Nahar Drama (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlQaheraWalNas12h.ar",
+   "parent": "AlQaheraWalNas.eg",
+   "nom": "Al Qahera Wal Nas (−12 h)",
+   "alias": [
+    "Al Kahera Wal Nas |-12H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlQaheraWalNas8h.ar",
+   "parent": "AlQaheraWalNas.eg",
+   "nom": "Al Qahera Wal Nas (−8 h)",
+   "alias": [
+    "Al Kahera Wal Nas |-8H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlQaheraWalNas4h.ar",
+   "parent": "AlQaheraWalNas.eg",
+   "nom": "Al Qahera Wal Nas (−4 h)",
+   "alias": [
+    "Al Kahera Wal Nas |-4H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlQaheraWalNas2h.ar",
+   "parent": "AlQaheraWalNas.eg",
+   "nom": "Al Qahera Wal Nas (−2 h)",
+   "alias": [
+    "Al Kahera Wal Nas |-2H"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlKaheraWalNas212h.ar",
+   "parent": "AlKaheraWalNas2.eg",
+   "nom": "Al Kahera Wal Nas 2 (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlKaheraWalNas28h.ar",
+   "parent": "AlKaheraWalNas2.eg",
+   "nom": "Al Kahera Wal Nas 2 (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlKaheraWalNas24h.ar",
+   "parent": "AlKaheraWalNas2.eg",
+   "nom": "Al Kahera Wal Nas 2 (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlKaheraWalNas22h.ar",
+   "parent": "AlKaheraWalNas2.eg",
+   "nom": "Al Kahera Wal Nas 2 (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlThanya8h.ar",
+   "parent": "AlThanya.eg",
+   "nom": "Al Thanya (−8 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlThanya4h.ar",
+   "parent": "AlThanya.eg",
+   "nom": "Al Thanya (−4 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlThanya2h.ar",
+   "parent": "AlThanya.eg",
+   "nom": "Al Thanya (−2 h)",
+   "alias": [],
+   "bouquet": "general"
+  },
+  {
+   "id": "AlThanya12h.ar",
+   "parent": "AlThanya.eg",
+   "nom": "Al Thanya (−12 h)",
+   "alias": [],
+   "bouquet": "general"
+  }
+ ]
+}

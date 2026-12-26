@@ -1,0 +1,452 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "IE",
+ "nom": "Irlande",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Irlande, Wikipédia)"
+ ],
+ "explication": "Chaînes irlandaises. Une ligne est cherchée ici quand sa liste porte « IE », « IRL » ou « IRELAND ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "clubber",
+   "nom": "Clubber"
+  },
+  {
+   "id": "gaa-plus",
+   "nom": "GAA+"
+  },
+  {
+   "id": "premier-sports",
+   "nom": "Premier Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "RTEOne.ie",
+   "nom": "RTÉ One",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTE One",
+    "RTE 1"
+   ]
+  },
+  {
+   "id": "RTE2.ie",
+   "nom": "RTÉ2",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTE Two",
+    "RTE 2"
+   ]
+  },
+  {
+   "id": "TG4.ie",
+   "nom": "TG4",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VirginMediaOne.ie",
+   "nom": "Virgin Media One",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general",
+   "anciens_noms": [
+    "TV3"
+   ],
+   "alias": [
+    "VIRGIN ONE",
+    "VIRGIN MEDIA 1"
+   ]
+  },
+  {
+   "id": "VirginMediaTwo.ie",
+   "nom": "Virgin Media Two",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general",
+   "anciens_noms": [
+    "3e"
+   ],
+   "alias": [
+    "VIRGIN MEDIA 2"
+   ]
+  },
+  {
+   "id": "VirginMediaThree.ie",
+   "nom": "Virgin Media Three",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general",
+   "anciens_noms": [
+    "be3"
+   ],
+   "alias": [
+    "VIRGIN MEDIA 3"
+   ]
+  },
+  {
+   "id": "VirginMediaFour.ie",
+   "nom": "Virgin Media Four",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OireachtasTV.ie",
+   "nom": "Oireachtas TV",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OIREACHTAS",
+    "IRELAND PARLIAMENT COMMITTEE ROOM 1",
+    "IRELAND PARLIAMENT COMMITTEE ROOM 2",
+    "IRELAND PARLIAMENT COMMITTEE ROOM 3",
+    "IRELAND PARLIAMENT COMMITTEE ROOM 4",
+    "IRELAND PARLIAMENT DAIL EIREANN",
+    "IRELAND PARLIAMENT SEANAD EIREANN"
+   ]
+  },
+  {
+   "id": "RTENews.ie",
+   "nom": "RTÉ News",
+   "categorie": "Irlande › Information",
+   "bouquet": "general",
+   "alias": [
+    "RTE News",
+    "RTE News Now"
+   ]
+  },
+  {
+   "id": "RTEjr.ie",
+   "nom": "RTÉjr",
+   "categorie": "Irlande › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "RTE Junior",
+    "RTE Jr"
+   ]
+  },
+  {
+   "id": "Clubber7.ie",
+   "nom": "Clubber 7",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber8.ie",
+   "nom": "Clubber 8",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber9.ie",
+   "nom": "Clubber 9",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber10.ie",
+   "nom": "Clubber 10",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber11.ie",
+   "nom": "Clubber 11",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber12.ie",
+   "nom": "Clubber 12",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber13.ie",
+   "nom": "Clubber 13",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber14.ie",
+   "nom": "Clubber 14",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber15.ie",
+   "nom": "Clubber 15",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber16.ie",
+   "nom": "Clubber 16",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber17.ie",
+   "nom": "Clubber 17",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber18.ie",
+   "nom": "Clubber 18",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber19.ie",
+   "nom": "Clubber 19",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "Clubber20.ie",
+   "nom": "Clubber 20",
+   "categorie": "Irlande › Sport",
+   "bouquet": "clubber"
+  },
+  {
+   "id": "PremierSports1.ie",
+   "nom": "Premier Sports 1 (Irlande)",
+   "categorie": "Irlande › Sport",
+   "bouquet": "premier-sports",
+   "alias": [
+    "Premier Sports 1",
+    "PREMIER SPORTS 1 IRELAND"
+   ]
+  },
+  {
+   "id": "PremierSports2.ie",
+   "nom": "Premier Sports 2 (Irlande)",
+   "categorie": "Irlande › Sport",
+   "bouquet": "premier-sports",
+   "alias": [
+    "Premier Sports 2",
+    "PREMIER SPORTS 2 IRELAND"
+   ]
+  },
+  {
+   "id": "GAAPlus11.ie",
+   "nom": "GAA+ 11",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 11",
+    "GAA Go 11"
+   ]
+  },
+  {
+   "id": "GAAPlus1.ie",
+   "nom": "GAA+ 1",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 01"
+   ]
+  },
+  {
+   "id": "GAAPlus2.ie",
+   "nom": "GAA+ 2",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 02"
+   ]
+  },
+  {
+   "id": "GAAPlus3.ie",
+   "nom": "GAA+ 3",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 03"
+   ]
+  },
+  {
+   "id": "GAAPlus4.ie",
+   "nom": "GAA+ 4",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 04"
+   ]
+  },
+  {
+   "id": "GAAPlus5.ie",
+   "nom": "GAA+ 5",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 05"
+   ]
+  },
+  {
+   "id": "GAAPlus6.ie",
+   "nom": "GAA+ 6",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 06"
+   ]
+  },
+  {
+   "id": "GAAPlus7.ie",
+   "nom": "GAA+ 7",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 07"
+   ]
+  },
+  {
+   "id": "GAAPlus8.ie",
+   "nom": "GAA+ 8",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 08"
+   ]
+  },
+  {
+   "id": "GAAPlus9.ie",
+   "nom": "GAA+ 9",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 09"
+   ]
+  },
+  {
+   "id": "GAAPlus10.ie",
+   "nom": "GAA+ 10",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 10"
+   ]
+  },
+  {
+   "id": "GAAPlus12.ie",
+   "nom": "GAA+ 12",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 12"
+   ]
+  },
+  {
+   "id": "GAAPlus13.ie",
+   "nom": "GAA+ 13",
+   "categorie": "Irlande › Sport",
+   "bouquet": "gaa-plus",
+   "alias": [
+    "GAAGO Fixtures 13"
+   ]
+  },
+  {
+   "id": "VirginMediaExtra1.ie",
+   "nom": "Virgin Media Extra 1",
+   "categorie": "Irlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNews.ie",
+   "nom": "BBC News",
+   "categorie": "Irlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyNewsIreland.ie",
+   "nom": "Sky News Ireland",
+   "categorie": "Irlande › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "UTV.ie",
+   "nom": "UTV",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AyozatTV.ie",
+   "nom": "Ayozat TV",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpotlightTV.ie",
+   "nom": "Spotlight TV",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EIRSport1.ie",
+   "nom": "EIR Sport 1",
+   "categorie": "Irlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCOneNorthern.ie",
+   "nom": "BBC One Northern",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITVNorthernIreland.ie",
+   "nom": "ITV Northern Ireland",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LOI1.ie",
+   "nom": "LOI 1",
+   "categorie": "Irlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "LOI2.ie",
+   "nom": "LOI 2",
+   "categorie": "Irlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FrontRunner.ie",
+   "nom": "Front Runner",
+   "categorie": "Irlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTE2Plus1.ie",
+   "nom": "RTÉ2 +1",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTE TWO +1"
+   ]
+  },
+  {
+   "id": "VirginMediaOnePlus1.ie",
+   "nom": "Virgin Media One +1",
+   "categorie": "Irlande › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": [
+  {
+   "id": "RTEOne.ie@Plus1",
+   "parent": "RTEOne.ie",
+   "nom": "RTÉ One +1",
+   "bouquet": "general"
+  }
+ ]
+}

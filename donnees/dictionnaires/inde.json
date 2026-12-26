@@ -1,0 +1,9568 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "IN",
+ "nom": "Inde",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Inde, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Inde : hindi (Star, Sony, Zee, Colors), info, Doordarshan, religion, sport et principales chaînes en langues régionales. Les mentions de langue des listes (« HINDI: », « TAMIL: ») sont retirées. Une ligne est cherchée ici quand le pays de sa liste est l'Inde (« IN| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "jiostar",
+   "nom": "JioStar"
+  },
+  {
+   "id": "sony",
+   "nom": "Sony"
+  },
+  {
+   "id": "zee",
+   "nom": "Zee"
+  },
+  {
+   "id": "sun",
+   "nom": "Sun"
+  },
+  {
+   "id": "tata-play",
+   "nom": "Tata Play"
+  },
+  {
+   "id": "airtel",
+   "nom": "Airtel"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "StarPlus.in",
+   "nom": "Star Plus",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar",
+   "alias": [
+    "StarPlus",
+    "Star Plus India"
+   ]
+  },
+  {
+   "id": "StarBharat.in",
+   "nom": "Star Bharat",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar",
+   "alias": [
+    "Star Bharat India"
+   ]
+  },
+  {
+   "id": "StarGold.in",
+   "nom": "Star Gold",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar",
+   "alias": [
+    "Star Gold India"
+   ]
+  },
+  {
+   "id": "StarGold2.in",
+   "nom": "Star Gold 2",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarGoldSelect.in",
+   "nom": "Star Gold Select",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar",
+   "alias": [
+    "Star Gold Select India",
+    "Star Gold Select Usa"
+   ]
+  },
+  {
+   "id": "StarUtsav.in",
+   "nom": "Star Utsav",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarMoviesSelect.in",
+   "nom": "Star Movies Select",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "Colors.in",
+   "nom": "Colors",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar",
+   "alias": [
+    "Colors TV",
+    "color india",
+    "COLORS 5",
+    "COLORS 6",
+    "COLORS APAC"
+   ]
+  },
+  {
+   "id": "ColorsRishtey.in",
+   "nom": "Colors Rishtey",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar",
+   "alias": [
+    "Colors Rishtey EU",
+    "Colors Rishtey TV",
+    "IN UK COLORS RISHTEY TV",
+    "RISHTEY CAD",
+    "COLOURS RISHTEY RAW"
+   ]
+  },
+  {
+   "id": "ColorsCineplex.in",
+   "nom": "Colors Cineplex",
+   "categorie": "Inde › Hindi",
+   "bouquet": "jiostar",
+   "alias": [
+    "Colors Cineplex UK",
+    "COLORS CINEPLEX EU",
+    "Colors Cineplex India",
+    "Colors Cineplex Usa"
+   ]
+  },
+  {
+   "id": "SonyEntertainmentTelevision.in",
+   "nom": "Sony Entertainment Television",
+   "categorie": "Inde › Hindi",
+   "bouquet": "sony",
+   "alias": [
+    "Sony",
+    "SET",
+    "Sony TV",
+    "SONY TV EU",
+    "Sony Channel",
+    "Sony TV India",
+    "SONY ENTERTAINEMENT TELEVISION"
+   ]
+  },
+  {
+   "id": "SonySAB.in",
+   "nom": "Sony SAB",
+   "categorie": "Inde › Hindi",
+   "bouquet": "sony",
+   "alias": [
+    "SAB",
+    "Sony Sab TV",
+    "Sony SAB EU",
+    "SAB TV",
+    "Sony Sab India",
+    "Sab Ent"
+   ]
+  },
+  {
+   "id": "SonyMax.in",
+   "nom": "Sony Max",
+   "categorie": "Inde › Hindi",
+   "bouquet": "sony",
+   "alias": [
+    "Sony Max India",
+    "SET MAX",
+    "SONY SETMAX"
+   ]
+  },
+  {
+   "id": "SonyMax2.in",
+   "nom": "Sony Max 2",
+   "categorie": "Inde › Hindi",
+   "bouquet": "sony",
+   "alias": [
+    "Sony Max 2 EU",
+    "SONY MAX 2 (USA)",
+    "Asian Sony Max 2",
+    "SETMAX2"
+   ]
+  },
+  {
+   "id": "SonyPal.in",
+   "nom": "Sony Pal",
+   "categorie": "Inde › Hindi",
+   "bouquet": "sony",
+   "alias": [
+    "SONY PAL (USA)"
+   ]
+  },
+  {
+   "id": "SonyPix.in",
+   "nom": "Sony Pix",
+   "categorie": "Inde › Hindi",
+   "bouquet": "sony",
+   "alias": [
+    "Sony Pix India",
+    "SONY PIX HINDI FHD"
+   ]
+  },
+  {
+   "id": "SonyYay.in",
+   "nom": "Sony Yay",
+   "categorie": "Inde › Hindi",
+   "bouquet": "sony",
+   "alias": [
+    "Sony YAY!",
+    "SONY YAY (USA)",
+    "Asian Sony Yay",
+    "SONY YAY TELUGU",
+    "MLY YAY"
+   ]
+  },
+  {
+   "id": "SonyBBCEarth.in",
+   "nom": "Sony BBC Earth",
+   "categorie": "Inde › Hindi",
+   "bouquet": "sony",
+   "alias": [
+    "Sony BBC Earth Hindi",
+    "Sony BBC Earth India",
+    "SONY BBC EARTH HD TELUGU"
+   ]
+  },
+  {
+   "id": "ZeeTV.in",
+   "nom": "Zee TV",
+   "categorie": "Inde › Hindi",
+   "bouquet": "zee",
+   "alias": [
+    "Zee Tv India",
+    "ZEE",
+    "TT - ZEE HD",
+    "ZEE TV 10",
+    "ZEE TV 5",
+    "ZEE TV 6",
+    "ZEE TV 7",
+    "ZEE TV 8",
+    "ZEE TV 9"
+   ]
+  },
+  {
+   "id": "ZeeCinema.in",
+   "nom": "Zee Cinema",
+   "categorie": "Inde › Hindi",
+   "bouquet": "zee",
+   "alias": [
+    "Zee Cinema EU",
+    "Zee Cinema India",
+    "IN UK ZEE CINEMA",
+    "ZEE CINEMA L"
+   ]
+  },
+  {
+   "id": "ZeeAnmol.in",
+   "nom": "Zee Anmol",
+   "categorie": "Inde › Hindi",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeeAnmolCinema.in",
+   "nom": "Zee Anmol Cinema",
+   "categorie": "Inde › Hindi",
+   "bouquet": "zee"
+  },
+  {
+   "id": "Zing.in",
+   "nom": "Zing",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "ZING EU",
+    "ZING INDIA"
+   ]
+  },
+  {
+   "id": "andTV.in",
+   "nom": "&TV",
+   "categorie": "Inde › Hindi",
+   "bouquet": "zee",
+   "alias": [
+    "And TV",
+    "HINDI - PUNJABI TV HD",
+    "BAN UK TV UK",
+    "& TV INDIA HD",
+    "PB PUNJABI TV HD",
+    "TAM - MK TV",
+    "TAMIL MK TV",
+    "HI & TV"
+   ]
+  },
+  {
+   "id": "andpictures.in",
+   "nom": "&pictures",
+   "categorie": "Inde › Hindi",
+   "bouquet": "zee",
+   "alias": [
+    "And Pictures",
+    "& Pictures India",
+    "&PICTURE",
+    "& Pictures Usa"
+   ]
+  },
+  {
+   "id": "B4UMovies.in",
+   "nom": "B4U Movies",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "B4U Movies EU",
+    "B4U MOVIES INDIA",
+    "B4U MOVIE"
+   ]
+  },
+  {
+   "id": "B4UMusic.in",
+   "nom": "B4U Music",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "B4U Music EU",
+    "ASIA-B4U MUSIC"
+   ]
+  },
+  {
+   "id": "9XM.in",
+   "nom": "9XM",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general"
+  },
+  {
+   "id": "9XJalwa.in",
+   "nom": "9X Jalwa",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "9XM JALWA",
+    "9 JALWA"
+   ]
+  },
+  {
+   "id": "MTVIndia.in",
+   "nom": "MTV India",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "MTV Plus"
+   ]
+  },
+  {
+   "id": "MTVBeats.in",
+   "nom": "MTV Beats",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "Mtv Beats India"
+   ]
+  },
+  {
+   "id": "Dangal.in",
+   "nom": "Dangal",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "Dangal TV",
+    "KANNADA DANGAL KANNADA"
+   ]
+  },
+  {
+   "id": "Epic.in",
+   "nom": "Epic",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "Epic TV"
+   ]
+  },
+  {
+   "id": "FoodFood.in",
+   "nom": "Food Food",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general",
+   "alias": [
+    "FOOD FOOD TV",
+    "USA FOOD FOOD FHD"
+   ]
+  },
+  {
+   "id": "MusicIndia.in",
+   "nom": "Music India",
+   "categorie": "Inde › Hindi",
+   "bouquet": "general"
+  },
+  {
+   "id": "AajTak.in",
+   "nom": "Aaj Tak",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "TOAAJTAK",
+    "Aaj Tak India",
+    "AAJTAK INTERNATIONAL RAW"
+   ]
+  },
+  {
+   "id": "ABPNews.in",
+   "nom": "ABP News",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "ABP NEWS INDIA"
+   ]
+  },
+  {
+   "id": "IndiaTV.in",
+   "nom": "India TV",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NDTVIndia.in",
+   "nom": "NDTV India",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NDTV24x7.in",
+   "nom": "NDTV 24x7",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "NDTV UK",
+    "VIP NDTV",
+    "NDTV NEWS 24"
+   ]
+  },
+  {
+   "id": "ZeeNews.in",
+   "nom": "Zee News",
+   "categorie": "Inde › Info",
+   "bouquet": "zee"
+  },
+  {
+   "id": "RepublicTV.in",
+   "nom": "Republic TV",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "Republic",
+    "REPUBLIC NEWS"
+   ]
+  },
+  {
+   "id": "TimesNow.in",
+   "nom": "Times Now",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "TIMES NOW NEWS",
+    "Times Now India"
+   ]
+  },
+  {
+   "id": "DDNews.in",
+   "nom": "DD News",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndiaNews.in",
+   "nom": "India News",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndiaNewsUP.in",
+   "nom": "India News UP",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndiaNewsRajasthan.in",
+   "nom": "India News Rajasthan",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "News18India.in",
+   "nom": "News18 India",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HistoryTV18.in",
+   "nom": "History TV18",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "History TV18 Hindi",
+    "HISTORY TV18 TELUGU HD"
+   ]
+  },
+  {
+   "id": "BloombergIndia.in",
+   "nom": "Bloomberg India",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "BLOOMBERG INDIA ENG"
+   ]
+  },
+  {
+   "id": "DDNational.in",
+   "nom": "DD National",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD"
+   ]
+  },
+  {
+   "id": "DDIndia.in",
+   "nom": "DD India",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDBharati.in",
+   "nom": "DD Bharati",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD BHARTI"
+   ]
+  },
+  {
+   "id": "DDUrdu.in",
+   "nom": "DD Urdu",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDPunjabi.in",
+   "nom": "DD Punjabi",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDBihar.in",
+   "nom": "DD Bihar",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDRajasthan.in",
+   "nom": "DD Rajasthan",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDSports.in",
+   "nom": "DD Sports",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "D Sports",
+    "DSPORT"
+   ]
+  },
+  {
+   "id": "Aastha.in",
+   "nom": "Aastha",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Aastha TV"
+   ]
+  },
+  {
+   "id": "AasthaBhajan.in",
+   "nom": "Aastha Bhajan",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sanskar.in",
+   "nom": "Sanskar",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Sanskar TV",
+    "SANSKAR EU"
+   ]
+  },
+  {
+   "id": "SatsangTV.in",
+   "nom": "Satsang TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Satsang"
+   ]
+  },
+  {
+   "id": "ParasTV.in",
+   "nom": "Paras TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Arihant.in",
+   "nom": "Arihant",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Arihant TV"
+   ]
+  },
+  {
+   "id": "VedicTV.in",
+   "nom": "Vedic TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Vedic",
+    "AT&T VEDIC TV RAW"
+   ]
+  },
+  {
+   "id": "IshwarTV.in",
+   "nom": "Ishwar TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeaceofMind.in",
+   "nom": "Peace of Mind",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarSports1.in",
+   "nom": "Star Sports 1",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarSports1Hindi.in",
+   "nom": "Star Sports 1 Hindi",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar",
+   "alias": [
+    "STAR SPORTS HINDI 1",
+    "Star Sports 1 India",
+    "P SL STAR SPORTS 1 HINDI",
+    "P SL STAR SPORTS HINDI 1"
+   ]
+  },
+  {
+   "id": "StarSports2.in",
+   "nom": "Star Sports 2",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar",
+   "alias": [
+    "Star Sports 2 India"
+   ]
+  },
+  {
+   "id": "StarSportsSelect1.in",
+   "nom": "Star Sports Select 1",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar",
+   "alias": [
+    "Star Sport Select 1 India"
+   ]
+  },
+  {
+   "id": "StarSportsSelect2.in",
+   "nom": "Star Sports Select 2",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar",
+   "alias": [
+    "STAR SPORTS SELECT 2 ENG HD",
+    "Star Sport Select 2 India"
+   ]
+  },
+  {
+   "id": "SonySportsTen1.in",
+   "nom": "Sony Sports Ten 1",
+   "categorie": "Inde › Sport",
+   "bouquet": "sony",
+   "alias": [
+    "Sony Ten 1",
+    "TEN 1",
+    "TEN SPORTS",
+    "Sony Ten 1 India"
+   ]
+  },
+  {
+   "id": "SonySportsTen2.in",
+   "nom": "Sony Sports Ten 2",
+   "categorie": "Inde › Sport",
+   "bouquet": "sony",
+   "alias": [
+    "Sony Ten 2",
+    "TEN 2",
+    "Sony Ten 2 India"
+   ]
+  },
+  {
+   "id": "SonySportsTen3.in",
+   "nom": "Sony Sports Ten 3",
+   "categorie": "Inde › Sport",
+   "bouquet": "sony",
+   "alias": [
+    "Sony Ten 3",
+    "TEN 3",
+    "Sony Ten 3 India"
+   ]
+  },
+  {
+   "id": "SonySportsTen5.in",
+   "nom": "Sony Sports Ten 5",
+   "categorie": "Inde › Sport",
+   "bouquet": "sony",
+   "alias": [
+    "Sony Ten 5",
+    "SONY SIX",
+    "Sony Six India",
+    "SONY SPORT TEN 5"
+   ]
+  },
+  {
+   "id": "SunTV.in",
+   "nom": "Sun TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "SunLife.in",
+   "nom": "Sun Life",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun",
+   "alias": [
+    "Sun Life TV",
+    "Sun Life Tamil"
+   ]
+  },
+  {
+   "id": "SunMusic.in",
+   "nom": "Sun Music",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "KTV.in",
+   "nom": "KTV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun",
+   "alias": [
+    "K TV",
+    "IN UK - KTV"
+   ]
+  },
+  {
+   "id": "StarVijay.in",
+   "nom": "Star Vijay",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "Vijay TV",
+    "Star Vijay UK",
+    "Star Vijay TV"
+   ]
+  },
+  {
+   "id": "ZeeTamil.in",
+   "nom": "Zee Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "JayaTV.in",
+   "nom": "Jaya TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JayaMax.in",
+   "nom": "Jaya Max",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "JAYA MAX 2"
+   ]
+  },
+  {
+   "id": "RajTV.in",
+   "nom": "Raj TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "ASIAN RAJ TV"
+   ]
+  },
+  {
+   "id": "RajDigitalPlus.in",
+   "nom": "Raj Digital Plus",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "ASIAN RAJ DIGITAL PLUS",
+    "RAJ DIGITAL+"
+   ]
+  },
+  {
+   "id": "RajMusix.in",
+   "nom": "Raj Musix",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "RAJ MUSIC",
+    "ASIAN RAJ MUSIX"
+   ]
+  },
+  {
+   "id": "VasanthTV.in",
+   "nom": "Vasanth TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChuttiTV.in",
+   "nom": "Chutti TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "AngelTV.in",
+   "nom": "Angel TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "ANGEL RAW"
+   ]
+  },
+  {
+   "id": "MoonTV.in",
+   "nom": "Moon TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MadhaTV.in",
+   "nom": "Madha TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Asianet.in",
+   "nom": "Asianet",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "Asianet TV"
+   ]
+  },
+  {
+   "id": "AsianetNews.in",
+   "nom": "Asianet News",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "SuryaTV.in",
+   "nom": "Surya TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun",
+   "alias": [
+    "Surya"
+   ]
+  },
+  {
+   "id": "ZeeCinemalu.in",
+   "nom": "Zee Cinemalu",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeeTelugu.in",
+   "nom": "Zee Telugu",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "GeminiTV.in",
+   "nom": "Gemini TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun",
+   "alias": [
+    "Gemini"
+   ]
+  },
+  {
+   "id": "ZeeMarathi.in",
+   "nom": "Zee Marathi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE MARTHI"
+   ]
+  },
+  {
+   "id": "ZeeTalkies.in",
+   "nom": "Zee Talkies",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "StarPravah.in",
+   "nom": "Star Pravah",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "STAR PARVAH"
+   ]
+  },
+  {
+   "id": "TV9Gujarati.in",
+   "nom": "TV9 Gujarati",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "GUJARATI: TV9",
+    "TV9 GU"
+   ]
+  },
+  {
+   "id": "SandeshNews.in",
+   "nom": "Sandesh News",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTVNews.in",
+   "nom": "VTV News",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeBangla.in",
+   "nom": "Zee Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "StarJalsha.in",
+   "nom": "Star Jalsha",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "STAR JALSA"
+   ]
+  },
+  {
+   "id": "HBO.in",
+   "nom": "HBO",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.in",
+   "nom": "HBO 2",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.in",
+   "nom": "HBO 3",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.in",
+   "nom": "Cinemax",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.in",
+   "nom": "Cinemax 2",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.in",
+   "nom": "AXN",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.in",
+   "nom": "AXN Black",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.in",
+   "nom": "AXN White",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.in",
+   "nom": "AXN Spin",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.in",
+   "nom": "AMC",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.in",
+   "nom": "Epic Drama",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.in",
+   "nom": "FilmBox",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.in",
+   "nom": "FilmBox Premium",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.in",
+   "nom": "FilmBox Extra",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.in",
+   "nom": "FilmBox Family",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.in",
+   "nom": "FilmBox Action",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.in",
+   "nom": "FilmBox Stars",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.in",
+   "nom": "Viasat History",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.in",
+   "nom": "Viasat Explore",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.in",
+   "nom": "Viasat Nature",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.in",
+   "nom": "National Geographic",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel",
+    "National Geo",
+    "NATGEO FHD HINDI",
+    "TAM - NAT GEO TAMIL UHD",
+    "NAT GEO FHD TELUGU",
+    "NAT GEO FHD TAMIL",
+    "TAMIL NAT GEO TAMIL HD",
+    "TELUGU NAT GEO TELUGU HD",
+    "NAT GEO HD BANGLA",
+    "National Geograhic India",
+    "BAN NAT GEO CHANNEL",
+    "NAT GEO CHANNEL BAN"
+   ]
+  },
+  {
+   "id": "NatGeoWild.in",
+   "nom": "Nat Geo Wild",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "jiostar",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild",
+    "NATGEO WILD HINDI FHD",
+    "TAM - NAT GEO WILD TAMIL UHD",
+    "HINDI - NAT GEO WILD FHD TELUGU",
+    "NAT GEO WILD FHD TELUGU",
+    "NAT GEO WILD FHD TAMIL"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.in",
+   "nom": "Discovery Channel",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery",
+    "Discovery India",
+    "DISCOVERY FHD TELUGU",
+    "DISCOVERY FHD TAMIL",
+    "DISCOVERY FHD MALAYALAM"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.in",
+   "nom": "Discovery Science",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.in",
+   "nom": "Investigation Discovery",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID",
+    "ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.in",
+   "nom": "Animal Planet",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ANIMAL PLANET WORLD",
+    "ANIMAL PLANET TELUGU",
+    "ANIMAL PLANET WORLD HINDI FHD",
+    "ANIMAL PLANET HINDI FHD",
+    "HINDI - ANIMAL PLANET FHD MALAYALAM",
+    "ANIMAL PLANET FHD MALAYALAM",
+    "ANIMAL PLANET ENG"
+   ]
+  },
+  {
+   "id": "TLC.in",
+   "nom": "TLC",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "TLC WORLD"
+   ]
+  },
+  {
+   "id": "History.in",
+   "nom": "History",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.in",
+   "nom": "History 2",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.in",
+   "nom": "BBC Earth",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.in",
+   "nom": "Travel Channel",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.in",
+   "nom": "Food Network",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.in",
+   "nom": "24Kitchen",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.in",
+   "nom": "Da Vinci",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.in",
+   "nom": "Fishing & Hunting",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.in",
+   "nom": "Auto Motor Sport",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.in",
+   "nom": "Golf Channel",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.in",
+   "nom": "Eurosport 1",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.in",
+   "nom": "Eurosport 2",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.in",
+   "nom": "Cartoon Network",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "HINDI - CARTOON NETWORK HD TELUGU",
+    "CARTOON NETWORK HD TELUGU"
+   ]
+  },
+  {
+   "id": "Cartoonito.in",
+   "nom": "Cartoonito",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.in",
+   "nom": "Boomerang",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.in",
+   "nom": "Nickelodeon",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "MY Nicklodean"
+   ]
+  },
+  {
+   "id": "NickJr.in",
+   "nom": "Nick Jr.",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "jiostar",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "NICK JUNIOR FHD MALAYALAM"
+   ]
+  },
+  {
+   "id": "Nicktoons.in",
+   "nom": "Nicktoons",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.in",
+   "nom": "Disney Channel",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "jiostar",
+   "alias": [
+    "DISNEY",
+    "DISNEY ˢ"
+   ]
+  },
+  {
+   "id": "DisneyJunior.in",
+   "nom": "Disney Junior",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "jiostar",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.in",
+   "nom": "Minimax",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.in",
+   "nom": "JimJam",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.in",
+   "nom": "Baby TV",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV",
+    "HINDI - BABY TV HDI"
+   ]
+  },
+  {
+   "id": "MTV.in",
+   "nom": "MTV",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.in",
+   "nom": "Comedy Central",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "COMEDY CENTRAL HD ENG"
+   ]
+  },
+  {
+   "id": "CBSReality.in",
+   "nom": "CBS Reality",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.in",
+   "nom": "E! Entertainment",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "StarSports3.in",
+   "nom": "Star Sports 3",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "Mastiii.in",
+   "nom": "Mastiii",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Mastii"
+   ]
+  },
+  {
+   "id": "MahaMovies.in",
+   "nom": "Maha Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "MAHA MOVIE"
+   ]
+  },
+  {
+   "id": "MoviesNow.in",
+   "nom": "Movies Now",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Movies Now India"
+   ]
+  },
+  {
+   "id": "MNX.in",
+   "nom": "MNX",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Mnx"
+   ]
+  },
+  {
+   "id": "MNPlus.in",
+   "nom": "MN+",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "MN Plus",
+    "MN+ MOVIES"
+   ]
+  },
+  {
+   "id": "SonyWah.in",
+   "nom": "Sony Wah",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "sony"
+  },
+  {
+   "id": "ZeeAction.in",
+   "nom": "Zee Action",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee"
+  },
+  {
+   "id": "StarUtsavMovies.in",
+   "nom": "Star Utsav Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarMovies.in",
+   "nom": "Star Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "Star Movies India"
+   ]
+  },
+  {
+   "id": "JMovies.in",
+   "nom": "J Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "JAYA MOVIES"
+   ]
+  },
+  {
+   "id": "Enterr10Movies.in",
+   "nom": "Enterr10 Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Enter 10 Movies"
+   ]
+  },
+  {
+   "id": "Dabangg.in",
+   "nom": "Dabangg",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "E24.in",
+   "nom": "E24",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "E 24 INDIA"
+   ]
+  },
+  {
+   "id": "ZeeBusiness.in",
+   "nom": "Zee Business",
+   "categorie": "Inde › Information",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeeNewsMPChhattisgarh.in",
+   "nom": "Zee News MP Chhattisgarh",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "Zee News MP & CH",
+    "Zee News MP CG",
+    "ZEE MADHYA PRADESH CHHATTISGARH",
+    "ZEE NEWS MP/CHATTISGARH",
+    "TS ZEE NEWS MP/CHATTISGARH"
+   ]
+  },
+  {
+   "id": "IndiaNewsHaryana.in",
+   "nom": "India News Haryana",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndiaNewsMP.in",
+   "nom": "India News MP",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "India News Madhya Pradesh",
+    "INDIA NEWS MP CH"
+   ]
+  },
+  {
+   "id": "IndiaNewsGujarat.in",
+   "nom": "India News Gujarat",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "India News Gujarati"
+   ]
+  },
+  {
+   "id": "LivingIndiaNews.in",
+   "nom": "Living India News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "LIVING INDIA PUNJABI NEWS"
+   ]
+  },
+  {
+   "id": "MirrorNow.in",
+   "nom": "Mirror Now",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsNation.in",
+   "nom": "News Nation",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SudarshanNews.in",
+   "nom": "Sudarshan News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsX.in",
+   "nom": "NewsX",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "News X"
+   ]
+  },
+  {
+   "id": "News24.in",
+   "nom": "News24",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "News 24",
+    "NEWS24 INDIA",
+    "MALAYALAM- NEWS 24"
+   ]
+  },
+  {
+   "id": "News18Rajasthan.in",
+   "nom": "News18 Rajasthan",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "News 18 Rajasthan"
+   ]
+  },
+  {
+   "id": "NDTVProfit.in",
+   "nom": "NDTV Profit",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "Ndtv Profit India"
+   ]
+  },
+  {
+   "id": "IBC24.in",
+   "nom": "IBC24",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "IBC 24"
+   ]
+  },
+  {
+   "id": "TV9Kannada.in",
+   "nom": "TV9 Kannada",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "KANNADA TV9",
+    "TV9"
+   ]
+  },
+  {
+   "id": "DDUP.in",
+   "nom": "DD UP",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "DD Uttar Pradesh"
+   ]
+  },
+  {
+   "id": "DDMP.in",
+   "nom": "DD MP",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "DD Madhya Pradesh"
+   ]
+  },
+  {
+   "id": "ZeeYuva.in",
+   "nom": "Zee Yuva",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeeRajasthan.in",
+   "nom": "Zee Rajasthan",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "zee",
+   "alias": [
+    "Zee Rajasthan News"
+   ]
+  },
+  {
+   "id": "ColorsBangla.in",
+   "nom": "Colors Bangla",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "ETV BANGLA",
+    "ETV BANGAL",
+    "BANGLA COLORS BANGLA",
+    "BD BANGLADESH COLORS HD",
+    "BAN COLORS BANGLA HD-1",
+    "COLORS BANGLA HD-1 BAN"
+   ]
+  },
+  {
+   "id": "SonyMarathi.in",
+   "nom": "Sony Marathi",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sony"
+  },
+  {
+   "id": "SangeetMarathi.in",
+   "nom": "Sangeet Marathi",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "MARATHI- SANGEET"
+   ]
+  },
+  {
+   "id": "ETVTelugu.in",
+   "nom": "ETV Telugu",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ETV"
+   ]
+  },
+  {
+   "id": "UdayaTV.in",
+   "nom": "Udaya TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sun",
+   "alias": [
+    "Udaya"
+   ]
+  },
+  {
+   "id": "ZeeCafe.in",
+   "nom": "Zee Café",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "zee",
+   "alias": [
+    "Zee Cafe",
+    "ZEE CA"
+   ]
+  },
+  {
+   "id": "ShubhTV.in",
+   "nom": "Shubh TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NDTVGoodTimes.in",
+   "nom": "NDTV Good Times",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Good Times"
+   ]
+  },
+  {
+   "id": "BigMagic.in",
+   "nom": "Big Magic",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ZEE BIG MAGIC"
+   ]
+  },
+  {
+   "id": "OmShanti.in",
+   "nom": "Om Shanti",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Om Shanti TV"
+   ]
+  },
+  {
+   "id": "TarangTV.in",
+   "nom": "Tarang TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Tarang"
+   ]
+  },
+  {
+   "id": "AlankarTV.in",
+   "nom": "Alankar TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Alankar"
+   ]
+  },
+  {
+   "id": "PTCPunjabi.in",
+   "nom": "PTC Punjabi",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PTC Punjabi UK",
+    "PTC Punjabi TV",
+    "PTC PUNJABI USA",
+    "ASIAN PTC"
+   ]
+  },
+  {
+   "id": "Pogo.in",
+   "nom": "Pogo",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "POGO KIDS",
+    "POGO TV",
+    "HINDI - POGO HD TELUGU",
+    "POGO HD TELUGU"
+   ]
+  },
+  {
+   "id": "VandeGujarat1.in",
+   "nom": "Vande Gujarat 1",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat10.in",
+   "nom": "Vande Gujarat 10",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat11.in",
+   "nom": "Vande Gujarat 11",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat12.in",
+   "nom": "Vande Gujarat 12",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat13.in",
+   "nom": "Vande Gujarat 13",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat15.in",
+   "nom": "Vande Gujarat 15",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat16.in",
+   "nom": "Vande Gujarat 16",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat2.in",
+   "nom": "Vande Gujarat 2",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat3.in",
+   "nom": "Vande Gujarat 3",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat4.in",
+   "nom": "Vande Gujarat 4",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat5.in",
+   "nom": "Vande Gujarat 5",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat6.in",
+   "nom": "Vande Gujarat 6",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat7.in",
+   "nom": "Vande Gujarat 7",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat8.in",
+   "nom": "Vande Gujarat 8",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat9.in",
+   "nom": "Vande Gujarat 9",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VandeGujarat14.in",
+   "nom": "Vande Gujarat 14",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDChandana.in",
+   "nom": "DD Chandana",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "KANNADA DD KANNADA"
+   ]
+  },
+  {
+   "id": "DDMalayalam.in",
+   "nom": "DD Malayalam",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDTamil.in",
+   "nom": "DD Tamil",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD PODHIGAI"
+   ]
+  },
+  {
+   "id": "DDGirnar.in",
+   "nom": "DD Girnar",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDSahyadri.in",
+   "nom": "DD Sahyadri",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD SAHAYADRI"
+   ]
+  },
+  {
+   "id": "DDKisan.in",
+   "nom": "DD Kisan",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD KISHAR"
+   ]
+  },
+  {
+   "id": "DDSaptagiri.in",
+   "nom": "DD Saptagiri",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD SAPTGIRI",
+    "DD SAPTIGIRI",
+    "DD SAPTAGIRI TELUGU"
+   ]
+  },
+  {
+   "id": "DDBangla.in",
+   "nom": "DD Bangla",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "BD DD",
+    "BD DD BANLA"
+   ]
+  },
+  {
+   "id": "DDAssam.in",
+   "nom": "DD Assam",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD NORTH EAST"
+   ]
+  },
+  {
+   "id": "DDChhattisgarh.in",
+   "nom": "DD Chhattisgarh",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD CHATTISGARH"
+   ]
+  },
+  {
+   "id": "DDKashir.in",
+   "nom": "DD Kashir",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDOdia.in",
+   "nom": "DD Odia",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD ORIYA",
+    "DD ODIYA"
+   ]
+  },
+  {
+   "id": "DDYadagiri.in",
+   "nom": "DD Yadagiri",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDJharkhand.in",
+   "nom": "DD Jharkhand",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDGoa.in",
+   "nom": "DD Goa",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDUttarakhand.in",
+   "nom": "DD Uttarakhand",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDHaryana.in",
+   "nom": "DD Haryana",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDHimachalPradesh.in",
+   "nom": "DD Himachal Pradesh",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD HIMACHAL PARDESH"
+   ]
+  },
+  {
+   "id": "DDManipur.in",
+   "nom": "DD Manipur",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDTripura.in",
+   "nom": "DD Tripura",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDMeghalaya.in",
+   "nom": "DD Meghalaya",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDMizoram.in",
+   "nom": "DD Mizoram",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "DD MEZORAM"
+   ]
+  },
+  {
+   "id": "DDNagaland.in",
+   "nom": "DD Nagaland",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "VanithaTV.in",
+   "nom": "Vanitha TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Vanitha"
+   ]
+  },
+  {
+   "id": "RPlusGold.in",
+   "nom": "R Plus Gold",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RajNewsKannada.in",
+   "nom": "Raj News Kannada",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "RajNewsMalayalam.in",
+   "nom": "Raj News Malayalam",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "RajNewsTelugu.in",
+   "nom": "Raj News Telugu",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "VissaTV.in",
+   "nom": "Vissa TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BansalNews.in",
+   "nom": "Bansal News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "STVHaryanaNews.in",
+   "nom": "STV Haryana News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "DheeranTV.in",
+   "nom": "Dheeran TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SadhnaPrimeNews.in",
+   "nom": "Sadhna Prime News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVBC2.in",
+   "nom": "SVBC 2",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Subharti.in",
+   "nom": "Subharti",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SUBHARTI TV"
+   ]
+  },
+  {
+   "id": "SaiTV.in",
+   "nom": "Sai TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SunBangla.in",
+   "nom": "Sun Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "9XJhakaas.in",
+   "nom": "9X Jhakaas",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "9 JHAKAAS"
+   ]
+  },
+  {
+   "id": "ABPAnanda.in",
+   "nom": "ABP Ananda",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "BANGLA - BANGALA ABP ANANDA"
+   ]
+  },
+  {
+   "id": "ABPAsmita.in",
+   "nom": "ABP Asmita",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABPGanga.in",
+   "nom": "ABP Ganga",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABPMajha.in",
+   "nom": "ABP Majha",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "ABP MAJHA MARATHI"
+   ]
+  },
+  {
+   "id": "ShemarooMarathibana.in",
+   "nom": "Shemaroo Marathibana",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MARATHIBANA"
+   ]
+  },
+  {
+   "id": "ShemarooTV.in",
+   "nom": "Shemaroo TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "News7Tamil.in",
+   "nom": "News 7 Tamil",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 7"
+   ]
+  },
+  {
+   "id": "Rengoni.in",
+   "nom": "Rengoni",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Rengoni TV",
+    "RENGONI [AS]"
+   ]
+  },
+  {
+   "id": "AmritaTV.in",
+   "nom": "Amrita TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "AMRITHA TV",
+    "Amrita",
+    "DILLAGI AMRITA"
+   ]
+  },
+  {
+   "id": "Aradana.in",
+   "nom": "Aradana",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ARADANA TV",
+    "ARADHANA TV"
+   ]
+  },
+  {
+   "id": "B4UBhojpuri.in",
+   "nom": "B4U Bhojpuri",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "B4UKadak.in",
+   "nom": "B4U Kadak",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "StudioOnePlus.in",
+   "nom": "Studio One +",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "STUDIO ONEP",
+    "STUDIO ONE PLUS",
+    "STUDIO ONEP [TL]"
+   ]
+  },
+  {
+   "id": "News1India.in",
+   "nom": "News 1 India",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsianetSuvarnaNews.in",
+   "nom": "Asianet Suvarna News",
+   "categorie": "Inde › Information",
+   "bouquet": "jiostar",
+   "alias": [
+    "SUVARNA NEWS",
+    "STAR SUVARNA NEWS"
+   ]
+  },
+  {
+   "id": "AnaadiTV.in",
+   "nom": "Anaadi TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV9Bangla.in",
+   "nom": "TV9 Bangla",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV9Bharatvarsh.in",
+   "nom": "TV9 Bharatvarsh",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "Tv9 India India"
+   ]
+  },
+  {
+   "id": "TV9Marathi.in",
+   "nom": "TV9 Marathi",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "MARATHI - TV9"
+   ]
+  },
+  {
+   "id": "AyushTV.in",
+   "nom": "Ayush TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TimesNowNavbharat.in",
+   "nom": "Times Now Navbharat",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "AT&T TIMES NOW NAVBHARAT RAW"
+   ]
+  },
+  {
+   "id": "JaihindTV.in",
+   "nom": "Jaihind TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Network10.in",
+   "nom": "Network 10",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aadinath.in",
+   "nom": "Aadinath",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AADINATH TV"
+   ]
+  },
+  {
+   "id": "TabbarHits.in",
+   "nom": "Tabbar Hits",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DY365.in",
+   "nom": "DY 365",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Jonack.in",
+   "nom": "Jonack",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "JONACK TV"
+   ]
+  },
+  {
+   "id": "CalcuttaNews.in",
+   "nom": "Calcutta News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "AKD CALCUTTA NEWS"
+   ]
+  },
+  {
+   "id": "CTVNAKDPLUS.in",
+   "nom": "CTVN-AKD-PLUS",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImayamTV.in",
+   "nom": "Imayam TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChardikalaTimeTV.in",
+   "nom": "Chardikala Time TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "CHARDIKALAH TIMES TV",
+    "CHARDIKLA TIME",
+    "CHARDIKLA TIME TV",
+    "CHARDIKLA TIMES TV",
+    "CHARDIKLA TIME TV USA",
+    "Chardikla Times"
+   ]
+  },
+  {
+   "id": "MalaiMurasuSeithikal.in",
+   "nom": "Malai Murasu Seithikal",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "TAMIL MALAI MURASU",
+    "TAMIL MALAI MURASU SETHIGAL"
+   ]
+  },
+  {
+   "id": "CalvaryTV.in",
+   "nom": "Calvary TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HarKhabar.in",
+   "nom": "Har Khabar",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "WowCinemaOne.in",
+   "nom": "Wow Cinema One",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "WowCinema.in",
+   "nom": "Wow Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManoranjanGrand.in",
+   "nom": "Manoranjan Grand",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManoranjanMovies.in",
+   "nom": "Manoranjan Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManoranjanTV.in",
+   "nom": "Manoranjan TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Manoranjan"
+   ]
+  },
+  {
+   "id": "JanTV.in",
+   "nom": "Jan TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NKRTV.in",
+   "nom": "NKR TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhabarFast.in",
+   "nom": "Khabar Fast",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "KHABAR FAST PUNJABI"
+   ]
+  },
+  {
+   "id": "AaseervathamTV.in",
+   "nom": "Aaseervatham TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AASEERVATHAM"
+   ]
+  },
+  {
+   "id": "DivyaTV.in",
+   "nom": "Divya TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Divya"
+   ]
+  },
+  {
+   "id": "KanakNews.in",
+   "nom": "Kanak News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "BhojpuriCinema.in",
+   "nom": "Bhojpuri Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dangal2.in",
+   "nom": "Dangal 2",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Enter10Bangla.in",
+   "nom": "Enter 10 Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FaktMarathi.in",
+   "nom": "Fakt Marathi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "FAKHT MARATHI",
+    "MARATHI- FAKT"
+   ]
+  },
+  {
+   "id": "SharnamTV.in",
+   "nom": "Sharnam TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SantWani.in",
+   "nom": "Sant Wani",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "PTCChakDe.in",
+   "nom": "PTC Chak De",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "PUNJABI PTC CHAKDE",
+    "PJB - PTC CHAKDE",
+    "PB PTC CHAKDE",
+    "PU PTC CHAKDE"
+   ]
+  },
+  {
+   "id": "PTCMusic.in",
+   "nom": "PTC Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PTCNews.in",
+   "nom": "PTC News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "PTC NEWS USA",
+    "PTC NEWS PUNJABI FHD"
+   ]
+  },
+  {
+   "id": "PTCPunjabiGold.in",
+   "nom": "PTC Punjabi Gold",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PTC Punjabi Gold TV",
+    "PTC PUNJABI GOLD USA"
+   ]
+  },
+  {
+   "id": "PTCSimran.in",
+   "nom": "PTC Simran",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "StudioYuva.in",
+   "nom": "Studio Yuva",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "7SMusic.in",
+   "nom": "7S Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Goldmines.in",
+   "nom": "Goldmines",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "GOLDMINE MOVIES"
+   ]
+  },
+  {
+   "id": "GoodnessTV.in",
+   "nom": "Goodness TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Goodness"
+   ]
+  },
+  {
+   "id": "Shubhsandesh.in",
+   "nom": "Shubhsandesh",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AwakeningTV.in",
+   "nom": "Awakening TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Awakening",
+    "Awakening Devotional"
+   ]
+  },
+  {
+   "id": "GulistanNews.in",
+   "nom": "Gulistan News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "HareKrsna.in",
+   "nom": "Hare Krsna",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HARE KRISHNA"
+   ]
+  },
+  {
+   "id": "BharatExpress.in",
+   "nom": "Bharat Express",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "INH24X7.in",
+   "nom": "INH 24X7",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JantaTV.in",
+   "nom": "Janta TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HornbillTV.in",
+   "nom": "Hornbill TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BigTV.in",
+   "nom": "Big TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HMTV.in",
+   "nom": "HMTV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CVRHealth.in",
+   "nom": "CVR Health",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CVRNews.in",
+   "nom": "CVR News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nazara.in",
+   "nom": "Nazara",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NAZARA TV"
+   ]
+  },
+  {
+   "id": "Showbox.in",
+   "nom": "Showbox",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SHOWBOX MUSIC"
+   ]
+  },
+  {
+   "id": "IND24.in",
+   "nom": "IND 24",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SakshiTV.in",
+   "nom": "Sakshi TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ReporterTV.in",
+   "nom": "Reporter TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "REPORTER TV YUPP",
+    "REPORTER"
+   ]
+  },
+  {
+   "id": "JanamTV.in",
+   "nom": "Janam TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "JeevanTV.in",
+   "nom": "Jeevan TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColorsCineplexBollywood.in",
+   "nom": "Colors Cineplex Bollywood",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "SriSankara.in",
+   "nom": "Sri Sankara",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Sri Sankara TV"
+   ]
+  },
+  {
+   "id": "KashishNews.in",
+   "nom": "Kashish News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "KeralaVision.in",
+   "nom": "Kerala Vision",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KaumudyTV.in",
+   "nom": "Kaumudy TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "KAUMUDY"
+   ]
+  },
+  {
+   "id": "KhusbooBangla.in",
+   "nom": "Khusboo Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HindiKhabar.in",
+   "nom": "Hindi Khabar",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MHOneNews.in",
+   "nom": "MH One News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "MH1 NEWS",
+    "MH1 NEWS PUNJABI"
+   ]
+  },
+  {
+   "id": "MediaOneTV.in",
+   "nom": "MediaOne TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "MEDIA ONE",
+    "MEDIA ONE NEWS"
+   ]
+  },
+  {
+   "id": "MakkalTV.in",
+   "nom": "Makkal TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KairaliTV.in",
+   "nom": "Kairali TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Kairali"
+   ]
+  },
+  {
+   "id": "KairaliNews.in",
+   "nom": "Kairali News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "KAIRALI PEOPLE TV",
+    "KAIRAL NEWS"
+   ]
+  },
+  {
+   "id": "NewsJ.in",
+   "nom": "News J",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheQ.in",
+   "nom": "The Q",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "THE Q YOU",
+    "THE Q ENTERTAINMENT",
+    "THE Q MARATHI",
+    "THE Q YOU HD ENG"
+   ]
+  },
+  {
+   "id": "VaanavilTV.in",
+   "nom": "Vaanavil TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "VAANAVIL"
+   ]
+  },
+  {
+   "id": "News11Bharat.in",
+   "nom": "News 11 Bharat",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bflix.in",
+   "nom": "Bflix",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "SangeetBangla.in",
+   "nom": "Sangeet Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "BD BANGLADESH SANGEET BANGLA",
+    "BANGLA - SANGEET",
+    "BD SANGEET HD"
+   ]
+  },
+  {
+   "id": "MalarTV.in",
+   "nom": "Malar TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThanthiTV.in",
+   "nom": "Thanthi TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SirikannadaAllTime.in",
+   "nom": "Sirikannada All Time",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MazhavilManorama.in",
+   "nom": "Mazhavil Manorama",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MAZAVIL MANORAMA",
+    "MUZAHAL MANORAMA"
+   ]
+  },
+  {
+   "id": "MahaaBhakti.in",
+   "nom": "Mahaa Bhakti",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MahaaMax.in",
+   "nom": "Mahaa Max",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Peppers.in",
+   "nom": "Peppers",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "PEPPERS TV"
+   ]
+  },
+  {
+   "id": "NKTVPlus.in",
+   "nom": "NKTV Plus",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NDTVRajasthan.in",
+   "nom": "NDTV Rajasthan",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "PuthuYugam.in",
+   "nom": "Puthu Yugam",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "PUTHUYUGAMTV",
+    "PUTHUYUGAM TAMIL",
+    "PUTHUJUGAM TAMIL"
+   ]
+  },
+  {
+   "id": "PuthiyaThalaimurai.in",
+   "nom": "Puthiya Thalaimurai",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "PUTHIYA THALIMURAI",
+    "PUTIYA THALAMURAI",
+    "PUTHIYA"
+   ]
+  },
+  {
+   "id": "NewsStateMaharashtraGoa.in",
+   "nom": "News State Maharashtra/Goa",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "FatehTV.in",
+   "nom": "Fateh TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANBNews.in",
+   "nom": "ANB News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SarvDharmSangam.in",
+   "nom": "Sarv Dharm Sangam",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsIndia24x7.in",
+   "nom": "News India 24x7",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrarthanaBhawanTV.in",
+   "nom": "Prarthana Bhawan TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "PRARTHANA BHAWAN"
+   ]
+  },
+  {
+   "id": "9XTashan.in",
+   "nom": "9X Tashan",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "9X TASHAN USA",
+    "9 TASHAN"
+   ]
+  },
+  {
+   "id": "InSync.in",
+   "nom": "In- Sync",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Insync"
+   ]
+  },
+  {
+   "id": "PolimerTV.in",
+   "nom": "Polimer TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PolimerNews.in",
+   "nom": "Polimer News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "GTCNews.in",
+   "nom": "GTC News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NorthEastLive.in",
+   "nom": "North East Live",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Ramdhenu.in",
+   "nom": "Ramdhenu",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "RAMDHENU [AS]"
+   ]
+  },
+  {
+   "id": "Rang.in",
+   "nom": "Rang",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "RANG [AS]"
+   ]
+  },
+  {
+   "id": "AryanTVNational.in",
+   "nom": "Aryan TV National",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SafariTV.in",
+   "nom": "Safari TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SAFARI"
+   ]
+  },
+  {
+   "id": "JaiMaharashtra.in",
+   "nom": "Jai Maharashtra",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharaOne.in",
+   "nom": "Sahara One",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SairamTV.in",
+   "nom": "Sairam TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaamTV.in",
+   "nom": "Saam TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "SAAM MARATHI"
+   ]
+  },
+  {
+   "id": "JanTantraTV.in",
+   "nom": "Jan-Tantra TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "JANTANTRA",
+    "JANTANTRA NEWS"
+   ]
+  },
+  {
+   "id": "Bhaktisagar.in",
+   "nom": "Bhaktisagar",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HINDI HUNGAMA BHAKTI SAGAR HD"
+   ]
+  },
+  {
+   "id": "IndiaDaily24x7.in",
+   "nom": "India Daily 24x7",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SathiyamTV.in",
+   "nom": "Sathiyam TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DarshanaTV.in",
+   "nom": "Darshana TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "DARSHANA"
+   ]
+  },
+  {
+   "id": "Jinvani.in",
+   "nom": "Jinvani",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "JINVANI CHANNEL",
+    "JINVANI TV"
+   ]
+  },
+  {
+   "id": "IndiaVoice.in",
+   "nom": "India Voice",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShaliniTV.in",
+   "nom": "Shalini TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV27News.in",
+   "nom": "TV 27 News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "GujaratFirst.in",
+   "nom": "Gujarat First",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "GUJRAT FIRST"
+   ]
+  },
+  {
+   "id": "HinduDharmam.in",
+   "nom": "Hindu Dharmam",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Kannada.in",
+   "nom": "TV5 Kannada",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShubhCinema.in",
+   "nom": "Shubh Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "SHUBH CINEMA TV"
+   ]
+  },
+  {
+   "id": "AbzyMovies.in",
+   "nom": "Abzy Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuryaSamachar.in",
+   "nom": "Surya Samachar",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "Prime9Plus.in",
+   "nom": "Prime 9 Plus",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNews.in",
+   "nom": "T News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MahaPunjabi.in",
+   "nom": "Maha Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KappaTV.in",
+   "nom": "Kappa TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MathrubhumiNews.in",
+   "nom": "Mathrubhumi News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "BharatSamachar.in",
+   "nom": "Bharat Samachar",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BRKNews.in",
+   "nom": "BRK News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TotalTV.in",
+   "nom": "Total TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "TOTAL TV HARYANA",
+    "TOTAL HARYANA",
+    "TOTAL TV USA"
+   ]
+  },
+  {
+   "id": "VendharTV.in",
+   "nom": "Vendhar TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "VANDHAR TV"
+   ]
+  },
+  {
+   "id": "GoodNewsToday.in",
+   "nom": "Good News Today",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "AAJ TAK TEZ"
+   ]
+  },
+  {
+   "id": "Maiboli.in",
+   "nom": "Maiboli",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GTCPunjabi.in",
+   "nom": "GTC Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PowerVisionTV.in",
+   "nom": "Power Vision TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "POWER VISION"
+   ]
+  },
+  {
+   "id": "KhabrainAbhiTak.in",
+   "nom": "Khabrain Abhi Tak",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelWin.in",
+   "nom": "Channel WIN",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "PublicMovies.in",
+   "nom": "Public Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "PublicMusic.in",
+   "nom": "Public Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PublicTV.in",
+   "nom": "Public TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeBiskope.in",
+   "nom": "Zee Biskope",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE BIOSKOPE"
+   ]
+  },
+  {
+   "id": "Zee24Kalak.in",
+   "nom": "Zee 24 Kalak",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE 24 KALAK GUJRATI",
+    "ZEE 24 KALA"
+   ]
+  },
+  {
+   "id": "RomedyNow.in",
+   "nom": "Romedy Now",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Romedy Now India"
+   ]
+  },
+  {
+   "id": "ETNow.in",
+   "nom": "ET Now",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "(TO) ET Now"
+   ]
+  },
+  {
+   "id": "TimesNowWorld.in",
+   "nom": "Times Now World",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "DTamil.in",
+   "nom": "D Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETVAndhraPradesh.in",
+   "nom": "ETV Andhra Pradesh",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETVTelangana.in",
+   "nom": "ETV Telangana",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "ETV TELENGANA"
+   ]
+  },
+  {
+   "id": "ETVCinema.in",
+   "nom": "ETV Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETVLife.in",
+   "nom": "ETV Life",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETVAbhiruchi.in",
+   "nom": "ETV Abhiruchi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JayaPlus.in",
+   "nom": "Jaya Plus",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TarangMusic.in",
+   "nom": "Tarang Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TARANG MUSIC HD ODIA"
+   ]
+  },
+  {
+   "id": "Mega24.in",
+   "nom": "Mega 24",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaMusiq.in",
+   "nom": "Mega Musiq",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyAath.in",
+   "nom": "Sony Aath",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sony",
+   "alias": [
+    "SONY AATH MARATHI",
+    "AATH BENGALI"
+   ]
+  },
+  {
+   "id": "JalshaMovies.in",
+   "nom": "Jalsha Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "STAR JALSHA MOVIES",
+    "STAR JHALSA MOVIES",
+    "BANGLA- STAR JALSA MOVIES"
+   ]
+  },
+  {
+   "id": "StarMaaGold.in",
+   "nom": "Star Maa Gold",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "MAA GOLD"
+   ]
+  },
+  {
+   "id": "StarMaaMovies.in",
+   "nom": "Star Maa Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "MAA MOVIES"
+   ]
+  },
+  {
+   "id": "StarMaaMusic.in",
+   "nom": "Star Maa Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "MAA MUSIC"
+   ]
+  },
+  {
+   "id": "StarMaa.in",
+   "nom": "Star Maa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "MAA TV",
+    "Star Maa TV",
+    "STAR MAA 2",
+    "STAR MAA 3"
+   ]
+  },
+  {
+   "id": "StarGoldRomance.in",
+   "nom": "Star Gold Romance",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "UTV MOVIES",
+    "Utv Movies India",
+    "UTV MOVIES INTER"
+   ]
+  },
+  {
+   "id": "StarGoldThrills.in",
+   "nom": "Star Gold Thrills",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "UTV ACTION",
+    "Utv Action India",
+    "STAR GOLD THRILLIS"
+   ]
+  },
+  {
+   "id": "StarSports1Telugu.in",
+   "nom": "Star Sports 1 Telugu",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "VijaySuper.in",
+   "nom": "Vijay Super",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "STAR VIJAY SUPER"
+   ]
+  },
+  {
+   "id": "AsianetPlus.in",
+   "nom": "Asianet Plus",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": []
+  },
+  {
+   "id": "AsianetMovies.in",
+   "nom": "Asianet Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "ASIANET MOVIE"
+   ]
+  },
+  {
+   "id": "StarSuvarna.in",
+   "nom": "Star Suvarna",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": []
+  },
+  {
+   "id": "DisneyInternational.in",
+   "nom": "Disney International HD",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "DISNEY INTERNATIONAL HD ENG",
+    "ENG DISNEY INTER"
+   ]
+  },
+  {
+   "id": "HungamaTV.in",
+   "nom": "Hungama TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "HUNGAMA",
+    "HUNGAMA KIDS"
+   ]
+  },
+  {
+   "id": "ColorsInfinity.in",
+   "nom": "Colors Infinity",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "Colors infinity India"
+   ]
+  },
+  {
+   "id": "ColorsKannada.in",
+   "nom": "Colors Kannada",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "ColorsMarathi.in",
+   "nom": "Colors Marathi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "ColorsSuper.in",
+   "nom": "Colors Super",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "ColorsGujarati.in",
+   "nom": "Colors Gujarati",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "Colors Gujrati"
+   ]
+  },
+  {
+   "id": "ColorsGujaratiCinema.in",
+   "nom": "Colors Gujarati Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "Colors Gujrati Cinema"
+   ]
+  },
+  {
+   "id": "GeminiComedy.in",
+   "nom": "Gemini Comedy",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "GeminiLife.in",
+   "nom": "Gemini Life",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "GeminiMovies.in",
+   "nom": "Gemini Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "sun"
+  },
+  {
+   "id": "GeminiMusic.in",
+   "nom": "Gemini Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sun",
+   "alias": [
+    "GEMINI MUSIC TELUGU"
+   ]
+  },
+  {
+   "id": "SuryaMovies.in",
+   "nom": "Surya Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "sun"
+  },
+  {
+   "id": "KushiTV.in",
+   "nom": "Kushi TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sun"
+  },
+  {
+   "id": "SunNews.in",
+   "nom": "Sun News",
+   "categorie": "Inde › Information",
+   "bouquet": "sun",
+   "alias": [
+    "TAM - SUN NEWS TAMIL"
+   ]
+  },
+  {
+   "id": "SuryaMusic.in",
+   "nom": "Surya Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sun"
+  },
+  {
+   "id": "SuryaComedy.in",
+   "nom": "Surya Comedy",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "UdayaComedy.in",
+   "nom": "Udaya Comedy",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "UdayaMovies.in",
+   "nom": "Udaya Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "sun"
+  },
+  {
+   "id": "UdayaMusic.in",
+   "nom": "Udaya Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sun"
+  },
+  {
+   "id": "KochuTV.in",
+   "nom": "Kochu TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sun"
+  },
+  {
+   "id": "FlowersTV.in",
+   "nom": "Flowers TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Flowers",
+    "Flower TV"
+   ]
+  },
+  {
+   "id": "CNNNews18.in",
+   "nom": "CNN-News18",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNBCAwaaz.in",
+   "nom": "CNBC Awaaz",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "CNBC AAWAZ"
+   ]
+  },
+  {
+   "id": "News18TamilNadu.in",
+   "nom": "News18 Tamil Nadu",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 18 TAMIL"
+   ]
+  },
+  {
+   "id": "News18Kerala.in",
+   "nom": "News18 Kerala",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "News18AssamNorthEast.in",
+   "nom": "News18 Assam North East",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 18 ASSAM"
+   ]
+  },
+  {
+   "id": "CNBCTV18.in",
+   "nom": "CNBC-TV18",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "CNBC TV18 NEWS"
+   ]
+  },
+  {
+   "id": "News18Kannada.in",
+   "nom": "News18 Kannada",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "News18Bangla.in",
+   "nom": "News18 Bangla",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "News18Gujarati.in",
+   "nom": "News18 Gujarati",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 18 GUJRATI"
+   ]
+  },
+  {
+   "id": "News18Odia.in",
+   "nom": "News18 Odia",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndiaToday.in",
+   "nom": "India Today",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "INDIA TODAY NEWS",
+    "(TO) India Today"
+   ]
+  },
+  {
+   "id": "Zee24Ghanta.in",
+   "nom": "Zee 24 Ghanta",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "24 GHANTA",
+    "ZEE 24 GHANTA TV",
+    "24 GHANTA TV"
+   ]
+  },
+  {
+   "id": "ZeeBollywood.in",
+   "nom": "Zee Bollywood",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE BOLLWOOD",
+    "TOZEEBOLLYWOOD"
+   ]
+  },
+  {
+   "id": "ZeeZest.in",
+   "nom": "Zee Zest",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "zee",
+   "alias": [
+    "LIVING FOODZ"
+   ]
+  },
+  {
+   "id": "ZeeKannada.in",
+   "nom": "Zee Kannada",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee",
+   "alias": [
+    "Zee TV Kannada"
+   ]
+  },
+  {
+   "id": "ZeeKeralam.in",
+   "nom": "Zee Keralam",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeeClassic.in",
+   "nom": "Zee Classic",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE CLASSICS",
+    "ZEE CLASSIC EU",
+    "Z CLASSIC"
+   ]
+  },
+  {
+   "id": "ZeeSarthak.in",
+   "nom": "Zee Sarthak",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee",
+   "alias": [
+    "SARTHAK TV",
+    "ZEE SARTHAK TV"
+   ]
+  },
+  {
+   "id": "ZeePunjabi.in",
+   "nom": "Zee Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee",
+   "alias": [
+    "TOZEEPUNJABI"
+   ]
+  },
+  {
+   "id": "Zee24Taas.in",
+   "nom": "Zee 24 Taas",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "24 TAAS"
+   ]
+  },
+  {
+   "id": "ZeePunjabHaryanaHimachal.in",
+   "nom": "Zee Punjab Haryana Himachal",
+   "categorie": "Inde › Information",
+   "bouquet": "zee"
+  },
+  {
+   "id": "WION.in",
+   "nom": "WION",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "WION TV",
+    "WION News"
+   ]
+  },
+  {
+   "id": "ZeeBiharJharkhand.in",
+   "nom": "Zee Bihar Jharkhand",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE NEWS BIHAR"
+   ]
+  },
+  {
+   "id": "KalaignarTV.in",
+   "nom": "Kalaignar TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Kalaignar"
+   ]
+  },
+  {
+   "id": "Isaiaruvi.in",
+   "nom": "Isaiaruvi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "TAMIL KALAIGNAR ISAI ARUVI"
+   ]
+  },
+  {
+   "id": "Murasu.in",
+   "nom": "Murasu",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MURASU TV"
+   ]
+  },
+  {
+   "id": "Seithigal.in",
+   "nom": "Seithigal",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SEITHIGAL TV"
+   ]
+  },
+  {
+   "id": "RajMusixKannada.in",
+   "nom": "Raj Musix Kannada",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "RAJ MUSIC KANNADA"
+   ]
+  },
+  {
+   "id": "RajMusixMalayalam.in",
+   "nom": "Raj Musix Malayalam",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RajMusixTelugu.in",
+   "nom": "Raj Musix Telugu",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "RAJ MUSIC TELUGU"
+   ]
+  },
+  {
+   "id": "RajNews.in",
+   "nom": "Raj News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "ASIAN RAJ NEWS"
+   ]
+  },
+  {
+   "id": "TV9Telugu.in",
+   "nom": "TV9 Telugu",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "TV9 TELUGU NEWS",
+    "TELUGU- TV9",
+    "TV 9 TL"
+   ]
+  },
+  {
+   "id": "NTVTelugu.in",
+   "nom": "NTV Telugu",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NTV NEWS"
+   ]
+  },
+  {
+   "id": "TV5News.in",
+   "nom": "TV5 News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "Telugu TV5"
+   ]
+  },
+  {
+   "id": "Mantavya24x7.in",
+   "nom": "Mantavya 24x7",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MANTAVYA NEWS",
+    "MANTAVYA NEWS GUJARATI"
+   ]
+  },
+  {
+   "id": "ManoramaNews.in",
+   "nom": "Manorama News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "MANORAMA",
+    "AT&T MANORAMA NEWS RAW",
+    "MALAYALAM MANORARAMA SD",
+    "MANORARAMA"
+   ]
+  },
+  {
+   "id": "ShalomTV.in",
+   "nom": "Shalom TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SHOLAM TV",
+    "MALAYALAM SHALOM INDIA",
+    "SHALOM INDIA"
+   ]
+  },
+  {
+   "id": "TamilanTV.in",
+   "nom": "Tamilan TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DhoomMusicBangla.in",
+   "nom": "Dhoom Music Bangla",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DHOOM MUSIC",
+    "BD DHOOM VIP",
+    "BD DOOM MUSIC"
+   ]
+  },
+  {
+   "id": "RepublicBharat.in",
+   "nom": "Republic Bharat",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "Republic Bharat TV",
+    "REPUBLIC BHARAT EU",
+    "R BHARAT"
+   ]
+  },
+  {
+   "id": "VelichamPlus.in",
+   "nom": "Velicham Plus",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "VALICHAM PLUS",
+    "VALICHAM PLUS TAMIL"
+   ]
+  },
+  {
+   "id": "BhakthiTV.in",
+   "nom": "Bhakthi TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "BHAKTI TV"
+   ]
+  },
+  {
+   "id": "KasthuriTV.in",
+   "nom": "Kasthuri TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "KASTURI TV",
+    "Kasthuri"
+   ]
+  },
+  {
+   "id": "APNNews.in",
+   "nom": "APN News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalingaTV.in",
+   "nom": "Kalinga TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Kalinga",
+    "KALINGA [OD]"
+   ]
+  },
+  {
+   "id": "NambikkaiTV.in",
+   "nom": "Nambikkai TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "NAMBIKKAI"
+   ]
+  },
+  {
+   "id": "V6News.in",
+   "nom": "V6 News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "BalleBalle.in",
+   "nom": "Balle Balle",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BALLE NON STOP MUSIC",
+    "BALLEBALE TV",
+    "PUNJABI BALLE BALLE INTERNATIONAL FHD"
+   ]
+  },
+  {
+   "id": "Bharat24.in",
+   "nom": "Bharat 24",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CVRNewsEnglish.in",
+   "nom": "CVR News English",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "CVR ENGLISH NEWS",
+    "CVR ENGLISH"
+   ]
+  },
+  {
+   "id": "KolkataTV.in",
+   "nom": "Kolkata TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MahaaNews.in",
+   "nom": "Mahaa News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "MAHAA TV",
+    "Maha TV",
+    "MAHA",
+    "HINDI MAHA NEWS"
+   ]
+  },
+  {
+   "id": "PitaaraMovies.in",
+   "nom": "Pitaara Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "PITAARA TV",
+    "Pitaara",
+    "TOPITAARAMOVIES"
+   ]
+  },
+  {
+   "id": "RepublicBangla.in",
+   "nom": "Republic Bangla",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "RPlus.in",
+   "nom": "R Plus",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "RPLUS NEWS"
+   ]
+  },
+  {
+   "id": "SVBC3.in",
+   "nom": "SVBC 3",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeTeluguNews.in",
+   "nom": "Zee Telugu News",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE NEWS TELUGU"
+   ]
+  },
+  {
+   "id": "NewsTamil24x7.in",
+   "nom": "News Tamil 24x7",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsStateMPChhattisgarh.in",
+   "nom": "News State MP Chhattisgarh",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS STATE MP CG",
+    "NEWS STATE MP CHG"
+   ]
+  },
+  {
+   "id": "NewsStateUPUttarakhand.in",
+   "nom": "News State UP Uttarakhand",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharaSamayBihar.in",
+   "nom": "Sahara Samay Bihar",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SAHARA BIHAR",
+    "SAMAY BIHAR"
+   ]
+  },
+  {
+   "id": "SaharaSamayMP.in",
+   "nom": "Sahara Samay MP",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SAHARA MP"
+   ]
+  },
+  {
+   "id": "SaharaSamayMumbai.in",
+   "nom": "Sahara Samay Mumbai",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SAHARA MUMBAI"
+   ]
+  },
+  {
+   "id": "SaharaSamayNCR.in",
+   "nom": "Sahara Samay NCR",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SAHARA NCR"
+   ]
+  },
+  {
+   "id": "AalamiSahara.in",
+   "nom": "Aalami Sahara",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SAHARA SAMAY ALAMI"
+   ]
+  },
+  {
+   "id": "PragNews.in",
+   "nom": "Prag News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "PRAG NEWS [AS]"
+   ]
+  },
+  {
+   "id": "RupasiBangla.in",
+   "nom": "Rupasi Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "RUPOSHI BANGLA",
+    "BANGLA - RUPASHI",
+    "BD- RUPOSHI",
+    "BD BANGLA RUPOSHI"
+   ]
+  },
+  {
+   "id": "FirstIndiaRajasthan.in",
+   "nom": "First India Rajasthan",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "News24MadhyaPradeshChhattisgarh.in",
+   "nom": "News24 Madhya Pradesh Chhattisgarh",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 24 MADHYAPRADESH CHATTISGARH"
+   ]
+  },
+  {
+   "id": "MHOneShraddha.in",
+   "nom": "MH One Shraddha",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MH1 SHARADDHA",
+    "MH1 SHRADDHA",
+    "MH1 SHRADDHA PUNJABI"
+   ]
+  },
+  {
+   "id": "MHOne.in",
+   "nom": "MH One",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MH1 MUSIC",
+    "PUNJABI- MH ONE MUSIC"
+   ]
+  },
+  {
+   "id": "NewsLive.in",
+   "nom": "News Live",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SadhnaPlusNews.in",
+   "nom": "Sadhna Plus News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "SADHNA PLUS"
+   ]
+  },
+  {
+   "id": "SadhnaNewsMPChhattisgarhRajasthan.in",
+   "nom": "Sadhna News MP Chhattisgarh Rajasthan",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "SADHNA MP/CG"
+   ]
+  },
+  {
+   "id": "ABNAndhraJyothi.in",
+   "nom": "ABN Andhra Jyothi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "ABN ANDHRA JYOTHY"
+   ]
+  },
+  {
+   "id": "ShubhaVaartha.in",
+   "nom": "Shubha Vaartha",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SHUBHAVAARTA TV",
+    "Subhavaartha TV"
+   ]
+  },
+  {
+   "id": "SaharaFirangi.in",
+   "nom": "Sahara Firangi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "FIRANGI"
+   ]
+  },
+  {
+   "id": "FirstIndiaNews.in",
+   "nom": "First India News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MathimugamTV.in",
+   "nom": "Mathimugam TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MADHIMUGAM TV",
+    "MADHIMUGHAM TV",
+    "TAMIL MATHIMUGHAM TV"
+   ]
+  },
+  {
+   "id": "Tunes6Music.in",
+   "nom": "Tunes 6 Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TUNE 6"
+   ]
+  },
+  {
+   "id": "News9.in",
+   "nom": "News9",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS9LIVE"
+   ]
+  },
+  {
+   "id": "News1stKannada.in",
+   "nom": "News 1st Kannada",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "HarvestTV24x7.in",
+   "nom": "Harvest TV 24x7",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "HARVEST TV 24*7"
+   ]
+  },
+  {
+   "id": "NewsTimeBangla.in",
+   "nom": "News Time Bangla",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dillagi.in",
+   "nom": "Dillagi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "DILLAGII",
+    "Dillagi TV"
+   ]
+  },
+  {
+   "id": "ColorsCineplexSuperhits.in",
+   "nom": "Colors Cineplex Superhits",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "RISHTEY CINEPLEX"
+   ]
+  },
+  {
+   "id": "WPNWorldPunjabi.in",
+   "nom": "WPN World Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "WPN WORLD PUNJABI NEWS"
+   ]
+  },
+  {
+   "id": "ColorsKannadaCinema.in",
+   "nom": "Colors Kannada Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar",
+   "alias": [
+    "COLORS KANNADA MOVIES"
+   ]
+  },
+  {
+   "id": "AdithyaTV.in",
+   "nom": "Adithya TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun",
+   "alias": [
+    "ADHTIYA TV"
+   ]
+  },
+  {
+   "id": "ZeeUttarPradeshUttarakhand.in",
+   "nom": "Zee Uttar Pradesh Uttarakhand",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE NEWS UP",
+    "Zee UP UK"
+   ]
+  },
+  {
+   "id": "News18Marathi.in",
+   "nom": "News18 Marathi",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "IBN LOKMAT",
+    "IDN LOKMAT",
+    "NEWS18 LOKMAT"
+   ]
+  },
+  {
+   "id": "SirippoliTV.in",
+   "nom": "Sirippoli TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SIRIPPOLI",
+    "TAMIL KALAIGNAR SIRIPPOLI"
+   ]
+  },
+  {
+   "id": "News18BiharJharkhand.in",
+   "nom": "News18 Bihar Jharkhand",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 18 BIHAR"
+   ]
+  },
+  {
+   "id": "StarSuvarnaPlus.in",
+   "nom": "Star Suvarna Plus",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "SUVARNA PLUS"
+   ]
+  },
+  {
+   "id": "ZeeDelhiNCRHaryana.in",
+   "nom": "Zee Delhi NCR Haryana",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE DELHI NCR HARYANA PUNJABI"
+   ]
+  },
+  {
+   "id": "KalaignarChithiram.in",
+   "nom": "Kalaignar Chithiram",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "CHITHIRAM TV"
+   ]
+  },
+  {
+   "id": "ZeeSalaam.in",
+   "nom": "Zee Salaam",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "SonySportsTen4.in",
+   "nom": "Sony Sports Ten 4",
+   "categorie": "Inde › Sport",
+   "bouquet": "sony",
+   "alias": [
+    "SONY TEN 4"
+   ]
+  },
+  {
+   "id": "SidharthTV.in",
+   "nom": "Sidharth TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SIDDARTH TV"
+   ]
+  },
+  {
+   "id": "News18MadhyaPradeshChhattisgarh.in",
+   "nom": "News18 Madhya Pradesh Chhattisgarh",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 18 CHHATTISGARH",
+    "NEWS 18 MP",
+    "HINDI NEWS 18 MP & CHATTISGARH",
+    "HINDI NEWS 18 MP &AMP CHATTISGARH",
+    "NEWS 18 MP/CG",
+    "HINDI- NEWS18 MP CHHATTISGARAH"
+   ]
+  },
+  {
+   "id": "News18UttarPradeshUttarakhand.in",
+   "nom": "News18 Uttar Pradesh Uttarakhand",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 18 UP",
+    "NEWS 18 UP TV",
+    "HINDI NEWS 18 UP &AMP UK",
+    "NEWS18 UP/UTTARKAND"
+   ]
+  },
+  {
+   "id": "IsharaTV.in",
+   "nom": "Ishara TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "ISHAARA TV",
+    "ISHARA"
+   ]
+  },
+  {
+   "id": "VijayTakkar.in",
+   "nom": "Vijay Takkar",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "VIJAY MUSIC",
+    "Star Vijay Music",
+    "TAMIL VIJAY TAKKAR MUSIC"
+   ]
+  },
+  {
+   "id": "CNBCTV18Prime.in",
+   "nom": "CNBC TV18 Prime",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "CNBC PRIME TV18"
+   ]
+  },
+  {
+   "id": "StarSports1Kannada.in",
+   "nom": "Star Sports 1 Kannada",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarKiran.in",
+   "nom": "Star Kiran",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "STAR KIRAN HD ODIA"
+   ]
+  },
+  {
+   "id": "NickHDPlus.in",
+   "nom": "Nick HD+",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "NICK+",
+    "NICK HD TAMIL",
+    "NICK HD MALAYALAM",
+    "TG | Nick Kids"
+   ]
+  },
+  {
+   "id": "RepublicKannada.in",
+   "nom": "Republic Kannada",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "DIGHVIJAY NEWS"
+   ]
+  },
+  {
+   "id": "KairaliArabia.in",
+   "nom": "Kairali Arabia",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KartavyaTV.in",
+   "nom": "Kartavya TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVNews.in",
+   "nom": "BTV News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AakashAath.in",
+   "nom": "Aakash Aath",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "AAKAASH BANGLA",
+    "AAKASH BANGLA",
+    "Aakaash Aath"
+   ]
+  },
+  {
+   "id": "ZeeBanglaSonar.in",
+   "nom": "Zee Bangla Sonar",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE BANGLA CINEMA"
+   ]
+  },
+  {
+   "id": "ZeePicchar.in",
+   "nom": "Zee Picchar",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE PICHHAR"
+   ]
+  },
+  {
+   "id": "SansadTV.in",
+   "nom": "Sansad TV",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "SANSAD TV - RAJYA SABHA"
+   ]
+  },
+  {
+   "id": "StarSports2Telugu.in",
+   "nom": "Star Sports 2 Telugu",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarSports2Tamil.in",
+   "nom": "Star Sports 2 Tamil",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "ColorsOdia.in",
+   "nom": "Colors Odia",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "COLORS ORIYA",
+    "COLORS ODIYA"
+   ]
+  },
+  {
+   "id": "TwentyFour.in",
+   "nom": "Twenty Four",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "24 NEWS MALAYALAM"
+   ]
+  },
+  {
+   "id": "TataPlaySouthTalkies.in",
+   "nom": "Tata Play South Talkies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "LakshyaTV.in",
+   "nom": "Lakshya TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemaTV.in",
+   "nom": "Cinema TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "CINEMA TV INDIA"
+   ]
+  },
+  {
+   "id": "ZeeBharat.in",
+   "nom": "Zee Bharat",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE HINDUSTAN",
+    "ZEE HINDUSTAN NEWS"
+   ]
+  },
+  {
+   "id": "TataPlayPunjabDeRang.in",
+   "nom": "Tata Play Punjab De Rang",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "tata-play",
+   "alias": [
+    "PUNJAB DE RANG",
+    "TATA SKY PUNJAB DE RANG"
+   ]
+  },
+  {
+   "id": "News18PunjabHaryanaHimachal.in",
+   "nom": "News18 Punjab Haryana Himachal",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 18 PUNJAB HARYANA",
+    "NEWS18 PUNJABI",
+    "NEWS 18 PUNJAB"
+   ]
+  },
+  {
+   "id": "AsianetMiddleEast.in",
+   "nom": "Asianet Middle East",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "ASIANET ME",
+    "MIDDLE EAST",
+    "MLY - ASIANET ME",
+    "MIDDLE EAST MALAYALAM"
+   ]
+  },
+  {
+   "id": "TataPlayTamilCinema.in",
+   "nom": "Tata Play Tamil Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "tata-play",
+   "alias": [
+    "TATA SKY TAMIL CINEMA"
+   ]
+  },
+  {
+   "id": "TataPlayTeluguCinema.in",
+   "nom": "Tata Play Telugu Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "tata-play",
+   "alias": [
+    "TATA SKY TELUGU CINEMA",
+    "TATA SKY TELEGU CINEMA"
+   ]
+  },
+  {
+   "id": "TataPlayTheatre.in",
+   "nom": "Tata Play Theatre",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "tata-play",
+   "alias": [
+    "TATA SKY THEATRE",
+    "TS TATA PLAY THEATRE"
+   ]
+  },
+  {
+   "id": "TataPlayZindagi.in",
+   "nom": "Tata Play Zindagi",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "TataPlayHollywoodLocal.in",
+   "nom": "Tata Play Hollywood Local",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "TataPlayShortsTV.in",
+   "nom": "Tata Play ShortsTV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "tata-play",
+   "alias": [
+    "TATA PLAY SHORTV"
+   ]
+  },
+  {
+   "id": "TataPlayClassicTV.in",
+   "nom": "Tata Play Classic TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "TataPlaySmartManager.in",
+   "nom": "Tata Play Smart Manager",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "TataPlayVedicMaths.in",
+   "nom": "Tata Play Vedic Maths",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "PrameyaNews7.in",
+   "nom": "Prameya News7",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "PRAMEYA NEWS 7 HD ODIA"
+   ]
+  },
+  {
+   "id": "InGoa24x7.in",
+   "nom": "In Goa 24x7",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "BigTVMalayalam.in",
+   "nom": "Big TV Malayalam",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoviePlus.in",
+   "nom": "Movie Plus",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "MOVIES PLUS"
+   ]
+  },
+  {
+   "id": "SadhnaTV.in",
+   "nom": "Sadhna TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SADHNA",
+    "Sadhna TV Devotional",
+    "SADHANA TV"
+   ]
+  },
+  {
+   "id": "DesiChannel.in",
+   "nom": "Desi Channel",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Desi TV",
+    "TODESITV"
+   ]
+  },
+  {
+   "id": "TSATVidya.in",
+   "nom": "T-SAT Vidya",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeGanga.in",
+   "nom": "Zee Ganga",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "AirtelMiniplex.in",
+   "nom": "Airtel Miniplex",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "airtel",
+   "alias": [
+    "MINIPLEX"
+   ]
+  },
+  {
+   "id": "DilliAajTak.in",
+   "nom": "Dilli Aaj Tak",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "DILLI AAJ TAKK"
+   ]
+  },
+  {
+   "id": "Nepal1.in",
+   "nom": "Nepal 1",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "NEPAL 1 TV"
+   ]
+  },
+  {
+   "id": "LokshahiMarathi.in",
+   "nom": "Lokshahi Marathi",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "LOKSHAHI"
+   ]
+  },
+  {
+   "id": "ArgusNews.in",
+   "nom": "Argus News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "ARGUS NEWS HD ODIA"
+   ]
+  },
+  {
+   "id": "SVBC4.in",
+   "nom": "SVBC 4",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalPunjabTV.in",
+   "nom": "Global Punjab TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "GLOBAL PUNJABI"
+   ]
+  },
+  {
+   "id": "SongdewTV.in",
+   "nom": "Songdew TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "SONGDEW"
+   ]
+  },
+  {
+   "id": "AirtelComedyMasala.in",
+   "nom": "Airtel Comedy Masala",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "airtel"
+  },
+  {
+   "id": "AirtelHollywoodMasala.in",
+   "nom": "Airtel Hollywood Masala",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "airtel"
+  },
+  {
+   "id": "KrishnaVani.in",
+   "nom": "Krishna Vani",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "KRISHNA VANI DEVOTIONAL"
+   ]
+  },
+  {
+   "id": "HungamaNazrana.in",
+   "nom": "Hungama Nazrana",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "HungamaBolHadippa.in",
+   "nom": "Hungama Bol Hadippa",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "HUNGAMA BOL HADIPA"
+   ]
+  },
+  {
+   "id": "Atrangii.in",
+   "nom": "Atrangii",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BOX CINEMA"
+   ]
+  },
+  {
+   "id": "HousefullAction.in",
+   "nom": "Housefull Action",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "LivePunjabiTV.in",
+   "nom": "Live Punjabi TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "LIVE PUNJABI"
+   ]
+  },
+  {
+   "id": "IndiaNewsPunjabHimachalJammuKashmir.in",
+   "nom": "India News Punjab Himachal Jammu Kashmir",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "INDIA NEWS PUNJAB",
+    "INDIA NEWS PUNJABI"
+   ]
+  },
+  {
+   "id": "OTV.in",
+   "nom": "Odisha TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MazhavilManoramaInternational.in",
+   "nom": "Mazhavil Manorama International",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MANORAMA INT"
+   ]
+  },
+  {
+   "id": "NickelodeonSonic.in",
+   "nom": "Nickelodeon Sonic",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NICK SONIC",
+    "SONIC NICKELODEON",
+    "SONIC KIDS",
+    "MY Sonic KIds",
+    "TM | Sonic Kids"
+   ]
+  },
+  {
+   "id": "andPriveHD.in",
+   "nom": "&Privé HD",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee",
+   "alias": [
+    "AND PRIVE"
+   ]
+  },
+  {
+   "id": "andXplor.in",
+   "nom": "&xplor HD",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee",
+   "alias": [
+    "AND EXPLORER",
+    "AND XPLOR",
+    "& xplor India",
+    "AND EXPLOR",
+    "& xplore Usa"
+   ]
+  },
+  {
+   "id": "4TVNews.in",
+   "nom": "4TV News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTVBangla.in",
+   "nom": "KTV Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "SwarajExpressSMBC.in",
+   "nom": "Swaraj Express SMBC",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "andFlix.in",
+   "nom": "&flix",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee",
+   "alias": [
+    "AND FLIX",
+    "& Flix India"
+   ]
+  },
+  {
+   "id": "Soham.in",
+   "nom": "Soham TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "News18DelhiNCRJK.in",
+   "nom": "News18 Delhi NCR/J&K",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS18 JAMMU KASHMIR LADAKH HIMACHAL",
+    "NEWS18 URDU"
+   ]
+  },
+  {
+   "id": "B4UDhamakaMovies.in",
+   "nom": "B4U Dhamaka Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "DHAMAKA MOVIES B4U"
+   ]
+  },
+  {
+   "id": "CNBCBajarGujarati.in",
+   "nom": "CNBC Bajar",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "CNBC BAJAR GUJRAT",
+    "CNBC BAZAR",
+    "CNBC Bazaar",
+    "CNBC BAZAR GUJARATI",
+    "CNBC BAJAAR"
+   ]
+  },
+  {
+   "id": "NammaTV.in",
+   "nom": "Namma TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManjariTV.in",
+   "nom": "Manjari TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HousefullMovies.in",
+   "nom": "Housefull Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeETCBollywood.in",
+   "nom": "Zee ETC Bollywood",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "zee"
+  },
+  {
+   "id": "PTCDholTV.in",
+   "nom": "PTC Dhol TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PTC DHOL INDIA",
+    "Ptc Dhol"
+   ]
+  },
+  {
+   "id": "IndradhanuTV.in",
+   "nom": "Indradhanu TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "INDRADHANU"
+   ]
+  },
+  {
+   "id": "CNEWSBharat.in",
+   "nom": "CNEWS Bharat",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANNNews.in",
+   "nom": "ANN News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "GujaratSamacharTV.in",
+   "nom": "Gujarat Samachar TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "GSTV NEWS",
+    "GUJRAT SAMACHAR TV"
+   ]
+  },
+  {
+   "id": "KairaliWE.in",
+   "nom": "Kairali WE",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "KAIRALI WE TV",
+    "WE TV"
+   ]
+  },
+  {
+   "id": "10TVTelugu.in",
+   "nom": "10TV Telugu",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "BanglaBhakti.in",
+   "nom": "Bangla Bhakti",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETVNews.in",
+   "nom": "ETV News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarSportsKhel.in",
+   "nom": "Star Sports Khel",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar",
+   "alias": [
+    "Sports18 Khel"
+   ]
+  },
+  {
+   "id": "ShemarooUmang.in",
+   "nom": "Shemaroo Umang",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MercyTV.in",
+   "nom": "Mercy TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HaryanaBeats.in",
+   "nom": "Haryana Beats",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Haryanvi Beats",
+    "PUN/HARYANA BEATS HD"
+   ]
+  },
+  {
+   "id": "Zoom.in",
+   "nom": "Zoom",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ZOOM TV"
+   ]
+  },
+  {
+   "id": "GoldminesMovies.in",
+   "nom": "Goldmines Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoldminesBollywood.in",
+   "nom": "Goldmines Bollywood",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "AllTimeMovies.in",
+   "nom": "All Time Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "BollywoodMasala.in",
+   "nom": "Bollywood Masala",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "10TV.in",
+   "nom": "10 TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MtunesPlus.in",
+   "nom": "Mtunes Plus",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndiaTodayInternational.in",
+   "nom": "India Today International",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "AT&T INDIA TODAY INTERNATIONAL RAW"
+   ]
+  },
+  {
+   "id": "Sonic.in",
+   "nom": "Sonic",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": [
+    "SONIC HINDI",
+    "SONIC HD TAMIL",
+    "AT&T SONIC RAW"
+   ]
+  },
+  {
+   "id": "BflixMovies.in",
+   "nom": "Bflix Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "BFLIX MOVIE"
+   ]
+  },
+  {
+   "id": "BoogleBollywood.in",
+   "nom": "Boogle Bollywood",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalIndia.in",
+   "nom": "Global India",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "GLOBAL INDIA TV"
+   ]
+  },
+  {
+   "id": "PrimeNews.in",
+   "nom": "Prime News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SamayRajasthan.in",
+   "nom": "Samay Rajasthan",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarSports2Kannada.in",
+   "nom": "Star Sports 2 Kannada",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar",
+   "alias": [
+    "STAR SPORTS FIRST"
+   ]
+  },
+  {
+   "id": "DaijiworldTV.in",
+   "nom": "Daijiworld TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DAIJI WORLD"
+   ]
+  },
+  {
+   "id": "ValamTV.in",
+   "nom": "Valam TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "JanSetuNews.in",
+   "nom": "Jan Setu News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiriKannada.in",
+   "nom": "Siri Kannada",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChintuTV.in",
+   "nom": "Chintu TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sun"
+  },
+  {
+   "id": "PrarthanaTV.in",
+   "nom": "Prarthana TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "PRARTHANA"
+   ]
+  },
+  {
+   "id": "ABPSanjha.in",
+   "nom": "ABP Sanjha",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "ABP SANJHA TV",
+    "SANJHA TV",
+    "SANJH TV",
+    "ABP SANJHA PUNJABI"
+   ]
+  },
+  {
+   "id": "SalvationTV.in",
+   "nom": "Salvation TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelxpTamil.in",
+   "nom": "Travelxp Tamil",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarSports1Tamil.in",
+   "nom": "Star Sports 1 Tamil",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "JothiTV.in",
+   "nom": "Jothi TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "EETTV.in",
+   "nom": "EET TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "RajNews24x7.in",
+   "nom": "Raj News 24x7",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaptainNews.in",
+   "nom": "Captain News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaralJeevan.in",
+   "nom": "Saral Jeevan",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "24News.in",
+   "nom": "24 News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "MAL NEWS 24"
+   ]
+  },
+  {
+   "id": "IndiaAhead.in",
+   "nom": "India Ahead",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dhamaal.in",
+   "nom": "Dhamaal",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "BHOJPURI HUNGAMA DHAMAAL HD"
+   ]
+  },
+  {
+   "id": "SVBC.in",
+   "nom": "SVBC",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsStateUPUK.in",
+   "nom": "News State UP & UK",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS STATE"
+   ]
+  },
+  {
+   "id": "Zindagi.in",
+   "nom": "Zindagi",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KNewsIndia.in",
+   "nom": "K News India",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Enterr10.in",
+   "nom": "Enterr10",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Enter 10"
+   ]
+  },
+  {
+   "id": "SankaraTV.in",
+   "nom": "Sankara TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "DDRetro.in",
+   "nom": "DD Retro",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LokshahiNews.in",
+   "nom": "Lokshahi News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuperHungama.in",
+   "nom": "Super Hungama",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "HarvestTV.in",
+   "nom": "Harvest TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "YRFMusic.in",
+   "nom": "YRF Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "AT&T YRF MUSIC RAW"
+   ]
+  },
+  {
+   "id": "SansadTV1.in",
+   "nom": "Sansad TV 1",
+   "categorie": "Inde › Publiques",
+   "bouquet": "general",
+   "alias": [
+    "LOK SABHA",
+    "LOK SABHA TV"
+   ]
+  },
+  {
+   "id": "FoxLife.in",
+   "nom": "Fox Life",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FOX LIFE FHD TAMIL"
+   ]
+  },
+  {
+   "id": "Travelxp.in",
+   "nom": "Travelxp",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Travel Xp India",
+    "TRAVEL XP HINDI FHD"
+   ]
+  },
+  {
+   "id": "StarLife.in",
+   "nom": "StarLife",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "Media9.in",
+   "nom": "Media9",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "DiscoveryKids.in",
+   "nom": "Discovery Kids",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TAMIL DISCOVERY KIDS TAMIL",
+    "HINDI - DISCOVERY KIDS HD TELUGU",
+    "DISCOVERY KIDS HD TELUGU",
+    "DICOVERY KIDS HINDI",
+    "TAM - DISCOVERY KIDS TAMIL",
+    "TM DISCOVERY KIDS TAMIL"
+   ]
+  },
+  {
+   "id": "ETVPlus.in",
+   "nom": "ETV Plus",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "DiscoveryTurbo.in",
+   "nom": "Discovery Turbo",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "MovieHouse.in",
+   "nom": "Movie House",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "DiscoveryJeet.in",
+   "nom": "Discovery Jeet",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "ColorsTamil.in",
+   "nom": "Colors Tamil",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "jiostar",
+   "alias": []
+  },
+  {
+   "id": "Unite8Sports1.in",
+   "nom": "Unite8 Sports 1",
+   "categorie": "Inde › Sport",
+   "bouquet": "general",
+   "alias": [
+    "UNITE8 SPORT 1"
+   ]
+  },
+  {
+   "id": "NewsHour.in",
+   "nom": "News Hour",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "IndianNews.in",
+   "nom": "Indian News",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "VH1.in",
+   "nom": "VH1",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "VH1 HD ENG"
+   ]
+  },
+  {
+   "id": "DiscoveryWorld.in",
+   "nom": "Discovery World",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery World India"
+   ]
+  },
+  {
+   "id": "AlJazeera.in",
+   "nom": "Al Jazeera",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNN.in",
+   "nom": "CNN",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "CNN News"
+   ]
+  },
+  {
+   "id": "Euronews.in",
+   "nom": "Euronews",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.in",
+   "nom": "Fashion TV",
+   "categorie": "Inde › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fashion TV India"
+   ]
+  },
+  {
+   "id": "9XMusic.in",
+   "nom": "9X Music",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "B4UPlus.in",
+   "nom": "B4U Plus",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "IN UK - B4U PLUS"
+   ]
+  },
+  {
+   "id": "Cineplex.in",
+   "nom": "Cineplex",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyActive.in",
+   "nom": "Comedy Active",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CookingActive.in",
+   "nom": "Cooking Active",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ENews24.in",
+   "nom": "E News 24",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "EvergreenClassic.in",
+   "nom": "Evergreen Classic",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "EVERGREEN CLASSIC ACTIVE"
+   ]
+  },
+  {
+   "id": "GangaTV.in",
+   "nom": "Ganga TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GANGA"
+   ]
+  },
+  {
+   "id": "HungamaKadakHits.in",
+   "nom": "Hungama Kadak Hits",
+   "categorie": "Inde › Musique",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "HungamaPopPataka.in",
+   "nom": "Hungama Pop Pataka",
+   "categorie": "Inde › Musique",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "MoviesActive.in",
+   "nom": "Movies Active",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "PBCPunjabi.in",
+   "nom": "PBC Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RajasthanPatrikaTV.in",
+   "nom": "Rajasthan Patrika TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "RAJASTHAN PATRIKA"
+   ]
+  },
+  {
+   "id": "SardariTV.in",
+   "nom": "Sardari TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyUHDUSA.in",
+   "nom": "Sony UHD USA",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sony"
+  },
+  {
+   "id": "TataSkyBollywood.in",
+   "nom": "Tata Sky Bollywood",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "TejNews.in",
+   "nom": "Tej News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "Tez News"
+   ]
+  },
+  {
+   "id": "TVi.in",
+   "nom": "TVi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "TVI HD TAMIL",
+    "SRI TVi"
+   ]
+  },
+  {
+   "id": "UTV.in",
+   "nom": "UTV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "UTV INDIA HD"
+   ]
+  },
+  {
+   "id": "ZeeThirai.in",
+   "nom": "Zee Thirai",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE THIRAI TV"
+   ]
+  },
+  {
+   "id": "Sports181.in",
+   "nom": "Sports 18 1",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar",
+   "alias": [
+    "SPORTS 18"
+   ]
+  },
+  {
+   "id": "AdhbutKahaniyan.in",
+   "nom": "Adhbut Kahaniyan",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Akaal.in",
+   "nom": "Akaal",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AKKAL PUNJABI"
+   ]
+  },
+  {
+   "id": "AmarBangal.in",
+   "nom": "Amar Bangal",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmarUjalaNews.in",
+   "nom": "Amar Ujala News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "B4UPlusEU.in",
+   "nom": "B4U Plus EU",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "DivyaTVDevotional.in",
+   "nom": "Divya TV Devotional",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilamchiBhojpuri.in",
+   "nom": "Filamchi Bhojpuri",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "GarvPunjab.in",
+   "nom": "Garv Punjab",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "GARV PUNJAB GURBANI"
+   ]
+  },
+  {
+   "id": "GujaratiCinema.in",
+   "nom": "Gujarati Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "GUJRATI CINEMA"
+   ]
+  },
+  {
+   "id": "ITVMovieBangla.in",
+   "nom": "ITV Movie Bangla",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhandobaJejuri.in",
+   "nom": "Khandoba Jejuri",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "KVTVLive.in",
+   "nom": "KVTV Live",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KVTVNews.in",
+   "nom": "KVTV News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "KVTVPlus.in",
+   "nom": "KVTV Plus",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MATVNationalEU.in",
+   "nom": "MATV National EU",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MultiplexMovies.in",
+   "nom": "Multiplex Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "SagaMusic.in",
+   "nom": "Saga Music",
+   "categorie": "Inde › Musique",
+   "bouquet": "general",
+   "alias": [
+    "AT&T SAGA MUSIC RAW"
+   ]
+  },
+  {
+   "id": "TVPunjab.in",
+   "nom": "TV Punjab",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "TOTVPUNJAB"
+   ]
+  },
+  {
+   "id": "VisionPunjabGurbani.in",
+   "nom": "Vision Punjab Gurbani",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeBollywoodCanada.in",
+   "nom": "Zee Bollywood Canada",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee"
+  },
+  {
+   "id": "3TamilTV.in",
+   "nom": "3 Tamil TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "5aabTodayTV.in",
+   "nom": "5aab Today TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "5aabTV.in",
+   "nom": "5aab TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "84TV.in",
+   "nom": "84 TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AikamTV.in",
+   "nom": "Aikam TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AkaarWorld.in",
+   "nom": "Akaar World",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABNNewsTV.in",
+   "nom": "ABN News TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATETV.in",
+   "nom": "ATE TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtmadarshanTV.in",
+   "nom": "Atmadarshan TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Atmadarshan"
+   ]
+  },
+  {
+   "id": "BindassMovies.in",
+   "nom": "Bindass Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "BINDAS MOVIES"
+   ]
+  },
+  {
+   "id": "ColorsCinema.in",
+   "nom": "Colors Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "ComedyKing.in",
+   "nom": "Comedy King",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DailyPostTV.in",
+   "nom": "Daily Post TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "DAILY POST"
+   ]
+  },
+  {
+   "id": "Dhinchaak2.in",
+   "nom": "Dhinchaak 2",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "DHINCHAK 2 MOVIES"
+   ]
+  },
+  {
+   "id": "DiscoveryKidsGujarati.in",
+   "nom": "Discovery Kids Gujarati",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "EkOnkar.in",
+   "nom": "Ek Onkar",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Ek Onkar Devotional"
+   ]
+  },
+  {
+   "id": "GoodNewsTV.in",
+   "nom": "GoodNews TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GOODNEWS"
+   ]
+  },
+  {
+   "id": "GreenGoldTVIndia.in",
+   "nom": "Green Gold TV India",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "GujaratiTV.in",
+   "nom": "Gujarati TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "GUJARATI TV [GU]",
+    "ASIAN GUJARATI"
+   ]
+  },
+  {
+   "id": "GurdwaraSahibSeattle.in",
+   "nom": "Gurdwara Sahib Seattle",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GurmatTV.in",
+   "nom": "Gurmat TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HarvestTVUSA.in",
+   "nom": "Harvest TV USA",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HosannaTV.in",
+   "nom": "Hosanna TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HOSANNA",
+    "PAN HOSANNA HD"
+   ]
+  },
+  {
+   "id": "IndozTV.in",
+   "nom": "Indoz TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JashanTV.in",
+   "nom": "Jashan TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JayaMovie.in",
+   "nom": "Jaya Movie",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "JusCanada.in",
+   "nom": "Jus Canada",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KiranTV.in",
+   "nom": "Kiran TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTVIndia.in",
+   "nom": "KTV India",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "sun"
+  },
+  {
+   "id": "Kutingg.in",
+   "nom": "Kutingg",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManaTVInternational.in",
+   "nom": "Mana TV International",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBO.in",
+   "nom": "MBO",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MH1PrimeNews.in",
+   "nom": "MH1 Prime News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NakshatraDigitalTV.in",
+   "nom": "Nakshatra Digital TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Nakshatra Digital"
+   ]
+  },
+  {
+   "id": "NDTVMP.in",
+   "nom": "NDTV MP",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NDTVProfitPrime.in",
+   "nom": "NDTV Profit Prime",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsTamil.in",
+   "nom": "News Tamil",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickHindi.in",
+   "nom": "Nick Hindi",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar",
+   "alias": [
+    "Nick India"
+   ]
+  },
+  {
+   "id": "NickTelugu.in",
+   "nom": "Nick Telugu",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "NickGujarati.in",
+   "nom": "Nick Gujarati",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "NickJrTelugu.in",
+   "nom": "Nick Jr Telugu",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar",
+   "alias": [
+    "NICK JUNIOR FHD TELUGU"
+   ]
+  },
+  {
+   "id": "NickJrGujarati.in",
+   "nom": "Nick Jr Gujarati",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar",
+   "alias": [
+    "NICK JUNIOR FHD GUJARATI"
+   ]
+  },
+  {
+   "id": "PardesiTV.in",
+   "nom": "Pardesi TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PasandTV.in",
+   "nom": "Pasand TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Pasand"
+   ]
+  },
+  {
+   "id": "PatrikaTV.in",
+   "nom": "Patrika TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "PATRIKA TV RAJ"
+   ]
+  },
+  {
+   "id": "PBNMusic.in",
+   "nom": "PBN Music",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PTCGold.in",
+   "nom": "PTC Gold",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "PTC GOLD TV",
+    "PTC GOLD [PJ]"
+   ]
+  },
+  {
+   "id": "PTCMusicUSA.in",
+   "nom": "PTC Music USA",
+   "categorie": "Inde › Musique",
+   "bouquet": "general",
+   "alias": [
+    "PTC MUSIC USA [PJ]"
+   ]
+  },
+  {
+   "id": "PTCSimranUSA.in",
+   "nom": "PTC Simran USA",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "PTC SIMRAN USA [PJ]"
+   ]
+  },
+  {
+   "id": "PunjabToday.in",
+   "nom": "Punjab Today",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "TOPUNJABTODAY"
+   ]
+  },
+  {
+   "id": "PunjabiTadka.in",
+   "nom": "Punjabi Tadka",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "PUNJABI TADKA [PJ]"
+   ]
+  },
+  {
+   "id": "SabTVUSA.in",
+   "nom": "Sab TV USA",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SadaTV.in",
+   "nom": "Sada TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SahanaTV.in",
+   "nom": "Sahana TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SAHANA",
+    "SAHANA [TM]"
+   ]
+  },
+  {
+   "id": "SakkatTV.in",
+   "nom": "Sakkat TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SAKKAT"
+   ]
+  },
+  {
+   "id": "SanjhaTVUSA.in",
+   "nom": "Sanjha TV USA",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SANJHA TV USA [PJ]"
+   ]
+  },
+  {
+   "id": "SankarTV.in",
+   "nom": "Sankar TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SanthoraTV.in",
+   "nom": "Santhora TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShriAshtavinayakMahaganpati.in",
+   "nom": "Shri Ashtavinayak Mahaganpati",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Shri Ashtavinayak Mahaganpati Ranjangaon"
+   ]
+  },
+  {
+   "id": "ShriMahalaxmiTemple.in",
+   "nom": "Shri Mahalaxmi Temple",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Shri Mahalaxmi Temple Mumbai"
+   ]
+  },
+  {
+   "id": "SonicGujarati.in",
+   "nom": "Sonic Gujarati",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "SonyMaxUSA.in",
+   "nom": "Sony Max USA",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "sony"
+  },
+  {
+   "id": "StarBharatUK.in",
+   "nom": "Star Bharat UK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarPlusUK.in",
+   "nom": "Star Plus UK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "ColorsUK.in",
+   "nom": "Colors UK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarVision.in",
+   "nom": "Star Vision",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "SuriyaTV.in",
+   "nom": "Suriya TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SURIYA"
+   ]
+  },
+  {
+   "id": "TaraNews.in",
+   "nom": "Tara News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheTVNRI.in",
+   "nom": "The TV NRI",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TTN24.in",
+   "nom": "TTN 24",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Ttn 24 TV"
+   ]
+  },
+  {
+   "id": "TuritoIITJEE.in",
+   "nom": "Turito IIT JEE",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TuritoNEET.in",
+   "nom": "Turito NEET",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV100.in",
+   "nom": "TV 100",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "UtsavGoldEU.in",
+   "nom": "Utsav Gold EU",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "VendharNews.in",
+   "nom": "Vendhar News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisionTVIndia.in",
+   "nom": "Vision TV India",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "vision TV"
+   ]
+  },
+  {
+   "id": "WoWKidzHindi.in",
+   "nom": "WoW Kidz Hindi",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "WoWKidzTamil.in",
+   "nom": "WoW Kidz Tamil",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeKalingaNews.in",
+   "nom": "Zee Kalinga News",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE KALINGA"
+   ]
+  },
+  {
+   "id": "TataPlayEnglishinTelugu.in",
+   "nom": "Tata Play English in Telugu",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "TanaPrapanchaSahityaVedika.in",
+   "nom": "Tana Prapancha Sahitya Vedika",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "WinTV.in",
+   "nom": "Win TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HungamaDilSe.in",
+   "nom": "Hungama Dil Se",
+   "categorie": "Inde › Musique",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "HungamaDilDe.in",
+   "nom": "Hungama Dil De",
+   "categorie": "Inde › Musique",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "HungamaAmritvani.in",
+   "nom": "Hungama Amritvani",
+   "categorie": "Inde › Religion",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "NitroTV.in",
+   "nom": "Nitro TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kozoom.in",
+   "nom": "Kozoom",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheChukkerChannel.in",
+   "nom": "The Chukker Channel",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SportFishingTV.in",
+   "nom": "Sport Fishing TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HuntFishTV.in",
+   "nom": "Hunt Fish TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "YachtingTV.in",
+   "nom": "Yachting TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PCHSTV.in",
+   "nom": "PCHS TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DriveInMovieChannel.in",
+   "nom": "Drive In Movie Channel",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "CowboyMovieChannel.in",
+   "nom": "Cowboy Movie Channel",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdventureSportsTV.in",
+   "nom": "Adventure Sports TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MamaBenzTV.in",
+   "nom": "Mama Benz TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BestActionTV.in",
+   "nom": "Best Action TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "BestClassicTV.in",
+   "nom": "Best Classic TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmericasBoatingChannel.in",
+   "nom": "Americas Boating Channel",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "7XMusic.in",
+   "nom": "7X Music",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AbzyCool.in",
+   "nom": "Abzy Cool",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ActionCinema.in",
+   "nom": "Action Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "AssamTalks.in",
+   "nom": "Assam Talks",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Astroscience.in",
+   "nom": "Astroscience",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AxnIndia.in",
+   "nom": "Axn India",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "BhaktiPlay.in",
+   "nom": "Bhakti Play",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "CaptainTV.in",
+   "nom": "Captain TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "CVROMSpiritual.in",
+   "nom": "CVR OM Spiritual",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TELUGU CV ROM",
+    "TELEGU CVR OM",
+    "TLG CV ROM"
+   ]
+  },
+  {
+   "id": "Darshan24.in",
+   "nom": "Darshan 24",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "DishaTV.in",
+   "nom": "Disha TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DivyaBhajan.in",
+   "nom": "Divya Bhajan",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "DivyangNews.in",
+   "nom": "Divyang News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETVBalBharat.in",
+   "nom": "ETV Bal Bharat",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ExpressNewsBharat.in",
+   "nom": "Express News Bharat",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "FriendsTV.in",
+   "nom": "Friends TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreenGoldTV.in",
+   "nom": "Green Gold TV",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "GurbaniTV.in",
+   "nom": "Gurbani TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HaryanviHits.in",
+   "nom": "Haryanvi Hits",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalaignarMurasu.in",
+   "nom": "Kalaignar Murasu",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalaignarSeithigal.in",
+   "nom": "Kalaignar Seithigal",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "LotusNews.in",
+   "nom": "Lotus News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MalaimurasuSeithigal.in",
+   "nom": "Malaimurasu Seithigal",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoviesOK.in",
+   "nom": "Movies OK",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicFatafati.in",
+   "nom": "Music Fatafati",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "NamdhariTV.in",
+   "nom": "Namdhari TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NandighoshaTV.in",
+   "nom": "Nandighosha TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "NANDIGHOSHA TV [OD]"
+   ]
+  },
+  {
+   "id": "NaxatraNews.in",
+   "nom": "Naxatra News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NaxatraNewsHindi.in",
+   "nom": "Naxatra News Hindi",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NENews.in",
+   "nom": "NE News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewsFirst.in",
+   "nom": "News First",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NimbarkTV.in",
+   "nom": "Nimbark TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "NireekshanaTV.in",
+   "nom": "Nireekshana TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "OscarMoviesBhojpuri.in",
+   "nom": "Oscar Movies Bhojpuri",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParvasiTV.in",
+   "nom": "Parvasi TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PickleballNow.in",
+   "nom": "Pickleball Now",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "PitaaraComedy.in",
+   "nom": "Pitaara Comedy",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "PocketFilms.in",
+   "nom": "Pocket Films",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "PopularTV.in",
+   "nom": "Popular TV",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "PunjabiBeats.in",
+   "nom": "Punjabi Beats",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PunjabiHits.in",
+   "nom": "Punjabi Hits",
+   "categorie": "Inde › Musique",
+   "bouquet": "general",
+   "alias": [
+    "HINDI BOL HADIPPA PUNJABI HITS"
+   ]
+  },
+  {
+   "id": "PunjabiMelodies.in",
+   "nom": "Punjabi Melodies",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "PunjabiShorts.in",
+   "nom": "Punjabi Shorts",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "RealNewsKerala.in",
+   "nom": "Real News Kerala",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SachBedhadak.in",
+   "nom": "Sach Bedhadak",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SanaTV.in",
+   "nom": "Sana TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "SangeetBhojpuri.in",
+   "nom": "Sangeet Bhojpuri",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShikshaTV.in",
+   "nom": "Shiksha TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SivanTempleTV.in",
+   "nom": "Sivan Temple TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMix.in",
+   "nom": "Sony Mix",
+   "categorie": "Inde › Musique",
+   "bouquet": "sony"
+  },
+  {
+   "id": "SooriyanTV.in",
+   "nom": "Sooriyan TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sports182.in",
+   "nom": "Sports 18 2",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "Sports183.in",
+   "nom": "Sports 18 3",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "SriNagaSaiMandir.in",
+   "nom": "Sri Naga Sai Mandir",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarMoviesAction.in",
+   "nom": "Star Movies Action",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarSports2Hindi.in",
+   "nom": "Star Sports 2 Hindi",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "SwaraSagar.in",
+   "nom": "Swara Sagar",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeluguOne.in",
+   "nom": "Telugu One",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TenAction.in",
+   "nom": "Ten Action",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "ThalaaTV.in",
+   "nom": "Thalaa TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "TollyTV.in",
+   "nom": "Tolly TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "TuljaBhavani.in",
+   "nom": "Tulja Bhavani",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tunes6.in",
+   "nom": "Tunes 6",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Unite8Sports2.in",
+   "nom": "Unite8 Sports 2",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "WahPunjabi.in",
+   "nom": "Wah Punjabi",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeChitramandir.in",
+   "nom": "Zee Chitramandir",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeeVajwa.in",
+   "nom": "Zee Vajwa",
+   "categorie": "Inde › Musique",
+   "bouquet": "zee"
+  },
+  {
+   "id": "BTV.in",
+   "nom": "BTV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MegaTV.in",
+   "nom": "Mega TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NTV.in",
+   "nom": "NTV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "BANGLA -UK NTV"
+   ]
+  },
+  {
+   "id": "Bollywood.in",
+   "nom": "Bollywood",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCNews.in",
+   "nom": "BBC News",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.in",
+   "nom": "Disney XD",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "Hollywood.in",
+   "nom": "Hollywood",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "HOLLYWOOD LOCAL",
+    "HOLLYWOOD LOCAL [TM]",
+    "HOLLYWOOD LOCAL [TL]"
+   ]
+  },
+  {
+   "id": "PeaceTV.in",
+   "nom": "Peace TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HopeChannelGerman.in",
+   "nom": "Hope Channel German",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalTVPeru.in",
+   "nom": "Global TV (Perú)",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "GLOBAL"
+   ]
+  },
+  {
+   "id": "Xplore.in",
+   "nom": "Xplore",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "GurkibaniTV.in",
+   "nom": "Gurkibani TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TOGURKIBANITV"
+   ]
+  },
+  {
+   "id": "NewsOnly.in",
+   "nom": "News Only",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "TONEWSONLY"
+   ]
+  },
+  {
+   "id": "OnlyMusic.in",
+   "nom": "Only Music",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TOONLYMUSIC"
+   ]
+  },
+  {
+   "id": "PunjabStar.in",
+   "nom": "Punjab Star",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SikhTV.in",
+   "nom": "Sikh TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SIKH TV (USA)"
+   ]
+  },
+  {
+   "id": "AnpPunjabiNews.in",
+   "nom": "Anp Punjabi News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nicklodeon.in",
+   "nom": "Nicklodeon",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "News1st.in",
+   "nom": "News 1st",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TnseNetwork.in",
+   "nom": "Tnse Network",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SooriyanCinema.in",
+   "nom": "Sooriyan Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonicNick.in",
+   "nom": "Sonic Nick",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "GoodTimesNews.in",
+   "nom": "Good Times News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroVinmeen.in",
+   "nom": "Astro Vinmeen",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroVaanavil.in",
+   "nom": "Astro Vaanavil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroVellithirai.in",
+   "nom": "Astro Vellithirai",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RkTV.in",
+   "nom": "Rk TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Inews.in",
+   "nom": "Inews",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNNIntl.in",
+   "nom": "CNN Intl",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTClubbingTV.in",
+   "nom": "VT Clubbing TV",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlessTV.in",
+   "nom": "Bless TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "BhaktiTvActive.in",
+   "nom": "Bhakti Tv Active",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "VisionPunjabTV.in",
+   "nom": "Vision Punjab TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxLifeHindi.in",
+   "nom": "Fox Life Hindi",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyHinYay.in",
+   "nom": "Sony Hin Yay",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sony"
+  },
+  {
+   "id": "NickelodeonJunior.in",
+   "nom": "Nickelodeon Junior",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickSonicHindi.in",
+   "nom": "Nick Sonic Hindi",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "NickJrHindi.in",
+   "nom": "Nick Jr. Hindi",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "CartoonNetworkHindi.in",
+   "nom": "Cartoon Network Hindi",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetworkPlusHindi.in",
+   "nom": "Cartoon Network+ Hindi",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TSSports181.in",
+   "nom": "TS Sports 18 1",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorldHindi.in",
+   "nom": "Discovery World Hindi",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryEnglish.in",
+   "nom": "Discovery English",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TSStarBharat.in",
+   "nom": "TS Star Bharat",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndiaPunjabiNews.in",
+   "nom": "India Punjabi News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TaazaTVNews.in",
+   "nom": "Taaza TV News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHindi.in",
+   "nom": "Discovery Hindi",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeBharatNews.in",
+   "nom": "Zee Bharat News",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "NEWS ZEE BHARAT NEWS"
+   ]
+  },
+  {
+   "id": "BingeTV.in",
+   "nom": "Binge TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyTen3Hindi.in",
+   "nom": "Sony Ten 3 Hindi",
+   "categorie": "Inde › Sport",
+   "bouquet": "sony"
+  },
+  {
+   "id": "FWChardikalaGurbaniTV.in",
+   "nom": "FW Chardikala Gurbani TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channels24.in",
+   "nom": "Channels 24",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV9News.in",
+   "nom": "TV9 News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gstv.in",
+   "nom": "Gstv",
+   "categorie": "Inde › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GSTV [GU]"
+   ]
+  },
+  {
+   "id": "News18Live.in",
+   "nom": "News 18 Live",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkyStarMovies.in",
+   "nom": "Sky Star Movies",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "CinemaTamil.in",
+   "nom": "Cinema Tamil",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "WarnerBros.in",
+   "nom": "Warner Bros",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "WB India"
+   ]
+  },
+  {
+   "id": "NickPlus.in",
+   "nom": "Nick Plus",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "FoxWTHID2.in",
+   "nom": "Fox WTHI-D2",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarSportsTamil.in",
+   "nom": "Star Sports Tamil",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarSports1English.in",
+   "nom": "Star Sports 1 English",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "TataSkyWorldCinema.in",
+   "nom": "Tata Sky World Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "StarGoldEU.in",
+   "nom": "Star Gold EU",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "MediaNewsOne.in",
+   "nom": "Media News One",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "NICKPlusEnglish.in",
+   "nom": "NICK+ English",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "NDTVN.in",
+   "nom": "NDTV. N",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATNTV.in",
+   "nom": "ATN TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "BANGLA - ATN",
+    "ATN HD HD"
+   ]
+  },
+  {
+   "id": "iTVUK.in",
+   "nom": "iTV UK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryBangali.in",
+   "nom": "Discovery Bangali",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NATGEOMarathi.in",
+   "nom": "NAT GEO Marathi",
+   "categorie": "Inde › Découverte",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "CartoonNetworkPlus.in",
+   "nom": "Cartoon Network Plus",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUK.in",
+   "nom": "TV UK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVOneBangla.in",
+   "nom": "TV One Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "News24Bangla.in",
+   "nom": "News 24 Bangla",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "GstvGujarati.in",
+   "nom": "Gstv Gujarati",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LakshyaTVGujarati.in",
+   "nom": "Lakshya TV Gujarati",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VanithaTVTelugu.in",
+   "nom": "Vanitha TV Telugu",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KushiTVTelugu.in",
+   "nom": "Kushi TV Telugu",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "KTVIndiaPunjabi.in",
+   "nom": "KTV India Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "SanjhaTVPunjabi.in",
+   "nom": "Sanjha TV Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SstvPunjabi.in",
+   "nom": "Sstv Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PchsTVPunjabi.in",
+   "nom": "Pchs TV Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AdhtiyaTVTamil.in",
+   "nom": "Adhtiya TV Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChuttiTVTamil.in",
+   "nom": "Chutti TV Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "SathiyamTVTamil.in",
+   "nom": "Sathiyam TV Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SahanaTVTamil.in",
+   "nom": "Sahana TV Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TamilanTVTamil.in",
+   "nom": "Tamilan TV Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoonTVTamil.in",
+   "nom": "Moon TV Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MadhaTVTamil.in",
+   "nom": "Madha TV Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ImayamTVTamil.in",
+   "nom": "Imayam TV Tamil",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJuniorTamil.in",
+   "nom": "Nick Junior Tamil",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "SholamTVMalayalam.in",
+   "nom": "Sholam TV Malayalam",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KairaliPeopleTVMalayalam.in",
+   "nom": "Kairali People TV Malayalam",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiddarthTVOdia.in",
+   "nom": "Siddarth TV Odia",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "KalingaTVOdia.in",
+   "nom": "Kalinga TV Odia",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NATGEOENG.in",
+   "nom": "NAT GEO ENG",
+   "categorie": "Inde › Découverte",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "SonyBBCEarthENG.in",
+   "nom": "Sony BBC Earth ENG",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sony"
+  },
+  {
+   "id": "HistoryTV18ENG.in",
+   "nom": "History TV18 ENG",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxLifeENG.in",
+   "nom": "Fox Life ENG",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetworkENG.in",
+   "nom": "Cartoon Network ENG",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeSarthakTVOdia.in",
+   "nom": "Zee Sarthak TV Odia",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "GoodTimesndtv.in",
+   "nom": "Good Timesndtv",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TarangTVOdia.in",
+   "nom": "Tarang TV Odia",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlankarTVOdia.in",
+   "nom": "Alankar TV Odia",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dighvijay24X7News.in",
+   "nom": "Dighvijay 24X7 News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CVRNewsTelegu.in",
+   "nom": "CVR News Telegu",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "OdishaTVOdia.in",
+   "nom": "Odisha TV Odia",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CnbcTV18NewsENG.in",
+   "nom": "Cnbc TV18 News ENG",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TataSkyVedicMaths.in",
+   "nom": "Tata Sky Vedic Maths",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "TV9Maharashtra.in",
+   "nom": "TV9 Maharashtra",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETVNewsGujarati.in",
+   "nom": "ETV News Gujarati",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "PeopleTV.in",
+   "nom": "People TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "KtvUsa.in",
+   "nom": "Ktv Usa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "SunTvUsa.in",
+   "nom": "Sun Tv Usa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun"
+  },
+  {
+   "id": "ColorsTvUsa.in",
+   "nom": "Colors Tv Usa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "BTVINews24X7.in",
+   "nom": "BTVI News 24X7",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrajaaTV.in",
+   "nom": "Prajaa TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HulchulTv.in",
+   "nom": "Hulchul Tv",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeAlpha.in",
+   "nom": "Zee Alpha",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "UnitechTV.in",
+   "nom": "Unitech TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PakUsTv.in",
+   "nom": "Pak Us Tv",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RahamTvPk.in",
+   "nom": "Raham Tv Pk",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrimeCanadaTvPk.in",
+   "nom": "Prime Canada Tv Pk",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SubrangTvPk.in",
+   "nom": "Subrang Tv Pk",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlayTvPK.in",
+   "nom": "Play Tv PK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SachTvPK.in",
+   "nom": "Sach Tv PK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BarkatTvPK.in",
+   "nom": "Barkat Tv PK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "BARKAT"
+   ]
+  },
+  {
+   "id": "KhyberTvPK.in",
+   "nom": "Khyber Tv PK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ATVPK.in",
+   "nom": "ATV PK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TvOnePK.in",
+   "nom": "Tv One PK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "APlus.in",
+   "nom": "A Plus",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HumTvUsa.in",
+   "nom": "Hum Tv Usa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "GeotvUsa.in",
+   "nom": "Geo tv Usa",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarBharatUsa.in",
+   "nom": "Star Bharat Usa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarPlusUsa.in",
+   "nom": "Star Plus Usa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarWorld.in",
+   "nom": "Star World",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "jiostar",
+   "alias": [
+    "Star World India"
+   ]
+  },
+  {
+   "id": "SonyTvUsa.in",
+   "nom": "Sony Tv Usa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sony"
+  },
+  {
+   "id": "ZeeMusic.in",
+   "nom": "Zee Music",
+   "categorie": "Inde › Musique",
+   "bouquet": "zee",
+   "alias": [
+    "Zee Music India"
+   ]
+  },
+  {
+   "id": "NoorTvUK.in",
+   "nom": "Noor Tv UK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MadniChannelUK.in",
+   "nom": "Madni Channel UK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel44UK.in",
+   "nom": "Channel 44 UK",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DuniyaNewsUK.in",
+   "nom": "Duniya News UK",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarSportsHindi.in",
+   "nom": "Star Sports Hindi",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar",
+   "alias": [
+    "Star Sports Hindi India"
+   ]
+  },
+  {
+   "id": "PtvSportPK.in",
+   "nom": "Ptv Sport PK",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HmtvNews.in",
+   "nom": "Hmtv News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "J2News.in",
+   "nom": "J2 News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "AirtelPunjabiCinema.in",
+   "nom": "Airtel Punjabi Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "airtel"
+  },
+  {
+   "id": "Ictv.in",
+   "nom": "Ictv",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ManoramaNewsInternational.in",
+   "nom": "Manorama News International",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShreeSankaraTV.in",
+   "nom": "Shree Sankara TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TataPlayKannadaCinema.in",
+   "nom": "Tata Play Kannada Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "ZeeKalak.in",
+   "nom": "Zee Kalak",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "OscarCinemaBhojpuri.in",
+   "nom": "Oscar Cinema Bhojpuri",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarSports2ENG.in",
+   "nom": "Star Sports 2 ENG",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "StarSports1ENG.in",
+   "nom": "Star Sports 1 ENG",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "History18.in",
+   "nom": "History 18",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "TELUGU HISTORY 18 TELUGU HD",
+    "TELEGU HISTORY 18 TELEGU HD",
+    "TELEGU HISTORY 18 TELUGU HD",
+    "TE HISTORY 18 TELUGU"
+   ]
+  },
+  {
+   "id": "Food.in",
+   "nom": "Food",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AkaalChannelPunjabi.in",
+   "nom": "Akaal Channel Punjabi",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZingTVUS.in",
+   "nom": "Zing TV US",
+   "categorie": "Inde › Musique",
+   "bouquet": "general",
+   "alias": [
+    "AMPZINGUSA"
+   ]
+  },
+  {
+   "id": "ChakdeTV.in",
+   "nom": "Chakde TV",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZingTVUK.in",
+   "nom": "Zing TV UK",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "LakshayaTVGujrati.in",
+   "nom": "Lakshaya TV Gujrati",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABPNewsGujrati.in",
+   "nom": "ABP News Gujrati",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "CnbcNewsTV18.in",
+   "nom": "Cnbc News TV18",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "JanamTV2.in",
+   "nom": "Janam TV 2",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV9NewsCA.in",
+   "nom": "TV9 News CA",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeWorld.in",
+   "nom": "Zee World",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee",
+   "alias": [
+    "SP2 HINDI US ZEE WORLD"
+   ]
+  },
+  {
+   "id": "PTVPardesi.in",
+   "nom": "PTV Pardesi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JayaTVUSA.in",
+   "nom": "Jaya TV USA",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeDitto.in",
+   "nom": "Zee Ditto",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeeZindagi.in",
+   "nom": "Zee Zindagi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZEERAJ.in",
+   "nom": "ZEE RAJ",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "UTVBindas.in",
+   "nom": "UTV Bindas",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "Bindass India",
+    "UTV Bindass"
+   ]
+  },
+  {
+   "id": "ZeeTVApac.in",
+   "nom": "Zee TV Apac",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeePunjabiHaryanaTV.in",
+   "nom": "Zee Punjabi Haryana TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "ZeePunjabiNews.in",
+   "nom": "Zee Punjabi News",
+   "categorie": "Inde › Information",
+   "bouquet": "zee",
+   "alias": [
+    "ZEE PUNJABI NEWS [PJ]"
+   ]
+  },
+  {
+   "id": "ANDTVUSA.in",
+   "nom": "AND TV USA",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PrajaakanTV.in",
+   "nom": "Prajaakan TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SankhyaTV.in",
+   "nom": "Sankhya TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SouthAsiaNetwork.in",
+   "nom": "South Asia Network",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeCinemaInternational.in",
+   "nom": "Zee Cinema International",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "zee"
+  },
+  {
+   "id": "VTVCanada.in",
+   "nom": "VTV Canada",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharaNewsNational.in",
+   "nom": "Sahara News National",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "RebulicKannadaTV.in",
+   "nom": "Rebulic Kannada TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RomanceCinema1.in",
+   "nom": "Romance Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "MusicalCinema1.in",
+   "nom": "Musical Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "MIXCinema1.in",
+   "nom": "MIX Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "HorrorCinema1.in",
+   "nom": "Horror Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "FantasyCinema1.in",
+   "nom": "Fantasy Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ErosnowCinema1.in",
+   "nom": "Erosnow Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "DramaThrillerCinema.in",
+   "nom": "Drama Thriller Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "DramaCinema1.in",
+   "nom": "Drama Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimeDramaCinema.in",
+   "nom": "Crime Drama Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimeCinema1.in",
+   "nom": "Crime Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCinema3.in",
+   "nom": "Comedy Cinema 3",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCinema1.in",
+   "nom": "Comedy Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ActionCinema1.in",
+   "nom": "Action Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "PunjabiDramaRomanceCinema.in",
+   "nom": "Punjabi Drama Romance Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "PunjabiCinema1.in",
+   "nom": "Punjabi Cinema 1",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "PunjabiActionThrillerCinema.in",
+   "nom": "Punjabi Action Thriller Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeDelhiHaryana.in",
+   "nom": "Zee Delhi Haryana",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "zee"
+  },
+  {
+   "id": "TataSkyBollywoodPremier.in",
+   "nom": "Tata Sky Bollywood Premier",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "tata-play"
+  },
+  {
+   "id": "SirajTV.in",
+   "nom": "Siraj TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TSCinema.in",
+   "nom": "TS Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "AustraliaTV.in",
+   "nom": "Australia TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuvarnaTV.in",
+   "nom": "Suvarna TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "News18EN.in",
+   "nom": "News 18 EN",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "NEWS 18 EN [IN-EU]"
+   ]
+  },
+  {
+   "id": "HBOIndia.in",
+   "nom": "HBO India",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "hbo",
+   "alias": [
+    "ENGLISH| HBO INDIA"
+   ]
+  },
+  {
+   "id": "Ten4.in",
+   "nom": "Ten 4",
+   "categorie": "Inde › Sport",
+   "bouquet": "general",
+   "alias": [
+    "TAMIL TEN 4 TAMIL",
+    "TELEGU TEN 4 TELUGU"
+   ]
+  },
+  {
+   "id": "Theater.in",
+   "nom": "Theater",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "THEATRE"
+   ]
+  },
+  {
+   "id": "DishCineActive.in",
+   "nom": "Dish Cine Active",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Zee5MusicCo.in",
+   "nom": "Zee5 Music Co",
+   "categorie": "Inde › Musique",
+   "bouquet": "zee"
+  },
+  {
+   "id": "AnimalPlanetGujarati.in",
+   "nom": "Animal Planet Gujarati",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "GTV.in",
+   "nom": "GTV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "IndiaWiz.in",
+   "nom": "India Wiz",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MH1Shraddha4.in",
+   "nom": "MH1 Shraddha 4",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "HindiTimes.in",
+   "nom": "Hindi Times",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarSportsKannada.in",
+   "nom": "Star Sports Kannada",
+   "categorie": "Inde › Sport",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "B4UCanada.in",
+   "nom": "B4U Canada",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "JioPrime.in",
+   "nom": "Jio Prime",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FlixHindi.in",
+   "nom": "Flix Hindi",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "A1TV.in",
+   "nom": "A1 TV",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTSonicKids.in",
+   "nom": "VT Sonic Kids",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "PlanetFunKids.in",
+   "nom": "Planet Fun Kids",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "XtremSports.in",
+   "nom": "Xtrem Sports",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "WildestWishTV.in",
+   "nom": "Wildest Wish TV",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "WeShort.in",
+   "nom": "WeShort",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "VTVGujarati.in",
+   "nom": "VTV Gujarati",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "Voyages.in",
+   "nom": "Voyages",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "VOANews.in",
+   "nom": "VOA News",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "UrbanAction.in",
+   "nom": "Urban Action",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "UnchainedTV.in",
+   "nom": "UnchainedTV",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Trufa.in",
+   "nom": "Trufa",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TensionsTV.in",
+   "nom": "Tensions TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "SpaceSeries.in",
+   "nom": "Space Series",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "ScifiWorld.in",
+   "nom": "Scifi World",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "PMC.in",
+   "nom": "PMC",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "OuterVisionTV.in",
+   "nom": "Outer Vision TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MundoSeries.in",
+   "nom": "Mundo Series",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "MMATV.in",
+   "nom": "MMA TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Mercury.in",
+   "nom": "Mercury",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MERCURY TV"
+   ]
+  },
+  {
+   "id": "LuxuryDreamsTV.in",
+   "nom": "Luxury Dreams TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Love2HateTV.in",
+   "nom": "Love 2 Hate TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LOLTV.in",
+   "nom": "LOL TV",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "LatinoClassicChannel.in",
+   "nom": "Latino Classic Channel",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "KungFu.in",
+   "nom": "Kung Fu",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kiddo.in",
+   "nom": "Kiddo",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "JustforLaughsGags.in",
+   "nom": "Just for Laughs Gags",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "JupiterTV.in",
+   "nom": "Jupiter TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ITSF.in",
+   "nom": "ITSF",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "HosannaTVHindi.in",
+   "nom": "Hosanna TV Hindi",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "HOSANNA TVA HINDI"
+   ]
+  },
+  {
+   "id": "HorrorTV.in",
+   "nom": "Horror TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "HoorayRhymes.in",
+   "nom": "Hooray Rhymes",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "HeartfeltTV.in",
+   "nom": "Heartfelt TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightTV.in",
+   "nom": "Fight TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "EscapeTV.in",
+   "nom": "Escape TV",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "Encore.in",
+   "nom": "Encore",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "EdgyUrban.in",
+   "nom": "Edgy Urban",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "EdgyTV.in",
+   "nom": "Edgy TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DrivePlusSpeed.in",
+   "nom": "Drive+ Speed",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DIYArt.in",
+   "nom": "DIY Art",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DefianceMedia.in",
+   "nom": "Defiance Media",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DangerVisionTV.in",
+   "nom": "Danger Vision TV",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyTadka.in",
+   "nom": "Comedy Tadka",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ColourBlind.in",
+   "nom": "Colour Blind",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChronoTV.in",
+   "nom": "Chrono TV",
+   "categorie": "Inde › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonTVClassics.in",
+   "nom": "Cartoon TV Classics",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Bollywood4U.in",
+   "nom": "Bollywood 4U",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "BangBangTV.in",
+   "nom": "Bang Bang TV",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "AceTV.in",
+   "nom": "Ace TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AbsintheTV.in",
+   "nom": "Absinthe TV",
+   "categorie": "Inde › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "6TV.in",
+   "nom": "6TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "News18.in",
+   "nom": "News18",
+   "categorie": "Inde › Information",
+   "bouquet": "general"
+  },
+  {
+   "id": "WinNews.in",
+   "nom": "Win News",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "WIN NEWS TAMIL"
+   ]
+  },
+  {
+   "id": "PowerTVKannada.in",
+   "nom": "Power TV Kannada",
+   "categorie": "Inde › Information",
+   "bouquet": "general",
+   "alias": [
+    "POWER TV"
+   ]
+  },
+  {
+   "id": "KannadaCinema.in",
+   "nom": "Kannada Cinema",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "KAN - CINEMA"
+   ]
+  },
+  {
+   "id": "Abderang.in",
+   "nom": "Abderang",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gaunda.in",
+   "nom": "Gaunda",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Rangla.in",
+   "nom": "Rangla",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Gubbare.in",
+   "nom": "Gubbare",
+   "categorie": "Inde › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoEnglish.in",
+   "nom": "NatGeo English",
+   "categorie": "Inde › Découverte",
+   "bouquet": "jiostar"
+  },
+  {
+   "id": "AlphaETCPunjabi.in",
+   "nom": "Alpha ETC Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "SP2 US ALPHA ETC PUNJAB"
+   ]
+  },
+  {
+   "id": "DainikSavera.in",
+   "nom": "Dainik Savera",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DharmSandesh.in",
+   "nom": "Dharm Sandesh",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Dharma Sandesh"
+   ]
+  },
+  {
+   "id": "PravahPicture.in",
+   "nom": "Pravah Picture",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SagaMusicHaryanvi.in",
+   "nom": "Saga Music Haryanvi",
+   "categorie": "Inde › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SAGA MUSIC HARYANAVI"
+   ]
+  },
+  {
+   "id": "SikhRatnavali.in",
+   "nom": "Sikh Ratnavali",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SwarShree.in",
+   "nom": "Swar Shree",
+   "categorie": "Inde › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AOnePunjabi.in",
+   "nom": "A One Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "PUNJABI- A ONE PUNJABI INDIA"
+   ]
+  },
+  {
+   "id": "AABToday.in",
+   "nom": "AAB Today",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARYWorld.in",
+   "nom": "ARY World",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBO.in",
+   "nom": "BBO",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "DANNews.in",
+   "nom": "DAN News",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "TAMIL- DAN NEW"
+   ]
+  },
+  {
+   "id": "DesiPlus.in",
+   "nom": "Desi Plus",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "DesiPunjabi.in",
+   "nom": "Desi Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Dhinchaak.in",
+   "nom": "Dhinchaak",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNBCPrime.in",
+   "nom": "CNBC Prime",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "ENG CNBC PRIME"
+   ]
+  },
+  {
+   "id": "GarvGurbani.in",
+   "nom": "Garv Gurbani",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GnanaYogi.in",
+   "nom": "Gnana Yogi",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TELUGU- GYANA YOGI"
+   ]
+  },
+  {
+   "id": "HanumanMahavirTemple.in",
+   "nom": "Hanuman Mahavir Temple",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "IBC2.in",
+   "nom": "IBC 2",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "TM | Ibc 2"
+   ]
+  },
+  {
+   "id": "IBCBakthi.in",
+   "nom": "IBC Bakthi",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "IBC BAKTHI TAMIL",
+    "TM | Ibc Bhakthi"
+   ]
+  },
+  {
+   "id": "IBCCanada.in",
+   "nom": "IBC Canada",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "TM | Ibc Canada"
+   ]
+  },
+  {
+   "id": "IBCSiluvai.in",
+   "nom": "IBC Siluvai",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TM | Ibc Siluvai",
+    "LK IBC-SILUVAII",
+    "SRI LANKA IBC-SILUVAII"
+   ]
+  },
+  {
+   "id": "ProtidinTime.in",
+   "nom": "Protidin Time",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "ASAM | Protidin Time"
+   ]
+  },
+  {
+   "id": "KalyanTV.in",
+   "nom": "Kalyan TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GUJ | KALYAN TV"
+   ]
+  },
+  {
+   "id": "SamaraNews.in",
+   "nom": "Samara News",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "KN | Samara News"
+   ]
+  },
+  {
+   "id": "SMBCInsight.in",
+   "nom": "SMBC Insight",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "ODIA | SMBC Insight"
+   ]
+  },
+  {
+   "id": "ITVBangla.in",
+   "nom": "iTV Bangla",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "BD ITV BANGLA HD"
+   ]
+  },
+  {
+   "id": "JaiTelanganaTV.in",
+   "nom": "Jai Telangana TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "JAI TELANGANA"
+   ]
+  },
+  {
+   "id": "Jus24x7.in",
+   "nom": "Jus 24x7",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NaaptolKannada.in",
+   "nom": "Naaptol Kannada",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Kannada Naapton"
+   ]
+  },
+  {
+   "id": "VibgyorTV.in",
+   "nom": "Vibgyor TV",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MALAYALAM VIBGYOR"
+   ]
+  },
+  {
+   "id": "MKN.in",
+   "nom": "MKN",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "MARATHI MKN"
+   ]
+  },
+  {
+   "id": "OxygeneTV.in",
+   "nom": "Oxygene TV",
+   "categorie": "Inde › Musique",
+   "bouquet": "general",
+   "alias": [
+    "OXYGEN"
+   ]
+  },
+  {
+   "id": "PravahPictures.in",
+   "nom": "Pravah Pictures",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "MARATHI PARVAH PICTURES HD"
+   ]
+  },
+  {
+   "id": "PreetPunjabi.in",
+   "nom": "Preet Punjabi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PTN24.in",
+   "nom": "PTN 24",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "PUNJABI PTN 24"
+   ]
+  },
+  {
+   "id": "RatwaraSahib.in",
+   "nom": "Ratwara Sahib",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaharaFilmy.in",
+   "nom": "Sahara Filmy",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "HINDI SAHARA FILMY"
+   ]
+  },
+  {
+   "id": "SaharaSamay.in",
+   "nom": "Sahara Samay",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "HINDI- SAHARA SAMAY",
+    "SAMAY"
+   ]
+  },
+  {
+   "id": "SaharaSamayUP.in",
+   "nom": "Sahara Samay UP",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "HINDI SAHARA UP"
+   ]
+  },
+  {
+   "id": "SardharKatha.in",
+   "nom": "Sardhar Katha",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "GUJARATI- SARDHARKATHA INDIA"
+   ]
+  },
+  {
+   "id": "SGPCGoldenTemple.in",
+   "nom": "SGPC Golden Temple",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SGPC GOLDEN TEMPLE LIVE"
+   ]
+  },
+  {
+   "id": "ShekinahTV.in",
+   "nom": "Shekinah TV",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "MY Shekina TV"
+   ]
+  },
+  {
+   "id": "ShemarooBollywood.in",
+   "nom": "Shemaroo Bollywood",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "Shemaroo Bollywood Usa"
+   ]
+  },
+  {
+   "id": "ShirdiSaiBaba.in",
+   "nom": "Shirdi Sai Baba",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShriBabulnathTempleMumbai.in",
+   "nom": "Shri Babulnath Temple Mumbai",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Shri Babulnaath Temple Mumbai"
+   ]
+  },
+  {
+   "id": "ShriOmkareshwarMandir.in",
+   "nom": "Shri Omkareshwar Mandir",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "Shri Ommareshwar Mandir"
+   ]
+  },
+  {
+   "id": "SiddharthGold.in",
+   "nom": "Siddharth Gold",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "ODIA SIDDARTH GOLD"
+   ]
+  },
+  {
+   "id": "SikhSpiritualCentreToronto.in",
+   "nom": "Sikh Spiritual Centre Toronto",
+   "categorie": "Inde › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SIKH SPIRITUAL CENTRE TORONTO CANADA"
+   ]
+  },
+  {
+   "id": "SunMarathi.in",
+   "nom": "Sun Marathi",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "sun",
+   "alias": [
+    "MARATHI SUN MARATHI"
+   ]
+  },
+  {
+   "id": "TBO.in",
+   "nom": "TBO",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "TG | TBO",
+    "TG | TBO CLASSIC"
+   ]
+  },
+  {
+   "id": "AP24x7.in",
+   "nom": "AP24x7",
+   "categorie": "Inde › Info",
+   "bouquet": "general",
+   "alias": [
+    "TELEGU AP_24X7"
+   ]
+  },
+  {
+   "id": "NaaptolTelugu.in",
+   "nom": "Naaptol Telugu",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TG | Telugu Naaptol",
+    "Telugu Naapton"
+   ]
+  },
+  {
+   "id": "TV84.in",
+   "nom": "TV 84",
+   "categorie": "Inde › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "VanavilPlus.in",
+   "nom": "Vanavil+",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general",
+   "alias": [
+    "TAMIL- VANAVIL PLUS"
+   ]
+  },
+  {
+   "id": "VisionPunjabMusic.in",
+   "nom": "Vision Punjab Music",
+   "categorie": "Inde › Musique",
+   "bouquet": "general",
+   "alias": [
+    "ASIAN VISION PUNJAB MUSIC HD",
+    "ASIAN VISION PUNJAB MUSIC HD E"
+   ]
+  },
+  {
+   "id": "LifeOK.in",
+   "nom": "Life OK",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "NPL Life Ok Nepal"
+   ]
+  },
+  {
+   "id": "ShemarooGujarati.in",
+   "nom": "Shemaroo Gujarati",
+   "categorie": "Inde › Langues régionales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonySET.in",
+   "nom": "Sony SET",
+   "categorie": "Inde › Divertissement",
+   "bouquet": "sony"
+  },
+  {
+   "id": "NDTVWorld.in",
+   "nom": "NDTV World",
+   "categorie": "Inde › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShemarooFilmiGaane.in",
+   "nom": "Shemaroo Filmi Gaane",
+   "categorie": "Inde › Cinéma",
+   "bouquet": "general",
+   "alias": [
+    "NPL Sheramoo Filmi Gaane"
+   ]
+  }
+ ],
+ "editions": []
+}

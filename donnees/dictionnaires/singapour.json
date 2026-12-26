@@ -1,0 +1,746 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "SG",
+ "nom": "Singapour",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Singapour, Wikipédia)"
+ ],
+ "explication": "Chaînes singapouriennes. Une ligne est cherchée ici quand sa liste porte « SG ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "starhub",
+   "nom": "StarHub"
+  },
+  {
+   "id": "singtel",
+   "nom": "Singtel"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Channel5.sg",
+   "nom": "Channel 5",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SG SH CHANNEL 5",
+    "CH5"
+   ]
+  },
+  {
+   "id": "Channel8.sg",
+   "nom": "Channel 8",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SG SH CHANNEL 8",
+    "CH8"
+   ]
+  },
+  {
+   "id": "ChannelU.sg",
+   "nom": "Channel U",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SG SH CHANNEL U",
+    "CHU"
+   ]
+  },
+  {
+   "id": "Suria.sg",
+   "nom": "Suria",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHSURIA"
+   ]
+  },
+  {
+   "id": "Vasantham.sg",
+   "nom": "Vasantham",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHVASANTHAM"
+   ]
+  },
+  {
+   "id": "CNA.sg",
+   "nom": "CNA",
+   "categorie": "Singapour › Information",
+   "bouquet": "general",
+   "alias": [
+    "Channel NewsAsia",
+    "SG SH CNA",
+    "NPL News Asia",
+    "Channel News Asia (CNA) (D)",
+    "CHANNEL NEWS ASIA (CNA)",
+    "NEWS ASIA",
+    "MY Channel News Asia",
+    "NEWS ASIA CHANNEL"
+   ]
+  },
+  {
+   "id": "HubSports1.sg",
+   "nom": "Hub Sports 1",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": [
+    "SHHUBSPORTS1"
+   ]
+  },
+  {
+   "id": "HubSports2.sg",
+   "nom": "Hub Sports 2",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": [
+    "SHHUBSPORTS2"
+   ]
+  },
+  {
+   "id": "HubSports3.sg",
+   "nom": "Hub Sports 3",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": [
+    "SHHUBSPORTS3"
+   ]
+  },
+  {
+   "id": "HubSports4.sg",
+   "nom": "Hub Sports 4",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HubSports5.sg",
+   "nom": "Hub Sports 5",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": [
+    "SHHUBSPORTS5"
+   ]
+  },
+  {
+   "id": "SPLCH01.sg",
+   "nom": "SPL CH01",
+   "categorie": "Singapour › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPL01"
+   ]
+  },
+  {
+   "id": "meWATCHLIVE1.sg",
+   "nom": "meWATCH LIVE 1",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "meWATCHLIVE2.sg",
+   "nom": "meWATCH LIVE 2",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalTrekker.sg",
+   "nom": "Global Trekker",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "V+ GLOBAL TREKKER"
+   ]
+  },
+  {
+   "id": "ROCKAction.sg",
+   "nom": "ROCK Action",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HubECity.sg",
+   "nom": "Hub E City",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "AstroSensasi.sg",
+   "nom": "Astro Sensasi",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HubVVDrama.sg",
+   "nom": "Hub VV Drama",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "Vannathirai.sg",
+   "nom": "Vannathirai",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HubPremier2.sg",
+   "nom": "Hub Premier 2",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier11.sg",
+   "nom": "Hub Premier 11",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier10.sg",
+   "nom": "Hub Premier 10",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier9.sg",
+   "nom": "Hub Premier 9",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier8.sg",
+   "nom": "Hub Premier 8",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier7.sg",
+   "nom": "Hub Premier 7",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier6.sg",
+   "nom": "Hub Premier 6",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier5.sg",
+   "nom": "Hub Premier 5",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier4.sg",
+   "nom": "Hub Premier 4",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier3.sg",
+   "nom": "Hub Premier 3",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "HubPremier1.sg",
+   "nom": "Hub Premier 1",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub",
+   "alias": []
+  },
+  {
+   "id": "Nickelodeon.sg",
+   "nom": "Nickelodeon",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.sg",
+   "nom": "Nick Jr.",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.sg",
+   "nom": "Boomerang",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.sg",
+   "nom": "Crime + Investigation",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountNetwork.sg",
+   "nom": "Paramount Network",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.sg",
+   "nom": "National Geographic",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoWild.sg",
+   "nom": "Nat Geo Wild",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergTV.sg",
+   "nom": "Bloomberg TV",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Bloomberg Television"
+   ]
+  },
+  {
+   "id": "CNN.sg",
+   "nom": "CNN",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNBC.sg",
+   "nom": "CNBC",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBeebies.sg",
+   "nom": "CBeebies",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Euronews.sg",
+   "nom": "Euronews",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.sg",
+   "nom": "CCTV-4",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RT.sg",
+   "nom": "RT",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Russia Today"
+   ]
+  },
+  {
+   "id": "TV5Monde.sg",
+   "nom": "TV5 Monde",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Animax.sg",
+   "nom": "Animax",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ANIMAX KD"
+   ]
+  },
+  {
+   "id": "FashionTV.sg",
+   "nom": "Fashion TV",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinemax.sg",
+   "nom": "Cinemax",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO.sg",
+   "nom": "HBO",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOFamily.sg",
+   "nom": "HBO Family",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOHits.sg",
+   "nom": "HBO Hits",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "Travelxp.sg",
+   "nom": "Travelxp",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeTV.sg",
+   "nom": "Zee TV",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeCinema.sg",
+   "nom": "Zee Cinema",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyMax.sg",
+   "nom": "Sony Max",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Colors.sg",
+   "nom": "Colors",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Colors Hindi"
+   ]
+  },
+  {
+   "id": "SonyChannel.sg",
+   "nom": "Sony Channel",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Sony Entertainment Television"
+   ]
+  },
+  {
+   "id": "TVN.sg",
+   "nom": "TVN",
+   "categorie": "Singapour › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINSports1.sg",
+   "nom": "beIN Sports 1",
+   "categorie": "Singapour › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "beIN Sports",
+    "SHBEINSPORTS",
+    "HUB BEIN SPORTS 1 RAW",
+    "BEIN SPORTS ASIA 1"
+   ]
+  },
+  {
+   "id": "beINSports2.sg",
+   "nom": "beIN Sports 2",
+   "categorie": "Singapour › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "SHBEINSPORTS2",
+    "BEIN SPORTS ASIA 2",
+    "HUB BEIN SPORTS 2 HD"
+   ]
+  },
+  {
+   "id": "beINSports3.sg",
+   "nom": "beIN Sports 3",
+   "categorie": "Singapour › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "SHBEINSPORTS3",
+    "BEIN SPORTS ASIA 3",
+    "HUB BEIN SPORTS 3 HD"
+   ]
+  },
+  {
+   "id": "beINSports4.sg",
+   "nom": "beIN Sports 4",
+   "categorie": "Singapour › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "SHBEINSPORTS4",
+    "HUB BEIN SPORTS 4 HD"
+   ]
+  },
+  {
+   "id": "beINSports5.sg",
+   "nom": "beIN Sports 5",
+   "categorie": "Singapour › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "SHBEINSPORTS5",
+    "HUB BEIN SPORTS 5 HD"
+   ]
+  },
+  {
+   "id": "SCM.sg",
+   "nom": "SCM",
+   "categorie": "Singapour › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MY SCM"
+   ]
+  },
+  {
+   "id": "MioSports.sg",
+   "nom": "Mio Sports",
+   "categorie": "Singapour › Sport",
+   "bouquet": "singtel"
+  },
+  {
+   "id": "MioSports2.sg",
+   "nom": "Mio Sports 2",
+   "categorie": "Singapour › Sport",
+   "bouquet": "singtel"
+  },
+  {
+   "id": "MioSports3.sg",
+   "nom": "Mio Sports 3",
+   "categorie": "Singapour › Sport",
+   "bouquet": "singtel"
+  },
+  {
+   "id": "StarHubPremier1.sg",
+   "nom": "StarHub Premier 1",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier2.sg",
+   "nom": "StarHub Premier 2",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier3.sg",
+   "nom": "StarHub Premier 3",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier4.sg",
+   "nom": "StarHub Premier 4",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier5.sg",
+   "nom": "StarHub Premier 5",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier6.sg",
+   "nom": "StarHub Premier 6",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier7.sg",
+   "nom": "StarHub Premier 7",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier8.sg",
+   "nom": "StarHub Premier 8",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier9.sg",
+   "nom": "StarHub Premier 9",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "StarHubPremier10.sg",
+   "nom": "StarHub Premier 10",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "SPORT2.sg",
+   "nom": "SPORT2",
+   "categorie": "Singapour › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SPORT1.sg",
+   "nom": "SPORT1",
+   "categorie": "Singapour › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTV.sg",
+   "nom": "KTV",
+   "categorie": "Singapour › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "NDTV24X7.sg",
+   "nom": "NDTV 24X7",
+   "categorie": "Singapour › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "One.sg",
+   "nom": "One",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ONE (MALAY)"
+   ]
+  },
+  {
+   "id": "Now70s.sg",
+   "nom": "Now 70s",
+   "categorie": "Singapour › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SHNOW70S"
+   ]
+  },
+  {
+   "id": "Now80s.sg",
+   "nom": "Now 80s",
+   "categorie": "Singapour › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SHNOW80S"
+   ]
+  },
+  {
+   "id": "NowRock.sg",
+   "nom": "Now Rock",
+   "categorie": "Singapour › Musique",
+   "bouquet": "general",
+   "alias": [
+    "SHNOWROCK"
+   ]
+  },
+  {
+   "id": "KTVTamil.sg",
+   "nom": "KTV Tamil",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheFilipinoCH.sg",
+   "nom": "The Filipino CH",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeThirai.sg",
+   "nom": "Zee Thirai",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HUBSports8.sg",
+   "nom": "HUB Sports 8",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HUBSports7.sg",
+   "nom": "HUB Sports 7",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "HUBSports6.sg",
+   "nom": "HUB Sports 6",
+   "categorie": "Singapour › Sport",
+   "bouquet": "starhub"
+  },
+  {
+   "id": "EGGNetwork.sg",
+   "nom": "EGG Network",
+   "categorie": "Singapour › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTITV.sg",
+   "nom": "CTI TV",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Makeful.sg",
+   "nom": "Makeful",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChineseChannel.sg",
+   "nom": "Star Chinese Channel",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsiaTravel.sg",
+   "nom": "Asia Travel",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CitraEntertainment.sg",
+   "nom": "Citra Entertainment",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GEM.sg",
+   "nom": "GEM",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Karisma.sg",
+   "nom": "Karisma",
+   "categorie": "Singapour › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}

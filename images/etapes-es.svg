@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t" font-family="-apple-system, BlinkMacSystemFont, Inter, 'Segoe UI', system-ui, sans-serif">
+<title id="t">Los cuatro pasos: añadir, reconocer, medir, ver</title>
+<defs></defs>
+<rect x="1" y="1" width="268" height="298" rx="20" fill="#1C1C1E" stroke="#38383A" stroke-width="2"/>
+<circle cx="38" cy="42" r="17" fill="#0A84FF"/>
+<text x="38" y="48.5" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="66" y="49" font-size="22" font-weight="700" fill="#F8FAFC" text-anchor="start">Añadir</text>
+<path d="M283,142 l10,10 l-10,10" fill="none" stroke="#0A84FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="311" y="1" width="268" height="298" rx="20" fill="#1C1C1E" stroke="#38383A" stroke-width="2"/>
+<circle cx="348" cy="42" r="17" fill="#0A84FF"/>
+<text x="348" y="48.5" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="376" y="49" font-size="22" font-weight="700" fill="#F8FAFC" text-anchor="start">Reconocer</text>
+<path d="M593,142 l10,10 l-10,10" fill="none" stroke="#0A84FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="621" y="1" width="268" height="298" rx="20" fill="#1C1C1E" stroke="#38383A" stroke-width="2"/>
+<circle cx="658" cy="42" r="17" fill="#0A84FF"/>
+<text x="658" y="48.5" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="686" y="49" font-size="22" font-weight="700" fill="#F8FAFC" text-anchor="start">Medir</text>
+<path d="M903,142 l10,10 l-10,10" fill="none" stroke="#0A84FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="931" y="1" width="268" height="298" rx="20" fill="#1C1C1E" stroke="#38383A" stroke-width="2"/>
+<circle cx="968" cy="42" r="17" fill="#0A84FF"/>
+<text x="968" y="48.5" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="996" y="49" font-size="22" font-weight="700" fill="#F8FAFC" text-anchor="start">Ver</text>
+<rect x="20" y="86" width="230" height="50" rx="12" fill="#2C2C2E" />
+<circle cx="44" cy="111" r="6" fill="#30D158"/>
+<text x="62" y="117" font-size="18" font-weight="400" fill="#F8FAFC" text-anchor="start">Cuenta Xtream</text>
+<rect x="20" y="150" width="230" height="50" rx="12" fill="#2C2C2E" />
+<circle cx="44" cy="175" r="6" fill="#30D158"/>
+<text x="62" y="181" font-size="18" font-weight="400" fill="#F8FAFC" text-anchor="start">Lista M3U</text>
+<rect x="20" y="214" width="230" height="50" rx="12" fill="#2C2C2E" />
+<circle cx="44" cy="239" r="6" fill="#30D158"/>
+<text x="62" y="245" font-size="18" font-weight="400" fill="#F8FAFC" text-anchor="start">Archivo M3U</text>
+<rect x="330" y="86" width="230" height="44" rx="12" fill="#2C2C2E" />
+<text x="445" y="114" font-size="17" font-weight="400" fill="#94A3B8" text-anchor="middle">FR | Ejemplo 1 FHD</text>
+<rect x="330" y="138" width="230" height="44" rx="12" fill="#2C2C2E" />
+<text x="445" y="166" font-size="17" font-weight="400" fill="#94A3B8" text-anchor="middle">Ejemplo 1 HD</text>
+<path d="M445,188 v14 m-7,-7 l7,7 l7,-7" fill="none" stroke="#0A84FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="212" width="230" height="66" rx="12" fill="#0A84FF" />
+<text x="445" y="240" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">Ejemplo 1</text>
+<text x="445" y="263" font-size="15" font-weight="400" fill="#fff" text-anchor="middle">un solo canal</text>
+<rect x="640" y="86" width="230" height="72" rx="12" fill="#2C2C2E" />
+<text x="658" y="128" font-size="17" font-weight="400" fill="#94A3B8" text-anchor="start">nombre</text>
+<text x="852" y="131" font-size="25" font-weight="700" fill="#94A3B8" text-anchor="end">4K</text>
+<path d="M814,123 h42" stroke="#EF4444" stroke-width="3"/>
+<rect x="640" y="170" width="230" height="108" rx="12" fill="#2C2C2E" stroke="#30D158" stroke-width="2"/>
+<text x="658" y="206" font-size="17" font-weight="400" fill="#F8FAFC" text-anchor="start">medido</text>
+<text x="852" y="209" font-size="25" font-weight="700" fill="#30D158" text-anchor="end">FHD</text>
+<text x="755" y="254" font-size="19" font-weight="400" fill="#F8FAFC" text-anchor="middle">1920 × 1080</text>
+<rect x="950" y="86" width="230" height="84" rx="12" fill="#2C2C2E" />
+<text x="968" y="120" font-size="18" font-weight="600" fill="#94A3B8" text-anchor="start">Flujo 1</text>
+<text x="968" y="147" font-size="16" font-weight="400" fill="#F87171" text-anchor="start">imagen congelada</text>
+<path d="M1140,118 l18,18 m0,-18 l-18,18" stroke="#EF4444" stroke-width="4" stroke-linecap="round"/>
+<path d="M1065,174 v14 m-7,-7 l7,7 l7,-7" fill="none" stroke="#0A84FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="950" y="194" width="230" height="84" rx="12" fill="#2C2C2E" stroke="#30D158" stroke-width="2"/>
+<text x="968" y="228" font-size="18" font-weight="600" fill="#F8FAFC" text-anchor="start">Flujo 2</text>
+<text x="968" y="255" font-size="16" font-weight="400" fill="#30D158" text-anchor="start">en reproducción</text>
+<path d="M1140,223 l22,13 l-22,13 z" fill="#30D158"/>
+</svg>

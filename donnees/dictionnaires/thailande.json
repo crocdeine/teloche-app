@@ -1,0 +1,2492 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "TH",
+ "nom": "Thaïlande",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Thaïlande, Wikipédia)"
+ ],
+ "explication": "Chaînes nationales de Thaïlande. Les listes « TH » mêlent des chaînes laotiennes, khmères et hmong de la diaspora, non reprises ici.",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "true",
+   "nom": "True"
+  },
+  {
+   "id": "ais",
+   "nom": "AIS Play"
+  },
+  {
+   "id": "monomax",
+   "nom": "Monomax"
+  },
+  {
+   "id": "3bb",
+   "nom": "3BB"
+  },
+  {
+   "id": "astro",
+   "nom": "Astro"
+  },
+  {
+   "id": "bein-sports",
+   "nom": "beIN Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "spotv",
+   "nom": "SPOTV"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Channel3.th",
+   "nom": "Channel 3",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Ch3",
+    "Channel 3 HD",
+    "CN CHANNEL 3 FHD",
+    "3",
+    "THAI 33 HD",
+    "GINX TV/CH3"
+   ]
+  },
+  {
+   "id": "Channel5.th",
+   "nom": "Channel 5",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Ch5",
+    "TV5 Thailand",
+    "THAI TV5",
+    "THAI 5",
+    "THAI -THAI 5",
+    "5",
+    "Channel 5/Travel"
+   ]
+  },
+  {
+   "id": "Channel7.th",
+   "nom": "Channel 7",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Ch7",
+    "Channel 7 HD",
+    "7"
+   ]
+  },
+  {
+   "id": "Channel8.th",
+   "nom": "Channel 8",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Ch8",
+    "CH8 THAI",
+    "8"
+   ]
+  },
+  {
+   "id": "ThaiPBS.th",
+   "nom": "Thai PBS",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "PBS Thai",
+    "ai PBS",
+    "PBS"
+   ]
+  },
+  {
+   "id": "MCOT.th",
+   "nom": "MCOT",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "MCOT HD"
+   ]
+  },
+  {
+   "id": "NBT.th",
+   "nom": "NBT",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "NBT TV"
+   ]
+  },
+  {
+   "id": "PPTV.th",
+   "nom": "PPTV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "PPTV HD",
+    "PPTV HD 36"
+   ]
+  },
+  {
+   "id": "Amarin34.th",
+   "nom": "Amarin 34",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Amarin TV",
+    "Amarin",
+    "AMARIN-TVTHAI"
+   ]
+  },
+  {
+   "id": "Mono29.th",
+   "nom": "Mono29",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Mono 29"
+   ]
+  },
+  {
+   "id": "Thairath.th",
+   "nom": "Thairath",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Thairath TV",
+    "THAIRATHTHAI",
+    "THAIRATH 32",
+    "Thairath TV 32",
+    "AIRATH",
+    "TAIRATHAI"
+   ]
+  },
+  {
+   "id": "GMMOne.th",
+   "nom": "GMM One",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "One31",
+    "One",
+    "GMM 25",
+    "GMM-ONEThai"
+   ]
+  },
+  {
+   "id": "Workpoint.th",
+   "nom": "Workpoint",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Workpoint TV",
+    "Workpoint 23",
+    "THAI WORK POINT HD"
+   ]
+  },
+  {
+   "id": "True4U.th",
+   "nom": "True4U",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "TRUE4UTHAI"
+   ]
+  },
+  {
+   "id": "TNN16.th",
+   "nom": "TNN16",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "TNN 16"
+   ]
+  },
+  {
+   "id": "NationTV.th",
+   "nom": "Nation TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DopaChannel.th",
+   "nom": "Dopa Channel",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Thai.th",
+   "nom": "TV5 Thai",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV5",
+    "Channel 5 Thai"
+   ]
+  },
+  {
+   "id": "Thai8.th",
+   "nom": "Thai 8",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Thai8",
+    "Thai Channel 8"
+   ]
+  },
+  {
+   "id": "TNN24.th",
+   "nom": "TNN24",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TNN 24",
+    "TNN24Thai"
+   ]
+  },
+  {
+   "id": "WhiteChannel.th",
+   "nom": "White Channel",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LookThoongTV.th",
+   "nom": "Look Thoong TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "News1.th",
+   "nom": "News1",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "News1 Channel/Very TV"
+   ]
+  },
+  {
+   "id": "JKN18.th",
+   "nom": "JKN 18",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "NEW 18",
+    "18"
+   ]
+  },
+  {
+   "id": "GoodIdeaTV.th",
+   "nom": "Good Idea TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "GOOD IDEA",
+    "GOOD IDEA TV USA",
+    "KMTV/ Good Idea TV"
+   ]
+  },
+  {
+   "id": "BlueskyChannel.th",
+   "nom": "Bluesky Channel",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MonoPlus.th",
+   "nom": "Mono Plus",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BoonniyomTV.th",
+   "nom": "Boonniyom TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBBTV.th",
+   "nom": "SBB TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MajorChannelMix.th",
+   "nom": "Major Channel Mix",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Major Mix",
+    "Major MIX/TV24"
+   ]
+  },
+  {
+   "id": "ThaiParliamentTelevision.th",
+   "nom": "Thai Parliament Television",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "TPTV",
+    "Thai Parliament TV",
+    "CHPARLIAMENT TV",
+    "TV CONGRESS"
+   ]
+  },
+  {
+   "id": "NBTWorld.th",
+   "nom": "NBT World",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ALTV.th",
+   "nom": "ALTV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PoliceTV.th",
+   "nom": "Police TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNN2.th",
+   "nom": "TNN 2",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Toonee.th",
+   "nom": "Toonee",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SuwannabhumiChannel.th",
+   "nom": "Suwannabhumi Channel",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "Suwannabhumi TV"
+   ]
+  },
+  {
+   "id": "TrueMusic.th",
+   "nom": "True Music",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "YateemTV.th",
+   "nom": "Yateem TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBTTV.th",
+   "nom": "SBT TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV15.th",
+   "nom": "DLTV 15",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV14.th",
+   "nom": "DLTV 14",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV13.th",
+   "nom": "DLTV 13",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV12.th",
+   "nom": "DLTV 12",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV11.th",
+   "nom": "DLTV 11",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV10.th",
+   "nom": "DLTV 10",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV9.th",
+   "nom": "DLTV 9",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV8.th",
+   "nom": "DLTV 8",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV7.th",
+   "nom": "DLTV 7",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV6.th",
+   "nom": "DLTV 6",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV5.th",
+   "nom": "DLTV 5",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV4.th",
+   "nom": "DLTV 4",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV3.th",
+   "nom": "DLTV 3",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV2.th",
+   "nom": "DLTV 2",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DLTV1.th",
+   "nom": "DLTV 1",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZabbChannel.th",
+   "nom": "Zabb Channel",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TopNews.th",
+   "nom": "Top News",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "STOUChannel.th",
+   "nom": "STOU Channel",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "13SiamThai.th",
+   "nom": "13 Siam Thai",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.th",
+   "nom": "National Geographic",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VoiceTV.th",
+   "nom": "Voice TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrueSports7.th",
+   "nom": "TrueSports 7",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true"
+  },
+  {
+   "id": "TrueSports2.th",
+   "nom": "TrueSports 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true",
+   "alias": [
+    "True Sport 2"
+   ]
+  },
+  {
+   "id": "EsanTV.th",
+   "nom": "Esan TV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "ESAN"
+   ]
+  },
+  {
+   "id": "TruePremierFootball5.th",
+   "nom": "True Premier Football 5",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true",
+   "alias": [
+    "True Premiere Football 5",
+    "Premier Football HD 5"
+   ]
+  },
+  {
+   "id": "TruePremierFootball4.th",
+   "nom": "True Premier Football 4",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true",
+   "alias": [
+    "True Premiere Football 4",
+    "Premier Football HD 4",
+    "Premier Football 4-X"
+   ]
+  },
+  {
+   "id": "TruePremierFootball3.th",
+   "nom": "True Premier Football 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true",
+   "alias": [
+    "True Premiere Football 3",
+    "Premier Football HD 3",
+    "Premier Football 3-X"
+   ]
+  },
+  {
+   "id": "TruePremierFootball1.th",
+   "nom": "True Premier Football 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true",
+   "alias": [
+    "True Premiere Football 1",
+    "Premier Football 1",
+    "Premier Football HD 1-X Thai"
+   ]
+  },
+  {
+   "id": "DDTV.th",
+   "nom": "DDTV",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "TruePremierFootball2.th",
+   "nom": "True Premier Football 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true",
+   "alias": [
+    "Premier Football HD 2",
+    "True Premiere Football 2",
+    "PREMIER FOOTBALL HD 2-X ENG"
+   ]
+  },
+  {
+   "id": "ParamountNetwork.th",
+   "nom": "Paramount Network",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "PARAMOUNT CHANNEL",
+    "Paramount"
+   ]
+  },
+  {
+   "id": "Nickelodeon.th",
+   "nom": "Nickelodeon",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nickelodeon (Thai AISPlay)"
+   ]
+  },
+  {
+   "id": "NickJr.th",
+   "nom": "Nick Jr.",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.th",
+   "nom": "History",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History HD  [ENG]"
+   ]
+  },
+  {
+   "id": "History2.th",
+   "nom": "History 2",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History 2  [ENG]"
+   ]
+  },
+  {
+   "id": "CartoonNetwork.th",
+   "nom": "Cartoon Network",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BabyTV.th",
+   "nom": "Baby TV",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CrimePlusInvestigation.th",
+   "nom": "Crime + Investigation",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Crime Investigation"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.th",
+   "nom": "Animal Planet",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryChannel.th",
+   "nom": "Discovery Channel",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "TLC.th",
+   "nom": "TLC",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.th",
+   "nom": "Food Network",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoWild.th",
+   "nom": "Nat Geo Wild",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild"
+   ]
+  },
+  {
+   "id": "BloombergTV.th",
+   "nom": "Bloomberg TV",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Bloomberg"
+   ]
+  },
+  {
+   "id": "CNN.th",
+   "nom": "CNN",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CNBC.th",
+   "nom": "CNBC",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCEarth.th",
+   "nom": "BBC Earth",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCLifestyle.th",
+   "nom": "BBC Lifestyle",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BBC LIFESTYLE /DISC.SCIENCE",
+    "BBC Lifestyle HD/Disc.Science Thai"
+   ]
+  },
+  {
+   "id": "France24.th",
+   "nom": "France 24",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.th",
+   "nom": "CCTV-4",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Aniplus.th",
+   "nom": "Aniplus",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXN.th",
+   "nom": "AXN",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cinemax.th",
+   "nom": "Cinemax",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOSignature.th",
+   "nom": "HBO Signature",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOHits.th",
+   "nom": "HBO Hits",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "WarnerTV.th",
+   "nom": "Warner TV",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "OutdoorChannel.th",
+   "nom": "Outdoor Channel",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "HitsMovies.th",
+   "nom": "Hits Movies",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxLife.th",
+   "nom": "Fox Life",
+   "categorie": "Thaïlande › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "beINSports1.th",
+   "nom": "beIN Sports 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports2.th",
+   "nom": "beIN Sports 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "beINSports3.th",
+   "nom": "beIN Sports 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "ADLUSATV.th",
+   "nom": "ADL USA TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AirTV.th",
+   "nom": "Air TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ASTVNews1.th",
+   "nom": "ASTV News 1",
+   "categorie": "Thaïlande › Info",
+   "bouquet": "general",
+   "alias": [
+    "ASTVThai"
+   ]
+  },
+  {
+   "id": "BayonHD.th",
+   "nom": "Bayon HD",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BAYON HD KHMER"
+   ]
+  },
+  {
+   "id": "BrianTV.th",
+   "nom": "Brian TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTVNews.th",
+   "nom": "BTV News",
+   "categorie": "Thaïlande › Info",
+   "bouquet": "general",
+   "alias": [
+    "BTV NEWS KHMER"
+   ]
+  },
+  {
+   "id": "CambodiaTV.th",
+   "nom": "Cambodia TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTBTV.th",
+   "nom": "CTB TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTNKhmer.th",
+   "nom": "CTN Khmer",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CVAHmongFresno.th",
+   "nom": "CVA Hmong Fresno",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DaoLaneXang.th",
+   "nom": "Dao Lane Xang",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreenChannel.th",
+   "nom": "Green Channel",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HmongFresnoTV.th",
+   "nom": "Hmong Fresno TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HmongLaoTV.th",
+   "nom": "Hmong Lao TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HmongStarTV.th",
+   "nom": "Hmong Star TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HmongUSATV.th",
+   "nom": "Hmong USA TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ISTV.th",
+   "nom": "ISTV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JooMusic.th",
+   "nom": "Joo Music",
+   "categorie": "Thaïlande › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KhomsanhTV.th",
+   "nom": "Khomsanh TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoAmericanTV.th",
+   "nom": "Lao American TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LAO AMERICAN"
+   ]
+  },
+  {
+   "id": "LaoChampaTV1.th",
+   "nom": "Lao Champa TV 1",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoChampaTV2.th",
+   "nom": "Lao Champa TV 2",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoChampaTV3.th",
+   "nom": "Lao Champa TV 3",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoNationalTV1.th",
+   "nom": "Lao National TV 1",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoNationalTV3.th",
+   "nom": "Lao National TV 3",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoPeoplePower.th",
+   "nom": "Lao People Power",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoPSTV.th",
+   "nom": "Lao PSTV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoThaiTV.th",
+   "nom": "Lao Thai TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoTVFreeAsia.th",
+   "nom": "Lao TV Free Asia",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaosPlanetTV.th",
+   "nom": "Laos Planet TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoneSinhLaoTV.th",
+   "nom": "Lone Sinh Lao TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LSTV1.th",
+   "nom": "LS TV 1",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MalimarMusic.th",
+   "nom": "Malimar Music",
+   "categorie": "Thaïlande › Musique",
+   "bouquet": "general",
+   "alias": [
+    "MALIMAR LAO AND THAI MUSIC"
+   ]
+  },
+  {
+   "id": "MixMajor.th",
+   "nom": "Mix Major",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MonoPlus2.th",
+   "nom": "Mono+",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MSJTVKhmer.th",
+   "nom": "MSJ TV Khmer",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVLao.th",
+   "nom": "MV Lao",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTV55CH.th",
+   "nom": "MVTV 55CH",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVCH6.th",
+   "nom": "MVTV CH 6",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVDO.th",
+   "nom": "MVTV DO",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVHappyTV.th",
+   "nom": "MVTV Happy TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVHmong.th",
+   "nom": "MVTV Hmong",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MVTV MHONG"
+   ]
+  },
+  {
+   "id": "MVTVMixMajor.th",
+   "nom": "MVTV Mix Major",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MYTV -mixmajor"
+   ]
+  },
+  {
+   "id": "MVTVMML.th",
+   "nom": "MVTV MML",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVMVLao.th",
+   "nom": "MVTV MVLao",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MYTV -MVLAO"
+   ]
+  },
+  {
+   "id": "MVTVMVM.th",
+   "nom": "MVTV MVM",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVTVBDrama.th",
+   "nom": "MVTV TVB Drama",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVWSM.th",
+   "nom": "MVTV WSM",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVMajor.th",
+   "nom": "MVTV Major",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MVTVVarietyTV.th",
+   "nom": "MVTV Variety TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyanmarChannel.th",
+   "nom": "Myanmar Channel",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyTVKhmer.th",
+   "nom": "MyTV Khmer",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NATTV.th",
+   "nom": "NAT TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalReformCouncilTV.th",
+   "nom": "National Reform Council TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NingTV.th",
+   "nom": "Ning TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OhMuangLao.th",
+   "nom": "Oh Muang Lao",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OyLaoTV.th",
+   "nom": "Oy Lao TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PNTV.th",
+   "nom": "PNTV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroMusic.th",
+   "nom": "Retro Music",
+   "categorie": "Thaïlande › Musique",
+   "bouquet": "general",
+   "alias": [
+    "Retro Music TV"
+   ]
+  },
+  {
+   "id": "SEATV.th",
+   "nom": "SEA TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SEA TV NEW"
+   ]
+  },
+  {
+   "id": "SEATVNews.th",
+   "nom": "SEA TV News",
+   "categorie": "Thaïlande › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiengKaseepTV.th",
+   "nom": "Sieng Kaseep TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SiengKhaenLaoTV.th",
+   "nom": "Sieng Khaen Lao TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SenateTV.th",
+   "nom": "Senate TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SenateThai"
+   ]
+  },
+  {
+   "id": "TATV.th",
+   "nom": "TATV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeaTVKhmer.th",
+   "nom": "Tea TV Khmer",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3Cambodia.th",
+   "nom": "TV3 Cambodia",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Khmer.th",
+   "nom": "TV5 Khmer",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV9Khmer.th",
+   "nom": "TV9 Khmer",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVKKhmer.th",
+   "nom": "TVK Khmer",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVMuslim.th",
+   "nom": "TV Muslim",
+   "categorie": "Thaïlande › Religion",
+   "bouquet": "general",
+   "alias": [
+    "TVMUSLIM THAI"
+   ]
+  },
+  {
+   "id": "VatiLao.th",
+   "nom": "Vati Lao",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZeeHuu.th",
+   "nom": "ZeeHuu",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "3BBSport.th",
+   "nom": "3BB Sport",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "3bb"
+  },
+  {
+   "id": "AISLive.th",
+   "nom": "AIS Live",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive1.th",
+   "nom": "AIS Live 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive2.th",
+   "nom": "AIS Live 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive3.th",
+   "nom": "AIS Live 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive4.th",
+   "nom": "AIS Live 4",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive5.th",
+   "nom": "AIS Live 5",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive6.th",
+   "nom": "AIS Live 6",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive7.th",
+   "nom": "AIS Live 7",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive8.th",
+   "nom": "AIS Live 8",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISLive9.th",
+   "nom": "AIS Live 9",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISPlay1.th",
+   "nom": "AIS Play 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISPlay2.th",
+   "nom": "AIS Play 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "AISPlay3.th",
+   "nom": "AIS Play 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "ASTVNews.th",
+   "nom": "ASTV News",
+   "categorie": "Thaïlande › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CableSeries1.th",
+   "nom": "Cable Series 1",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CableSeries2.th",
+   "nom": "Cable Series 2",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CableSeries3.th",
+   "nom": "Cable Series 3",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonClub.th",
+   "nom": "Cartoon Club",
+   "categorie": "Thaïlande › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CARTOON CLUB THAI"
+   ]
+  },
+  {
+   "id": "Ch2Starmax.th",
+   "nom": "Ch2 Starmax",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DazzlingCartoon.th",
+   "nom": "Dazzling Cartoon",
+   "categorie": "Thaïlande › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fabulous103Pattaya.th",
+   "nom": "Fabulous 103 Pattaya",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FamilyFlix.th",
+   "nom": "Family Flix",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FAMILY FLIX (ENG)"
+   ]
+  },
+  {
+   "id": "GMMChannel.th",
+   "nom": "GMM Channel",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GMMOne31.th",
+   "nom": "GMM One 31",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HmongTV.th",
+   "nom": "Hmong TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoCampaTV.th",
+   "nom": "Lao Campa TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoCampaTV2.th",
+   "nom": "Lao Campa TV 2",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoStarTV.th",
+   "nom": "Lao Star TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaoThaiTVUSA.th",
+   "nom": "Lao-Thai TV USA",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaosDDTV.th",
+   "nom": "Laos DDTV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaosISTV.th",
+   "nom": "Laos ISTV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LatinZoneTV.th",
+   "nom": "Latin Zone TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MangkornChannel.th",
+   "nom": "Mangkorn Channel",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MonoMusic.th",
+   "nom": "Mono Music",
+   "categorie": "Thaïlande › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Monomax1PremierLeague.th",
+   "nom": "Monomax 1 Premier League",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "monomax",
+   "alias": [
+    "Monomax 1 Premiere League"
+   ]
+  },
+  {
+   "id": "Monomax2PremierLeague.th",
+   "nom": "Monomax 2 Premier League",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "monomax",
+   "alias": [
+    "Monomax 2 Premiere League"
+   ]
+  },
+  {
+   "id": "Monomax3PremierLeague.th",
+   "nom": "Monomax 3 Premier League",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "monomax",
+   "alias": [
+    "Monomax 3 Premiere League"
+   ]
+  },
+  {
+   "id": "MVTVFive.th",
+   "nom": "MVTV Five",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyanmarMRTV.th",
+   "nom": "Myanmar MRTV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationNews.th",
+   "nom": "Nation News",
+   "categorie": "Thaïlande › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "RealityChannel.th",
+   "nom": "Reality Channel",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkynetSports1.th",
+   "nom": "Skynet Sports 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkynetSports2.th",
+   "nom": "Skynet Sports 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkynetSport3.th",
+   "nom": "Skynet Sport 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SparkJump.th",
+   "nom": "Spark Jump",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SPOTV1.th",
+   "nom": "SPOTV 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "SPOTV2.th",
+   "nom": "SPOTV 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "SPOTV3.th",
+   "nom": "SPOTV 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "spotv"
+  },
+  {
+   "id": "StarChineseClassics.th",
+   "nom": "Star Chinese Classics",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChineseMovies.th",
+   "nom": "Star Chinese Movies",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCNNTV.th",
+   "nom": "TCNN TV",
+   "categorie": "Thaïlande › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "True4Thai.th",
+   "nom": "True 4 Thai",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDirect.th",
+   "nom": "TV Direct",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "V2H6.th",
+   "nom": "V2H6",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel13.th",
+   "nom": "Channel 13",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel138MVLao.th",
+   "nom": "Channel 138 MV Lao",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LaosTV.th",
+   "nom": "Laos TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NewTV.th",
+   "nom": "NewTV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SparkPlay.th",
+   "nom": "Spark Play",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Spark Play/Topfight"
+   ]
+  },
+  {
+   "id": "SuperBunterng.th",
+   "nom": "Super Bunterng",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Super Bunteung/FightBox"
+   ]
+  },
+  {
+   "id": "ThaibeINSports1.th",
+   "nom": "Thai beIN Sports 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "ThaibeINSports2.th",
+   "nom": "Thai beIN Sports 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "ThaibeINSports3.th",
+   "nom": "Thai beIN Sports 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports"
+  },
+  {
+   "id": "ThaiFilm.th",
+   "nom": "Thai Film",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XZyte.th",
+   "nom": "X-Zyte",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVYo.th",
+   "nom": "MTV Yo!",
+   "categorie": "Thaïlande › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fightclub.th",
+   "nom": "Fightclub",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlueAntEntertainment.th",
+   "nom": "Blue Ant Entertainment",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxNewsAsia.th",
+   "nom": "Fox News Asia",
+   "categorie": "Thaïlande › Info",
+   "bouquet": "general",
+   "alias": [
+    "FOX NEWS ASIA (ENG)"
+   ]
+  },
+  {
+   "id": "ChineseMore.th",
+   "nom": "Chinese More",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CHINESE MORE (TRUEVISION)"
+   ]
+  },
+  {
+   "id": "KoreanMore.th",
+   "nom": "Korean More",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "KOREAN MORE (TRUEVISION)"
+   ]
+  },
+  {
+   "id": "BlackCinema.th",
+   "nom": "Black Cinema",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "BLACK CINEMA (SLING)"
+   ]
+  },
+  {
+   "id": "Andflix.th",
+   "nom": "&flix",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "&flix (Movies)"
+   ]
+  },
+  {
+   "id": "Fox.th",
+   "nom": "Fox",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOFamily.th",
+   "nom": "HBO Family",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "LoveNature.th",
+   "nom": "Love Nature",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Lifetime.th",
+   "nom": "Lifetime",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LIFETIME (TRUEVISION)"
+   ]
+  },
+  {
+   "id": "NatGeo.th",
+   "nom": "Nat Geo",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo HD [Thai]"
+   ]
+  },
+  {
+   "id": "Sport2.th",
+   "nom": "Sport 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Sport 2 [ENG]"
+   ]
+  },
+  {
+   "id": "Sport1.th",
+   "nom": "Sport 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "WSport.th",
+   "nom": "W-Sport",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV3.th",
+   "nom": "TV3",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "airathTV.th",
+   "nom": "airath TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "aiTV5.th",
+   "nom": "ai TV5",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pptv1.th",
+   "nom": "Pptv 1",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MvtvThaibaan.th",
+   "nom": "Mvtv Thaibaan",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MYTV THAIBAAN"
+   ]
+  },
+  {
+   "id": "LawAndCrime.th",
+   "nom": "Law & Crime",
+   "categorie": "Thaïlande › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "LAW & CRIME (SLING)"
+   ]
+  },
+  {
+   "id": "Altv4.th",
+   "nom": "Altv 4",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AstroSupersports3My.th",
+   "nom": "Astro Supersports 3 My",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "CCTV5PlusSport.th",
+   "nom": "CCTV 5+ Sport",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelTV.th",
+   "nom": "Travel TV",
+   "categorie": "Thaïlande › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxAction.th",
+   "nom": "Fox Action",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "Fox Action HD [Thai-ENG]"
+   ]
+  },
+  {
+   "id": "GolfChannelailand.th",
+   "nom": "Golf Channelailand",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Golf.th",
+   "nom": "Golf",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general",
+   "alias": [
+    "GOLF HD  [ENG]"
+   ]
+  },
+  {
+   "id": "AstroGolf.th",
+   "nom": "Astro Golf",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "astro"
+  },
+  {
+   "id": "69TV.th",
+   "nom": "69TVสื่อออนไลน์",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "69TV"
+   ]
+  },
+  {
+   "id": "Nrwision.th",
+   "nom": "Nrwision",
+   "categorie": "Thaïlande › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "TrueSport4.th",
+   "nom": "True Sport 4",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true"
+  },
+  {
+   "id": "TrueSport3.th",
+   "nom": "True Sport 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true"
+  },
+  {
+   "id": "TrueSport1.th",
+   "nom": "True Sport 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "true"
+  },
+  {
+   "id": "ThaiPBS3.th",
+   "nom": "Thai PBS 3",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GlobalBuddhistNetwork.th",
+   "nom": "Global Buddhist Network",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FIGHTKlub.th",
+   "nom": "FIGHT Klub",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBTVChannel7.th",
+   "nom": "BBTV Channel 7",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport7TH.th",
+   "nom": "Sport 7 TH",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORT 7 TH [ENG]"
+   ]
+  },
+  {
+   "id": "Sport5TH.th",
+   "nom": "Sport 5 TH",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport2TH.th",
+   "nom": "Sport 2 TH",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general",
+   "alias": [
+    "SPORT 2 TH [ENG]"
+   ]
+  },
+  {
+   "id": "NATGEOTH.th",
+   "nom": "NAT GEO TH",
+   "categorie": "Thaïlande › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "HistoryTH.th",
+   "nom": "History TH",
+   "categorie": "Thaïlande › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "HISTORY HD TH [ENG]"
+   ]
+  },
+  {
+   "id": "History2TH.th",
+   "nom": "History 2 TH",
+   "categorie": "Thaïlande › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "HISTORY 2 TH [ENG]"
+   ]
+  },
+  {
+   "id": "FoxThaiTH.th",
+   "nom": "Fox Thai TH",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "FOX THAI TH [ENG]",
+    "FOXAI HD ENG",
+    "FOXAI",
+    "FOXai Thai"
+   ]
+  },
+  {
+   "id": "ActionHollywoodMovies.th",
+   "nom": "Action Hollywood Movies",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "WorkpointTVCH2.th",
+   "nom": "Workpoint TV CH2",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SonyAsia.th",
+   "nom": "Sony Asia",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel8TCC.th",
+   "nom": "Channel 8 TCC",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CH8TCC"
+   ]
+  },
+  {
+   "id": "ThaiThaiChannel.th",
+   "nom": "Thai Thai Channel",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SabaideeTV.th",
+   "nom": "Sabaidee TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HighShoppingTV.th",
+   "nom": "High Shopping TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyanmarChannel7.th",
+   "nom": "Myanmar Channel 7",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MyanmarMrtv4.th",
+   "nom": "Myanmar Mrtv 4",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NOWTVTHAI.th",
+   "nom": "NOW-TVTHAI",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VanphenhTV.th",
+   "nom": "Vanphenh TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDMono.th",
+   "nom": "TVD Mono",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MYTV -TVD MONO"
+   ]
+  },
+  {
+   "id": "ETV.th",
+   "nom": "ETV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "M20TV.th",
+   "nom": "M20 TV",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CH3/M20TV",
+    "KR M20 TV",
+    "M20 TV SKR",
+    "SKR M20 TV"
+   ]
+  },
+  {
+   "id": "ExploreLife.th",
+   "nom": "Explore Life",
+   "categorie": "Thaïlande › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "EXPLORE LIFE [THAI]"
+   ]
+  },
+  {
+   "id": "ImpactWrestling.th",
+   "nom": "Impact Wrestling",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmAsia.th",
+   "nom": "Film Asia",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMASIA [THAI]"
+   ]
+  },
+  {
+   "id": "Sport3.th",
+   "nom": "Sport 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sport6.th",
+   "nom": "Sport 6",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceSport.th",
+   "nom": "Trace Sport",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cable37.th",
+   "nom": "Cable 37",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBMovies.th",
+   "nom": "TVB Movies",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "MonoTPL06.th",
+   "nom": "Mono TPL 06",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "monomax"
+  },
+  {
+   "id": "PremierFootballTH1.th",
+   "nom": "Premier Football TH 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Thai2.th",
+   "nom": "Thai 2",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "3BBAsian.th",
+   "nom": "3BB Asian",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "3bb"
+  },
+  {
+   "id": "3BBBall1.th",
+   "nom": "3BB Ball 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "3bb"
+  },
+  {
+   "id": "3BBBall2.th",
+   "nom": "3BB Ball 2",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "3bb"
+  },
+  {
+   "id": "3BBBall3.th",
+   "nom": "3BB Ball 3",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "3bb"
+  },
+  {
+   "id": "AISPlay4.th",
+   "nom": "AIS Play 4",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "ais"
+  },
+  {
+   "id": "ExploreScience.th",
+   "nom": "Explore Science",
+   "categorie": "Thaïlande › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Explore Science HD Thai"
+   ]
+  },
+  {
+   "id": "GangCartoon.th",
+   "nom": "Gang Cartoon",
+   "categorie": "Thaïlande › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "GANG-CARTOONTHAI"
+   ]
+  },
+  {
+   "id": "GBN.th",
+   "nom": "GBN",
+   "categorie": "Thaïlande › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "GMMGrammyGold.th",
+   "nom": "GMM Grammy Gold",
+   "categorie": "Thaïlande › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.th",
+   "nom": "HBO",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO ENG",
+    "HBO Thai"
+   ]
+  },
+  {
+   "id": "MCOTFamily.th",
+   "nom": "MCOT Family",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general",
+   "alias": [
+    "MCOT-FAMILY THAI"
+   ]
+  },
+  {
+   "id": "MonoTPL.th",
+   "nom": "Mono TPL",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "monomax",
+   "alias": [
+    "MONO TLP 09",
+    "MONO TPL 01",
+    "MONO TPL 02",
+    "MONO TPL 03",
+    "MONO TPL 04",
+    "MONO TPL 05",
+    "MONO TPL 07",
+    "MONO TPL 08",
+    "MONO TPL 09",
+    "MONO TPL 10",
+    "MONO TPL 11",
+    "MONO TPL 12",
+    "MONO TPL 13",
+    "MONO TPL 14",
+    "MONO TPL 15"
+   ]
+  },
+  {
+   "id": "Monomax4PremierLeague.th",
+   "nom": "Monomax 4 Premier League",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "monomax",
+   "alias": [
+    "Monomax 4 Premiere League"
+   ]
+  },
+  {
+   "id": "Monomax5PremierLeague.th",
+   "nom": "Monomax 5 Premier League",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "monomax",
+   "alias": [
+    "Monomax 5 Premiere League"
+   ]
+  },
+  {
+   "id": "AsianMore.th",
+   "nom": "Asian More",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "ASIAN MORE HD TRUEVISION"
+   ]
+  },
+  {
+   "id": "MovieHits.th",
+   "nom": "Movie Hits",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "MOVIE-HITS Thai"
+   ]
+  },
+  {
+   "id": "MTNNews.th",
+   "nom": "MTN News",
+   "categorie": "Thaïlande › Info",
+   "bouquet": "general",
+   "alias": [
+    "MTN News (KR)"
+   ]
+  },
+  {
+   "id": "MVTVRukTae.th",
+   "nom": "MVTV Ruk Tae",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MYTV ruktae"
+   ]
+  },
+  {
+   "id": "MVTVTVB.th",
+   "nom": "MVTV TVB",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MYTV TVB"
+   ]
+  },
+  {
+   "id": "Now26.th",
+   "nom": "Now 26",
+   "categorie": "Thaïlande › Nationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "PhkaRumduolMusic.th",
+   "nom": "Phka Rumduol Music",
+   "categorie": "Thaïlande › Musique",
+   "bouquet": "general",
+   "alias": [
+    "PHKA RUMDUAL MUSIC"
+   ]
+  },
+  {
+   "id": "RSiam.th",
+   "nom": "RSiam",
+   "categorie": "Thaïlande › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "AsianSeries.th",
+   "nom": "Asian Series",
+   "categorie": "Thaïlande › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SERIES Thai"
+   ]
+  },
+  {
+   "id": "BeINSports4.th",
+   "nom": "beIN Sports 4",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "THAI BEIN SPORTS 4 HD"
+   ]
+  },
+  {
+   "id": "BeINSports5.th",
+   "nom": "beIN Sports 5",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "THAI BEIN SPORTS 5 HD"
+   ]
+  },
+  {
+   "id": "BeINSports6.th",
+   "nom": "beIN Sports 6",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "THAI BEIN SPORTS 6 HD"
+   ]
+  },
+  {
+   "id": "BeINSports7.th",
+   "nom": "beIN Sports 7",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "THAI BEIN SPORTS 7 HD"
+   ]
+  },
+  {
+   "id": "BeINSports8.th",
+   "nom": "beIN Sports 8",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "THAI BEIN SPORTS 8 HD"
+   ]
+  },
+  {
+   "id": "BeINSports9.th",
+   "nom": "beIN Sports 9",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "bein-sports",
+   "alias": [
+    "THAI BEIN SPORTS 9 HD"
+   ]
+  },
+  {
+   "id": "SuperSports1.th",
+   "nom": "SuperSports 1",
+   "categorie": "Thaïlande › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ASTROSUPERSPORTS1TH"
+   ]
+  },
+  {
+   "id": "TVA.th",
+   "nom": "TVA",
+   "categorie": "Thaïlande › Généralistes",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

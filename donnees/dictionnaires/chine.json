@@ -1,0 +1,1238 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CN",
+ "nom": "Chine",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Chine. Une ligne est cherchée ici quand sa liste porte « CN » ou « CHINA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "CCTVOpera.cn",
+   "nom": "CCTV-Opera",
+   "categorie": "Chine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "FujianStraitsTV.cn",
+   "nom": "Fujian Straits TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChinaMovieChannel.cn",
+   "nom": "China Movie Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreatWallElite.cn",
+   "nom": "Great Wall Elite",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JiangsuInternationalChannel.cn",
+   "nom": "Jiangsu International Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ZH JIANGSU"
+   ]
+  },
+  {
+   "id": "DragonTV.cn",
+   "nom": "Dragon TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4Asia.cn",
+   "nom": "CCTV-4 Asia",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV1.cn",
+   "nom": "CCTV-1",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN CHANNEL 1 FHD"
+   ]
+  },
+  {
+   "id": "ZhejiangInternationalChannel.cn",
+   "nom": "Zhejiang International Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XizangTVChinese.cn",
+   "nom": "Xizang TV Chinese",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XinjiangTV8.cn",
+   "nom": "Xinjiang TV 8",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XinjiangTV5.cn",
+   "nom": "Xinjiang TV 5",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XinjiangTV3.cn",
+   "nom": "Xinjiang TV 3",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XinjiangTV2.cn",
+   "nom": "Xinjiang TV 2",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VoATVChina.cn",
+   "nom": "VoA TV China",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBRICSChinese.cn",
+   "nom": "TV BRICS Chinese",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SipingTV.cn",
+   "nom": "Siping TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NeiMonggolTV.cn",
+   "nom": "Nei Monggol TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LanzhouCultureTourismChannel.cn",
+   "nom": "Lanzhou Culture & Tourism Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LanzhouComprehensiveNewsChannel.cn",
+   "nom": "Lanzhou Comprehensive News Channel",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "KangbaTV.cn",
+   "nom": "Kangba TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "JingmenComprehensiveNewsChannel.cn",
+   "nom": "Jingmen Comprehensive News Channel",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HunanTV.cn",
+   "nom": "Hunan TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HUNAN SATELLITE TV",
+    "ZH HUNAN"
+   ]
+  },
+  {
+   "id": "HunanEconomyChannel.cn",
+   "nom": "Hunan Economy Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HebeiTV.cn",
+   "nom": "Hebei TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HarbinMovieChannel.cn",
+   "nom": "Harbin Movie Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HarbinComprehensiveNewsChannel.cn",
+   "nom": "Harbin Comprehensive News Channel",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuangzhouTV.cn",
+   "nom": "Guangzhou TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuangxiVarietyTravelChannel.cn",
+   "nom": "Guangxi Variety & Travel Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuangdongSatelliteTV.cn",
+   "nom": "Guangdong Satellite TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DongguanComprehensiveNewsChannel.cn",
+   "nom": "Dongguan Comprehensive News Channel",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChuxiongNewsChannel.cn",
+   "nom": "Chuxiong News Channel",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChifengComprehensiveNewsChanel.cn",
+   "nom": "Chifeng Comprehensive News Chanel",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVWorldGeography.cn",
+   "nom": "CCTV-World Geography",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVWomensFashion.cn",
+   "nom": "CCTV-Women's Fashion",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVWeaponTechnology.cn",
+   "nom": "CCTV-Weapon & Technology",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVTheFirstTheater.cn",
+   "nom": "CCTV-The First Theater",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVStormTheater.cn",
+   "nom": "CCTV-Storm Theater",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVStormMusic.cn",
+   "nom": "CCTV-Storm Music",
+   "categorie": "Chine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVStormFootball.cn",
+   "nom": "CCTV-Storm Football",
+   "categorie": "Chine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVNostalgiaTheater.cn",
+   "nom": "CCTV-Nostalgia Theater",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVHealth.cn",
+   "nom": "CCTV-Health",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVGolfTennis.cn",
+   "nom": "CCTV-Golf & Tennis",
+   "categorie": "Chine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVCultureofQuality.cn",
+   "nom": "CCTV-Culture of Quality",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVBilliards.cn",
+   "nom": "CCTV-Billiards",
+   "categorie": "Chine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV17.cn",
+   "nom": "CCTV-17",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV15.cn",
+   "nom": "CCTV-15",
+   "categorie": "Chine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV12.cn",
+   "nom": "CCTV-12",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV5Plus.cn",
+   "nom": "CCTV-5+",
+   "categorie": "Chine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVPlus2.cn",
+   "nom": "CCTV+ 2",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTVPlus1.cn",
+   "nom": "CCTV+ 1",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BreadTV.cn",
+   "nom": "Bread TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BaichengTV.cn",
+   "nom": "Baicheng TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnhuiTV.cn",
+   "nom": "Anhui TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ANHUI TELEVISION"
+   ]
+  },
+  {
+   "id": "AndoTV.cn",
+   "nom": "Ando TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV8.cn",
+   "nom": "CCTV-8",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CCTV 8 TV"
+   ]
+  },
+  {
+   "id": "GuangxiTV.cn",
+   "nom": "Guangxi TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GUANGXI"
+   ]
+  },
+  {
+   "id": "GansuTV.cn",
+   "nom": "Gansu TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GANSU"
+   ]
+  },
+  {
+   "id": "DalianBusinessChannel.cn",
+   "nom": "Dalian Business Channel",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "DLTV7"
+   ]
+  },
+  {
+   "id": "DalianChildrensChannel.cn",
+   "nom": "Dalian Children's Channel",
+   "categorie": "Chine › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DLTV6"
+   ]
+  },
+  {
+   "id": "DalianMovieChannel.cn",
+   "nom": "Dalian Movie Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DLTV5"
+   ]
+  },
+  {
+   "id": "DalianCultureandSportsChannel.cn",
+   "nom": "Dalian Culture and Sports Channel",
+   "categorie": "Chine › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DLTV4"
+   ]
+  },
+  {
+   "id": "DalianPublicChannel.cn",
+   "nom": "Dalian Public Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DLTV3"
+   ]
+  },
+  {
+   "id": "DalianLifeChannel.cn",
+   "nom": "Dalian Life Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DLTV2"
+   ]
+  },
+  {
+   "id": "DalianComprehensiveNewsChannel.cn",
+   "nom": "Dalian Comprehensive News Channel",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "DLTV1"
+   ]
+  },
+  {
+   "id": "CCTV14.cn",
+   "nom": "CCTV-14",
+   "categorie": "Chine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV13.cn",
+   "nom": "CCTV-13",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV11.cn",
+   "nom": "CCTV-11",
+   "categorie": "Chine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV10.cn",
+   "nom": "CCTV-10",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV7.cn",
+   "nom": "CCTV-7",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV6.cn",
+   "nom": "CCTV-6",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV5.cn",
+   "nom": "CCTV-5",
+   "categorie": "Chine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV9.cn",
+   "nom": "CCTV-9",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV3.cn",
+   "nom": "CCTV-3",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV2.cn",
+   "nom": "CCTV-2",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "CN CHANNEL 2 FHD"
+   ]
+  },
+  {
+   "id": "ChinaTravel.cn",
+   "nom": "China Travel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LYTV1.cn",
+   "nom": "LYTV-1",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "GreatWallFresh.cn",
+   "nom": "Great Wall Fresh",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CGTN.cn",
+   "nom": "CGTN",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "CGTN News",
+    "ZH CGTN HD",
+    "USA CGTN NEWS HD",
+    "(TO) CGTN",
+    "ZH CGTN E",
+    "CGT",
+    "MY CGTN"
+   ]
+  },
+  {
+   "id": "CCTVEntertainment.cn",
+   "nom": "CCTV-Entertainment",
+   "categorie": "Chine › Divertissement",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "CGTNSpanish.cn",
+   "nom": "CGTN Spanish",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "CGTN-ESPANOL",
+    "LATIN CGTN ESPANOL HD",
+    "USA LATIN CGTN ESPANOL HD",
+    "China CGTN en Español"
+   ]
+  },
+  {
+   "id": "CGTNDocumentary.cn",
+   "nom": "CGTN Documentary",
+   "categorie": "Chine › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "ZH CGTN-DOCUMENTARY HD"
+   ]
+  },
+  {
+   "id": "CGTNFrench.cn",
+   "nom": "CGTN French",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "CGTN FRANÇAIS"
+   ]
+  },
+  {
+   "id": "PhoenixInfoNews.cn",
+   "nom": "Phoenix InfoNews",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "PHOENIX INFO",
+    "CN TO PHOENIX INFONEWS CHANNEL",
+    "HK PHOENIX INFORMATION HD",
+    "PHOENIX INFONEWS CHANNEL"
+   ]
+  },
+  {
+   "id": "BabyTVMandarin.cn",
+   "nom": "BabyTV Mandarin",
+   "categorie": "Chine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "BeijingTV.cn",
+   "nom": "Beijing TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CCTV4.cn",
+   "nom": "CCTV-4",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN (TO) CCTV 4",
+    "CN CHANNEL 4 FHD"
+   ]
+  },
+  {
+   "id": "ChongqingTV.cn",
+   "nom": "Chongqing TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHONGQING TELEVISION"
+   ]
+  },
+  {
+   "id": "GuangdongSouthernTV.cn",
+   "nom": "Guangdong Southern TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "PacviaTV.cn",
+   "nom": "Pacvia TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShenzhenTV.cn",
+   "nom": "Shenzhen TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SHENZHEN TELEVISION"
+   ]
+  },
+  {
+   "id": "TVB.cn",
+   "nom": "TVB",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVB1.cn",
+   "nom": "TVB 1",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(CAN) TVB1"
+   ]
+  },
+  {
+   "id": "TVB2.cn",
+   "nom": "TVB 2",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBChinese.cn",
+   "nom": "TVB Chinese",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(CAN) TVB Chinese"
+   ]
+  },
+  {
+   "id": "TVBDrama.cn",
+   "nom": "TVB Drama",
+   "categorie": "Chine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "(CAN) TVB Drama"
+   ]
+  },
+  {
+   "id": "TVBe.cn",
+   "nom": "TVBe",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "(CAN) TVBE"
+   ]
+  },
+  {
+   "id": "ZhejiangTV.cn",
+   "nom": "Zhejiang TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN ZHEJIANG PROVINCE"
+   ]
+  },
+  {
+   "id": "AnimationShowChannel.cn",
+   "nom": "Animation Show Channel",
+   "categorie": "Chine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChannelMax.cn",
+   "nom": "Channel Max",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Channel5.cn",
+   "nom": "Channel 5",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ANTV.cn",
+   "nom": "ANTV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuangdongPublicChannelCN.cn",
+   "nom": "Guangdong Public Channel CN",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuangdongCH.cn",
+   "nom": "Guangdong CH",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MomoKidsTV.cn",
+   "nom": "Momo Kids TV",
+   "categorie": "Chine › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CN (TO) Momo Kids TV"
+   ]
+  },
+  {
+   "id": "Fairchild1.cn",
+   "nom": "Fairchild 1",
+   "categorie": "Chine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Fairchild2.cn",
+   "nom": "Fairchild 2",
+   "categorie": "Chine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "HK - FAIRCHILD 2 HD",
+    "FAIRCHILD 2 HD HK"
+   ]
+  },
+  {
+   "id": "BreadTV2.cn",
+   "nom": "Bread TV面包台",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "XiaoshanNewsComprehensive.cn",
+   "nom": "Xiaoshan News Comprehensive",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "CN 萧山新闻综合"
+   ]
+  },
+  {
+   "id": "YuyaoNewsComprehensive.cn",
+   "nom": "Yuyao News Comprehensive",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "CN 余姚新闻综合"
+   ]
+  },
+  {
+   "id": "Shangyu1NewsComprehensive.cn",
+   "nom": "Shangyu 1 News Comprehensive",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "CN 上虞1新闻综合"
+   ]
+  },
+  {
+   "id": "CgtnFrance.cn",
+   "nom": "Cgtn France",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CAMEROON CGTN FRANCE CN"
+   ]
+  },
+  {
+   "id": "antvhd.cn",
+   "nom": "越南antvhd",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IdealistTV.cn",
+   "nom": "Idealist TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CgtnEnglish.cn",
+   "nom": "Cgtn English",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WanzhouFilmAndTelevision.cn",
+   "nom": "Wanzhou Film And Television",
+   "categorie": "Chine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "XiaoshanLifestyleChannel.cn",
+   "nom": "Xiaoshan Lifestyle Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShaoxingNewsRoundup.cn",
+   "nom": "Shaoxing News Roundup",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlJazeeraNews.cn",
+   "nom": "Al Jazeera News",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HOYTV.cn",
+   "nom": "HOY TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BloombergTVAsiaPacific.cn",
+   "nom": "Bloomberg TV Asia Pacific",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BLOOMBERG TV ASIA PACIFIC (ENGLISH)"
+   ]
+  },
+  {
+   "id": "WuxinNews.cn",
+   "nom": "Wuxin News",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Shangyu1NewsRoundup.cn",
+   "nom": "Shangyu 1 News Roundup",
+   "categorie": "Chine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cctv.cn",
+   "nom": "Cctv",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AngelTVChinese.cn",
+   "nom": "Angel TV Chinese",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GuangdongPublicChannel.cn",
+   "nom": "Guangdong Public Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BlackberryMovieChannel.cn",
+   "nom": "Blackberry Movie Channel",
+   "categorie": "Chine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CN BLACKBERRY MOVIES",
+    "Blackberry Movies FHD CN"
+   ]
+  },
+  {
+   "id": "UrbanCH.cn",
+   "nom": "Urban CH",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "URBAN CH [CHN]"
+   ]
+  },
+  {
+   "id": "QualityLifeCH.cn",
+   "nom": "Quality Life CH",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "QUALITY LIFE CH [CHN]"
+   ]
+  },
+  {
+   "id": "PublicChannelGansuTV.cn",
+   "nom": "Public Channel Gansu TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "PUBLIC CHANNEL GANSU TV [CHN]"
+   ]
+  },
+  {
+   "id": "NtdtvMeidongtai.cn",
+   "nom": "Ntdtv Meidongtai",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTDTV MEIDONGTAI [CHN]"
+   ]
+  },
+  {
+   "id": "NtdtvJiadongtai.cn",
+   "nom": "Ntdtv Jiadongtai",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTDTV JIADONGTAI [CHN]"
+   ]
+  },
+  {
+   "id": "NtdtvHouston.cn",
+   "nom": "Ntdtv Houston",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTDTV HOUSTON [CHN]"
+   ]
+  },
+  {
+   "id": "NtdtvAsiaPacific.cn",
+   "nom": "Ntdtv Asia Pacific",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTDTV ASIA PACIFIC [CHN]"
+   ]
+  },
+  {
+   "id": "NtdtvUSWest.cn",
+   "nom": "Ntdtv US West",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTDTV US WEST [CHN]"
+   ]
+  },
+  {
+   "id": "NtdtvSANFrancisco.cn",
+   "nom": "Ntdtv SAN Francisco",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NTDTV SAN FRANCISCO [CHN]"
+   ]
+  },
+  {
+   "id": "JinshanTV.cn",
+   "nom": "Jinshan TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "JINSHAN TV [CHN]"
+   ]
+  },
+  {
+   "id": "InnerMongoliaSatTV.cn",
+   "nom": "Inner Mongolia Sat TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INNER MONGOLIA SAT TV [CHN]"
+   ]
+  },
+  {
+   "id": "HZTV1.cn",
+   "nom": "HZTV-1",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "HZTV-1 [CHN]"
+   ]
+  },
+  {
+   "id": "EconomyChannel.cn",
+   "nom": "Economy Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ECONOMY CHANNEL [CHN]"
+   ]
+  },
+  {
+   "id": "CultureAndDramaCH.cn",
+   "nom": "Culture & Drama CH",
+   "categorie": "Chine › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "CULTURE & DRAMA CH [CHN]"
+   ]
+  },
+  {
+   "id": "ChildrensGansuTV.cn",
+   "nom": "Childrens Gansu TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHILDRENS GANSU TV [CHN]"
+   ]
+  },
+  {
+   "id": "Bhtv1.cn",
+   "nom": "Bhtv 1",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BHTV 1 [CHN]"
+   ]
+  },
+  {
+   "id": "PhoenixNews.cn",
+   "nom": "Phoenix News",
+   "categorie": "Chine › Info",
+   "bouquet": "general",
+   "alias": [
+    "PHOENIX NEWS (NA) [CHN]"
+   ]
+  },
+  {
+   "id": "MeiyaFilmStation.cn",
+   "nom": "Meiya Film Station",
+   "categorie": "Chine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "CGTNRussian.cn",
+   "nom": "CGTN Russian",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABNChina.cn",
+   "nom": "ABN China",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN ABN CHINA"
+   ]
+  },
+  {
+   "id": "BazhongComprehensive.cn",
+   "nom": "Bazhong Comprehensive",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN BAZHONG COMPREHENSIVE"
+   ]
+  },
+  {
+   "id": "CityAndFashion.cn",
+   "nom": "City & Fashion",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHN CITY & FASHION",
+    "CITY & FASHION CHN"
+   ]
+  },
+  {
+   "id": "OCJ.cn",
+   "nom": "OCJ",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHN OCJ",
+    "OCJ CHN"
+   ]
+  },
+  {
+   "id": "TVS3.cn",
+   "nom": "TVS3",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHN TVS3",
+    "TVS3 CHN"
+   ]
+  },
+  {
+   "id": "TVS5.cn",
+   "nom": "TVS5",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHN TVS5",
+    "TVS5 CHN"
+   ]
+  },
+  {
+   "id": "RongchangComprehensive.cn",
+   "nom": "Rongchang Comprehensive",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN RONGCHANG COMPREHENSIVE"
+   ]
+  },
+  {
+   "id": "Shangyu3NewCommercialCenter.cn",
+   "nom": "Shangyu 3 New Commercial Center",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN SHANGYU 3 NEW COMMERCIAL CENTER",
+    "CN 上虞3新商都"
+   ]
+  },
+  {
+   "id": "Shangyu2EconomyAndCulture.cn",
+   "nom": "Shangyu 2 Economy and Culture",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN SHANGYUS ECONOMY AND CULTURE"
+   ]
+  },
+  {
+   "id": "WanzhouComprehensive.cn",
+   "nom": "Wanzhou Comprehensive",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN WANZHOU COMPREHENSIVE"
+   ]
+  },
+  {
+   "id": "YueqingYaojiangCulture.cn",
+   "nom": "Yueqing Yaojiang Culture",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN YUEQING YAOJIANG CULTURE"
+   ]
+  },
+  {
+   "id": "WenshanTV.cn",
+   "nom": "Wenshan TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN YUNNAN PROVINCE WENSHAN TV STATION"
+   ]
+  },
+  {
+   "id": "ShengzhouComprehensive.cn",
+   "nom": "Shengzhou Comprehensive",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CN 嵊州综合"
+   ]
+  },
+  {
+   "id": "CGTNAmerica.cn",
+   "nom": "CGTN America",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "China CGTN America"
+   ]
+  },
+  {
+   "id": "ChinaChannel.cn",
+   "nom": "China Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "China China Channel"
+   ]
+  },
+  {
+   "id": "ChineseTV.cn",
+   "nom": "Chinese TV",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "China Chinese TV"
+   ]
+  },
+  {
+   "id": "CityAndFashionChannel.cn",
+   "nom": "City & Fashion Channel",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "China City & Fashion Channel"
+   ]
+  },
+  {
+   "id": "RTHK32.cn",
+   "nom": "RTHK 32",
+   "categorie": "Chine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "China RTHK 32 TV"
+   ]
+  }
+ ]
+}

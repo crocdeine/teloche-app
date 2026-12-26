@@ -1,0 +1,1695 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "ARG",
+ "nom": "Argentine",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes (Argentine, Wikipédia)"
+ ],
+ "explication": "Chaînes d'Argentine : Telefe, El Trece, TV Pública, info, sport et câble latino-américain. Dans les listes, « AR » désigne la langue arabe ; l'Argentine porte « ARG ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "espn",
+   "nom": "ESPN"
+  },
+  {
+   "id": "fox-sports",
+   "nom": "Fox Sports"
+  },
+  {
+   "id": "tnt-sports",
+   "nom": "TNT Sports"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  },
+  {
+   "id": "directv",
+   "nom": "DirecTV Sports"
+  },
+  {
+   "id": "tyc-sports",
+   "nom": "TyC Sports"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Telefe.arg",
+   "nom": "Telefe",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEFE HD (1080 HD)",
+    "TELEFE INTERIOR"
+   ]
+  },
+  {
+   "id": "ElTrece.arg",
+   "nom": "El Trece",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 13",
+    "Trece",
+    "TRECE ARGENTINA",
+    "CANAL 13 INTERIOR",
+    "EL TRECE EN",
+    "EL TRECE ONLINE"
+   ]
+  },
+  {
+   "id": "AmericaTV.arg",
+   "nom": "América TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "America TV",
+    "America",
+    "RED AMÉRICA"
+   ]
+  },
+  {
+   "id": "TVPublica.arg",
+   "nom": "TV Pública",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV Publica",
+    "Television Publica",
+    "TELEVISION PUBLICA ARGENTINA",
+    "ARGENT HD - TV PUBLICA",
+    "TVP HD ᵛᶦᵖ",
+    "La TV Publica"
+   ]
+  },
+  {
+   "id": "ElNueve.arg",
+   "nom": "El Nueve",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal 9",
+    "CANAL 9 INTERIOR",
+    "EL NUEVE VIVO"
+   ]
+  },
+  {
+   "id": "NetTV.arg",
+   "nom": "Net TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal26.arg",
+   "nom": "Canal 26",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TN.arg",
+   "nom": "TN",
+   "categorie": "Argentine › Info",
+   "bouquet": "general",
+   "alias": [
+    "Todo Noticias",
+    "ARGENTINA TN",
+    "TN HD ᵛᶦᵖ",
+    "TN NOTICIAS"
+   ]
+  },
+  {
+   "id": "C5N.arg",
+   "nom": "C5N",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "A24.arg",
+   "nom": "A24",
+   "categorie": "Argentine › Info",
+   "bouquet": "general",
+   "alias": [
+    "AMERICA 24",
+    "A24 NOTICIAS"
+   ]
+  },
+  {
+   "id": "LNPlus.arg",
+   "nom": "LN+",
+   "categorie": "Argentine › Info",
+   "bouquet": "general",
+   "alias": [
+    "ARGENTINA LN+",
+    "LA NACIÓN TV (LN+)",
+    "La Nacion +",
+    "La Nacion",
+    "ARGENTINA LN",
+    "LN",
+    "LN MAS"
+   ]
+  },
+  {
+   "id": "CronicaTV.arg",
+   "nom": "Crónica TV",
+   "categorie": "Argentine › Info",
+   "bouquet": "general",
+   "alias": [
+    "Cronica TV",
+    "Cronica"
+   ]
+  },
+  {
+   "id": "TyCSports.arg",
+   "nom": "TyC Sports",
+   "categorie": "Argentine › Sport",
+   "bouquet": "tyc-sports",
+   "alias": [
+    "TyC",
+    "TyC Sports HD (Fibra)",
+    "TyC Sports Local",
+    "TYC SPORTS OPC2",
+    "TYC SPORT",
+    "TYC SPORTS 1"
+   ]
+  },
+  {
+   "id": "TNTSports.arg",
+   "nom": "TNT Sports",
+   "categorie": "Argentine › Sport",
+   "bouquet": "tnt-sports",
+   "alias": [
+    "TNT SPORTS ARGENTINA",
+    "VO TNT SPORTS ARG HD"
+   ]
+  },
+  {
+   "id": "ESPN.arg",
+   "nom": "ESPN",
+   "categorie": "Argentine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN Argentina",
+    "ESPN 1"
+   ]
+  },
+  {
+   "id": "ESPN2.arg",
+   "nom": "ESPN 2",
+   "categorie": "Argentine › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPN3.arg",
+   "nom": "ESPN 3",
+   "categorie": "Argentine › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "ESPNPremium.arg",
+   "nom": "ESPN Premium",
+   "categorie": "Argentine › Sport",
+   "bouquet": "espn",
+   "alias": [
+    "ESPN PREMIUM #2"
+   ]
+  },
+  {
+   "id": "FoxSports1.arg",
+   "nom": "Fox Sports 1",
+   "categorie": "Argentine › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "Fox Sports",
+    "FOX SPORTS ARGENTINA",
+    "FOX SPORTS 1 ᴴᴰ (opc2)",
+    "VO FOX SPORTS 1 ARG HD"
+   ]
+  },
+  {
+   "id": "FoxSports2.arg",
+   "nom": "Fox Sports 2",
+   "categorie": "Argentine › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "FOX SPORTS 2 ARGENTINA"
+   ]
+  },
+  {
+   "id": "FoxSports3.arg",
+   "nom": "Fox Sports 3",
+   "categorie": "Argentine › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "FOX SPORT 3"
+   ]
+  },
+  {
+   "id": "DeporTV.arg",
+   "nom": "DeporTV",
+   "categorie": "Argentine › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "Encuentro.arg",
+   "nom": "Encuentro",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Pakapaka.arg",
+   "nom": "Pakapaka",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "ARGENTINA PAKAPAKA"
+   ]
+  },
+  {
+   "id": "CineAr.arg",
+   "nom": "Cine.Ar",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Cine AR",
+    "CINE AR",
+    "CLARO CINEAR"
+   ]
+  },
+  {
+   "id": "Volver.arg",
+   "nom": "Volver",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Argentinisima.arg",
+   "nom": "Argentinísima",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Argentinisima",
+    "Argentinisima Satelital"
+   ]
+  },
+  {
+   "id": "EuropaEuropa.arg",
+   "nom": "Europa Europa",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "EUROPA"
+   ]
+  },
+  {
+   "id": "Telesur.arg",
+   "nom": "Telesur",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "teleSUR",
+    "CLARO TELESUR D",
+    "TELE SUR (SPANISH)"
+   ]
+  },
+  {
+   "id": "Warner.arg",
+   "nom": "Warner",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general",
+   "alias": [
+    "Warner Channel"
+   ]
+  },
+  {
+   "id": "TNT.arg",
+   "nom": "TNT",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTSeries.arg",
+   "nom": "TNT Series",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general"
+  },
+  {
+   "id": "StudioUniversal.arg",
+   "nom": "Studio Universal",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general"
+  },
+  {
+   "id": "Sony.arg",
+   "nom": "Sony",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general",
+   "alias": [
+    "Sony Channel"
+   ]
+  },
+  {
+   "id": "Cinecanal.arg",
+   "nom": "Cinecanal",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElGourmet.arg",
+   "nom": "El Gourmet",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general"
+  },
+  {
+   "id": "GarageTV.arg",
+   "nom": "Garage TV",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general",
+   "alias": [
+    "GARAGE.",
+    "EL GARAGE TV"
+   ]
+  },
+  {
+   "id": "MusicTop.arg",
+   "nom": "Music Top",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOFamily.arg",
+   "nom": "HBO Family",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO FAMILY ESTE"
+   ]
+  },
+  {
+   "id": "HBOXtreme.arg",
+   "nom": "HBO Xtreme",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOSignature.arg",
+   "nom": "HBO Signature",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOMundi.arg",
+   "nom": "HBO Mundi",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBOPop.arg",
+   "nom": "HBO Pop",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "AandE.arg",
+   "nom": "A&E",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general",
+   "alias": [
+    "AE",
+    "CLARO AE MUNDO HD",
+    "CHL A&E HD",
+    "CLARO CO AE HD",
+    "AEMUNDO",
+    "URY A&E",
+    "URUGUAY A&E"
+   ]
+  },
+  {
+   "id": "Lifetime.arg",
+   "nom": "Lifetime",
+   "categorie": "Argentine › Câble latino",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.arg",
+   "nom": "HBO",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "hbo"
+  },
+  {
+   "id": "HBO2.arg",
+   "nom": "HBO 2",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.arg",
+   "nom": "HBO 3",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.arg",
+   "nom": "Cinemax",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.arg",
+   "nom": "Cinemax 2",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.arg",
+   "nom": "AXN",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.arg",
+   "nom": "AXN Black",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.arg",
+   "nom": "AXN White",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.arg",
+   "nom": "AXN Spin",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.arg",
+   "nom": "AMC",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.arg",
+   "nom": "Epic Drama",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.arg",
+   "nom": "FilmBox",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.arg",
+   "nom": "FilmBox Premium",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.arg",
+   "nom": "FilmBox Extra",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.arg",
+   "nom": "FilmBox Family",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.arg",
+   "nom": "FilmBox Action",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.arg",
+   "nom": "FilmBox Stars",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatHistory.arg",
+   "nom": "Viasat History",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatExplore.arg",
+   "nom": "Viasat Explore",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "ViasatNature.arg",
+   "nom": "Viasat Nature",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.arg",
+   "nom": "National Geographic",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NatGeo",
+    "National Geographic Channel"
+   ]
+  },
+  {
+   "id": "NatGeoWild.arg",
+   "nom": "Nat Geo Wild",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild",
+    "NatGeo Wild"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.arg",
+   "nom": "Discovery Channel",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.arg",
+   "nom": "Discovery Science",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "InvestigationDiscovery.arg",
+   "nom": "Investigation Discovery",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "AnimalPlanet.arg",
+   "nom": "Animal Planet",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.arg",
+   "nom": "TLC",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "History.arg",
+   "nom": "History",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.arg",
+   "nom": "History 2",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "H2"
+   ]
+  },
+  {
+   "id": "BBCEarth.arg",
+   "nom": "BBC Earth",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.arg",
+   "nom": "Travel Channel",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.arg",
+   "nom": "Food Network",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.arg",
+   "nom": "24Kitchen",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.arg",
+   "nom": "Da Vinci",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.arg",
+   "nom": "Fishing & Hunting",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.arg",
+   "nom": "Auto Motor Sport",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.arg",
+   "nom": "Golf Channel",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.arg",
+   "nom": "Eurosport 1",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.arg",
+   "nom": "Eurosport 2",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "CartoonNetwork.arg",
+   "nom": "Cartoon Network",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cartoonito.arg",
+   "nom": "Cartoonito",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.arg",
+   "nom": "Boomerang",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nickelodeon.arg",
+   "nom": "Nickelodeon",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NickJr.arg",
+   "nom": "Nick Jr.",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior"
+   ]
+  },
+  {
+   "id": "Nicktoons.arg",
+   "nom": "Nicktoons",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.arg",
+   "nom": "Disney Channel",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY",
+    "CLARO EC DISNEY"
+   ]
+  },
+  {
+   "id": "DisneyJunior.arg",
+   "nom": "Disney Junior",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Disney Jr"
+   ]
+  },
+  {
+   "id": "Minimax.arg",
+   "nom": "Minimax",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.arg",
+   "nom": "JimJam",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.arg",
+   "nom": "Baby TV",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "MTV.arg",
+   "nom": "MTV",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ComedyCentral.arg",
+   "nom": "Comedy Central",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.arg",
+   "nom": "CBS Reality",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.arg",
+   "nom": "E! Entertainment",
+   "categorie": "Argentine › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!",
+    "E! ENTERTAIMENT",
+    "ARGENTINA E!"
+   ]
+  },
+  {
+   "id": "CanalOrbe21.arg",
+   "nom": "Canal Orbe 21",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL ORBE",
+    "ORBE 21"
+   ]
+  },
+  {
+   "id": "ElReinoInfantil.arg",
+   "nom": "El Reino Infantil",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Argentina12.arg",
+   "nom": "Argentina-12",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BayresTV.arg",
+   "nom": "Bayres TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cadena103TV.arg",
+   "nom": "Cadena103.TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal2Misiones.arg",
+   "nom": "Canal 2 Misiones",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal34SanJuan.arg",
+   "nom": "Canal 34 San Juan",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal3Pinamar.arg",
+   "nom": "Canal 3 Pinamar",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal3Rosario.arg",
+   "nom": "Canal 3 Rosario",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4Esquel.arg",
+   "nom": "Canal 4 Esquel",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4Jujuy.arg",
+   "nom": "Canal 4 Jujuy",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4Posadas.arg",
+   "nom": "Canal 4 Posadas",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal5Tucuman.arg",
+   "nom": "Canal 5 Tucuman",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal7Jujuy.arg",
+   "nom": "Canal 7 Jujuy",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalA.arg",
+   "nom": "Canal A",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanaldelaCiudad.arg",
+   "nom": "Canal de la Ciudad",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalRural.arg",
+   "nom": "Canal Rural",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RURAL",
+    "ARGENTINA RURAL HD"
+   ]
+  },
+  {
+   "id": "CanalTDC.arg",
+   "nom": "Canal TDC",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CatamarcaTV.arg",
+   "nom": "Catamarca TV",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChacraTV.arg",
+   "nom": "Chacra TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CiudadMagazine.arg",
+   "nom": "Ciudad Magazine",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "MAGAZINE"
+   ]
+  },
+  {
+   "id": "CiudadMagica.arg",
+   "nom": "Ciudad Magica",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CiudadTVResistencia.arg",
+   "nom": "Ciudad TV Resistencia",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LitusTV.arg",
+   "nom": "Litus TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MultivisionFederal.arg",
+   "nom": "Multivisión Federal",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NGFederal.arg",
+   "nom": "NG Federal",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NG TV Federal",
+    "NGF"
+   ]
+  },
+  {
+   "id": "QuieroMusicaenmiIdioma.arg",
+   "nom": "Quiero Musica en mi Idioma",
+   "categorie": "Argentine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SicardiTV.arg",
+   "nom": "Sicardi TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "T5Satelital.arg",
+   "nom": "T5 Satelital",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelefeInternacional.arg",
+   "nom": "Telefe Internacional",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TierraMiaTV.arg",
+   "nom": "Tierra Mia TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVSolidaria.arg",
+   "nom": "TV Solidaria",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "5TVCorrientes.arg",
+   "nom": "5TV Corrientes",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "13Max.arg",
+   "nom": "13 Max",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "13 MAX CORRIENTES TV"
+   ]
+  },
+  {
+   "id": "BravoTV.arg",
+   "nom": "Bravo TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanaldelaMusica.arg",
+   "nom": "Canal de la Música",
+   "categorie": "Argentine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "KZO.arg",
+   "nom": "KZO",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Metro.arg",
+   "nom": "Metro",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CHL METRO"
+   ]
+  },
+  {
+   "id": "NeoTV.arg",
+   "nom": "Neo TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NuevaImagen.arg",
+   "nom": "Nueva Imagen",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "QuieroMusica.arg",
+   "nom": "Quiero Música",
+   "categorie": "Argentine › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telediario.arg",
+   "nom": "Telediario",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TyCSports2.arg",
+   "nom": "TyC Sports 2",
+   "categorie": "Argentine › Sport",
+   "bouquet": "tyc-sports",
+   "alias": [
+    "TYC 2"
+   ]
+  },
+  {
+   "id": "TyCSportsInternacional.arg",
+   "nom": "TyC Sports Internacional",
+   "categorie": "Argentine › Sport",
+   "bouquet": "tyc-sports",
+   "alias": [
+    "ARG TyC SPORTS INTERNACIONAL"
+   ]
+  },
+  {
+   "id": "TelefeVivo.arg",
+   "nom": "Telefe Vivo",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4.arg",
+   "nom": "Canal 4",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EWTN.arg",
+   "nom": "EWTN",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Tooncast.arg",
+   "nom": "Tooncast",
+   "categorie": "Argentine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemundo.arg",
+   "nom": "Telemundo",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.arg",
+   "nom": "TCM",
+   "categorie": "Argentine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.arg",
+   "nom": "Disney XD",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryHomeAndHealth.arg",
+   "nom": "Discovery Home & Health",
+   "categorie": "Argentine › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "DISCOVERY H&amp;H"
+   ]
+  },
+  {
+   "id": "Canal10.arg",
+   "nom": "Canal 10",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZOOMOO.arg",
+   "nom": "ZOOMOO",
+   "categorie": "Argentine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5.arg",
+   "nom": "TV5",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVClassic.arg",
+   "nom": "MTV Classic",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBOPlus.arg",
+   "nom": "HBO Plus",
+   "categorie": "Argentine › Cinéma et séries",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO PLUS ESTE"
+   ]
+  },
+  {
+   "id": "DiscoveryKids.arg",
+   "nom": "Discovery Kids",
+   "categorie": "Argentine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountNetwork.arg",
+   "nom": "Paramount Network",
+   "categorie": "Argentine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "DirectTVSportsPlus.arg",
+   "nom": "Direct TV Sports Plus",
+   "categorie": "Argentine › Sport",
+   "bouquet": "directv"
+  },
+  {
+   "id": "DirectTVSports.arg",
+   "nom": "Direct TV Sports",
+   "categorie": "Argentine › Sport",
+   "bouquet": "directv"
+  },
+  {
+   "id": "TNTSport.arg",
+   "nom": "TNT Sport",
+   "categorie": "Argentine › Sport",
+   "bouquet": "tnt-sports"
+  },
+  {
+   "id": "TopLatinoTV.arg",
+   "nom": "Top Latino TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Nick2.arg",
+   "nom": "Nick 2",
+   "categorie": "Argentine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "FILMAndARTS.arg",
+   "nom": "FILM&ARTS",
+   "categorie": "Argentine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARGENTHDDeporTV.arg",
+   "nom": "ARGENT ᴴᴰ - DeporTV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArgentHDEspn.arg",
+   "nom": "Argent ᴴᴰ - Espn",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "espn",
+   "alias": [
+    "ARGENT ᴴᴰ -  ESPN ARG"
+   ]
+  },
+  {
+   "id": "Telered.arg",
+   "nom": "Telered",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCiudad.arg",
+   "nom": "Canal Ciudad",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelenordCorrientes.arg",
+   "nom": "Telenord Corrientes",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "5RTVSantaFE.arg",
+   "nom": "5RTV Santa FE",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MorbidoTV.arg",
+   "nom": "Morbido TV",
+   "categorie": "Argentine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "C5NCanal5Noticias.arg",
+   "nom": "C5N Canal 5 Noticias",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelefeInt.arg",
+   "nom": "Telefe Int.",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RetroTVPalmares.arg",
+   "nom": "Retro TV Palmares",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MetroTVCanal12.arg",
+   "nom": "Metro TV Canal 12",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GENTVCooperativa.arg",
+   "nom": "GEN TV Cooperativa",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCosmoTV.arg",
+   "nom": "Canal Cosmo TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal3.arg",
+   "nom": "Canal 3",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 3 ARGENTINA"
+   ]
+  },
+  {
+   "id": "ArgentinaNeoxTV.arg",
+   "nom": "Argentina Neox TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "5TVChepes.arg",
+   "nom": "5 TV Chepes",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmericaTV1.arg",
+   "nom": "America TV 1",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelefeCordobaCanal8.arg",
+   "nom": "Telefe Cordoba Canal 8",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TNTSports5.arg",
+   "nom": "TNT Sports 5",
+   "categorie": "Argentine › Sport",
+   "bouquet": "tnt-sports"
+  },
+  {
+   "id": "Televice.arg",
+   "nom": "Televice",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCuatroMisiones.arg",
+   "nom": "Canal Cuatro Misiones",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "StarChannelCinema.arg",
+   "nom": "Star Channel Cinema",
+   "categorie": "Argentine › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "OnDirectv.arg",
+   "nom": "On Directv",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NATGEOKids.arg",
+   "nom": "NAT GEO Kids",
+   "categorie": "Argentine › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "EspnSports.arg",
+   "nom": "Espn Sports",
+   "categorie": "Argentine › Sport",
+   "bouquet": "espn"
+  },
+  {
+   "id": "TelefeNoticias.arg",
+   "nom": "Telefe Noticias",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "QuatroTVCordoba.arg",
+   "nom": "Quatro TV Cordoba",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal2TVPPampeana.arg",
+   "nom": "Canal 2 TVP Pampeana",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MalvecPlayTV.arg",
+   "nom": "Malvec Play TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CuanticaTV.arg",
+   "nom": "Cuántica TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CiudadTVChaco.arg",
+   "nom": "Ciudad TV Chaco",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSomosUNOChaco.arg",
+   "nom": "Canal Somos UNO Chaco",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalTelejunin.arg",
+   "nom": "Canal Telejunín",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalT5Satelital.arg",
+   "nom": "Canal T5 Satelital",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalSomosLaPampa.arg",
+   "nom": "Canal Somos La Pampa",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalProvincialSANMiguel.arg",
+   "nom": "Canal Provincial SAN Miguel",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalLaDescargaTV.arg",
+   "nom": "Canal La Descarga TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalPublicaPampeana.arg",
+   "nom": "Canal Pública Pampeana",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Muchmusic.arg",
+   "nom": "Muchmusic",
+   "categorie": "Argentine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "CHL MUCH MUSIC"
+   ]
+  },
+  {
+   "id": "DiputadosTV.arg",
+   "nom": "Diputados TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalLUZ.arg",
+   "nom": "Canal LUZ",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElTreceInternacional.arg",
+   "nom": "El Trece Internacional",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN EL TRECE INTERNACIONAL S",
+    "EL TRECE INTERNACIONAL ARG FHD (S)"
+   ]
+  },
+  {
+   "id": "ElDoce.arg",
+   "nom": "El Doce",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSportsPremium.arg",
+   "nom": "Fox Sports Premium",
+   "categorie": "Argentine › Sport",
+   "bouquet": "fox-sports",
+   "alias": [
+    "VO FOX SPORTS PREMIUM ARG HD"
+   ]
+  },
+  {
+   "id": "10TVNeuquen.arg",
+   "nom": "10 TV Neuquén",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "21TV.arg",
+   "nom": "21 TV",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "5DelPueblo.arg",
+   "nom": "5 del Pueblo",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal10SenillosaNeuquen.arg",
+   "nom": "Canal 10 Senillosa Neuquén",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal11MarDeAjo.arg",
+   "nom": "Canal 11 Mar de Ajó",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal13LaRioja.arg",
+   "nom": "Canal 13 La Rioja",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 13 LA RIOJA ONLINE"
+   ]
+  },
+  {
+   "id": "Canal2Posadas.arg",
+   "nom": "Canal 2 Posadas",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal3LaPampa.arg",
+   "nom": "Canal 3 La Pampa",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CANAL 3 DEL LA PAMPA"
+   ]
+  },
+  {
+   "id": "Canal34.arg",
+   "nom": "Canal 34",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal4Extra.arg",
+   "nom": "Canal 4 Extra",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Canal7SantiagoDelEstero.arg",
+   "nom": "Canal 7 Santiago del Estero",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalCM.arg",
+   "nom": "Canal CM",
+   "categorie": "Argentine › Musique",
+   "bouquet": "general",
+   "alias": [
+    "CM"
+   ]
+  },
+  {
+   "id": "CanalE.arg",
+   "nom": "Canal E",
+   "categorie": "Argentine › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalExtra.arg",
+   "nom": "Canal Extra",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CumbreTVNeuquen.arg",
+   "nom": "Cumbre TV Neuquén",
+   "categorie": "Argentine › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IPNoticias.arg",
+   "nom": "IP Noticias",
+   "categorie": "Argentine › Info",
+   "bouquet": "general",
+   "alias": [
+    "INFO PERIODÍSTICA",
+    "CLARO IP",
+    "IP"
+   ]
+  },
+  {
+   "id": "Sextreme.arg",
+   "nom": "Sextreme",
+   "categorie": "Argentine › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVUniversidadLaPlata.arg",
+   "nom": "TV Universidad La Plata",
+   "categorie": "Argentine › Culture et jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "TVU UNIVERSIDAD DE LA PLATA"
+   ]
+  },
+  {
+   "id": "Venus.arg",
+   "nom": "Venus",
+   "categorie": "Argentine › Divertissement",
+   "bouquet": "general"
+  }
+ ],
+ "editions": []
+}

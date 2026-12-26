@@ -1,0 +1,1733 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "SE",
+ "nom": "Suède",
+ "mise_a_jour": "2026-12-12",
+ "sources": [
+  "Noms officiels des chaînes suédoises (SVT, TV4, Viaplay Group, Wikipédia)"
+ ],
+ "explication": "Chaînes de Suède : SVT et ses éditions régionales, TV4, Viaplay (V), chaînes thématiques et versions suédoises des marques internationales. Les flux de matchs (TV4 Live, V Sport Live…) ne sont pas ici. Une ligne est cherchée ici quand le pays de sa liste est la Suède (« SE| »).",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "viaplay",
+   "nom": "Viaplay"
+  },
+  {
+   "id": "tv4-play",
+   "nom": "TV4 Play"
+  },
+  {
+   "id": "eurosport",
+   "nom": "Eurosport"
+  },
+  {
+   "id": "hbo",
+   "nom": "HBO"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "SVT1.se",
+   "nom": "SVT1",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SVT 1"
+   ]
+  },
+  {
+   "id": "SVT2.se",
+   "nom": "SVT2",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SVT 2",
+    "O SVT2 HD"
+   ]
+  },
+  {
+   "id": "TV3.se",
+   "nom": "TV3",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 3"
+   ]
+  },
+  {
+   "id": "TV4.se",
+   "nom": "TV4",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 4"
+   ]
+  },
+  {
+   "id": "Kanal5.se",
+   "nom": "Kanal 5",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal5"
+   ]
+  },
+  {
+   "id": "TV6.se",
+   "nom": "TV6",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 6"
+   ]
+  },
+  {
+   "id": "Sjuan.se",
+   "nom": "Sjuan",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV4 Sjuan"
+   ]
+  },
+  {
+   "id": "TV8.se",
+   "nom": "TV8",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 8"
+   ]
+  },
+  {
+   "id": "Kanal9.se",
+   "nom": "Kanal 9",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal9",
+    "Kanal 9 HD Text"
+   ]
+  },
+  {
+   "id": "TV10.se",
+   "nom": "TV10",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 10",
+    "TV1Ø"
+   ]
+  },
+  {
+   "id": "Kanal11.se",
+   "nom": "Kanal 11",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Kanal11"
+   ]
+  },
+  {
+   "id": "TV12.se",
+   "nom": "TV12",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TV 12"
+   ]
+  },
+  {
+   "id": "SVT24.se",
+   "nom": "SVT24",
+   "categorie": "Suède › Info",
+   "bouquet": "general",
+   "alias": [
+    "SVT 24",
+    "SVT24 B",
+    "SVT 24/B 24"
+   ]
+  },
+  {
+   "id": "Kunskapskanalen.se",
+   "nom": "Kunskapskanalen",
+   "categorie": "Suède › Info",
+   "bouquet": "general",
+   "alias": [
+    "SVT KUNSKAPSKANALEN"
+   ]
+  },
+  {
+   "id": "ExpressenTV.se",
+   "nom": "Expressen TV",
+   "categorie": "Suède › Info",
+   "bouquet": "general",
+   "alias": [
+    "Expressen"
+   ]
+  },
+  {
+   "id": "AxessTV.se",
+   "nom": "Axess TV",
+   "categorie": "Suède › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4Hockey.se",
+   "nom": "TV4 Hockey",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play",
+   "anciens_noms": [
+    "C More Hockey"
+   ]
+  },
+  {
+   "id": "TV4Fotboll.se",
+   "nom": "TV4 Fotboll",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play",
+   "anciens_noms": [
+    "C More Fotboll"
+   ],
+   "alias": [
+    "TV4 FOOTBALL"
+   ]
+  },
+  {
+   "id": "TV4Sportkanalen.se",
+   "nom": "TV4 Sportkanalen",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play",
+   "alias": [
+    "Sportkanalen",
+    "TV4 Sport",
+    "TV4 Sport Live"
+   ]
+  },
+  {
+   "id": "TV4Motor.se",
+   "nom": "TV4 Motor",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "TV4Tennis.se",
+   "nom": "TV4 Tennis",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "VSport1.se",
+   "nom": "V Sport 1",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Sport 1",
+    "V SPORT 1 HD 50 FPS VIP"
+   ]
+  },
+  {
+   "id": "VSportExtra.se",
+   "nom": "V Sport Extra",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Sport Extra",
+    "Viasat Sport Xtra",
+    "V SPORT EXTRA HD 50 FPS VIP",
+    "VIASAT SPORT EXTRA 1"
+   ]
+  },
+  {
+   "id": "VSportPremium.se",
+   "nom": "V Sport Premium",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Sport Premium"
+   ]
+  },
+  {
+   "id": "VSportFotboll.se",
+   "nom": "V Sport Fotboll",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Fotboll",
+    "V Fotboll",
+    "V SPORT FOOTBALL"
+   ]
+  },
+  {
+   "id": "VSportMotor.se",
+   "nom": "V Sport Motor",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Motor",
+    "V Motor",
+    "V SPORT MOTOR HD 50 FPS VIP",
+    "V SPORT MOTOR HD (T)"
+   ]
+  },
+  {
+   "id": "VSportGolf.se",
+   "nom": "V Sport Golf",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Golf",
+    "V Golf",
+    "V SPORT GOLF HD 50 FPS VIP"
+   ]
+  },
+  {
+   "id": "ATGLive.se",
+   "nom": "ATG Live",
+   "categorie": "Suède › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ATG SWEDISH HORSE RACING"
+   ]
+  },
+  {
+   "id": "TV4Film.se",
+   "nom": "TV4 Film",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "TV4Guld.se",
+   "nom": "TV4 Guld",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "TV4Hits.se",
+   "nom": "TV4 Hits",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "tv4-play",
+   "anciens_noms": [
+    "C More Hits"
+   ],
+   "alias": [
+    "C MORE HITS HEVC MULTI-SUB FL"
+   ]
+  },
+  {
+   "id": "TV4Stars.se",
+   "nom": "TV4 Stars",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "tv4-play",
+   "anciens_noms": [
+    "C More Stars"
+   ],
+   "alias": [
+    "C MORE STARS HEVC MULTI-SUB FL"
+   ]
+  },
+  {
+   "id": "VFilmPremiere.se",
+   "nom": "V Film Premiere",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Premiere",
+    "V Film Premiere",
+    "VIASAT FILM PREMIERA",
+    "V Film Premium UHD MULTI",
+    "VIASAT FILM PREMIUM HD (SUB)"
+   ]
+  },
+  {
+   "id": "VFilmAction.se",
+   "nom": "V Film Action",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Action"
+   ]
+  },
+  {
+   "id": "VFilmHits.se",
+   "nom": "V Film Hits",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Hits"
+   ]
+  },
+  {
+   "id": "VFilmFamily.se",
+   "nom": "V Film Family",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Film Family",
+    "VIASAT FILM FAMILLY"
+   ]
+  },
+  {
+   "id": "VSeries.se",
+   "nom": "V Series",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Series"
+   ]
+  },
+  {
+   "id": "SFkanalen.se",
+   "nom": "SF-kanalen",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SF Kanalen",
+    "SF vs kanalen"
+   ]
+  },
+  {
+   "id": "SkyShowtime1.se",
+   "nom": "SkyShowtime 1",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "SkyShowtime"
+   ]
+  },
+  {
+   "id": "SkyShowtime2.se",
+   "nom": "SkyShowtime 2",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVTBarn.se",
+   "nom": "SVT Barn",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Barnkanalen"
+   ]
+  },
+  {
+   "id": "Nickelodeon.se",
+   "nom": "Nickelodeon",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nickelodeon s1"
+   ]
+  },
+  {
+   "id": "NickJr.se",
+   "nom": "Nick Jr.",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Nick Jr",
+    "Nick Junior",
+    "Nick JR B"
+   ]
+  },
+  {
+   "id": "Nicktoons.se",
+   "nom": "Nicktoons",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "CartoonNetwork.se",
+   "nom": "Cartoon Network",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "Boomerang.se",
+   "nom": "Boomerang",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.se",
+   "nom": "Disney Channel",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "Disney Channels"
+   ]
+  },
+  {
+   "id": "DisneyJunior.se",
+   "nom": "Disney Junior",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "DISNEY JR"
+   ]
+  },
+  {
+   "id": "TLC.se",
+   "nom": "TLC",
+   "categorie": "Suède › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "TLC Sverige"
+   ]
+  },
+  {
+   "id": "InvestigationDiscovery.se",
+   "nom": "Investigation Discovery",
+   "categorie": "Suède › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ID",
+    "ID Investigation Discovery",
+    "Discovery ID"
+   ]
+  },
+  {
+   "id": "BBCNordic.se",
+   "nom": "BBC Nordic",
+   "categorie": "Suède › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "Godare.se",
+   "nom": "Godare",
+   "categorie": "Suède › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Godare TV"
+   ]
+  },
+  {
+   "id": "VisionSverige.se",
+   "nom": "Vision Sverige",
+   "categorie": "Suède › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Vision"
+   ]
+  },
+  {
+   "id": "HorseandCountry.se",
+   "nom": "Horse & Country",
+   "categorie": "Suède › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "Horse Country",
+    "Horse & Country TV",
+    "Horse Country TV"
+   ]
+  },
+  {
+   "id": "TV4Fakta.se",
+   "nom": "TV4 Fakta",
+   "categorie": "Suède › Découverte",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "VNature.se",
+   "nom": "V Nature",
+   "categorie": "Suède › Découverte",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat Nature"
+   ]
+  },
+  {
+   "id": "VHistory.se",
+   "nom": "V History",
+   "categorie": "Suède › Découverte",
+   "bouquet": "viaplay",
+   "alias": [
+    "Viasat History"
+   ]
+  },
+  {
+   "id": "DiscoveryChannel.se",
+   "nom": "Discovery Channel",
+   "categorie": "Suède › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Discovery"
+   ]
+  },
+  {
+   "id": "DiscoveryScience.se",
+   "nom": "Discovery Science",
+   "categorie": "Suède › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.se",
+   "nom": "Animal Planet",
+   "categorie": "Suède › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "NationalGeographic.se",
+   "nom": "National Geographic",
+   "categorie": "Suède › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "Nat Geo",
+    "NGC"
+   ]
+  },
+  {
+   "id": "NatGeoWild.se",
+   "nom": "Nat Geo Wild",
+   "categorie": "Suède › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "National Geographic Wild"
+   ]
+  },
+  {
+   "id": "History.se",
+   "nom": "History",
+   "categorie": "Suède › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "History Channel"
+   ]
+  },
+  {
+   "id": "History2.se",
+   "nom": "History 2",
+   "categorie": "Suède › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "H2",
+    "History Channel 2"
+   ]
+  },
+  {
+   "id": "MTV.se",
+   "nom": "MTV",
+   "categorie": "Suède › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "HBO.se",
+   "nom": "HBO",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO FILM"
+   ]
+  },
+  {
+   "id": "HBO2.se",
+   "nom": "HBO 2",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO2"
+   ]
+  },
+  {
+   "id": "HBO3.se",
+   "nom": "HBO 3",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "HBO3"
+   ]
+  },
+  {
+   "id": "Cinemax.se",
+   "nom": "Cinemax",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax 1"
+   ]
+  },
+  {
+   "id": "Cinemax2.se",
+   "nom": "Cinemax 2",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "hbo",
+   "alias": [
+    "Cinemax2"
+   ]
+  },
+  {
+   "id": "AXN.se",
+   "nom": "AXN",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNBlack.se",
+   "nom": "AXN Black",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNWhite.se",
+   "nom": "AXN White",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AXNSpin.se",
+   "nom": "AXN Spin",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AMC.se",
+   "nom": "AMC",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EpicDrama.se",
+   "nom": "Epic Drama",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FilmBox.se",
+   "nom": "FilmBox",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox"
+   ]
+  },
+  {
+   "id": "FilmBoxPremium.se",
+   "nom": "FilmBox Premium",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Premium"
+   ]
+  },
+  {
+   "id": "FilmBoxExtra.se",
+   "nom": "FilmBox Extra",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Extra"
+   ]
+  },
+  {
+   "id": "FilmBoxFamily.se",
+   "nom": "FilmBox Family",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Family"
+   ]
+  },
+  {
+   "id": "FilmBoxAction.se",
+   "nom": "FilmBox Action",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Action"
+   ]
+  },
+  {
+   "id": "FilmBoxStars.se",
+   "nom": "FilmBox Stars",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Filmbox Stars"
+   ]
+  },
+  {
+   "id": "ViasatExplore.se",
+   "nom": "Viasat Explore",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Viasat Explorer"
+   ]
+  },
+  {
+   "id": "BBCEarth.se",
+   "nom": "BBC Earth",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TravelChannel.se",
+   "nom": "Travel Channel",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoodNetwork.se",
+   "nom": "Food Network",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "24Kitchen.se",
+   "nom": "24Kitchen",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "24 Kitchen"
+   ]
+  },
+  {
+   "id": "DaVinci.se",
+   "nom": "Da Vinci",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Da Vinci Learning",
+    "Da Vinci Kids"
+   ]
+  },
+  {
+   "id": "FishingandHunting.se",
+   "nom": "Fishing & Hunting",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Fishing and Hunting"
+   ]
+  },
+  {
+   "id": "AutoMotorSport.se",
+   "nom": "Auto Motor Sport",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Auto Motor und Sport"
+   ]
+  },
+  {
+   "id": "GolfChannel.se",
+   "nom": "Golf Channel",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Eurosport1.se",
+   "nom": "Eurosport 1",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "eurosport",
+   "alias": [
+    "Eurosport"
+   ]
+  },
+  {
+   "id": "Eurosport2.se",
+   "nom": "Eurosport 2",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "eurosport"
+  },
+  {
+   "id": "Cartoonito.se",
+   "nom": "Cartoonito",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "Minimax.se",
+   "nom": "Minimax",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "JimJam.se",
+   "nom": "JimJam",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Jim Jam"
+   ]
+  },
+  {
+   "id": "BabyTV.se",
+   "nom": "Baby TV",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "BabyTV"
+   ]
+  },
+  {
+   "id": "ComedyCentral.se",
+   "nom": "Comedy Central",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "CBSReality.se",
+   "nom": "CBS Reality",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "EEntertainment.se",
+   "nom": "E! Entertainment",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "E!"
+   ]
+  },
+  {
+   "id": "Euronews.se",
+   "nom": "Euronews",
+   "categorie": "Suède › Information",
+   "bouquet": "general",
+   "alias": [
+    "Euronews English"
+   ]
+  },
+  {
+   "id": "VSportVinter.se",
+   "nom": "V Sport Vinter",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "anciens_noms": [
+    "Viasat Sport Vinter"
+   ],
+   "alias": [
+    "VIASAT SPORT VINTER",
+    "VIASAT VINTER",
+    "V VINTER",
+    "V SPORT VINTER HD 50 FPS VIP",
+    "V SPORT VINTER HD (T)"
+   ]
+  },
+  {
+   "id": "VSportUltraHD.se",
+   "nom": "V Sport Ultra HD",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "V Sport Ultra",
+    "V SPORT ULTRA ᵁᴴᴰ 3840 x 2160",
+    "V SPORT ULTRAHD 4K (HD60)",
+    "V Ultra",
+    "VIASAT ULTRA",
+    "VIASAT SPORT ULTRA FL",
+    "VIASAT SPORT ULTRA 4K+ ONLY ON 4K DEVICES"
+   ]
+  },
+  {
+   "id": "VSportHockey.se",
+   "nom": "V Sport Hockey",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "anciens_noms": [
+    "Viasat Hockey",
+    "Viasat Hockey SE"
+   ],
+   "alias": [
+    "V Hockey"
+   ]
+  },
+  {
+   "id": "MotorvisionTV.se",
+   "nom": "Motorvision TV",
+   "categorie": "Suède › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Motorvision"
+   ]
+  },
+  {
+   "id": "DITV.se",
+   "nom": "DI TV",
+   "categorie": "Suède › Information",
+   "bouquet": "general",
+   "alias": [
+    "Dagens industri TV"
+   ]
+  },
+  {
+   "id": "TV4SportLive4.se",
+   "nom": "TV4 Sport Live 4",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "TV4SportLive3.se",
+   "nom": "TV4 Sport Live 3",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "TV4SportLive2.se",
+   "nom": "TV4 Sport Live 2",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "TV4SportLive1.se",
+   "nom": "TV4 Sport Live 1",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "SVTBarnSVT24.se",
+   "nom": "SVT Barn/SVT24",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SVTB SVT24",
+    "STV BARN SVT 24"
+   ]
+  },
+  {
+   "id": "TVMalmo.se",
+   "nom": "TV Malmo",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VSportLive1.se",
+   "nom": "V Sport Live 1",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "V SPORT 1 LIVE"
+   ]
+  },
+  {
+   "id": "SverigeKanalen.se",
+   "nom": "SverigeKanalen",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kanal10.se",
+   "nom": "Kanal 10",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CMoreLive.se",
+   "nom": "C More Live",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "tv4-play",
+   "alias": []
+  },
+  {
+   "id": "TV3Sport.se",
+   "nom": "TV3 Sport",
+   "categorie": "Suède › Sport",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "CMoreSeries.se",
+   "nom": "C More Series",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "tv4-play",
+   "alias": [
+    "C MORE SERIES HEVC MULTI-SUB FL"
+   ]
+  },
+  {
+   "id": "CMoreFirst.se",
+   "nom": "C More First",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "tv4-play",
+   "alias": [
+    "C MORE FIRST HEVC MULTI-SUB FL",
+    "C MORERST FHD MULTI-SUB"
+   ]
+  },
+  {
+   "id": "CMoreGolf.se",
+   "nom": "C More Golf",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play",
+   "alias": []
+  },
+  {
+   "id": "MTVHits.se",
+   "nom": "MTV Hits",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVBase.se",
+   "nom": "MTV Base",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocks.se",
+   "nom": "MTV Rocks",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVDance.se",
+   "nom": "MTV Dance",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1.se",
+   "nom": "VH1",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "VH1Classic.se",
+   "nom": "VH1 Classic",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryWorld.se",
+   "nom": "Discovery World",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "DISC WORLD"
+   ]
+  },
+  {
+   "id": "DiscoveryShowcase.se",
+   "nom": "Discovery Showcase",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyXD.se",
+   "nom": "Disney XD",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "ParamountNetwork.se",
+   "nom": "Paramount Network",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "LoveNature.se",
+   "nom": "Love Nature",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCFirst.se",
+   "nom": "BBC First",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBCBrit.se",
+   "nom": "BBC Brit",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TraceUrban.se",
+   "nom": "Trace Urban",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "FightNetwork.se",
+   "nom": "Fight Network",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "MoonbugKids.se",
+   "nom": "Moonbug Kids",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general",
+   "alias": [
+    "Moonbug"
+   ]
+  },
+  {
+   "id": "OutdoorChannel.se",
+   "nom": "Outdoor Channel",
+   "categorie": "Suède › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NFLNetwork.se",
+   "nom": "NFL Network",
+   "categorie": "Suède › Sport",
+   "bouquet": "general",
+   "alias": [
+    "NFL NETWORK SE"
+   ]
+  },
+  {
+   "id": "SVT2Skane.se",
+   "nom": "SVT2 Skåne",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaplayHockey.se",
+   "nom": "Viaplay Hockey",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplaySport.se",
+   "nom": "Viaplay Sport",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay",
+   "alias": [
+    "VIAPLAY SPORT 1"
+   ]
+  },
+  {
+   "id": "ViaplayFilm1.se",
+   "nom": "Viaplay Film 1",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayFilm2.se",
+   "nom": "Viaplay Film 2",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayFilm3.se",
+   "nom": "Viaplay Film 3",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayFilm4.se",
+   "nom": "Viaplay Film 4",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayFilm5.se",
+   "nom": "Viaplay Film 5",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayFootball.se",
+   "nom": "Viaplay Football",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplaySportExtra1.se",
+   "nom": "Viaplay Sport Extra 1",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "OppnaKanalen.se",
+   "nom": "Öppna Kanalen",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CMoreSport.se",
+   "nom": "C More Sport",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "eSportsTV.se",
+   "nom": "eSportsTV",
+   "categorie": "Suède › Sport",
+   "bouquet": "general",
+   "alias": [
+    "ESport TV"
+   ]
+  },
+  {
+   "id": "SportExpressenTV.se",
+   "nom": "SportExpressen TV",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FOX.se",
+   "nom": "FOX",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FashionTV.se",
+   "nom": "Fashion TV",
+   "categorie": "Suède › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "FASHION"
+   ]
+  },
+  {
+   "id": "VOX.se",
+   "nom": "VOX",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCM.se",
+   "nom": "TCM",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "StriveSport.se",
+   "nom": "Strive Sport",
+   "categorie": "Suède › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVSweden.se",
+   "nom": "MTV Sweden",
+   "categorie": "Suède › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "SFKanalenS1.se",
+   "nom": "SF Kanalen -S1",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MTVRocksInternational.se",
+   "nom": "MTV Rocks International",
+   "categorie": "Suède › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaplaySportPremiere.se",
+   "nom": "Viaplay Sport Premiere",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "NATGEOEN.se",
+   "nom": "NAT GEO EN",
+   "categorie": "Suède › Découverte",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViasatSportSE.se",
+   "nom": "Viasat Sport SE",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "Viaplaypadeltournaments2.se",
+   "nom": "Viaplay padel tournaments 2",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "Viaplaypadeltournaments1.se",
+   "nom": "Viaplay padel tournaments 1",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViasatSportMotor.se",
+   "nom": "Viasat Sport Motor",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViasatSportGolf.se",
+   "nom": "Viasat Sport Golf",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViasatSportFotboll.se",
+   "nom": "Viasat Sport Fotboll",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "NicktoonsScandinavia.se",
+   "nom": "Nicktoons Scandinavia",
+   "categorie": "Suède › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaplayFilmHits.se",
+   "nom": "Viaplay Film Hits",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayFilmAction.se",
+   "nom": "Viaplay Film Action",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayFilmPremiere.se",
+   "nom": "Viaplay Film Premiere",
+   "categorie": "Suède › Cinéma et séries",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayNature.se",
+   "nom": "Viaplay Nature",
+   "categorie": "Suède › Découverte",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "ViaplayHistory.se",
+   "nom": "Viaplay History",
+   "categorie": "Suède › Découverte",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "TV3Sverige.se",
+   "nom": "TV3 Sverige",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ViaplayFotbollslordag.se",
+   "nom": "Viaplay Fotbollslördag",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "Skargardsradion.se",
+   "nom": "Skärgårdsradion",
+   "categorie": "Suède › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorTrend.se",
+   "nom": "MotorTrend",
+   "categorie": "Suède › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "MotorsportTV.se",
+   "nom": "Motorsport.TV",
+   "categorie": "Suède › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Ost.se",
+   "nom": "SVT 2 Öst",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Orebro.se",
+   "nom": "SVT 2 Örebro",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Vasternorrland.se",
+   "nom": "SVT 2 Västernorrland",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Vast.se",
+   "nom": "SVT 2 Väst",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Varmland.se",
+   "nom": "SVT 2 Värmland",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Smaland.se",
+   "nom": "SVT 2 Småland",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Norrbotten.se",
+   "nom": "SVT 2 Norrbotten",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Jamtland.se",
+   "nom": "SVT 2 Jämtland",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Gavleborg.se",
+   "nom": "SVT 2 Gävleborg",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT2Dalarna.se",
+   "nom": "SVT 2 Dalarna",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SenwebTV.se",
+   "nom": "Senweb TV",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalAlphaJura.se",
+   "nom": "Canal Alpha Jura",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4Sport1.se",
+   "nom": "TV4 Sport 1",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "ViasatFootball.se",
+   "nom": "Viasat Football",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "SWRTV.se",
+   "nom": "SWR TV",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MySport1.se",
+   "nom": "My Sport 1",
+   "categorie": "Suède › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV4SportLive5.se",
+   "nom": "TV4 Sport Live 5",
+   "categorie": "Suède › Sport",
+   "bouquet": "tv4-play"
+  },
+  {
+   "id": "Koket.se",
+   "nom": "Köket",
+   "categorie": "Suède › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "VFightSports.se",
+   "nom": "V Fight Sports",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSport4.se",
+   "nom": "V Sport 4",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  },
+  {
+   "id": "VSport5.se",
+   "nom": "V Sport 5",
+   "categorie": "Suède › Sport",
+   "bouquet": "viaplay"
+  }
+ ],
+ "editions": [
+  {
+   "id": "SVT1.se@Vast",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Väst",
+   "alias": [
+    "SVT 1 Väst"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Skane",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Skåne",
+   "alias": [
+    "SVT 1 Skåne"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Dalarna",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Dalarna",
+   "alias": [
+    "SVT 1 Dalarna"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Jamtland",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Jämtland",
+   "alias": [
+    "SVT 1 Jämtland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Orebro",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Örebro",
+   "alias": [
+    "SVT 1 Örebro"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Ost",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Öst",
+   "alias": [
+    "SVT 1 Öst"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Vasterbotten",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Västerbotten",
+   "alias": [
+    "SVT 1 Västerbotten"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Gavleborg",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Gävleborg",
+   "alias": [
+    "SVT 1 Gävleborg"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Jonkoping",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Jönköping",
+   "alias": [
+    "SVT 1 Jönköping"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Norrbotten",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Norrbotten",
+   "alias": [
+    "SVT 1 Norrbotten"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Smaland",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Småland",
+   "alias": [
+    "SVT 1 Småland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Varmland",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Värmland",
+   "alias": [
+    "SVT 1 Värmland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Vasternorrland",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Västernorrland",
+   "alias": [
+    "SVT 1 Västernorrland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Stockholm",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Stockholm",
+   "alias": [
+    "SVT 1 Stockholm"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Uppsala",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Uppsala",
+   "alias": [
+    "SVT 1 Uppsala"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Mitt",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Mitt",
+   "alias": [
+    "SVT 1 Mitt"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Sormland",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Sörmland",
+   "alias": [
+    "SVT 1 Sörmland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Halland",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Halland",
+   "alias": [
+    "SVT 1 Halland"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "SVT1.se@Blekinge",
+   "parent": "SVT1.se",
+   "nom": "SVT1 Blekinge",
+   "alias": [
+    "SVT 1 Blekinge"
+   ],
+   "bouquet": "general"
+  }
+ ]
+}

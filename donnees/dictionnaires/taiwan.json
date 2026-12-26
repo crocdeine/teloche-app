@@ -1,0 +1,128 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "TW",
+ "nom": "Taïwan",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Noms relevés dans les listes de chaînes"
+ ],
+ "explication": "Chaînes : Taïwan. Une ligne est cherchée ici quand sa liste porte « TW » ou « TAIWAN ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "TTV.tw",
+   "nom": "TTV",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CTS.tw",
+   "nom": "CTS",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CTS AMERICA"
+   ]
+  },
+  {
+   "id": "FormosaTV.tw",
+   "nom": "Formosa TV",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ICITI.tw",
+   "nom": "ICITI",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkylinkTelevision.tw",
+   "nom": "Skylink Television",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkylinkTelevision2.tw",
+   "nom": "Skylink Television 2",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVBS.tw",
+   "nom": "TVBS",
+   "categorie": "Taïwan › Info",
+   "bouquet": "general",
+   "alias": [
+    "AT&T TVBS RAW",
+    "(CAN) TVBS"
+   ]
+  },
+  {
+   "id": "USTV.tw",
+   "nom": "USTV",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YOYOTV.tw",
+   "nom": "YOYO TV",
+   "categorie": "Taïwan › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETDrama.tw",
+   "nom": "ET Drama",
+   "categorie": "Taïwan › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETNews.tw",
+   "nom": "ET News",
+   "categorie": "Taïwan › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETFinancialNews.tw",
+   "nom": "ET Financial News",
+   "categorie": "Taïwan › Info",
+   "bouquet": "general",
+   "alias": [
+    "ET FINACIAL NEWS"
+   ]
+  },
+  {
+   "id": "ETGlobal.tw",
+   "nom": "ET Global",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ETChina.tw",
+   "nom": "ET China",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SETI.tw",
+   "nom": "SETI",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CiTi.tw",
+   "nom": "CiTi",
+   "categorie": "Taïwan › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CITI TV"
+   ]
+  }
+ ]
+}

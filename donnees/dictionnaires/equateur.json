@@ -1,0 +1,656 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "EC",
+ "nom": "Équateur",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Équateur, Wikipédia)"
+ ],
+ "explication": "Chaînes équatoriennes. Une ligne est cherchée ici quand sa liste porte « EC », « ECU » ou « ECUADOR ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "zapping",
+   "nom": "Zapping Sports"
+  },
+  {
+   "id": "ecdf",
+   "nom": "El Canal del Fútbol"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "Ecuavisa.ec",
+   "nom": "Ecuavisa",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ecuavisa ˢ",
+    "Ecuavisa Opc. 3",
+    "Ecuavisa Opc. 2",
+    "Ecuavisa Opc. 1",
+    "EQ ECUAVISA COSTA OPC. 1",
+    "EQ ECUAVISA COSTA OPC. 2"
+   ]
+  },
+  {
+   "id": "Teleamazonas.ec",
+   "nom": "Teleamazonas",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Tele Amazonas",
+    "TELEAMAZONAS COSTA",
+    "TELEAMAZONASZTV"
+   ]
+  },
+  {
+   "id": "RTS.ec",
+   "nom": "RTS",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "RTS Ecuador"
+   ]
+  },
+  {
+   "id": "EcuadorTV.ec",
+   "nom": "Ecuador TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ecuador TV ˢ",
+    "ECUADOR",
+    "LATIN ECUADOR TV A"
+   ]
+  },
+  {
+   "id": "TCTelevision.ec",
+   "nom": "TC Televisión",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TC Television",
+    "TC Ecuador",
+    "TC TV",
+    "TC Television ˢ",
+    "TC TELEVISION #2",
+    "ECUADOR TC ᵛᶦᵖ"
+   ]
+  },
+  {
+   "id": "CanalUno.ec",
+   "nom": "Canal Uno",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canal Uno Ecuador"
+   ]
+  },
+  {
+   "id": "GolTVEcuador.ec",
+   "nom": "GolTV Ecuador",
+   "categorie": "Équateur › Sport",
+   "bouquet": "general",
+   "alias": [
+    "Gol TV",
+    "GolTV",
+    "GOL TV ECUADOR ˢ"
+   ]
+  },
+  {
+   "id": "ElCanaldelFutbol.ec",
+   "nom": "El Canal del Fútbol",
+   "categorie": "Équateur › Sport",
+   "bouquet": "ecdf",
+   "alias": [
+    "El Canal del Futbol",
+    "Canal del Futbol",
+    "ECDF",
+    "Ecuador EL CANAL DEL FUTBOL"
+   ]
+  },
+  {
+   "id": "Asomavision.ec",
+   "nom": "Asomavisión",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanelaTVEcuador.ec",
+   "nom": "Canela TV (Ecuador)",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Canela TV"
+   ]
+  },
+  {
+   "id": "Gamavision.ec",
+   "nom": "Gamavisión",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GAMAVISIONZTV"
+   ]
+  },
+  {
+   "id": "Telerama.ec",
+   "nom": "Telerama",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELERAMAZTV",
+    "VIP TELERAMA"
+   ]
+  },
+  {
+   "id": "OromarTV.ec",
+   "nom": "Oromar TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Oromar Televisión",
+    "Oromar",
+    "OROMARTELEVISIONZTV",
+    "OROMAR PLUS"
+   ]
+  },
+  {
+   "id": "ECDF2.ec",
+   "nom": "ECDF 2",
+   "categorie": "Équateur › Sport",
+   "bouquet": "ecdf"
+  },
+  {
+   "id": "ZappingSports.ec",
+   "nom": "Zapping Sports",
+   "categorie": "Équateur › Sport",
+   "bouquet": "zapping",
+   "alias": [
+    "ZAPPINGSPORTSZTV"
+   ]
+  },
+  {
+   "id": "EcuavisaInternacional.ec",
+   "nom": "Ecuavisa Internacional",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LATIN ECUAVISA INTERNACIONAL",
+    "AT&T ECUAVISA INTERNACIONAL RAW",
+    "LATIN ECUAVISA INTERNACIONAL A",
+    "LATIN ECUAVISA INTERNACIONAL S",
+    "ECUAVISA INTERNACIONAL FHD (S)"
+   ]
+  },
+  {
+   "id": "HechosEcuador.ec",
+   "nom": "Hechos Ecuador",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZaracayTV.ec",
+   "nom": "Zaracay TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarcaTV.ec",
+   "nom": "Marca TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AustralTV.ec",
+   "nom": "Austral TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LatacungaTV.ec",
+   "nom": "LatacungaTV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Telemar.ec",
+   "nom": "Telemar",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEMAR TV"
+   ]
+  },
+  {
+   "id": "RTRTV.ec",
+   "nom": "RTRTV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MelRadioTV.ec",
+   "nom": "Mel Radio TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "InfinitaTV.ec",
+   "nom": "Infinita TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INFINITA TV (VARIEDADES)"
+   ]
+  },
+  {
+   "id": "EcuaStereoRadioTV.ec",
+   "nom": "Ecua Stereo Radio TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ElCanaldelFutbol2.ec",
+   "nom": "El Canal del Futbol 2",
+   "categorie": "Équateur › Sport",
+   "bouquet": "ecdf"
+  },
+  {
+   "id": "EcotelTV.ec",
+   "nom": "Ecotel TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCInternacional.ec",
+   "nom": "TC Internacional",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EcuavisaQuito.ec",
+   "nom": "Ecuavisa Quito",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Ecuavisa Quito EC",
+    "ECUAVISA QUITO OPC. 2"
+   ]
+  },
+  {
+   "id": "GamaTV.ec",
+   "nom": "Gama TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVC.ec",
+   "nom": "TVC",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DEPROTES TVC"
+   ]
+  },
+  {
+   "id": "HBOPlus.ec",
+   "nom": "HBO Plus",
+   "categorie": "Équateur › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "FoxSports1.ec",
+   "nom": "Fox Sports 1",
+   "categorie": "Équateur › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "DiscoveryKids.ec",
+   "nom": "Discovery Kids",
+   "categorie": "Équateur › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "CLARO EC DISCOVERY KIDS CHANNEL"
+   ]
+  },
+  {
+   "id": "BloombergTV.ec",
+   "nom": "Bloomberg TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BLOOMBERGZTV"
+   ]
+  },
+  {
+   "id": "ElGourmet.ec",
+   "nom": "El Gourmet",
+   "categorie": "Équateur › Divertissement",
+   "bouquet": "general",
+   "alias": [
+    "ELGOURMETZTV"
+   ]
+  },
+  {
+   "id": "ZooMoo.ec",
+   "nom": "ZooMoo",
+   "categorie": "Équateur › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "HGTV.ec",
+   "nom": "HGTV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TCMICanal.ec",
+   "nom": "TC MI Canal",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EcuadorTVInternacional.ec",
+   "nom": "Ecuador TV Internacional",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WowTV.ec",
+   "nom": "Wow TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HechosTV.ec",
+   "nom": "Hechos TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TeleamazonasQuito.ec",
+   "nom": "Teleamazonas Quito",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GolTVInternacional.ec",
+   "nom": "GolTV Internacional",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TelevicentroTVC.ec",
+   "nom": "Televicentro TVC",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Televicentro.ec",
+   "nom": "Televicentro",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEVICENTROZTV"
+   ]
+  },
+  {
+   "id": "Telepremier.ec",
+   "nom": "Telepremier",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TELEPREMIERZTV"
+   ]
+  },
+  {
+   "id": "VitoTVO.ec",
+   "nom": "VitoTVO",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VITOTVOZTV"
+   ]
+  },
+  {
+   "id": "LaRedondaTV.ec",
+   "nom": "La Redonda TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "LAREDONDATVZTV"
+   ]
+  },
+  {
+   "id": "ScandaloTV.ec",
+   "nom": "Scandalo TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SCANDALOTVZTV"
+   ]
+  },
+  {
+   "id": "ZappingSports4.ec",
+   "nom": "Zapping Sports 4",
+   "categorie": "Équateur › Sport",
+   "bouquet": "zapping",
+   "alias": [
+    "ZAPPINGSPORTS4ZTV"
+   ]
+  },
+  {
+   "id": "ZappingSports3.ec",
+   "nom": "Zapping Sports 3",
+   "categorie": "Équateur › Sport",
+   "bouquet": "zapping",
+   "alias": [
+    "ZAPPINGSPORTS3ZTV"
+   ]
+  },
+  {
+   "id": "ZappingSports2.ec",
+   "nom": "Zapping Sports 2",
+   "categorie": "Équateur › Sport",
+   "bouquet": "zapping",
+   "alias": [
+    "ZAPPINGSPORTS2ZTV"
+   ]
+  },
+  {
+   "id": "ZappingSportsMix.ec",
+   "nom": "Zapping Sports Mix",
+   "categorie": "Équateur › Sport",
+   "bouquet": "zapping",
+   "alias": [
+    "ZAPPINGSPORTSMIXZTV"
+   ]
+  },
+  {
+   "id": "IntiNetwork.ec",
+   "nom": "Inti Network",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "INTINETWORKZTV"
+   ]
+  },
+  {
+   "id": "CaracolInternacional.ec",
+   "nom": "Caracol Internacional",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CARACOLINTERNACIONALZTV"
+   ]
+  },
+  {
+   "id": "Antena3.ec",
+   "nom": "Antena 3",
+   "categorie": "Équateur › Info",
+   "bouquet": "general",
+   "alias": [
+    "ANTENA3ZTV"
+   ]
+  },
+  {
+   "id": "FilmAndArts.ec",
+   "nom": "Film & Arts",
+   "categorie": "Équateur › Cinéma et séries",
+   "bouquet": "general",
+   "alias": [
+    "FILMARTSZTV"
+   ]
+  },
+  {
+   "id": "TVCTelevicentro.ec",
+   "nom": "TVC Televicentro",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NuestraTeleInternacional.ec",
+   "nom": "Nuestra Tele Internacional",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CanalMulticanal.ec",
+   "nom": "Canal Multicanal",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "LifeTVDigital.ec",
+   "nom": "Life TV Digital",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVColor.ec",
+   "nom": "TV Color",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NuevaRadioTV.ec",
+   "nom": "Nueva Radio TV",
+   "categorie": "Équateur › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "Directv.ec",
+   "nom": "Directv",
+   "categorie": "Équateur › Sport",
+   "bouquet": "general",
+   "alias": [
+    "DIRECTV ECUADOR"
+   ]
+  },
+  {
+   "id": "UniandesRadioTV.ec",
+   "nom": "Uniandes Radio TV",
+   "categorie": "Équateur › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVCuriquingue.ec",
+   "nom": "TV Curiquingue",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVLaCatunga.ec",
+   "nom": "TV La Catunga",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVColor36.ec",
+   "nom": "TV Color 36",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTVRiobamba.ec",
+   "nom": "RTV Riobamba",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AmericaStereoTVIbarra.ec",
+   "nom": "America Stereo TV Ibarra",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "FMAmericaTVQuito.ec",
+   "nom": "FM America TV Quito",
+   "categorie": "Équateur › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "CatamayoTV.ec",
+   "nom": "Catamayo TV",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WuanPlus.ec",
+   "nom": "Wuan Plus",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CLARO EC WUAN +"
+   ]
+  },
+  {
+   "id": "VoiceofAmerica.ec",
+   "nom": "Voice of America",
+   "categorie": "Équateur › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "ECDFLigaPro.ec",
+   "nom": "ECDF LigaPro",
+   "categorie": "Équateur › Sport",
+   "bouquet": "ecdf"
+  },
+  {
+   "id": "ECDF2LigaPro.ec",
+   "nom": "ECDF 2 LigaPro",
+   "categorie": "Équateur › Sport",
+   "bouquet": "ecdf"
+  },
+  {
+   "id": "AllegroHD.ec",
+   "nom": "Allegro HD",
+   "categorie": "Équateur › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "RusiaToday.ec",
+   "nom": "Rusia Today",
+   "categorie": "Équateur › Info",
+   "bouquet": "general",
+   "alias": [
+    "RT",
+    "TP RUSIA TODAY"
+   ]
+  },
+  {
+   "id": "RTU.ec",
+   "nom": "RTU",
+   "categorie": "Équateur › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EQ RTU"
+   ]
+  }
+ ]
+}

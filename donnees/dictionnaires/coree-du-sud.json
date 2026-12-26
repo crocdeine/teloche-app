@@ -1,0 +1,750 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "KR",
+ "nom": "Corée du Sud",
+ "mise_a_jour": "2026-12-23",
+ "sources": [
+  "Base iptv-org/database (domaine public, Unlicense), limitée aux noms vus dans les listes"
+ ],
+ "explication": "Chaînes : Corée du Sud. Une ligne est cherchée ici quand sa liste porte « KR » ou « KOREA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "KBSWorld.kr",
+   "nom": "KBS World",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KBS WORLD TV",
+    "ASTRO KBS WORLD",
+    "SG SH KBS WORLD",
+    "S Korean KBS World 24"
+   ]
+  },
+  {
+   "id": "ArirangTV.kr",
+   "nom": "Arirang TV",
+   "categorie": "Corée du Sud › Info",
+   "bouquet": "general",
+   "alias": [
+    "ARIRANG",
+    "CLARO CO ARIRANG",
+    "TV ARIRANG TV RAW"
+   ]
+  },
+  {
+   "id": "SBSPlus.kr",
+   "nom": "SBS Plus",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KBSDrama.kr",
+   "nom": "KBS Drama",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KBS Drama TV",
+    "S KOREAN- KBS DRAMA TV"
+   ]
+  },
+  {
+   "id": "KBSStory.kr",
+   "nom": "KBS Story",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBSKids.kr",
+   "nom": "EBS Kids",
+   "categorie": "Corée du Sud › Jeunesse",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBSEnglish.kr",
+   "nom": "EBS English",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBSPlus1.kr",
+   "nom": "EBS Plus 1",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR - EBS PLUS SD"
+   ]
+  },
+  {
+   "id": "EBS2TV.kr",
+   "nom": "EBS 2TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EBS 2"
+   ]
+  },
+  {
+   "id": "YTNScience.kr",
+   "nom": "YTN Science",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBSPlus2.kr",
+   "nom": "EBS Plus 2",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR EBS +2"
+   ]
+  },
+  {
+   "id": "EBS1TV.kr",
+   "nom": "EBS 1TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "EBS 1"
+   ]
+  },
+  {
+   "id": "KFNTV.kr",
+   "nom": "KFN TV",
+   "categorie": "Corée du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "BBSTV.kr",
+   "nom": "BBS TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR BBS"
+   ]
+  },
+  {
+   "id": "LotteHomeShopping.kr",
+   "nom": "Lotte Home Shopping",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HomeShopping.kr",
+   "nom": "Home & Shopping",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "WShopping.kr",
+   "nom": "W Shopping",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShoppingNT.kr",
+   "nom": "Shopping NT",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ShinsegaeTVShopping.kr",
+   "nom": "Shinsegae TV Shopping",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RUTCTV.kr",
+   "nom": "RUTC TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NSHomeShopping.kr",
+   "nom": "NS Home Shopping",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "NHTV.kr",
+   "nom": "NHTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KBSLife.kr",
+   "nom": "KBS Life",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "S Korean KBS Life TV"
+   ]
+  },
+  {
+   "id": "KBSJoy.kr",
+   "nom": "KBS Joy",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "S Korean KBS Joy Joy Desk"
+   ]
+  },
+  {
+   "id": "HyundaiHomeShopping.kr",
+   "nom": "Hyundai Home Shopping",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GugakTV.kr",
+   "nom": "Gugak TV",
+   "categorie": "Corée du Sud › Musique",
+   "bouquet": "general"
+  },
+  {
+   "id": "GSShop.kr",
+   "nom": "GS Shop",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GSMyShop.kr",
+   "nom": "GS My Shop",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GoodTV.kr",
+   "nom": "Good TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GongyoungHomeShopping.kr",
+   "nom": "Gongyoung Home Shopping",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "CJOnStyle.kr",
+   "nom": "CJ OnStyle",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "BTNTV.kr",
+   "nom": "BTN TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "YesTV.kr",
+   "nom": "Yes TV",
+   "categorie": "Corée du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "OBSW.kr",
+   "nom": "OBS W",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "S KOREAN- OBS W"
+   ]
+  },
+  {
+   "id": "FGTV.kr",
+   "nom": "FGTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EdailyTV.kr",
+   "nom": "Edaily TV",
+   "categorie": "Corée du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "Cchannel.kr",
+   "nom": "C channel",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ArirangKorea.kr",
+   "nom": "Arirang Korea",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ID ARIRANG KOREA"
+   ]
+  },
+  {
+   "id": "CTS.kr",
+   "nom": "CTS",
+   "categorie": "Corée du Sud › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBS.kr",
+   "nom": "EBS",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "GCN.kr",
+   "nom": "GCN",
+   "categorie": "Corée du Sud › Religion",
+   "bouquet": "general",
+   "alias": [
+    "KR GCN24 KOREAN"
+   ]
+  },
+  {
+   "id": "MBC.kr",
+   "nom": "MBC",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBN.kr",
+   "nom": "MBN",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBS.kr",
+   "nom": "SBS",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "TANTV.kr",
+   "nom": "TAN TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TAN"
+   ]
+  },
+  {
+   "id": "tvN.kr",
+   "nom": "tvN",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "S Korean tvN TV station"
+   ]
+  },
+  {
+   "id": "YTN.kr",
+   "nom": "YTN",
+   "categorie": "Corée du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLAMDTV.kr",
+   "nom": "HLAM-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLANDTV.kr",
+   "nom": "HLAN-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLATDTV.kr",
+   "nom": "HLAT-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLCGDTV.kr",
+   "nom": "HLCG-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLCQDTV.kr",
+   "nom": "HLCQ-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLDQDTV.kr",
+   "nom": "HLDQ-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLDRDTV.kr",
+   "nom": "HLDR-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLKJDTV.kr",
+   "nom": "HLKJ-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HLQSDTV.kr",
+   "nom": "HLQS-DTV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ObsGyeonginTv.kr",
+   "nom": "Obs Gyeongin Tv",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OBS GYEONGIN TV [SKR]"
+   ]
+  },
+  {
+   "id": "SonyMovies.kr",
+   "nom": "Sony Movies",
+   "categorie": "Corée du Sud › Cinéma et séries",
+   "bouquet": "general"
+  },
+  {
+   "id": "KTV.kr",
+   "nom": "KTV",
+   "categorie": "Corée du Sud › Divertissement",
+   "bouquet": "general"
+  },
+  {
+   "id": "ARTE.kr",
+   "nom": "ARTE",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARTE [SKR]"
+   ]
+  },
+  {
+   "id": "JtbcNews.kr",
+   "nom": "Jtbc News",
+   "categorie": "Corée du Sud › Info",
+   "bouquet": "general"
+  },
+  {
+   "id": "NATGEOKorea.kr",
+   "nom": "NAT GEO Korea",
+   "categorie": "Corée du Sud › Découverte",
+   "bouquet": "general",
+   "alias": [
+    "KR NATGEO",
+    "NATGEO NA SKR"
+   ]
+  },
+  {
+   "id": "SBSKBC.kr",
+   "nom": "SBS KBC",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCYeosu.kr",
+   "nom": "MBC Yeosu",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCJeju.kr",
+   "nom": "MBC Jeju",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCGangwon.kr",
+   "nom": "MBC Gangwon",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCDaejeon.kr",
+   "nom": "MBC Daejeon",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCChungbuk.kr",
+   "nom": "MBC Chungbuk",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCChuncheon.kr",
+   "nom": "MBC Chuncheon",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SBSUBC.kr",
+   "nom": "SBS UBC",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZarokTV.kr",
+   "nom": "Zarok TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "Kctv.kr",
+   "nom": "Kctv",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR KCTV CH05",
+    "KCTV CH05 SKR",
+    "KR KCTV CH07",
+    "KCTV CH07 SKR",
+    "KR KCTV CH20",
+    "KCTV CH20 SKR",
+    "KR KCTV CH21",
+    "KCTV CH21 SKR",
+    "SKR KCTV CH05",
+    "SKR KCTV CH07",
+    "SKR KCTV CH20",
+    "SKR KCTV CH21"
+   ]
+  },
+  {
+   "id": "BloombergTVAsia.kr",
+   "nom": "Bloomberg TV Asia",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTomatoTV.kr",
+   "nom": "R Tomato TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "R TOMATO TV [SKR]"
+   ]
+  },
+  {
+   "id": "OCNTV.kr",
+   "nom": "OCN TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OCN TV [SKR]"
+   ]
+  },
+  {
+   "id": "KBS1TV.kr",
+   "nom": "KBS1 TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KBS1 TV [SKR]",
+    "KR KBS"
+   ]
+  },
+  {
+   "id": "CpbcTV.kr",
+   "nom": "Cpbc TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "CPBC TV [SKR]"
+   ]
+  },
+  {
+   "id": "EBSE.kr",
+   "nom": "EBS E",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "EBSI.kr",
+   "nom": "EBS I",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "HyundaiHmall.kr",
+   "nom": "Hyundai Hmall",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ABN.kr",
+   "nom": "ABN",
+   "categorie": "Corée du Sud › Religion",
+   "bouquet": "general",
+   "alias": [
+    "KR ABN"
+   ]
+  },
+  {
+   "id": "CJOnStylePlus.kr",
+   "nom": "CJ On Style Plus",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR CJ ON STYLE PLUS"
+   ]
+  },
+  {
+   "id": "EBSFamily.kr",
+   "nom": "EBS Family",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR EBS FAMILY"
+   ]
+  },
+  {
+   "id": "EWTNAsia.kr",
+   "nom": "EWTN Asia",
+   "categorie": "Corée du Sud › Religion",
+   "bouquet": "general",
+   "alias": [
+    "KR EWTN AFRICA ASIA"
+   ]
+  },
+  {
+   "id": "IMShopping.kr",
+   "nom": "IM Shopping",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR IM SHOPPING",
+    "IM SHOPPING SKR",
+    "SKR IM SHOPPING"
+   ]
+  },
+  {
+   "id": "KBSAmerica.kr",
+   "nom": "KBS America",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR KBS AMERICA"
+   ]
+  },
+  {
+   "id": "KBS2.kr",
+   "nom": "KBS2",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR KBS2",
+    "KBS2 SKR",
+    "SKR KBS2"
+   ]
+  },
+  {
+   "id": "MBCSportsTV.kr",
+   "nom": "MBC Sports TV",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR MBC SPORTS TV",
+    "MBC SPORTS TV SKR",
+    "SKR MBC SPORTS TV",
+    "S Korean MBC Sports+ TV"
+   ]
+  },
+  {
+   "id": "MTN.kr",
+   "nom": "MTN",
+   "categorie": "Corée du Sud › Info",
+   "bouquet": "general",
+   "alias": [
+    "KR MTN",
+    "MTN SKR",
+    "SKR MTN"
+   ]
+  },
+  {
+   "id": "NBS.kr",
+   "nom": "NBS",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KP NBS KOREA AGRICULTURAL BROADCASTING HD",
+    "KR NBS KOREA AGRICULTURAL BROADCASTING"
+   ]
+  },
+  {
+   "id": "OUN.kr",
+   "nom": "OUN",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR OUN"
+   ]
+  },
+  {
+   "id": "SBSInternational.kr",
+   "nom": "SBS International",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KP SBS INTERNATIONAL HD"
+   ]
+  },
+  {
+   "id": "TvNSports.kr",
+   "nom": "tvN Sports",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KR TVN SPORT"
+   ]
+  },
+  {
+   "id": "CBSTV.kr",
+   "nom": "CBS TV",
+   "categorie": "Corée du Sud › Religion",
+   "bouquet": "general",
+   "alias": [
+    "韩国CBS CN"
+   ]
+  },
+  {
+   "id": "KBSKids.kr",
+   "nom": "KBS Kids",
+   "categorie": "Corée du Sud › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "S Korean KBS Kids TV"
+   ]
+  },
+  {
+   "id": "KBSW.kr",
+   "nom": "KBS W",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "S Korean KBS W TV"
+   ]
+  },
+  {
+   "id": "WBC.kr",
+   "nom": "WBC",
+   "categorie": "Corée du Sud › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "S Korean WBC"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1277 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "CH",
+ "nom": "Suisse",
+ "mise_a_jour": "2026-12-18",
+ "sources": [
+  "Noms officiels des chaînes suisses (sites des diffuseurs, Wikipédia)",
+  "CH Media et Hoi Internet (renommages 3+), carac.tv, canalalpha.ch, canal9.ch, grand-geneve.tv, regiotvplus.ch, diaspora-tv.ch, Wingo, swiss-sport.tv, Smopo, SolNet, SASAG, Swisscom et mysports.ch"
+ ],
+ "explication": "Chaînes de Suisse. Une ligne est cherchée ici quand le pays de sa liste est la Suisse (« CH| », « SW| », groupe « SWITZERLAND ») ; une chaîne française diffusée sur le réseau suisse reste française. Catégories préfixées « Suisse › ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "blue",
+   "nom": "blue"
+  },
+  {
+   "id": "mysports",
+   "nom": "MySports"
+  },
+  {
+   "id": "sky",
+   "nom": "Sky"
+  },
+  {
+   "id": "romandie",
+   "nom": "Romandie"
+  },
+  {
+   "id": "alemanique",
+   "nom": "Suisse alémanique"
+  },
+  {
+   "id": "italienne",
+   "nom": "Suisse italienne"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "RTSUn.ch",
+   "nom": "RTS Un",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie",
+   "alias": [
+    "RTS 1",
+    "RTS UNE",
+    "VIP RTS 1 HD"
+   ]
+  },
+  {
+   "id": "RTSDeux.ch",
+   "nom": "RTS Deux",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie",
+   "alias": [
+    "RTS 2",
+    "RTS LA DEUX"
+   ]
+  },
+  {
+   "id": "LaTele.ch",
+   "nom": "La Télé",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie"
+  },
+  {
+   "id": "LemanBleu.ch",
+   "nom": "Léman Bleu",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie"
+  },
+  {
+   "id": "CanalAlpha.ch",
+   "nom": "Canal Alpha (édition non précisée)",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie"
+  },
+  {
+   "id": "Canal9.ch",
+   "nom": "Canal 9",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie"
+  },
+  {
+   "id": "Carac1.ch",
+   "nom": "Carac 1",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie",
+   "alias": [
+    "Carac1",
+    "ROUGE TV FULL HD",
+    "CARAC 1 FHD MUSIQUE"
+   ],
+   "anciens_noms": [
+    "Rouge TV"
+   ]
+  },
+  {
+   "id": "Carac2.ch",
+   "nom": "Carac 2",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie",
+   "alias": [
+    "Carac2",
+    "CARAC 2 FHD POINT WAV"
+   ],
+   "anciens_noms": [
+    "One TV"
+   ]
+  },
+  {
+   "id": "Carac3.ch",
+   "nom": "Carac 3",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie",
+   "alias": [
+    "Carac3",
+    "CARAC 3 FULL HD"
+   ],
+   "anciens_noms": [
+    "LFM TV"
+   ]
+  },
+  {
+   "id": "Carac4.ch",
+   "nom": "Carac 4",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie",
+   "alias": [
+    "Carac4",
+    "CARAC 4 FHD SPORTS SENSATIONS"
+   ],
+   "anciens_noms": [
+    "TV Suisse Plus"
+   ]
+  },
+  {
+   "id": "SRF1.ch",
+   "nom": "SRF 1",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "SRFzwei.ch",
+   "nom": "SRF zwei",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "alias": [
+    "SRF 2",
+    "SFR 2"
+   ]
+  },
+  {
+   "id": "SRFinfo.ch",
+   "nom": "SRF info",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "3Plus.ch",
+   "nom": "3+",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "alias": [
+    "3+ UHD 4K HDR (EXCLUSIVE)"
+   ]
+  },
+  {
+   "id": "4Plus.ch",
+   "nom": "3+ Movies",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "anciens_noms": [
+    "4+"
+   ]
+  },
+  {
+   "id": "5Plus.ch",
+   "nom": "3+ Series",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "anciens_noms": [
+    "5+"
+   ]
+  },
+  {
+   "id": "6Plus.ch",
+   "nom": "3+ Crime",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "anciens_noms": [
+    "6+"
+   ]
+  },
+  {
+   "id": "TV24.ch",
+   "nom": "3+ Adrenalin",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "anciens_noms": [
+    "TV24"
+   ]
+  },
+  {
+   "id": "TV25.ch",
+   "nom": "3+ Emotion",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "anciens_noms": [
+    "TV25"
+   ]
+  },
+  {
+   "id": "S1.ch",
+   "nom": "3+ Focus",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "anciens_noms": [
+    "S1"
+   ]
+  },
+  {
+   "id": "StarTV.ch",
+   "nom": "Star TV",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "Puls8.ch",
+   "nom": "Puls 8",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "alias": [
+    "Puls Acht"
+   ]
+  },
+  {
+   "id": "TeleZuri.ch",
+   "nom": "TeleZüri",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "alias": [
+    "Tele Zuri",
+    "Tele Zueri"
+   ]
+  },
+  {
+   "id": "TeleBarn.ch",
+   "nom": "TeleBärn",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "alias": [
+    "Tele Barn",
+    "Tele Baern"
+   ]
+  },
+  {
+   "id": "TeleM1.ch",
+   "nom": "Tele M1",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "Telebasel.ch",
+   "nom": "Telebasel",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "Tele1.ch",
+   "nom": "Tele 1",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "TVO.ch",
+   "nom": "TVO",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "TeleTop.ch",
+   "nom": "Tele Top",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "TVSudostschweiz.ch",
+   "nom": "TV Südostschweiz",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "alias": [
+    "TV Sudostschweiz",
+    "TV Suedostschweiz"
+   ]
+  },
+  {
+   "id": "TeleBielingue.ch",
+   "nom": "TeleBielingue",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "alias": [
+    "Tele Biellingue"
+   ]
+  },
+  {
+   "id": "Swiss1.ch",
+   "nom": "Swiss1",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique",
+   "alias": [
+    "SWISS 1 TV"
+   ]
+  },
+  {
+   "id": "TeleD.ch",
+   "nom": "Tele D",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "HelvetiaOne.ch",
+   "nom": "Helvetia One",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "RSILA1.ch",
+   "nom": "RSI LA 1",
+   "categorie": "Suisse › Suisse italienne",
+   "bouquet": "italienne",
+   "alias": [
+    "VIP RSI LA 1 HD"
+   ]
+  },
+  {
+   "id": "RSILA2.ch",
+   "nom": "RSI LA 2",
+   "categorie": "Suisse › Suisse italienne",
+   "bouquet": "italienne",
+   "alias": [
+    "RSI 2",
+    "VIP RSI LA 2 HD"
+   ]
+  },
+  {
+   "id": "TeleTicino.ch",
+   "nom": "TeleTicino",
+   "categorie": "Suisse › Suisse italienne",
+   "bouquet": "italienne"
+  },
+  {
+   "id": "MySports1.ch",
+   "nom": "MySports 1 (édition non précisée)",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "MySports 1 FHD Multi-Language",
+    "MySports FHD Multi-Language"
+   ]
+  },
+  {
+   "id": "MySports2.ch",
+   "nom": "MySports 2",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "My Sport 2",
+    "MySports FR 2",
+    "MySports 2 en français",
+    "MySports 2 F"
+   ]
+  },
+  {
+   "id": "MySports3.ch",
+   "nom": "MySports 3",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "My Sport 3",
+    "MySports FR 3",
+    "MySports 3 en français",
+    "MySports 3 F"
+   ]
+  },
+  {
+   "id": "MySports4.ch",
+   "nom": "MySports 4",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "My Sport 4",
+    "MySports FR 4",
+    "MySports 4 en français",
+    "MySports 4 F"
+   ]
+  },
+  {
+   "id": "MySports5.ch",
+   "nom": "MySports 5",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "My Sport 5",
+    "MySports FR 5",
+    "MySports 5 en français",
+    "MySports 5 F"
+   ]
+  },
+  {
+   "id": "MySports6.ch",
+   "nom": "MySports 6",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "My Sport 6",
+    "MySports FR 6",
+    "MySports 6 en français",
+    "MySports 6 F"
+   ]
+  },
+  {
+   "id": "MySports7.ch",
+   "nom": "MySports 7",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "My Sport 7",
+    "MySports FR 7",
+    "MySports 7 en français",
+    "MySports 7 F"
+   ]
+  },
+  {
+   "id": "MySports8.ch",
+   "nom": "MySports 8",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "My Sport 8",
+    "MySports FR 8",
+    "MySports 8 en français",
+    "MySports 8 F"
+   ]
+  },
+  {
+   "id": "MySports9.ch",
+   "nom": "MySports 9",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "My Sport 9",
+    "MySports FR 9",
+    "MySports 9 en français",
+    "MySports 9 F"
+   ]
+  },
+  {
+   "id": "MySports10.ch",
+   "nom": "MySports 10",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports"
+  },
+  {
+   "id": "MySportsEdge.ch",
+   "nom": "MySports Edge",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports"
+  },
+  {
+   "id": "blueSport1.ch",
+   "nom": "blue Sport 1",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "blue Sport D1",
+    "blue Sport DE 1",
+    "blue Sports 1",
+    "blue Sport 1D",
+    "blue SPORT 1 DIRECT",
+    "BLUE SPORT 1 LIVE",
+    "blue Sport 1 Live D",
+    "BLUE SPORT D1 ᴅᴇ Ғʜᴅ",
+    "blue Sport 1 direct F"
+   ]
+  },
+  {
+   "id": "blueSport2.ch",
+   "nom": "blue Sport 2",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "blue Sport D2",
+    "blue Sport DE 2",
+    "blue Sports 2",
+    "blue Sport 2D",
+    "BLUE SPORT 2 LIVE",
+    "BLUE SPORT 2 DIRECT",
+    "blue Sport 2 LIVE D",
+    "BLUE SPORT D2 ᴅᴇ Ғʜᴅ",
+    "blue Sport 2 direct F"
+   ]
+  },
+  {
+   "id": "blueSport3.ch",
+   "nom": "blue Sport 3",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 3 LIVE",
+    "BLUE SPORT 3 DIRECT",
+    "blue Sport 3 direct F"
+   ]
+  },
+  {
+   "id": "blueSport4.ch",
+   "nom": "blue Sport 4",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 4 LIVE",
+    "BLUE SPORT 4 DIRECT",
+    "blue Sport 4 direct F"
+   ]
+  },
+  {
+   "id": "blueZoom.ch",
+   "nom": "blue Zoom (édition non précisée)",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": []
+  },
+  {
+   "id": "TeleZ.ch",
+   "nom": "Tele Z",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "TeleZ"
+   ]
+  },
+  {
+   "id": "blueAction.ch",
+   "nom": "blue Action",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "blue"
+  },
+  {
+   "id": "blueStars.ch",
+   "nom": "blue Stars",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "blue"
+  },
+  {
+   "id": "TVM3.ch",
+   "nom": "TVM3",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAF - TVM3 HD",
+    "DSTV TVM3 HD"
+   ]
+  },
+  {
+   "id": "ComedyCentralVIVA.ch",
+   "nom": "Comedy Central / VIVA",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Comedy Central VIVA"
+   ]
+  },
+  {
+   "id": "TeleZentralschweiz.ch",
+   "nom": "Tele Zentralschweiz",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "SwissSportTV.ch",
+   "nom": "Swiss Sport TV",
+   "categorie": "Suisse › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "WetterTV.ch",
+   "nom": "wetter.tv",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "Carac5.ch",
+   "nom": "Carac 5",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie"
+  },
+  {
+   "id": "3PlusFamily.ch",
+   "nom": "3+ Family",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "CanalAlphaJU.ch",
+   "nom": "Canal Alpha JU",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie"
+  },
+  {
+   "id": "CanalAlphaNE.ch",
+   "nom": "Canal Alpha NE",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie",
+   "alias": [
+    "CANAL ALPHA"
+   ]
+  },
+  {
+   "id": "Kanal9.ch",
+   "nom": "Kanal 9",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "GrandGeneveTV.ch",
+   "nom": "Grand Genève TV",
+   "categorie": "Suisse › Romandie",
+   "bouquet": "romandie"
+  },
+  {
+   "id": "RegioTVplus.ch",
+   "nom": "regioTVplus",
+   "categorie": "Suisse › Suisse alémanique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "bluePrime.ch",
+   "nom": "blue Prime",
+   "categorie": "Suisse › Général",
+   "bouquet": "blue"
+  },
+  {
+   "id": "DiasporaTV.ch",
+   "nom": "Diaspora TV Switzerland",
+   "categorie": "Suisse › Général",
+   "alias": [
+    "Diaspora TV"
+   ],
+   "bouquet": "general"
+  },
+  {
+   "id": "MySportsEins.ch",
+   "nom": "MySports Eins",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports"
+  },
+  {
+   "id": "MySportsUn.ch",
+   "nom": "MySports Un",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "MySports FR 1",
+    "MySports 1 en français",
+    "MYSPORT ONE"
+   ]
+  },
+  {
+   "id": "Schweiz5.ch",
+   "nom": "Schweiz 5",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SCHWEIZ +5"
+   ]
+  },
+  {
+   "id": "History.ch",
+   "nom": "History",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "AnimalPlanet.ch",
+   "nom": "Animal Planet",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TLC.ch",
+   "nom": "TLC",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "DisneyChannel.ch",
+   "nom": "Disney Channel",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "UniversalTV.ch",
+   "nom": "Universal TV",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "NatGeoWild.ch",
+   "nom": "Nat Geo Wild",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "TV5Monde.ch",
+   "nom": "TV5 Monde",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "SkySportF1.ch",
+   "nom": "Sky Sport F1",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportMix.ch",
+   "nom": "Sky Sport Mix",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportTennis.ch",
+   "nom": "Sky Sport Tennis",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "RTL.ch",
+   "nom": "RTL",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "RTLZwei.ch",
+   "nom": "RTL Zwei",
+   "categorie": "Suisse › Marques internationales",
+   "bouquet": "general"
+  },
+  {
+   "id": "6ter.ch",
+   "nom": "6ter",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique",
+   "alias": [
+    "6TER SUISSE"
+   ]
+  },
+  {
+   "id": "blueSport5.ch",
+   "nom": "blue Sport 5",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 5 LIVE",
+    "BLUE SPORT 5 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport6.ch",
+   "nom": "blue Sport 6",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 6 LIVE",
+    "BLUE SPORT 6 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport7.ch",
+   "nom": "blue Sport 7",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 7 LIVE",
+    "BLUE SPORT 7 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport8.ch",
+   "nom": "blue Sport 8",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 8 LIVE",
+    "BLUE SPORT 8 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport9.ch",
+   "nom": "blue Sport 9",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 9 LIVE",
+    "BLUE SPORT 9 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport10.ch",
+   "nom": "blue Sport 10",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 10 LIVE",
+    "BLUE SPORT 10 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport12.ch",
+   "nom": "blue Sport 12",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 12 LIVE",
+    "BLUE SPORT 12 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport13.ch",
+   "nom": "blue Sport 13",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 13 LIVE",
+    "BLUE SPORT 13 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport14.ch",
+   "nom": "blue Sport 14",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 14 LIVE",
+    "BLUE SPORT 14 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport15.ch",
+   "nom": "blue Sport 15",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 15 LIVE",
+    "BLUE SPORT 15 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport16.ch",
+   "nom": "blue Sport 16",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 16 LIVE",
+    "BLUE SPORT 16 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport17.ch",
+   "nom": "blue Sport 17",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 17 LIVE",
+    "BLUE SPORT 17 DIRECT"
+   ]
+  },
+  {
+   "id": "blueSport18.ch",
+   "nom": "blue Sport 18",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 18 LIVE",
+    "BLUE SPORT 18 DIRECT"
+   ]
+  },
+  {
+   "id": "MySports12.ch",
+   "nom": "MySports 1",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports",
+   "alias": [
+    "MYSPORT1"
+   ]
+  },
+  {
+   "id": "MySports.ch",
+   "nom": "MySports",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports"
+  },
+  {
+   "id": "SkySport1.ch",
+   "nom": "Sky Sport 1",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySport2.ch",
+   "nom": "Sky Sport 2",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySport3.ch",
+   "nom": "Sky Sport 3",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySport4.ch",
+   "nom": "Sky Sport 4",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySport5.ch",
+   "nom": "Sky Sport 5",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySport6.ch",
+   "nom": "Sky Sport 6",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySport7.ch",
+   "nom": "Sky Sport 7",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySport8.ch",
+   "nom": "Sky Sport 8",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySport9.ch",
+   "nom": "Sky Sport 9",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky",
+   "alias": []
+  },
+  {
+   "id": "SkySportSerieA1.ch",
+   "nom": "Sky Sport Serie A 1",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportSerieA2.ch",
+   "nom": "Sky Sport Serie A 2",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportSerieA3.ch",
+   "nom": "Sky Sport Serie A 3",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "blueSport11.ch",
+   "nom": "blue Sport 11",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT 11 LIVE",
+    "BLUE SPORT 11 DIRECT"
+   ]
+  },
+  {
+   "id": "W9Suisse.ch",
+   "nom": "W9 Suisse",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "TeleclubSport2.ch",
+   "nom": "Teleclub Sport 2",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "Teleclub Sport 2 CH"
+   ]
+  },
+  {
+   "id": "TeleZu.ch",
+   "nom": "Tele Zu",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "BlueRetro.ch",
+   "nom": "Blue Retro",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "blue"
+  },
+  {
+   "id": "SivanTV.ch",
+   "nom": "Sivan TV",
+   "categorie": "Suisse › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TVDecouverte.ch",
+   "nom": "TV Decouverte",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "VernierVisions.ch",
+   "nom": "Vernier Visions",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "KTV.ch",
+   "nom": "K-TV",
+   "categorie": "Suisse › Divertissement",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "Zoom.ch",
+   "nom": "Zoom",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "ElbesharaTV.ch",
+   "nom": "Elbeshara TV",
+   "categorie": "Suisse › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "MarCilTV.ch",
+   "nom": "Mar-Cil-TV",
+   "categorie": "Suisse › Musique",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "MySportsFR10.ch",
+   "nom": "My Sports FR 10",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports"
+  },
+  {
+   "id": "AlKerazaTV.ch",
+   "nom": "Al Keraza TV",
+   "categorie": "Suisse › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ChristTV.ch",
+   "nom": "Christ TV",
+   "categorie": "Suisse › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "TheRockTV.ch",
+   "nom": "The Rock TV",
+   "categorie": "Suisse › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "ASHURSATTV.ch",
+   "nom": "ASHUR-SAT TV",
+   "categorie": "Suisse › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "7PlusNick.ch",
+   "nom": "7+ Nick",
+   "categorie": "Suisse › Jeunesse",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "SkySportPremierLeague.ch",
+   "nom": "Sky Sport Premier League",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "ICITVRomandie.ch",
+   "nom": "ICI TV Romandie",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "MalakootTV.ch",
+   "nom": "Malakoot TV",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "AngelTVArabia.ch",
+   "nom": "Angel TV Arabia",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "BlueSportZoomDe.ch",
+   "nom": "Blue Sport Zoom De",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "BLUE SPORT ZOOM ᴅᴇ Ғʜᴅ"
+   ]
+  },
+  {
+   "id": "BlueSportZoomFR.ch",
+   "nom": "Blue Sport Zoom FR",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue"
+  },
+  {
+   "id": "BlueSport.ch",
+   "nom": "Blue Sport",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue"
+  },
+  {
+   "id": "TeleclubCartoonNetwork.ch",
+   "nom": "Teleclub Cartoon Network",
+   "categorie": "Suisse › Jeunesse",
+   "bouquet": "blue"
+  },
+  {
+   "id": "TeleclubHistory.ch",
+   "nom": "Teleclub History",
+   "categorie": "Suisse › Découverte",
+   "bouquet": "blue"
+  },
+  {
+   "id": "TeleclubNATGEO.ch",
+   "nom": "Teleclub NAT GEO",
+   "categorie": "Suisse › Découverte",
+   "bouquet": "blue"
+  },
+  {
+   "id": "TeleclubSkyAtlantic.ch",
+   "nom": "Teleclub Sky Atlantic",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "blue"
+  },
+  {
+   "id": "Grtv.ch",
+   "nom": "Grtv",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "TeleclubSport1.ch",
+   "nom": "Teleclub Sport 1",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue"
+  },
+  {
+   "id": "PLANETEPlusCI.ch",
+   "nom": "PLANETE+ CI",
+   "categorie": "Suisse › Découverte",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "RomanceTV.ch",
+   "nom": "Romance TV",
+   "categorie": "Suisse › Cinéma et séries",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "UPCMySports.ch",
+   "nom": "UPC My Sports",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports"
+  },
+  {
+   "id": "MysportPreview.ch",
+   "nom": "Mysport Preview",
+   "categorie": "Suisse › Sport",
+   "bouquet": "mysports"
+  },
+  {
+   "id": "SWRTV.ch",
+   "nom": "SWR TV",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "Plus8.ch",
+   "nom": "Plus 8",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "SkySportSerieA4.ch",
+   "nom": "Sky Sport Serie A 4",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "SkySportSerieA5.ch",
+   "nom": "Sky Sport Serie A 5",
+   "categorie": "Suisse › Sport",
+   "bouquet": "sky"
+  },
+  {
+   "id": "7Plus.ch",
+   "nom": "7+",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique",
+   "alias": [
+    "7+ HD (D)"
+   ]
+  },
+  {
+   "id": "DieNeueZeit.ch",
+   "nom": "Die Neue Zeit",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  },
+  {
+   "id": "MaxTV.ch",
+   "nom": "Max TV",
+   "categorie": "Suisse › Généralistes",
+   "bouquet": "alemanique"
+  }
+ ],
+ "editions": [
+  {
+   "id": "blueZoomD.ch",
+   "nom": "blue Zoom D",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "parent": "blueZoom.ch",
+   "alias": [
+    "BLUE ZOOM DE"
+   ]
+  },
+  {
+   "id": "blueZoomF.ch",
+   "nom": "blue Zoom F",
+   "categorie": "Suisse › Sport",
+   "bouquet": "blue",
+   "alias": [
+    "blue ZoomFR",
+    "BLUE SPORT ZOOM F ꜰʜᴅ"
+   ],
+   "parent": "blueZoom.ch"
+  }
+ ]
+}

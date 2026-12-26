@@ -1,0 +1,838 @@
+{
+ "format": "dictionnaire-chaines",
+ "version": 1,
+ "pays": "SA",
+ "nom": "Arabie saoudite",
+ "mise_a_jour": "2026-12-13",
+ "sources": [
+  "Noms officiels des chaînes (Arabie saoudite, Wikipédia)"
+ ],
+ "explication": "Chaînes saoudiennes. Une ligne est cherchée ici quand sa liste porte « SA » ou « KSA ».",
+ "bouquets": [
+  {
+   "id": "general",
+   "nom": "Général"
+  },
+  {
+   "id": "stc",
+   "nom": "stc tv"
+  }
+ ],
+ "chaines": [
+  {
+   "id": "SaudiTV.sa",
+   "nom": "Saudi TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "Al Saudiya",
+    "KSA 1",
+    "SAUDIA TV",
+    "SAUDIA FHD"
+   ]
+  },
+  {
+   "id": "SBC.sa",
+   "nom": "SBC",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAUDI SBC",
+    "SAUDIA SBC"
+   ]
+  },
+  {
+   "id": "Thikrayat.sa",
+   "nom": "Thikrayat",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "THIKRAYATT",
+    "THIKRAYAT KSA",
+    "KSA THIKRAYAT"
+   ]
+  },
+  {
+   "id": "KSASports1.sa",
+   "nom": "KSA Sports 1",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general",
+   "alias": [
+    "KSA SPORT 1",
+    "SAUDI KSA SPORTS 1",
+    "SAUDI SPORTS 1",
+    "SAUDIA SPORT 1",
+    "KSA SPORTS +1",
+    "SAUDI SPORT KSA 1",
+    "SPO KSA SPORTS 1 HD PLUS",
+    "SSC 1",
+    "KSA KSA SPORTS 1"
+   ]
+  },
+  {
+   "id": "KSASports2.sa",
+   "nom": "KSA Sports 2",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general",
+   "alias": [
+    "KSA SPORT 2",
+    "SAUDI KSA SPORTS 2",
+    "SAUDI SPORTS 2",
+    "SAUDIA SPORT 2",
+    "SUDIA SPORT 2",
+    "SAUDI SPORT KSA 2",
+    "SSC 2",
+    "KSA Sports +2"
+   ]
+  },
+  {
+   "id": "KSASports3.sa",
+   "nom": "KSA Sports 3",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general",
+   "alias": [
+    "KSA SPORT 3",
+    "SAUDI KSA SPORTS 3",
+    "SAUDI SPORTS 3",
+    "SAUDIA SPORT 3",
+    "SAUDI SPORT KSA 3",
+    "SSC 3"
+   ]
+  },
+  {
+   "id": "Thmanyah1.sa",
+   "nom": "Thmanyah 1",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general",
+   "alias": [
+    "THAMANYA 1 SPORT",
+    "Thmanayh 1",
+    "THMANYAH 1 SPORT",
+    "Thmanyah",
+    "KSA THMANYAH 1",
+    "THAMANYA 1",
+    "THMANYAH 1 VIP HDR",
+    "THMANYAH 1 BLUE",
+    "THMANYAH BLUE 1",
+    "THMANYAH SPORT 1"
+   ]
+  },
+  {
+   "id": "Thmanyah2.sa",
+   "nom": "Thmanyah 2",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general",
+   "alias": [
+    "THAMANYA 2 SPORT",
+    "Thmanayh 2",
+    "THMANYAH 2 SPORT",
+    "KSA THMANYAH 2",
+    "THAMANYA 2",
+    "THMANYAH 2 VIP HDR",
+    "THMANYAH 2 BLUE",
+    "THMANYAH BLUE 2",
+    "THMANYAH SPORT 2"
+   ]
+  },
+  {
+   "id": "Thmanyah3.sa",
+   "nom": "Thmanyah 3",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general",
+   "alias": [
+    "THAMANYA 3 SPORT",
+    "Thmanayh 3",
+    "THMANYAH 3 SPORT",
+    "KSA THMANYAH 3",
+    "THAMANYA 3",
+    "THMANYAH 3 VIP HDR",
+    "THMANYAH 3 BLUE",
+    "THMANYAH BLUE 3"
+   ]
+  },
+  {
+   "id": "Thmanyah4.sa",
+   "nom": "Thmanyah 4",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general",
+   "alias": [
+    "THMANYAH 4 BLUE",
+    "THMANYAH BLUE 4"
+   ]
+  },
+  {
+   "id": "BinOthaimeen.sa",
+   "nom": "Bin Othaimeen",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "ZadTV.sa",
+   "nom": "Zad TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ISLAM ZAD"
+   ]
+  },
+  {
+   "id": "MakkahTV.sa",
+   "nom": "Makkah TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "KSA MAKKAH",
+    "ISLAM MAKKAH LIVE HD"
+   ]
+  },
+  {
+   "id": "AhluAlQuranTV.sa",
+   "nom": "Ahlu Al Quran TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AHLU ALQURAN",
+    "Ahl-Alquran TV",
+    "AHL AL QURAN",
+    "Ahel Al Quran"
+   ]
+  },
+  {
+   "id": "RotanaPlus.sa",
+   "nom": "Rotana+",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ROTANA FHD+",
+    "GOBX ROTANA+",
+    "ROT ROTANA+ US"
+   ]
+  },
+  {
+   "id": "RotanaAflamPlus.sa",
+   "nom": "Rotana Aflam+",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOBX ROTANA AFLAM+"
+   ]
+  },
+  {
+   "id": "RotanaCinemaKSA.sa",
+   "nom": "Rotana Cinema KSA",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IENDoros19.sa",
+   "nom": "IEN Doros 19",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 19 TV"
+   ]
+  },
+  {
+   "id": "IENDoros18.sa",
+   "nom": "IEN Doros 18",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 18 TV"
+   ]
+  },
+  {
+   "id": "IENDoros17.sa",
+   "nom": "IEN Doros 17",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 17 TV"
+   ]
+  },
+  {
+   "id": "IENDoros16.sa",
+   "nom": "IEN Doros 16",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 16 TV"
+   ]
+  },
+  {
+   "id": "IENDoros15.sa",
+   "nom": "IEN Doros 15",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 15 TV"
+   ]
+  },
+  {
+   "id": "IENDoros14.sa",
+   "nom": "IEN Doros 14",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 14 TV"
+   ]
+  },
+  {
+   "id": "IENDoros13.sa",
+   "nom": "IEN Doros 13",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 13 TV"
+   ]
+  },
+  {
+   "id": "IENDoros12.sa",
+   "nom": "IEN Doros 12",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 12 TV"
+   ]
+  },
+  {
+   "id": "IENDoros11.sa",
+   "nom": "IEN Doros 11",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 11 TV"
+   ]
+  },
+  {
+   "id": "IENDoros10.sa",
+   "nom": "IEN Doros 10",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 10 TV"
+   ]
+  },
+  {
+   "id": "IENDoros9.sa",
+   "nom": "IEN Doros 9",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 9 TV"
+   ]
+  },
+  {
+   "id": "IENDoros8.sa",
+   "nom": "IEN Doros 8",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 8 TV"
+   ]
+  },
+  {
+   "id": "IENDoros7.sa",
+   "nom": "IEN Doros 7",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 7 TV"
+   ]
+  },
+  {
+   "id": "IENDoros6.sa",
+   "nom": "IEN Doros 6",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 6 TV"
+   ]
+  },
+  {
+   "id": "IENDoros5.sa",
+   "nom": "IEN Doros 5",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 5 TV"
+   ]
+  },
+  {
+   "id": "IENDoros4.sa",
+   "nom": "IEN Doros 4",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 4 TV"
+   ]
+  },
+  {
+   "id": "IENDoros3.sa",
+   "nom": "IEN Doros 3",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 3 TV"
+   ]
+  },
+  {
+   "id": "IENDoros2.sa",
+   "nom": "IEN Doros 2",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "iEN Doros 2 TV"
+   ]
+  },
+  {
+   "id": "AlSahraaTV.sa",
+   "nom": "Al Sahraa TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL SAHRAA",
+    "AL SAHRAA CHANNEL",
+    "SAUDI ALSAHRAA"
+   ]
+  },
+  {
+   "id": "AlwesamTV.sa",
+   "nom": "Alwesam TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SSC5.sa",
+   "nom": "SSC 5",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SSC4.sa",
+   "nom": "SSC 4",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "SSCNews.sa",
+   "nom": "SSC News",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AtfalMawahebTV.sa",
+   "nom": "Atfal & Mawaheb TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ATFAL & MAWAHEB",
+    "ATFAL W MAWAHEB"
+   ]
+  },
+  {
+   "id": "Tarab.sa",
+   "nom": "Tarab",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOBX TARAB"
+   ]
+  },
+  {
+   "id": "BedayaTV.sa",
+   "nom": "Bedaya TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "BEDAYA",
+    "BIDAYA TV"
+   ]
+  },
+  {
+   "id": "AlMergabTV.sa",
+   "nom": "Al Mergab TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL MERGAB"
+   ]
+  },
+  {
+   "id": "BigTimePlus.sa",
+   "nom": "Big Time Plus",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "OyounAlWatanTV.sa",
+   "nom": "Oyoun Al-Watan TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "OYOUN ALWATAN"
+   ]
+  },
+  {
+   "id": "MBCGaming.sa",
+   "nom": "MBC Gaming",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOBX MBC GAMING"
+   ]
+  },
+  {
+   "id": "ENTV.sa",
+   "nom": "EN TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "DZ ENTV PROGRAMME NATIONAL FHD"
+   ]
+  },
+  {
+   "id": "IENDoros23.sa",
+   "nom": "IEN Doros 23",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IENDoros22.sa",
+   "nom": "IEN Doros 22",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IENDoros21.sa",
+   "nom": "IEN Doros 21",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IENDoros20.sa",
+   "nom": "IEN Doros 20",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KaifTV.sa",
+   "nom": "Kaif TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "MBCMasrDrama.sa",
+   "nom": "MBC Masr Drama",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "GOBX MBC DRAMA MASR HD"
+   ]
+  },
+  {
+   "id": "MBCMood.sa",
+   "nom": "MBC Mood",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KSASports4.sa",
+   "nom": "KSA Sports 4",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general",
+   "alias": [
+    "KSA SPORT 4",
+    "SAUDI SPORT KSA 4"
+   ]
+  },
+  {
+   "id": "MBCPlusDrama.sa",
+   "nom": "MBC+ Drama",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "VIP MBC+ DRAMA FHD"
+   ]
+  },
+  {
+   "id": "IENDoros1.sa",
+   "nom": "IEN Doros 1",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "IENDorosTV.sa",
+   "nom": "IEN Doros TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlSunnahAlNabawiyahTV.sa",
+   "nom": "Al Sunnah Al Nabawiyah TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AL SUNNAH AL NABAWIYAH",
+    "SAUDI AL SUNNAH AL NABAWIYAH HD"
+   ]
+  },
+  {
+   "id": "ARTTarab.sa",
+   "nom": "ART Tarab",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlArabiyaEnglish.sa",
+   "nom": "Al Arabiya English",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ARABIYA ENGLISH"
+   ]
+  },
+  {
+   "id": "Ayat.sa",
+   "nom": "Ayat",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "AYAT TV"
+   ]
+  },
+  {
+   "id": "WaqieTV.sa",
+   "nom": "Waqie TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "ALWAQIE TV"
+   ]
+  },
+  {
+   "id": "SayedatAlshasha.sa",
+   "nom": "Sayedat Alshasha",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAYIDAT ALSHAASHA"
+   ]
+  },
+  {
+   "id": "AlMajdBasma.sa",
+   "nom": "Al Majd Basma",
+   "categorie": "Arabie saoudite › Jeunesse",
+   "bouquet": "general",
+   "alias": [
+    "ALMAJD BASMAH"
+   ]
+  },
+  {
+   "id": "AlMajdNews.sa",
+   "nom": "Al Majd News",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ALMAJD EKHBARIE"
+   ]
+  },
+  {
+   "id": "AlMajdNature.sa",
+   "nom": "Al Majd Nature",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AL MAJD TABEEYA",
+    "ALMAJD AL TABEEAIYAH"
+   ]
+  },
+  {
+   "id": "AlMajdDocumentary.sa",
+   "nom": "Al Majd Documentary",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMajdRawdah.sa",
+   "nom": "Al Majd Rawdah",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general",
+   "alias": [
+    "ALMAJD RAWDA"
+   ]
+  },
+  {
+   "id": "AlThaqafeya.sa",
+   "nom": "Al Thaqafeya",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "THAQAFEYYAH",
+    "ALTHAQAFEYA HD (-6h)",
+    "AL THAQAFEYYAH"
+   ]
+  },
+  {
+   "id": "NabaTV.sa",
+   "nom": "Naba TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "NABA SAUDI"
+   ]
+  },
+  {
+   "id": "SaudiThekrayat.sa",
+   "nom": "Saudi Thekrayat",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": [
+    "SAUDIA THEKRAYAT TV",
+    "THEKRAYAT",
+    "SAUDIA THEKRAYA TV",
+    "SAU ZEKRAYAT",
+    "KSA THKRYAT",
+    "SAUDI ZEKRAYAT FHD"
+   ]
+  },
+  {
+   "id": "STCTVSports1.sa",
+   "nom": "STC TV Sports 1",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "stc",
+   "alias": [
+    "STC SPORTS 1",
+    "STC SPORT 1",
+    "STC 1"
+   ]
+  },
+  {
+   "id": "STCTVSports2.sa",
+   "nom": "STC TV Sports 2",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "stc",
+   "alias": [
+    "STC SPORTS 2",
+    "STC 2 TV SPORTS",
+    "STC SPORT 2",
+    "STC 2"
+   ]
+  },
+  {
+   "id": "IENTV.sa",
+   "nom": "IEN TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaudiAlaan.sa",
+   "nom": "Saudi Alaan",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "STCSports3.sa",
+   "nom": "STC Sports 3",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "stc"
+  },
+  {
+   "id": "STCSports4.sa",
+   "nom": "STC Sports 4",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "stc"
+  },
+  {
+   "id": "KSAQuran.sa",
+   "nom": "KSA Quran",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "Saudi24.sa",
+   "nom": "Saudi 24",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "SaudiaTV1.sa",
+   "nom": "Saudia TV 1",
+   "categorie": "Arabie saoudite › Musique",
+   "bouquet": "general",
+   "alias": [
+    "JAWY-HD - SAUDI 1 HD",
+    "STARZPLAY - SAUDI 1 HD",
+    "KSA SAUDI 1",
+    "STC SAUDI 1 HEVC"
+   ]
+  },
+  {
+   "id": "Saudi1TV.sa",
+   "nom": "Saudi 1 TV",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general",
+   "alias": []
+  },
+  {
+   "id": "SaudiChannelQuran.sa",
+   "nom": "Saudi Channel Quran",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlwesamTVSaudia.sa",
+   "nom": "Alwesam TV Saudia",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "KSASportsPlus2.sa",
+   "nom": "KSA Sports Plus 2",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "KSASportsPlus1.sa",
+   "nom": "KSA Sports Plus 1",
+   "categorie": "Arabie saoudite › Sport",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlMajdGeneral.sa",
+   "nom": "Al Majd General",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general",
+   "alias": [
+    "AL MAJD TV GENERAL"
+   ]
+  },
+  {
+   "id": "AlMajdReligiousScience.sa",
+   "nom": "Al Majd Religious Science",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlYaum.sa",
+   "nom": "Al Yaum",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  },
+  {
+   "id": "AlHajj.sa",
+   "nom": "Al Hajj",
+   "categorie": "Arabie saoudite › Religion",
+   "bouquet": "general",
+   "alias": [
+    "SAUDI AL HAJ"
+   ]
+  },
+  {
+   "id": "Yousat.sa",
+   "nom": "Yousat",
+   "categorie": "Arabie saoudite › Généralistes",
+   "bouquet": "general"
+  }
+ ]
+}
