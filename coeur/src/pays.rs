@@ -10,7 +10,7 @@
 use crate::Erreur;
 use crate::api::Coeur;
 use crate::base::Base;
-use crate::rubrique::{ADULTES, CODE_ADULTES, EVENEMENTS, FLUX, PAYS_DU_DICTIONNAIRE, THEMATIQUES};
+use crate::rubrique::{ADULTES, CANADA, CODE_ADULTES, EVENEMENTS, FLUX, PAYS_DU_DICTIONNAIRE, RADIO, THEMATIQUES};
 
 /// Code des flux dont le pays n'a pas pu être reconnu (catégorie « Autre »).
 pub const PAYS_INCONNU: &str = "?";
@@ -24,15 +24,19 @@ pub fn pays_sql(c: &str) -> String {
               WHEN {c}.categorie = '{FLUX}' OR {c}.categorie LIKE '{FLUX} › %'
                 OR {c}.categorie = '{EVENEMENTS}' OR {c}.categorie LIKE '{EVENEMENTS} › %' THEN '{THEMATIQUES}'
               WHEN {c}.categorie = '{ADULTES}' THEN '{CODE_ADULTES}'
-              WHEN {c}.categorie LIKE 'Autre %' THEN substr({c}.categorie, 7)
+              WHEN {c}.categorie LIKE 'Autre %' OR {c}.categorie LIKE '{RADIO} %' THEN substr({c}.categorie, 7)
+              WHEN {c}.categorie = '{CANADA}' OR {c}.categorie LIKE '{CANADA} › %' THEN 'CA'
               WHEN {c}.categorie = 'Autre' THEN '{PAYS_INCONNU}'
+              -- Radios françaises et outre-mer : toute nouvelle rubrique étrangère doit avoir sa ligne au-dessus.
               ELSE '{PAYS_DU_DICTIONNAIRE}' END"
     )
 }
 
 /// Pays choisis, `None` tant que l'utilisateur n'a pas choisi (tout est alors affiché).
 pub fn pays_affiches(base: &Base) -> Result<Option<Vec<String>>, Erreur> {
-    Ok(base.reglage("pays_affiches")?.map(|v| v.split(',').filter(|p| !p.is_empty()).map(str::to_owned).collect()))
+    Ok(base.reglage("pays_affiches")?.map(|v| {
+        v.split(',').filter(|p| !p.is_empty()).map(|p| crate::rubrique::code_du_dictionnaire(p).to_owned()).collect()
+    }))
 }
 
 #[derive(Debug, Clone, PartialEq, uniffi::Record)]
@@ -41,6 +45,19 @@ pub struct PaysDisponible {
     pub code: String,
     /// Lignes de la liste dans ce pays (chaînes et flux visibles).
     pub lignes: u32,
+}
+
+/// Code des listes pour une région de l'appareil (ISO 3166), où « AR » est l'Argentine et « AF » l'Afghanistan.
+/// `None` : aucun dictionnaire ne porte ses chaînes.
+#[uniffi::export]
+pub fn code_de_pays(region: String) -> Option<String> {
+    let code = match region.as_str() {
+        "GB" => "UK",
+        "AR" => "ARG",
+        "AF" => "AFG",
+        r => crate::rubrique::code_du_dictionnaire(r),
+    };
+    (code == PAYS_DU_DICTIONNAIRE || crate::dictionnaire::AUTRES_PAYS.iter().any(|(c, _)| *c == code)).then(|| code.to_owned())
 }
 
 #[uniffi::export]
@@ -183,5 +200,71 @@ mod tests {
         coeur.choisir_pays_affiches(vec![THEMATIQUES.into()]).unwrap();
         assert_eq!(ids(&coeur), vec!["~Flux en continu › France~Y".to_string()]);
         std::fs::remove_dir_all(d).unwrap();
+    }
+
+    /// Aucun pays n'est « le pays par défaut » : chaque flux non reconnu, radio comprise, reste dans le sien.
+    #[test]
+    fn chaque_flux_non_reconnu_reste_dans_son_pays() {
+        let (coeur, s, d) = coeur_d_essai("rubriques");
+        let codes: Vec<&str> = crate::dictionnaire::AUTRES_PAYS.iter().map(|(c, _)| *c).chain(["FR"]).collect();
+        let mut base = coeur.base.lock().unwrap();
+        for c in &codes {
+            for nom in ["XQZV", "XQZV RADIO"] {
+                base.cnx.execute(
+                    "INSERT INTO variante (source, cle_stable, nom_brut, groupe_brut, format) VALUES (?1, ?2 || ?3, ?2 || '| ' || ?3, ?2 || '| XQZ', 'ts')",
+                    rusqlite::params![s, c, nom],
+                ).unwrap();
+            }
+        }
+        base.cnx.execute("INSERT INTO variante (source, cle_stable, nom_brut, format) VALUES (?1, 'sans', 'XQZV RADIO', 'ts')", [s]).unwrap();
+        crate::association::associer_source(&mut base, s).unwrap();
+        let sql = format!("SELECT v.nom_brut, {} FROM variante v JOIN chaine c ON c.id = v.rubrique", pays_sql("c"));
+        let vus: Vec<(String, String)> =
+            base.cnx.prepare(&sql).unwrap().query_map([], |r| Ok((r.get(0)?, r.get(1)?))).unwrap().collect::<Result<_, _>>().unwrap();
+        assert_eq!(vus.len(), codes.len() * 2 + 1);
+        let faux: Vec<_> = vus.iter().filter(|(n, p)| n.split_once('|').map_or(PAYS_INCONNU, |(c, _)| c) != p).collect();
+        assert!(faux.is_empty(), "{faux:?}");
+        std::fs::remove_dir_all(d).unwrap();
+    }
+
+    /// Le pays choisi passe en tête, même si ce n'est pas la France ; une chaîne créée à la main n'est d'aucun pays, elle reste visible.
+    #[test]
+    fn le_pays_choisi_d_abord_et_les_chaines_creees_toujours() {
+        let (coeur, s, d) = coeur_d_essai("ordre");
+        coeur.base.lock().unwrap().cnx.execute_batch(&format!(
+            "INSERT INTO chaine (id, nom, categorie, origine) VALUES ('perso:x', 'X', 'Locales', 'perso');
+             INSERT INTO variante (source, cle_stable, nom_brut, format, chaine, statut, pays) VALUES
+               ({s}, '1', 'BE| TF1', 'ts', 'TF1.fr', 'auto', 'BE'), ({s}, '2', 'BE| La Une', 'ts', 'LaUne.be', 'auto', NULL),
+               ({s}, '3', 'X', 'ts', 'perso:x', 'manuel', NULL);"
+        )).unwrap();
+        coeur.choisir_pays_affiches(vec!["BE".into()]).unwrap();
+        let vues: Vec<_> = coeur.chaines().unwrap().into_iter().map(|c| (c.id, c.pays)).collect();
+        let pos = |id: &str| vues.iter().position(|(x, _)| x == id);
+        assert!(pos("LaUne.be") < pos("TF1.fr"), "{vues:?}");
+        assert!(vues.contains(&("perso:x".into(), "BE".into())), "{vues:?}");
+        std::fs::remove_dir_all(d).unwrap();
+    }
+
+    /// Une région de l'appareil ou un ancien choix sans dictionnaire mène à celui qui porte ses chaînes, jamais à une liste vide.
+    #[test]
+    fn un_pays_sans_dictionnaire_mene_a_celui_qui_a_ses_chaines() {
+        let code = |r: &str| code_de_pays(r.into());
+        for (region, attendu) in [("FR", "FR"), ("GB", "UK"), ("AR", "ARG"), ("AF", "AFG"), ("DZ", "AR"), ("CI", "AF"), ("BE", "BE")] {
+            assert_eq!(code(region).as_deref(), Some(attendu), "{region}");
+        }
+        assert_eq!(code("FJ"), None);
+        let (coeur, _, d) = coeur_d_essai("ancien-choix");
+        coeur.choisir_pays_affiches(vec!["QC".into(), "TN".into(), "FR".into()]).unwrap();
+        assert_eq!(coeur.pays_affiches().unwrap(), Some(vec!["CA".into(), "AR".into(), "FR".into()]));
+        std::fs::remove_dir_all(d).unwrap();
+    }
+
+    fn coeur_d_essai(nom: &str) -> (std::sync::Arc<Coeur>, i64, std::path::PathBuf) {
+        let d = std::env::temp_dir().join(format!("teloche-pays-{nom}-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&d);
+        std::fs::create_dir_all(&d).unwrap();
+        let coeur = Coeur::new(d.join("b.sqlite").to_string_lossy().into()).unwrap();
+        let s = coeur.ajouter_source("X".into(), crate::api::TypeSource::Xtream, "http://h".into(), None).unwrap();
+        (coeur, s, d)
     }
 }

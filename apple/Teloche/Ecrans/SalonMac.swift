@@ -20,11 +20,11 @@ struct SalonMac: View {
         let directs = ProgrammesSalon.enCeMoment(dans: modele.chaines, favoris: favoris, guide: guide.enCours)
         let rayons = [
             GrilleChainesMac.Rayon(
-                id: .favoris, titre: String(localized: "Favoris"), chaines: favoris,
+                id: .favoris, titre: String(localized: "Favoris"), noeuds: favoris.map { Noeud(chaine: $0) },
                 texteVide: String(localized: "Dans Chaînes, faites un clic droit sur une chaîne, puis choisissez « Ajouter aux favoris »."),
                 action: favoris.isEmpty ? (String(localized: "Ouvrir Chaînes"), ouvrirChaines) : (String(localized: "Tous les favoris"), ouvrirTousLesFavoris)
             )
-        ] + (directs.isEmpty ? [] : [.init(id: .enCeMoment, titre: String(localized: "En ce moment"), chaines: directs)])
+        ] + (directs.isEmpty ? [] : [.init(id: .enCeMoment, titre: String(localized: "En ce moment"), noeuds: directs.map { Noeud(chaine: $0) })])
         let chainesAffichees = favoris + directs
         GrilleChainesMac(titre: String(localized: "Salon"), rayons: rayons, visible: visible,
                          vide: modele.sources.isEmpty

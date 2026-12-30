@@ -141,11 +141,14 @@ struct ListeSurimpression: View {
     @Environment(Modele.self) private var modele
     @Environment(SeanceLecture.self) private var seance
     @Binding var visible: Bool
+    /// Rayon ouvert dans Chaînes ; `nil` : toutes les chaînes, favoris en tête.
+    var rayon: RayonChaines?
     /// Mac : repli seul après 5 s sans geste.
     @State private var geste = Date()
 
     var body: some View {
-        let chaines = RechercheChaines.trouver("", dans: modele.chaines)
+        let chaines = rayon?.chaines.filter { $0.nbVariantes > 0 } ?? RechercheChaines.trouver("", dans: modele.chaines)
+        let titre = rayon?.titre ?? String(localized: "Chaînes")
         ScrollViewReader { defile in
             List(chaines, id: \.id) { c in
                 Button {
@@ -162,7 +165,7 @@ struct ListeSurimpression: View {
             .onAppear { if let id = seance.chaine?.id { defile.scrollTo(id, anchor: .center) } }
         }
         #if os(macOS)
-        .safeAreaInset(edge: .top, spacing: 0) { EntetePanneau(titre: String(localized: "Chaînes")) { visible = false } }
+        .safeAreaInset(edge: .top, spacing: 0) { EntetePanneau(titre: titre) { visible = false } }
         .frame(width: 320)
         .background(.ultraThinMaterial)
         .onContinuousHover { _ in geste = Date() }
@@ -170,6 +173,10 @@ struct ListeSurimpression: View {
         .task(id: geste) {
             try? await Task.sleep(for: .seconds(5))
             if !Task.isCancelled { visible = false }
+        }
+        #else
+        .safeAreaInset(edge: .top, spacing: 0) {
+            Text(titre).font(.headline).accessibilityAddTraits(.isHeader).padding(.top, Jetons.Espace.l)
         }
         #endif
     }

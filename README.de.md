@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/Version-0.1-FF9F0A" alt="Version 0.1"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/Version-0.2-FF9F0A" alt="Version 0.2"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche stellt keine Sender, Filme oder Playlists bereit.** Du fügst deine eigenen Quellen hinzu, zu deren Nutzung du berechtigt sein musst.
 
-> **Version 0.1, erste öffentliche Version.** Einige Funktionen wurden bisher nur auf wenigen Geräten ausprobiert, siehe [Projektstand](#projektstand). Die App gibt es auf Deutsch, Englisch, Französisch, Spanisch und vereinfachtem Chinesisch.
+> **Version 0.2.** Téloche ist noch jung: Einige Funktionen wurden bisher nur auf wenigen Geräten ausprobiert, siehe [Projektstand](#projektstand). Die App gibt es auf Deutsch, Englisch, Französisch, Spanisch und vereinfachtem Chinesisch.
 
 ## So funktioniert es
 
@@ -59,6 +59,7 @@
 - Programmführer (XMLTV): laufende Sendung, Programm pro Sender, „Heute Abend“, Erinnerungen
 - Vergangene Sendungen nachholen, wenn deine Xtream-Quelle sie archiviert
 - Aufnahme des laufenden Senders ohne Neukodierung
+- Sender nach Kategorie oder nach Paket sortiert, als Karten oder als Liste
 - Favoriten, zuletzt gesehene Sender; Sender lassen sich umbenennen, ausblenden und ordnen
 - Live-Events nach Themen sortiert
 
@@ -99,6 +100,8 @@ Voraussetzung: ein Mac mit Apple-Chip (Intel-Macs werden nicht unterstützt) und
 2. Öffne Téloche. macOS meldet, dass die App nicht überprüft werden konnte: Klicke auf **Fertig**.
 3. Gehe zu **Systemeinstellungen → Datenschutz & Sicherheit**, scrolle nach unten und klicke neben Téloche auf **Dennoch öffnen**. Das ist nur einmal pro Version nötig.
 
+Nach einem Update fragt macOS eventuell nach dem Passwort deines Macs, damit Téloche deine gespeicherten Konten lesen kann: Gib es ein und klicke auf **Immer erlauben**.
+
 ### iPhone (.ipa)
 
 Voraussetzung: iOS 17 oder neuer. Ein iPhone startet nur signierte Apps. Die `.ipa`-Datei muss deshalb mit deinem eigenen Apple-Konto signiert werden, mit einem Werkzeug wie [AltStore](https://altstore.io), [SideStore](https://sidestore.io) oder [Sideloadly](https://sideloadly.io). Mit einem kostenlosen Apple-Konto muss die App alle 7 Tage erneuert werden; diese Werkzeuge können das übernehmen.
@@ -121,7 +124,7 @@ Wähle in Xcode das Target **Teloche** → **Signing & Capabilities**, dann dein
 
 ## Erste Einrichtung
 
-Wähle beim ersten Start dein Land und öffne dann **Einstellungen → Quellen → Quelle hinzufügen …** Die App folgt der Sprache deines Geräts; ändern kannst du sie unter **Einstellungen → Sprache**.
+Wähle beim ersten Start dein Land und öffne dann **Einstellungen → Quellen → Quelle hinzufügen …** Sender aus Ländern, die du nicht ausgewählt hast, stehen ganz unten unter „Andere Länder“. Die App folgt der Sprache deines Geräts; ändern kannst du sie unter **Einstellungen → Sprache**.
 
 | Typ | Was einzugeben ist |
 |---|---|

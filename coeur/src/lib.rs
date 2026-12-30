@@ -117,6 +117,6 @@ mod tests {
 
     #[test]
     fn version_coeur_renvoie_le_texte_accentue() {
-        assert_eq!(version_coeur(), "Cœur Téloche 0.1.0");
+        assert_eq!(version_coeur(), concat!("Cœur Téloche ", env!("CARGO_PKG_VERSION")));
     }
 }

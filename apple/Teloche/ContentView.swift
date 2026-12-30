@@ -20,26 +20,31 @@ struct ContentView: View {
     @State private var sectionMac: SectionMac = .salon
     /// « Ce soir », dans le Salon : le guide s'ouvre sur la soirée plutôt que sur maintenant.
     @State private var guideCeSoir = false
-    @State private var parcoursChaines = ParcoursChaines()
+    /// Rayons de la page Chaînes, calculés à chaque changement de la liste ou du rangement.
+    @State private var rayons: [RayonChaines] = []
+    @State private var rayonChoisi: String?
+    @AppStorage(RangementChaines.cle) private var rangement = RangementChaines.categories
     @State private var recherche = ""
     @State private var hoteTelecommande = HoteTelecommande()
     @State private var afficherTelecommande = false
     /// Texte tapé à gauche : la page de recherche couvre la section ouverte, retrouvée quand il est effacé.
     private var texteCherche: String { recherche.trimmingCharacters(in: .whitespaces) }
     private var rechercheActive: Bool { !texteCherche.isEmpty }
-    private var mosaiqueActive: Bool { sectionMac == .chaines && parcoursChaines.presentation == .mosaique }
-    private var destinationGrille: Bool { rechercheActive || sectionMac != .chaines || mosaiqueActive }
-    private var grilleVisible: Bool { destinationGrille && !seance.lecteurMacOuvert }
+    /// Le lecteur, ou l'invitation à continuer sur l'iPhone, couvre la page.
+    private var grilleVisible: Bool { !seance.lecteurMacOuvert && !seance.handoffPropose }
+    /// À l'ouverture, la première catégorie : le Salon montre déjà les favoris.
+    private var rayon: RayonChaines? { rayons.first { $0.id == rayonChoisi } ?? rayons.first { $0.pays != nil } }
 
     private func afficher(_ section: SectionMac) {
         recherche = ""
         retourALaGrille()
         sectionMac = section
-        // La liste des chaînes montre le lecteur à côté d'elle : il est bien à l'écran.
-        if !destinationGrille { seance.ouvrirLecteurMac() }
     }
 
-    private func afficherChaines() { afficher(.chaines) }
+    private func ouvrirRayon(_ id: String) {
+        rayonChoisi = id
+        afficher(.chaines)
+    }
 
     private func afficherGuide(ceSoir: Bool = false) {
         guideCeSoir = ceSoir
@@ -48,52 +53,27 @@ struct ContentView: View {
 
     private func sectionChoisie(_ section: SectionMac) -> Bool { sectionMac == section && !rechercheActive }
 
-    /// Depuis la Mosaïque (barre latérale vide), recliquer sur « Chaînes » ramène la liste complète.
-    private func cliquerChaines() {
-        if sectionChoisie(.chaines), grilleVisible { parcoursChaines.revenirALaListe() }
-        afficherChaines()
-    }
-
-    private func ouvrirTousLesFavoris() {
-        parcoursChaines.ouvrirTousLesFavoris()
-        afficherChaines()
-    }
-
     private func retourALaGrille() {
         surimpression = false
         seance.reduireLecteurMac()
+        seance.annulerHandoff()
     }
 
-    private func destinationMac(_ titre: LocalizedStringKey, icone: String, selectionnee: Bool, action: @escaping () -> Void) -> some View {
-        Button(action: action) {
-            Label(titre, systemImage: icone)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding(Jetons.Espace.s)
-                .background(selectionnee ? Jetons.Couleur.separateur : .clear, in: .rect(cornerRadius: Jetons.Rayon.petit))
-                .contentShape(.rect)
-        }
-        .buttonStyle(.plain)
-        .accessibilityAddTraits(selectionnee ? .isSelected : [])
-    }
-
-    private func navigationMac(catalogue: ResultatsChaines?) -> some View {
+    private var navigationMac: some View {
         VStack(spacing: 0) {
             VStack(spacing: Jetons.Espace.xs) {
-                destinationMac("Salon", icone: "house", selectionnee: sectionChoisie(.salon)) { afficher(.salon) }
-                destinationMac("Chaînes", icone: "tv", selectionnee: sectionChoisie(.chaines), action: cliquerChaines)
-                destinationMac("Guide", icone: "calendar", selectionnee: sectionChoisie(.guide)) { afficherGuide() }
-                destinationMac("Films", icone: "film", selectionnee: sectionChoisie(.films)) { afficher(.films) }
-                destinationMac("Séries", icone: "play.square.stack", selectionnee: sectionChoisie(.series)) { afficher(.series) }
+                LigneLateraleMac(titre: Text("Salon"), icone: "house", choisie: sectionChoisie(.salon)) { afficher(.salon) }
+                LigneLateraleMac(titre: Text("Chaînes"), icone: "tv", choisie: sectionChoisie(.chaines)) { afficher(.chaines) }
+                LigneLateraleMac(titre: Text("Guide"), icone: "calendar", choisie: sectionChoisie(.guide)) { afficherGuide() }
+                LigneLateraleMac(titre: Text("Films"), icone: "film", choisie: sectionChoisie(.films)) { afficher(.films) }
+                LigneLateraleMac(titre: Text("Séries"), icone: "play.square.stack", choisie: sectionChoisie(.series)) { afficher(.series) }
             }
             .padding(Jetons.Espace.s)
-            ZStack(alignment: .bottom) {
-                Color.clear
-                if let catalogue, !mosaiqueActive {
-                    ListeChaines(filtres: parcoursChaines.filtres, resultats: catalogue, actif: !rechercheActive)
-                        .afficheSurMac(!rechercheActive)
-                }
-                if rechercheActive || catalogue == nil || mosaiqueActive { BandeauActualisation() }
+            if sectionChoisie(.chaines), rayon != nil {
+                RayonsMac(rayons: rayons, choisi: rayon?.id, ouvrir: ouvrirRayon)
             }
+            Spacer(minLength: 0)
+            BandeauActualisation()
         }
         // Recherche toujours visible à gauche ; ses résultats s'ouvrent dans la
         // grande zone, même par-dessus une chaîne en lecture.
@@ -107,17 +87,14 @@ struct ContentView: View {
     }
 
     private var fenetreMac: some View {
-        let catalogue = sectionMac == .chaines
-            ? parcoursChaines.filtres.appliquer(a: modele.chaines, editions: modele.editions)
-            : nil
-        return NavigationSplitView {
-            navigationMac(catalogue: catalogue)
+        NavigationSplitView {
+            navigationMac
         } detail: {
             ZStack {
                 // Les supports gardent leur identité pendant le passage entre grille et lecteur.
                 EcranLecture().afficheSurMac(!grilleVisible)
                 SalonMac(actif: sectionChoisie(.salon), visible: sectionChoisie(.salon) && grilleVisible,
-                         ouvrirChaines: afficherChaines, ouvrirTousLesFavoris: ouvrirTousLesFavoris)
+                         ouvrirChaines: { afficher(.chaines) }, ouvrirTousLesFavoris: { ouvrirRayon(RayonChaines.favoris) })
                     .afficheSurMac(sectionChoisie(.salon) && grilleVisible)
                 if sectionMac == .guide {
                     PageGuideMac(actif: sectionChoisie(.guide), depart: guideCeSoir ? PlageGuide.soir(.now) : nil) { evenements = true }
@@ -125,9 +102,8 @@ struct ContentView: View {
                 }
                 if sectionMac == .films { VitrineFilms().afficheSurMac(sectionChoisie(.films) && grilleVisible) }
                 if sectionMac == .series { VitrineSeries().afficheSurMac(sectionChoisie(.series) && grilleVisible) }
-                if mosaiqueActive, let catalogue {
-                    MosaiqueMac(filtres: parcoursChaines.filtres, resultats: catalogue,
-                                visible: !rechercheActive && grilleVisible, actif: !rechercheActive)
+                if sectionMac == .chaines {
+                    PageChainesMac(rayon: rayon, visible: !rechercheActive && grilleVisible, actif: !rechercheActive)
                         .afficheSurMac(!rechercheActive && grilleVisible)
                 }
                 if rechercheActive { PageRechercheMac(texte: texteCherche, visible: grilleVisible).afficheSurMac(grilleVisible) }
@@ -143,7 +119,8 @@ struct ContentView: View {
             .navigationSubtitle(grilleVisible ? "" : titreProgrammeMac)
             .overlay(alignment: .trailing) {
                 if surimpression, !grilleVisible {
-                    ListeSurimpression(visible: $surimpression).transition(.move(edge: .trailing))
+                    ListeSurimpression(visible: $surimpression, rayon: sectionChoisie(.chaines) ? rayon : nil)
+                        .transition(.move(edge: .trailing))
                 }
             }
             .animation(.easeOut(duration: Jetons.Animation.normale), value: surimpression)
@@ -152,6 +129,11 @@ struct ContentView: View {
             }
         }
         .toolbar { barreMac }
+        .barreEffaceeEnPleinEcran(!grilleVisible)
+        .task(id: RayonChaines.Demande(chaines: modele.chaines, rangement: rangement, choisis: modele.paysAffiches)) {
+            let nouveaux = await RayonChaines.horsEcran(modele, par: rangement)
+            if !Task.isCancelled { rayons = nouveaux }
+        }
         .focusedSceneValue(\.lecteurDevant, LecteurDevant(video: seance.video, pip: seance.pip, tele: grilleVisible ? nil : seance))
     }
 
@@ -159,38 +141,22 @@ struct ContentView: View {
         Binding(get: { infos && !grilleVisible }, set: { infos = $0 })
     }
 
-    private var presentationChaines: Binding<ParcoursChaines.Presentation> {
-        Binding(get: { parcoursChaines.presentation }, set: { presentation in
-            parcoursChaines.presentation = presentation
-            if presentation == .mosaique { retourALaGrille() }
-        })
-    }
-
     @ToolbarContentBuilder
     private var barreMac: some ToolbarContent {
         ToolbarItemGroup(placement: .navigation) {
-            if destinationGrille, !grilleVisible {
+            if !grilleVisible {
                 let retour = switch sectionMac {
                 case _ where rechercheActive: String(localized: "Retour aux résultats")
                 case .guide: String(localized: "Retour au guide")
                 case .films: String(localized: "Retour aux films")
                 case .series: String(localized: "Retour aux séries")
-                default: mosaiqueActive ? String(localized: "Retour à Mosaïque") : String(localized: "Retour au Salon")
+                case .chaines: String(localized: "Retour aux chaînes")
+                case .salon: String(localized: "Retour au Salon")
                 }
                 Button(retour, systemImage: "chevron.backward", action: retourALaGrille)
                     .labelStyle(.titleAndIcon)
                     .help("\(retour) (Échap)")
                     .keyboardShortcut(.cancelAction)
-            }
-        }
-        ToolbarItem(placement: .principal) {
-            if sectionChoisie(.chaines) {
-                Picker("Présentation des chaînes", selection: presentationChaines) {
-                    Text("Liste").tag(ParcoursChaines.Presentation.liste)
-                    Text("Mosaïque").tag(ParcoursChaines.Presentation.mosaique)
-                }
-                .labelsHidden()
-                .pickerStyle(.segmented)
             }
         }
         ToolbarItemGroup {
@@ -201,12 +167,11 @@ struct ContentView: View {
                 Button("Événements en direct", systemImage: "sportscourt") { evenements = true }
                     .help("Matchs, courses et concerts en cours ou dans les 24 heures")
             }
-            if sectionChoisie(.chaines) {
-                Toggle("Favoris", systemImage: "star", isOn: $parcoursChaines.filtres.favoris)
-                    .toggleStyle(.button)
-                    .help("N’afficher que les favoris")
-            }
             if !grilleVisible {
+                Button("Chaînes", systemImage: "list.bullet") { surimpression.toggle() }
+                    .labelStyle(.titleAndIcon)
+                    .keyboardShortcut("l", modifiers: .command)
+                    .help("Liste des chaînes sur l’image (⌘L)")
                 MenuPistes()
                 MenuImageSon()
                 Button("Lecteur PiP", systemImage: seance.pip.actif ? "pip.exit" : "pip.enter") {
@@ -228,9 +193,6 @@ struct ContentView: View {
             .disabled(!seance.peutProposerHandoff || guide.actualisation)
             Button("Rechercher une chaîne", systemImage: "magnifyingglass") { palette.toggle() }
                 .keyboardShortcut("k", modifiers: .command)
-            Button("Chaînes sur l'image", systemImage: "sidebar.right") { surimpression.toggle() }
-                .keyboardShortcut("l", modifiers: .command)
-                .disabled(grilleVisible)
             MenuMesures()
             // Même fenêtre que ⌘, et le menu Téloche > Réglages.
             SettingsLink { Label("Réglages", systemImage: "gearshape") }
@@ -261,7 +223,7 @@ struct ContentView: View {
     var body: some View {
         Group {
         #if os(iOS)
-        AccueilIPhone() // onglets, pastilles, mini-lecteur
+        AccueilIPhone() // onglets et mini-lecteur
         #else
         fenetreMac
         #endif
@@ -336,6 +298,16 @@ struct ContentView: View {
 
 #if os(macOS)
 private extension View {
+    /// En plein écran, la barre du haut s'efface et revient quand le curseur touche le haut de l'écran.
+    /// macOS 14 : elle reste affichée, le réglage n'existe pas.
+    @ViewBuilder func barreEffaceeEnPleinEcran(_ effacee: Bool) -> some View {
+        if #available(macOS 15, *) {
+            windowToolbarFullScreenVisibility(effacee ? .onHover : .automatic)
+        } else {
+            self
+        }
+    }
+
     func afficheSurMac(_ visible: Bool) -> some View {
         opacity(visible ? 1 : 0)
             .disabled(!visible)

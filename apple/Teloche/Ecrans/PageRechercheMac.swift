@@ -120,7 +120,7 @@ struct PageRechercheMac: View {
                         .menuChaine(chaine) { grille = $0 }
                 }
             }
-            .environment(\.pagesLogos, PagesLogos(chaines, actif: visible, parCategorie: false))
+            .environment(\.pagesLogos, PagesLogos(chaines, actif: visible))
         case .programmes:
             let programmes = entiere ? r.programmes : Array(r.programmes.prefix(Self.apercuProgrammes))
             entete(categorie, r, lien: programmes.count < r.programmes.count)

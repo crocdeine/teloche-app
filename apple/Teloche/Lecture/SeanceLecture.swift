@@ -237,8 +237,8 @@ final class SeanceLecture {
             let texte = [s.nom, v.qualite?.libelle].compactMap { $0 }.joined(separator: ", ")
             montrer(annonce.map { "\($0) \(texte)" } ?? texte)
             noter("lecture", ["source": s.nom, "qualite": v.qualite?.libelle ?? "inconnue", "annonce": annonce ?? ""])
-            // Radio : image fixe ou noire par nature, non jugée (catégorie RADIO du cœur).
-            video.surveillance.imageFixe = self.chaine?.categorie == "Radio"
+            // Radio : image fixe ou noire par nature, non jugée.
+            video.surveillance.imageFixe = ArrierePlan.continuer(categorie: self.chaine?.categorie)
             video.reglages = reglagesChaine()
             video.lire(adresse, agent: s.agent)
         } catch {
@@ -325,8 +325,8 @@ final class SeanceLecture {
             variante = r.variante
             rattrapage = programme
             montrer(String(localized: "Revoir : \(programme.titre)"))
-            // Radio : image fixe ou noire par nature, non jugée (catégorie RADIO du cœur).
-            video.surveillance.imageFixe = self.chaine?.categorie == "Radio"
+            // Radio : image fixe ou noire par nature, non jugée.
+            video.surveillance.imageFixe = ArrierePlan.continuer(categorie: self.chaine?.categorie)
             video.reglages = reglagesChaine()
             video.lire(adresse, agent: s.agent)
             #if os(macOS)
@@ -554,11 +554,11 @@ final class SeanceLecture {
     }
 
     /// Chaîne précédente (-1) ou suivante (+1) parmi celles qui ont un flux.
-    /// Chaînes montrées par la liste (filtres et recherche compris), dans son ordre, sans les éditions
+    /// Chaînes de la page d'où part la lecture (rayon ouvert, recherche…), dans son ordre, sans les éditions
     /// régionales (France 3 compte pour une chaîne, comme sur une télécommande) ; `nil` : toutes.
     @ObservationIgnored var ordreZapping: [ChaineListe]?
 
-    /// Zapping dans ce que la liste montre (il ignorait le filtre et la recherche).
+    /// Zapping dans ce que la page montre (il ignorait le filtre et la recherche).
     func zapper(_ pas: Int) { zapper(pas, dans: ordreZapping ?? modele.chaines) }
 
     func zapper(_ pas: Int, dans liste: [ChaineListe]) {

@@ -3854,36 +3854,36 @@
         }
       }
     },
-    "Ajoute « Récentes » en tête de la liste : les 10 dernières chaînes regardées." : {
+    "Ajoute « Récentes » dans Chaînes, après les favoris : les 10 dernières chaînes regardées." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fügt oben in der Liste „Zuletzt gesehen“ hinzu: die letzten 10 gesehenen Sender."
+            "value" : "Fügt in „Sender“ nach den Favoriten „Zuletzt gesehen“ hinzu: die letzten 10 gesehenen Sender."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adds “Recent” at the top of the list: the last 10 channels you watched."
+            "value" : "Adds “Recent” to Channels, after your favorites: the last 10 channels you watched."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Añade «Recientes» al principio de la lista: los 10 últimos canales vistos."
+            "value" : "Añade «Recientes» en Canales, después de los favoritos: los 10 últimos canales vistos."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajoute « Récentes » en tête de la liste : les 10 dernières chaînes regardées."
+            "value" : "Ajoute « Récentes » dans Chaînes, après les favoris : les 10 dernières chaînes regardées."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在列表顶部添加“最近观看”：最近看过的 10 个频道。"
+            "value" : "在“频道”中的收藏之后添加“最近观看”：最近看过的 10 个频道。"
           }
         }
       }
@@ -5074,6 +5074,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "相机不可用"
+          }
+        }
+      }
+    },
+    "Appui long sur une chaîne, puis « Ajouter aux favoris »." : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Halte einen Sender gedrückt, dann „Zu Favoriten hinzufügen“."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touch and hold a channel, then “Add to favorites”."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mantén pulsado un canal y luego «Añadir a favoritos»."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appui long sur une chaîne, puis « Ajouter aux favoris »."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "长按频道，然后选择“添加到收藏”。"
           }
         }
       }
@@ -7186,6 +7220,40 @@
         }
       }
     },
+    "Bouquets" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pakete"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Packages"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paquetes"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bouquets"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "套餐"
+          }
+        }
+      }
+    },
     "Cacher les images et résumés non vus" : {
       "localizations" : {
         "de" : {
@@ -7250,6 +7318,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "加勒比地区"
+          }
+        }
+      }
+    },
+    "Cartes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cards"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tarjetas"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cartes"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "卡片"
           }
         }
       }
@@ -7420,6 +7522,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "原始类别"
+          }
+        }
+      }
+    },
+    "Catégories" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kategorien"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Categories"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Categorías"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Catégories"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "类别"
           }
         }
       }
@@ -8138,40 +8274,6 @@
         }
       }
     },
-    "Chaînes sur l'image" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sender über dem Bild"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Channels over the picture"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Canales sobre la imagen"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chaînes sur l'image"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在画面上显示频道"
-          }
-        }
-      }
-    },
     "Chercher des sous-titres…" : {
       "localizations" : {
         "de" : {
@@ -8406,40 +8508,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "请先在“设置 > 录制”中选择文件夹。"
-          }
-        }
-      }
-    },
-    "Choisissez une chaîne" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wähle einen Sender"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choose a channel"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Elige un canal"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Choisissez une chaîne"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "选择频道"
           }
         }
       }
@@ -9328,74 +9396,6 @@
         }
       }
     },
-    "Dans Liste, glissez une chaîne vers la gauche pour l’ajouter." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Wische in der Liste einen Sender nach links, um ihn hinzuzufügen."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In List, swipe a channel left to add it."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En Lista, desliza un canal hacia la izquierda para añadirlo."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dans Liste, glissez une chaîne vers la gauche pour l’ajouter."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在“列表”中向左轻扫频道即可添加。"
-          }
-        }
-      }
-    },
-    "Dans la liste à gauche." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In der Liste links."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "In the list on the left."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "En la lista de la izquierda."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dans la liste à gauche."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在左侧列表中选择。"
-          }
-        }
-      }
-    },
     "Dans le même genre" : {
       "localizations" : {
         "de" : {
@@ -10268,6 +10268,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "正在启动…"
+          }
+        }
+      }
+    },
+    "Déplié" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ausgeklappt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Expanded"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Desplegado"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Déplié"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已展开"
           }
         }
       }
@@ -11244,40 +11278,6 @@
         }
       }
     },
-    "Essayez une autre catégorie." : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Versuche eine andere Kategorie."
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Try another category."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Prueba con otra categoría."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Essayez une autre catégorie."
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "请尝试其他类别。"
-          }
-        }
-      }
-    },
     "Exporter mes corrections…" : {
       "localizations" : {
         "de" : {
@@ -11750,40 +11750,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "未收到电影。"
-          }
-        }
-      }
-    },
-    "Filtres" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Filter"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Filters"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Filtros"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Filtres"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "筛选"
           }
         }
       }
@@ -15494,6 +15460,40 @@
         }
       }
     },
+    "Lignes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "List"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lignes"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "列表"
+          }
+        }
+      }
+    },
     "Lire" : {
       "localizations" : {
         "de" : {
@@ -15728,6 +15728,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "频道列表"
+          }
+        }
+      }
+    },
+    "Liste des chaînes sur l’image (⌘L)" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senderliste über dem Bild (⌘L)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Channel list over the picture (⌘L)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lista de canales sobre la imagen (⌘L)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liste des chaînes sur l’image (⌘L)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在画面上显示频道列表（⌘L）"
           }
         }
       }
@@ -17156,40 +17190,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "阿拉伯世界"
-          }
-        }
-      }
-    },
-    "Mosaïque" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mosaik"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mosaic"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mosaico"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mosaïque"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "网格"
           }
         }
       }
@@ -19166,6 +19166,40 @@
         }
       }
     },
+    "Autres pays" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Andere Länder"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Other countries"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Otros países"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autres pays"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "其他国家或地区"
+          }
+        }
+      }
+    },
     "Pays inconnu" : {
       "localizations" : {
         "de" : {
@@ -20512,40 +20546,6 @@
         }
       }
     },
-    "Présentation des chaînes" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Darstellung der Sender"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Channel layout"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Presentación de los canales"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Présentation des chaînes"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "频道显示方式"
-          }
-        }
-      }
-    },
     "QR code de jumelage" : {
       "localizations" : {
         "de" : {
@@ -20886,36 +20886,36 @@
         }
       }
     },
-    "Ramène au sélecteur et aux catégories" : {
+    "Rangement des chaînes" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zurück zur Auswahl und zu den Kategorien"
+            "value" : "Gruppierung der Sender"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Goes back to the selector and categories"
+            "value" : "Channel grouping"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vuelve al selector y a las categorías"
+            "value" : "Agrupación de los canales"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ramène au sélecteur et aux catégories"
+            "value" : "Rangement des chaînes"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "返回选择器和类别"
+            "value" : "频道分组方式"
           }
         }
       }
@@ -21770,6 +21770,40 @@
         }
       }
     },
+    "Replié" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eingeklappt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collapsed"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contraído"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replié"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已折叠"
+          }
+        }
+      }
+    },
     "Reprendre" : {
       "localizations" : {
         "de" : {
@@ -22416,6 +22450,40 @@
         }
       }
     },
+    "Retour aux chaînes" : {
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zurück zu den Sendern"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Back to channels"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volver a los canales"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retour aux chaînes"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "返回频道"
+          }
+        }
+      }
+    },
     "Retour aux films" : {
       "localizations" : {
         "de" : {
@@ -22514,40 +22582,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "返回剧集"
-          }
-        }
-      }
-    },
-    "Retour à Mosaïque" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zurück zum Mosaik"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Back to Mosaic"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Volver al mosaico"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Retour à Mosaïque"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "返回网格"
           }
         }
       }
@@ -25710,40 +25744,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "所有年份"
-          }
-        }
-      }
-    },
-    "Toutes les chaînes" : {
-      "localizations" : {
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Alle Sender"
-          }
-        },
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "All channels"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Todos los canales"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Toutes les chaînes"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "所有频道"
           }
         }
       }

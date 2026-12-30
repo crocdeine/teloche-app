@@ -15,6 +15,7 @@ use std::collections::{HashMap, HashSet};
 
 pub const FLUX: &str = "Flux en continu";
 pub const OUTRE_MER: &str = "Outre-mer";
+/// Radios françaises ; ailleurs, le code du pays suit (« Radio BE »).
 pub const RADIO: &str = "Radio";
 /// Faux pays à part, donc masqué tant qu'on ne le coche pas.
 pub const ADULTES: &str = "Adultes";
@@ -48,7 +49,7 @@ pub const PAYS_DU_DICTIONNAIRE: &str = "FR";
 /// Codes pays reconnus en tête de nom ou de groupe (ISO 3166, plus UK et EN des listes IPTV).
 const CODES: &str = "AD AE AF AL AM AO AR AT AU AZ BA BB BD BE BF BG BH BI BJ BO BR BY CA CD CF CG CH CI CL CM CN CO CR CU CV CY CZ \
 DE DJ DK DO DZ EC EE EG EN ES FI FR GE GH GM GN GR GT HK HN HR HT HU ID IE IL IN IQ IR IS IT JM JO JP KE KG KH KM KR KW KZ \
-LB LK LT LU LV LY MA MD ME MK ML MR MT MX MY MZ NE NG NI NL NO NZ OM PA PE PH PK PL PR PS PT PY QA RO RS RU RW SA SD \
+LB LK LT LU LV LY MA MD ME MK ML MR MT MX MY MZ NE NG NI NL NO NP NZ OM PA PE PH PK PL PR PS PT PY QA RO RS RU RW SA SD \
 SE SG SI SK SN SO SV SY TD TG TH TJ TM TN TR TW TZ UA UG UK US UY UZ VE VN YE ZA ZM ZW EXYU KU ARG CAR LAT AFG";
 
 /// Variantes de codes et noms de pays vers le code affiché.
@@ -78,7 +79,13 @@ const SANS_DICTIONNAIRE: &[(&str, &str)] = &[
     ("CAR", "BB JM"),
     ("UK", "EN"),
     ("RO", "MD"),
+    ("CA", "QC"),
 ];
+
+/// Code du dictionnaire qui porte les chaînes d'un pays : « DZ » → AR ; un pays qui a le sien garde son code.
+pub(crate) fn code_du_dictionnaire(pays: &str) -> &str {
+    SANS_DICTIONNAIRE.iter().find(|(_, l)| l.split(' ').any(|c| c == pays)).map_or(pays, |(d, _)| d)
+}
 
 /// Marques de zone qui précèdent parfois le pays dans un groupe (`EU | FR | Sport`).
 const ZONES: &[&str] = &["EU", "INT", "WORLD", "VIP", "AS", "ASIA", "BLN"];
@@ -125,6 +132,11 @@ fn selon_groupe(mot: &str, groupe: Option<&str>) -> Option<&'static str> {
 /// « RS » la Serbie (« RS: Prva Life » dans une liste RUSSIA). « AU » (Autriche) et « PR » (Pérou) : le jeu réel attend
 /// « aucune chaîne » pour ces lignes.
 const SENS_UNIQUE: &[&str] = &["DE", "CA", "RS", "AU", "PR"];
+
+/// Certaines listes mettent une étiquette, souvent leur nom, devant chaque groupe (« Étiquette ║ PT| PORTUGAL ») : seul ce qui suit compte.
+pub(crate) fn sans_etiquette(groupe: &str) -> &str {
+    groupe.rsplit('║').next().unwrap_or(groupe).trim_start()
+}
 
 /// Pays écrit en toutes lettres dans le groupe et dont `mot` est l'abréviation : « [CR] CROATIA », « IS| ISRAEL VIP »,
 /// « [SE] SERBIA ». Les listes n'emploient pas toujours le code officiel (CR est le Costa Rica) : le nom l'emporte.
@@ -402,7 +414,7 @@ impl Classeur {
     }
 
     pub fn classer(&self, nom: &str, groupe: Option<&str>) -> Option<Rubrique> {
-        let r = &self.regles;
+        let (r, groupe) = (&self.regles, groupe.map(sans_etiquette));
         let n = simplifier(nom);
         if titre_de_rubrique(nom) || r.ignores_motifs.iter().any(|m| n.contains(m.as_str())) {
             return None;
@@ -425,7 +437,7 @@ impl Classeur {
         // Un groupe québécois l'emporte sur un préfixe `FR` : chaîne canadienne de langue française.
         let quebec = r.canada_groupes.iter().any(|m| g.contains(m.as_str()));
         let pays = if quebec { Some("CA".to_owned()) } else if let Some(z) = zone { Some(z.to_owned()) } else { pays(nom, groupe, r) };
-        let pays = pays.map(|p| SANS_DICTIONNAIRE.iter().find(|(_, l)| l.split(' ').any(|c| c == p)).map_or(p, |(d, _)| (*d).to_owned()));
+        let pays = pays.map(|p| code_du_dictionnaire(&p).to_owned());
         let dans = |noms: &[String], groupes: &[String]| noms.iter().any(|m| n.contains(m.as_str())) || groupes.iter().any(|m| g.contains(m.as_str()));
         let mot = |mots: &[String]| n.split(|c: char| !c.is_alphanumeric()).any(|m| mots.iter().any(|x| x == m));
         let francais = pays.as_deref().is_none_or(|p| p == PAYS_DU_DICTIONNAIRE);
@@ -455,7 +467,11 @@ impl Classeur {
                 None => (t.to_owned(), o),
             }
         } else if radio {
-            (RADIO.to_owned(), 3)
+            // Sans pays : inconnu, sauf le nom d'une radio française (« NOSTALGIE »).
+            match pays.as_deref().unwrap_or(if dans(&r.radios_noms, &[]) { PAYS_DU_DICTIONNAIRE } else { crate::pays::PAYS_INCONNU }) {
+                PAYS_DU_DICTIONNAIRE => (RADIO.to_owned(), 3),
+                p => (format!("{RADIO} {p}"), 3),
+            }
         } else if francais {
             match &pays {
                 Some(p) => (format!("Autre {p}"), 4),
@@ -622,11 +638,14 @@ mod tests {
 
     #[test]
     fn radios_de_tous_les_pays_et_titres() {
-        for (nom, groupe) in [("RYTHMOS 94.9", "GR| GENERAL"), ("BBC RADIO CYMRU 2", "UK| BBCI"), ("NL| AMSTERDAM FM", "NL| MUZIEK")] {
-            assert_eq!(cat(nom, Some(groupe)).as_deref(), Some("Radio"), "{nom}");
+        for (nom, groupe, attendu) in [
+            ("RYTHMOS 94.9", "GR| GENERAL", "Radio GR"), ("BBC RADIO CYMRU 2", "UK| BBCI", "Radio UK"), ("NL| AMSTERDAM FM", "NL| MUZIEK", "Radio NL"),
+            ("FR| RADIO XQZ", "FR| RADIO", "Radio"), ("NOSTALGIE", "MUSIQUE", "Radio"), ("RADIO XQZ", "MUSIQUE", "Radio ?"),
+        ] {
+            assert_eq!(cat(nom, Some(groupe)).as_deref(), Some(attendu), "{nom}");
         }
-        assert_eq!(cat("BE ▎ JOE EASY", Some("Uncategorized")).as_deref(), Some("Radio"), "motif « GROUPE > NOM »");
-        assert_ne!(cat("BE ▎ JOE EASY", Some("BE| GENERAL")).as_deref(), Some("Radio"), "hors de ce groupe");
+        assert_eq!(cat("BE ▎ JOE EASY", Some("Uncategorized")).as_deref(), Some("Radio BE"), "motif « GROUPE > NOM »");
+        assert_ne!(cat("BE ▎ JOE EASY", Some("BE| GENERAL")).as_deref(), Some("Radio BE"), "hors de ce groupe");
         assert_eq!(cat("GR| SPORT FM TV", None).as_deref(), Some("Autre GR"), "télé d'une radio");
         assert_eq!(cat("DE| SENDER 24.7", None).as_deref(), Some("Autre DE"), "hors de la bande FM");
         for titre in ["☰☰☰☰ UK┃ SKY SPORTS HD ☰☰☰☰", "▀▄ IT ▀▄ BAMBINI ▄▀▄", "PT | ========== Filmes =========="] {

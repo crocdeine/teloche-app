@@ -11,15 +11,12 @@ struct PagesLogos: Sendable {
     let actif: Bool
     private var pages: [String: [String]] = [:]
 
-    init(_ chaines: [ChaineListe] = [], actif: Bool = true, parCategorie: Bool = true) {
+    init(_ chaines: [ChaineListe] = [], actif: Bool = true) {
         self.actif = actif
         guard actif else { return }
-        let groupes = Dictionary(grouping: chaines) { parCategorie ? ($0.categorie ?? "Autres") : "" }
-        for groupe in groupes.values {
-            for i in stride(from: 0, to: groupe.count, by: Self.taille) {
-                let ids = groupe[i...].prefix(Self.taille).map(\.id)
-                for id in ids { pages[id] = ids }
-            }
+        for i in stride(from: 0, to: chaines.count, by: Self.taille) {
+            let ids = chaines[i...].prefix(Self.taille).map(\.id)
+            for id in ids { pages[id] = ids }
         }
     }
 

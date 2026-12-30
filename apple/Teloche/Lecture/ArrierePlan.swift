@@ -7,7 +7,8 @@ import Foundation
 /// Lecture quand l'app passe en arrière-plan : une radio continue,
 /// une chaîne de télé se met en pause et reprend au retour.
 nonisolated enum ArrierePlan {
-    static func continuer(categorie: String?) -> Bool { categorie == "Radio" }
+    /// « Radio », ou « Radio TR » pour celles d'un autre pays (catégorie RADIO du cœur).
+    static func continuer(categorie: String?) -> Bool { categorie == "Radio" || categorie?.hasPrefix("Radio ") == true }
 }
 
 #if os(iOS)

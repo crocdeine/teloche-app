@@ -303,8 +303,7 @@ final class Modele {
 
     /// Pays de l'appareil, au format des catégories (proposé par défaut au premier lancement).
     nonisolated static var paysAppareil: String {
-        let code = Locale.current.region?.identifier ?? "FR"
-        return code == "GB" ? "UK" : code
+        Locale.current.region.flatMap { codeDePays(region: $0.identifier) } ?? "FR"
     }
 
     // MARK: Sources

@@ -552,6 +552,15 @@ impl Base {
             let ajout = if deja { "" } else { "ALTER TABLE variante ADD COLUMN pays TEXT;" };
             cnx.execute_batch(&format!("BEGIN; {ajout} PRAGMA user_version = 43; COMMIT;"))?;
         }
+        if version < 44 {
+            // Noms et ordre des bouquets, pour la page Chaînes ; le dictionnaire est rechargé pour les remplir.
+            cnx.execute_batch(
+                "BEGIN;
+                 CREATE TABLE IF NOT EXISTS bouquet (origine TEXT NOT NULL, id TEXT NOT NULL, nom TEXT NOT NULL, rang INTEGER NOT NULL, PRIMARY KEY (origine, id));
+                 DELETE FROM reglage WHERE cle = 'dictionnaire_empreinte';
+                 PRAGMA user_version = 44; COMMIT;",
+            )?;
+        }
         let mut base = Base { cnx, cles_locales: Default::default(), adresses_web: Default::default() };
         crate::dictionnaire::installer_dictionnaire(&mut base).map_err(|e| rusqlite::Error::ToSqlConversionFailure(Box::new(e)))?;
         Ok(base)
@@ -594,7 +603,7 @@ mod tests {
         let base = Base::en_memoire().unwrap();
         assert_eq!(
             tables(&base),
-            ["alias", "chaine", "correction", "epg_canal", "epg_lien", "epg_source", "episode_suivi", "favori", "film", "film_audio", "film_favori", "film_qualite", "film_reconnu", "film_suivi", "film_tmdb", "imdb_note", "lecture_bilan", "mesure", "preference", "programme", "reglage", "serie", "serie_episode", "serie_reconnue", "serie_suivi", "source", "tmdb_catalogue", "tmdb_catalogue_serie", "tmdb_plateforme", "tmdb_plateforme_serie", "tmdb_reserve", "variante"]
+            ["alias", "bouquet", "chaine", "correction", "epg_canal", "epg_lien", "epg_source", "episode_suivi", "favori", "film", "film_audio", "film_favori", "film_qualite", "film_reconnu", "film_suivi", "film_tmdb", "imdb_note", "lecture_bilan", "mesure", "preference", "programme", "reglage", "serie", "serie_episode", "serie_reconnue", "serie_suivi", "source", "tmdb_catalogue", "tmdb_catalogue_serie", "tmdb_plateforme", "tmdb_plateforme_serie", "tmdb_reserve", "variante"]
         );
     }
 
@@ -639,7 +648,7 @@ mod tests {
         Base::ouvrir(&chemin).unwrap().definir_reglage("x", "1").unwrap();
         let base = Base::ouvrir(&chemin).unwrap();
         let version: i64 = base.cnx.pragma_query_value(None, "user_version", |r| r.get(0)).unwrap();
-        assert_eq!(version, 43);
+        assert_eq!(version, 44);
         assert_eq!(base.reglage("x").unwrap().as_deref(), Some("1"));
         std::fs::remove_dir_all(dossier).unwrap();
     }

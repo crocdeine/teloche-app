@@ -18,6 +18,8 @@ struct EcranLecture: View {
     private var vertical: Bool { hauteur == .regular }
     #else
     private let vertical = false
+    /// Curseur posé sur l'image : lui seul s'efface avec les commandes.
+    @State private var survol = false
     #endif
 
     private func montrer() {
@@ -59,7 +61,9 @@ struct EcranLecture: View {
         }
         .contentShape(.rect)
         #if os(macOS)
-        .onContinuousHover { if case .active = $0 { montrer() } }
+        .onContinuousHover {
+            if case .active = $0 { survol = true; montrer() } else { survol = false }
+        }
         // Double-clic sur l'image : plein écran, comme les lecteurs du Mac.
         .onTapGesture(count: 2) { NSApp.keyWindow?.toggleFullScreen(nil) }
         #else
@@ -73,7 +77,12 @@ struct EcranLecture: View {
         // Son coupé, haché ou décalé, buffering : les commandes réapparaissent avec « Autre flux » en avant.
         .onChange(of: seance.video.gene) { if $1 != nil { montrer() } }
         .task(id: mouvement) {
-            if await CommandesLecteur.inactives(vocal: vocal) { visible = false }
+            guard await CommandesLecteur.inactives(vocal: vocal) else { return }
+            visible = false
+            #if os(macOS)
+            // Cet écran reste en place sous les autres pages : le curseur n'y est effacé que lecteur ouvert.
+            if survol, seance.lecteurMacOuvert, seance.video.etat == .lecture { NSCursor.setHiddenUntilMouseMoves(true) }
+            #endif
         }
         .animation(Jetons.Animation.ressort, value: seance.bandeau)
         .animation(.easeOut(duration: Jetons.Animation.normale), value: visible)
@@ -83,7 +92,7 @@ struct EcranLecture: View {
         #endif
     }
 
-    /// L'image et l'état du flux (chargement, erreur, aucune chaîne).
+    /// L'image et l'état du flux (chargement, erreur).
     private var image: some View {
         ZStack {
             Jetons.Couleur.fond
@@ -106,9 +115,10 @@ struct EcranLecture: View {
                     ContentUnavailableView("Pas de réseau", systemImage: "wifi.slash",
                                            description: Text("La chaîne reprendra toute seule au retour de la connexion."))
                         .foregroundStyle(Jetons.Couleur.texteSecondaire)
-                } else if seance.chaine == nil {
-                    ecranSansChaine
-                        .foregroundStyle(Jetons.Couleur.texteSecondaire)
+                } else {
+                    #if os(macOS)
+                    if seance.handoffPropose { invitationHandoff.foregroundStyle(Jetons.Couleur.texteSecondaire) }
+                    #endif
                 }
             }
         }
@@ -139,28 +149,17 @@ struct EcranLecture: View {
         .padding(Jetons.Espace.m)
     }
 
-    @ViewBuilder private var ecranSansChaine: some View {
-        #if os(macOS)
-        if seance.handoffPropose {
-            ContentUnavailableView {
-                Label("Continuer sur l’iPhone", systemImage: "iphone")
-            } description: {
-                Text("Sur l’iPhone, ouvrez le sélecteur d’apps et touchez la bannière Téloche.")
-            } actions: {
-                Button("Retirer l’invitation") { seance.annulerHandoff() }
-            }
-        } else {
-            invitationChoixChaine
+    #if os(macOS)
+    private var invitationHandoff: some View {
+        ContentUnavailableView {
+            Label("Continuer sur l’iPhone", systemImage: "iphone")
+        } description: {
+            Text("Sur l’iPhone, ouvrez le sélecteur d’apps et touchez la bannière Téloche.")
+        } actions: {
+            Button("Retirer l’invitation") { seance.annulerHandoff() }
         }
-        #else
-        invitationChoixChaine
-        #endif
     }
-
-    private var invitationChoixChaine: some View {
-        ContentUnavailableView("Choisissez une chaîne", systemImage: "play.tv",
-                               description: Text("Dans la liste à gauche."))
-    }
+    #endif
 }
 
 /// Carte du direct : chaîne, programme, avancement, puis les commandes d'un lecteur

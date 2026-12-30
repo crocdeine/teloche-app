@@ -5742,67 +5742,67 @@
   {
    "id": "RMCSport5.fr",
    "nom": "RMC Sport 5",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
   },
   {
    "id": "RMCSport6.fr",
    "nom": "RMC Sport 6",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
   },
   {
    "id": "RMCSport7.fr",
    "nom": "RMC Sport 7",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
   },
   {
    "id": "RMCSport10.fr",
    "nom": "RMC Sport 10",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
   },
   {
    "id": "RMCSportUHD.fr",
    "nom": "RMC Sport UHD",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "rmc-sport"
   },
   {
    "id": "LEquipeNature.fr",
    "nom": "L'Equipe Nature",
-   "categorie": "Sport › Sport",
+   "categorie": "Sport",
    "bouquet": "general"
   },
   {
    "id": "LEquipeFoot.fr",
    "nom": "L'Equipe Foot",
-   "categorie": "Sport › Sport",
+   "categorie": "Sport",
    "bouquet": "general"
   },
   {
    "id": "LEquipeSport.fr",
    "nom": "L'Equipe Sport",
-   "categorie": "Sport › Sport",
+   "categorie": "Sport",
    "bouquet": "general"
   },
   {
    "id": "LEquipeSport1.fr",
    "nom": "L'Equipe Sport 1",
-   "categorie": "Sport › Sport",
+   "categorie": "Sport",
    "bouquet": "general"
   },
   {
    "id": "LEquipeSport2.fr",
    "nom": "L'Equipe Sport 2",
-   "categorie": "Sport › Sport",
+   "categorie": "Sport",
    "bouquet": "general"
   },
   {
    "id": "SportPlus.fr",
    "nom": "Sport+",
-   "categorie": "Sport › Sport",
+   "categorie": "Sport",
    "bouquet": "general",
    "alias": [
     "SPORT PLUS"
@@ -5811,121 +5811,121 @@
   {
    "id": "CanalNews.fr",
    "nom": "Canal News",
-   "categorie": "Sport › Information",
+   "categorie": "Information",
    "bouquet": "general"
   },
   {
    "id": "CanalPlusEvenement.fr",
    "nom": "Canal+ Evenement",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "canalplus"
   },
   {
    "id": "CanalPlusLigue1.fr",
    "nom": "Canal+ Ligue 1",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "canalplus"
   },
   {
    "id": "Eurosport36017.fr",
    "nom": "Eurosport 360 17",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36018.fr",
    "nom": "Eurosport 360 18",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36019.fr",
    "nom": "Eurosport 360 19",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36020.fr",
    "nom": "Eurosport 360 20",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36021.fr",
    "nom": "Eurosport 360 21",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36022.fr",
    "nom": "Eurosport 360 22",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36023.fr",
    "nom": "Eurosport 360 23",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36024.fr",
    "nom": "Eurosport 360 24",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36025.fr",
    "nom": "Eurosport 360 25",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36026.fr",
    "nom": "Eurosport 360 26",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36027.fr",
    "nom": "Eurosport 360 27",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36028.fr",
    "nom": "Eurosport 360 28",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36029.fr",
    "nom": "Eurosport 360 29",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36030.fr",
    "nom": "Eurosport 360 30",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36031.fr",
    "nom": "Eurosport 360 31",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "Eurosport36032.fr",
    "nom": "Eurosport 360 32",
-   "categorie": "Sport › Sport",
-   "bouquet": "general"
+   "categorie": "Sport",
+   "bouquet": "eurosport"
   },
   {
    "id": "FestivalUltra.fr",
    "nom": "Festival Ultra",
-   "categorie": "Sport › Musique",
+   "categorie": "Musique et divertissement",
    "bouquet": "general"
   },
   {

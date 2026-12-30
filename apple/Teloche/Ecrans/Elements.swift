@@ -165,7 +165,7 @@ struct LogoChaine: View {
     }
 }
 
-/// Fond des tuiles du Salon et de la Mosaïque (variante B) :
+/// Fond des cartes de chaîne (variante B) :
 /// la tuile prend la couleur du logo, plus sombre à gauche pour le texte, et le grand logo net se fond vers la gauche.
 /// Sans logo, ou avec un logo gris, la tuile reste dans le gris des jetons.
 struct FondLogoChaine: View {

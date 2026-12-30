@@ -83,7 +83,7 @@ fn prefixe<'a>(s: &'a str, nom: &str) -> (Vec<&'a str>, &'a str) {
 pub fn decrire(nom: &str, categorie: Option<&str>) -> Description {
     let s = simplifier(nom);
     // La catégorie commence parfois par le nom d'un fournisseur (« Xyz 4k ║ FR - FILMS ») : on l'ignore.
-    let cat = categorie.map(|c| simplifier(c.rsplit('║').next().unwrap_or(c))).unwrap_or_default();
+    let cat = categorie.map(|c| simplifier(crate::rubrique::sans_etiquette(c))).unwrap_or_default();
     let (pref, reste) = prefixe(&s, nom);
     let colle = pref.len() == 1 && reste.starts_with('-');
     let places = mots_places(nom);

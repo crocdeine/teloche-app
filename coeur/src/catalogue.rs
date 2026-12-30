@@ -57,6 +57,15 @@ pub struct ChaineListe {
     pub vue_le: Option<i64>,
     /// Nom choisi par l'utilisateur (« Nom d'origine » le rend).
     pub renommee: bool,
+    /// Code du pays de la chaîne (`pays.rs` : « FR », « THEMES », « ? »…).
+    #[uniffi(default = "FR")]
+    pub pays: String,
+    /// Nom de son bouquet ; `None` hors dictionnaire (flux non reconnu, chaîne créée par l'utilisateur).
+    #[uniffi(default = None)]
+    pub bouquet: Option<String>,
+    /// Rang du bouquet dans son pays ; 0 : « Général ».
+    #[uniffi(default = 0)]
+    pub rang_bouquet: u32,
 }
 
 #[derive(Debug, Clone, PartialEq, uniffi::Record)]
@@ -100,15 +109,26 @@ pub fn chaines(base: &Base) -> Result<Vec<ChaineListe>, Erreur> {
     let lisible = lisible_de("c.id");
     let edition_lisible = lisible_de("e.id");
     // Pays choisis par l'utilisateur (`pays.rs`) ; tant qu'il n'a pas choisi, tout est affiché.
-    let pays = match crate::pays::pays_affiches(base)? {
-        Some(p) => format!(
-            // Une chaîne d'un autre pays s'y montre aussi si une liste de ce pays la diffuse.
-            "AND ({} IN ({choisis}) OR EXISTS (SELECT 1 FROM variante v WHERE v.pays IN ({choisis}) AND {lisible})
-                  OR EXISTS (SELECT 1 FROM chaine e JOIN variante v ON {edition_lisible} WHERE e.parent = c.id AND v.pays IN ({choisis})))",
-            crate::pays::pays_sql("c"),
-            choisis = p.iter().map(|x| format!("'{}'", x.replace('\'', "''"))).collect::<Vec<_>>().join(",")
+    let choix = crate::pays::pays_affiches(base)?;
+    let sql = |x: &String| format!("'{}'", x.replace('\'', "''"));
+    let choisis = choix.iter().flatten().map(sql).collect::<Vec<_>>().join(",");
+    // Une chaîne créée à la main n'est d'aucun pays : hors de France, elle va avec le premier choisi, jamais masquée.
+    let vrai = |p: &&String| ![crate::rubrique::THEMATIQUES, crate::rubrique::CODE_ADULTES, crate::pays::PAYS_INCONNU].contains(&p.as_str());
+    let pays_chaine = match &choix {
+        Some(c) if !c.is_empty() && !c.iter().any(|p| p == crate::rubrique::PAYS_DU_DICTIONNAIRE) => format!(
+            "CASE WHEN c.origine <> 'rubrique' AND c.origine NOT LIKE 'dictionnaire%' THEN {} ELSE {} END",
+            sql(c.iter().find(vrai).unwrap_or(&c[0])),
+            crate::pays::pays_sql("c")
         ),
-        None => String::new(),
+        _ => crate::pays::pays_sql("c"),
+    };
+    let (pays, choisis_d_abord) = match choix {
+        Some(_) => (format!(
+            // Une chaîne d'un autre pays s'y montre aussi si une liste de ce pays la diffuse.
+            "AND ({pays_chaine} IN ({choisis}) OR EXISTS (SELECT 1 FROM variante v WHERE v.pays IN ({choisis}) AND {lisible})
+                  OR EXISTS (SELECT 1 FROM chaine e JOIN variante v ON {edition_lisible} WHERE e.parent = c.id AND v.pays IN ({choisis})))"
+        ), format!("{pays_chaine} NOT IN ({choisis}),")),
+        None => Default::default(),
     };
     let mut req = base.cnx.prepare(&format!(
         "SELECT c.id, COALESCE(c.nom_perso, c.nom), c.numero, COALESCE(c.categorie_perso, c.categorie), c.parent,
@@ -119,16 +139,16 @@ pub fn chaines(base: &Base) -> Result<Vec<ChaineListe>, Erreur> {
                                             ORDER BY date DESC, id DESC LIMIT 1)
                    WHERE {lisible}),
                 EXISTS (SELECT 1 FROM favori f WHERE f.chaine = c.id),
-                CAST(strftime('%s', c.vue_le) AS INTEGER), c.nom_perso IS NOT NULL
+                CAST(strftime('%s', c.vue_le) AS INTEGER), c.nom_perso IS NOT NULL, {pays_chaine}, b.nom, COALESCE(b.rang, 0)
          FROM chaine c LEFT JOIN chaine p ON p.id = c.parent
+         LEFT JOIN bouquet b ON b.origine = c.origine AND b.id = c.bouquet
          WHERE COALESCE(p.visible, c.visible) = 1
            -- Seulement les chaînes disponibles chez au moins une source (elles réapparaissent dès qu'un flux arrive) ;
            -- une parente reste si l'une de ses éditions l'est (France 3 et ses régions).
            AND (EXISTS (SELECT 1 FROM variante v WHERE {lisible})
                 OR EXISTS (SELECT 1 FROM chaine e JOIN variante v ON {edition_lisible} WHERE e.parent = c.id)) {pays}
-         ORDER BY {} <> '{}', COALESCE(p.ordre, c.ordre), COALESCE(p.rang, p.numero, c.rang, c.numero, 9999), COALESCE(p.nom, c.nom),
+         ORDER BY {choisis_d_abord} {pays_chaine} <> '{}', COALESCE(p.ordre, c.ordre), COALESCE(p.rang, p.numero, c.rang, c.numero, 9999), COALESCE(p.nom, c.nom),
                   c.parent IS NOT NULL, c.nom",
-        crate::pays::pays_sql("c"),
         crate::rubrique::PAYS_DU_DICTIONNAIRE
     ))?;
     let liste = req
@@ -145,6 +165,9 @@ pub fn chaines(base: &Base) -> Result<Vec<ChaineListe>, Erreur> {
                 favori: r.get(8)?,
                 vue_le: r.get(9)?,
                 renommee: r.get(10)?,
+                pays: r.get(11)?,
+                bouquet: r.get(12)?,
+                rang_bouquet: r.get(13)?,
             })
         })?
         .collect::<Result<_, _>>()?;
@@ -516,6 +539,27 @@ pub(crate) mod tests {
         assert!(c.iter().all(|c| c.id != "France2.fr"), "chaîne sans flux : cachée jusqu'à ce qu'une source la propose");
         assert_eq!(tf1.meilleure, None, "rien de mesuré");
         assert!(c.iter().all(|c| c.nb_variantes > 0 || c.parent.is_none()), "une édition sans flux est cachée aussi");
+    }
+
+    /// La page Chaînes range par pays, puis par catégorie ou par bouquet, « Général » (rang 0) en premier.
+    #[test]
+    fn chaque_chaine_porte_son_pays_et_son_bouquet() {
+        let base = base_essai();
+        crate::edition_chaines::creer_chaine(&base, "Ma télé", None).unwrap();
+        base.cnx
+            .execute_batch(
+                "UPDATE variante SET chaine = 'Eurosport1.fr' WHERE id = 11;
+                 UPDATE variante SET chaine = 'LaUne.be' WHERE id = 12;
+                 INSERT INTO variante (source, cle_stable, nom_brut, format, chaine, statut) VALUES (1, 'p.ts', 'Ma télé', 'ts', 'perso:matele', 'manuel');",
+            )
+            .unwrap();
+        let l = chaines(&base).unwrap();
+        let rangement = |id: &str| l.iter().find(|c| c.id == id).map(|c| (c.pays.as_str(), c.bouquet.as_deref(), c.rang_bouquet)).unwrap();
+        assert_eq!(rangement("TF1.fr"), ("FR", Some("Général"), 0));
+        assert_eq!(rangement("Eurosport1.fr"), ("FR", Some("Eurosport"), 3), "ordre des bouquets du dictionnaire");
+        assert_eq!(rangement("LaUne.be").0, "BE");
+        assert!(rangement("LaUne.be").1.is_some(), "bouquets de chaque pays, pas ceux de la France");
+        assert_eq!(rangement("perso:matele"), ("FR", None, 0), "chaîne créée par l'utilisateur : sans bouquet");
     }
 
     #[test]

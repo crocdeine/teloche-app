@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/版本-0.1-FF9F0A" alt="版本 0.1"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/版本-0.2-FF9F0A" alt="版本 0.2"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche 不提供任何频道、电影或播放列表。** 你需要添加自己有权使用的来源。
 
-> **0.1 版，首个公开版本。** 部分功能只在少数设备上试用过，请参阅[项目状态](#项目状态)。App 支持简体中文、英语、法语、德语和西班牙语。
+> **0.2 版。** Téloche 仍处于早期阶段：部分功能只在少数设备上试用过，请参阅[项目状态](#项目状态)。App 支持简体中文、英语、法语、德语和西班牙语。
 
 ## 工作原理
 
@@ -59,6 +59,7 @@
 - 电视节目指南（XMLTV）：正在播出的节目、各频道节目单、“今晚”、提醒
 - 回看过往节目（需 Xtream 来源提供存档）
 - 录制正在观看的频道，无需重新编码
+- 频道按类别或套餐分组，以卡片或列表显示
 - 收藏、最近观看的频道，可重命名、隐藏或重新排序频道
 - 按主题分类的直播赛事与活动
 
@@ -99,6 +100,8 @@
 2. 打开 Téloche。macOS 会提示无法验证此 App：点按**完成**。
 3. 前往**系统设置 → 隐私与安全性**，向下滚动，在 Téloche 旁点按**仍要打开**。每个版本只需操作一次。
 
+更新后，macOS 可能会要求输入 Mac 的密码，以便 Téloche 读取已保存的账户：输入密码，然后点按**始终允许**。
+
 ### iPhone (.ipa)
 
 需要 iOS 17 或更高版本。iPhone 只能运行已签名的 App，因此需要使用 [AltStore](https://altstore.io)、[SideStore](https://sidestore.io) 或 [Sideloadly](https://sideloadly.io) 等工具，以你自己的 Apple 账户为 `.ipa` 文件签名。使用免费 Apple 账户时，App 需要每 7 天续签一次；这些工具可以代为完成。
@@ -121,7 +124,7 @@ open apple/Teloche.xcodeproj
 
 ## 初次设置
 
-首次启动时选择你所在的国家或地区，然后打开**设置 → 来源 → 添加来源…** App 会使用设备的语言，你可以在**设置 → 语言**中更改。
+首次启动时选择你所在的国家或地区，然后打开**设置 → 来源 → 添加来源…** 未选择的国家或地区的频道会集中显示在最下方的“其他国家或地区”中。App 会使用设备的语言，你可以在**设置 → 语言**中更改。
 
 | 类型 | 需要填写 |
 |---|---|

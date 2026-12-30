@@ -133,7 +133,7 @@ struct ReglagesListe: View {
             Section {
                 Toggle("Chaînes récentes", isOn: $recentes)
             } footer: {
-                Text("Ajoute « Récentes » en tête de la liste : les 10 dernières chaînes regardées.")
+                Text("Ajoute « Récentes » dans Chaînes, après les favoris : les 10 dernières chaînes regardées.")
                     .font(.footnote).foregroundStyle(.secondary)
             }
         }

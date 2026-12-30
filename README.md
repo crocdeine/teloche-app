@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.1-FF9F0A" alt="version 0.1"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.2-FF9F0A" alt="version 0.2"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche does not provide any channels, movies or playlists.** You add your own sources, which you must be entitled to use.
 
-> **Version 0.1, first public version.** Some features have been tried on few devices so far, see [Project status](#project-status). The app is available in English, French, German, Spanish and Simplified Chinese.
+> **Version 0.2.** Téloche is still young: some features have been tried on few devices so far, see [Project status](#project-status). The app is available in English, French, German, Spanish and Simplified Chinese.
 
 ## How it works
 
@@ -59,6 +59,7 @@
 - TV guide (XMLTV): current program, per-channel schedule, tonight's programs, reminders
 - Catch-up on past programs, if your Xtream source archives them
 - Recording of the channel you are watching, without re-encoding
+- Channels sorted by category or by package, as cards or as a list
 - Favorites, recent channels, and channels you can rename, hide or reorder
 - Live events grouped by theme
 
@@ -99,6 +100,8 @@ Requires a Mac with Apple silicon (Intel Macs are not supported) and macOS 14 or
 2. Open Téloche. macOS says that it could not verify the app: click **Done**.
 3. Go to **System Settings → Privacy & Security**, scroll down, then click **Open Anyway** next to Téloche. You only do this once per version.
 
+After an update, macOS may ask for your Mac password so that Téloche can read your saved accounts: type it and click **Always Allow**.
+
 ### iPhone (.ipa)
 
 Requires iOS 17 or later. Apple only lets an iPhone run signed apps, so the `.ipa` has to be signed with your own Apple account by a sideloading tool such as [AltStore](https://altstore.io), [SideStore](https://sidestore.io) or [Sideloadly](https://sideloadly.io). With a free Apple account, the app must be renewed every 7 days; these tools can do it for you.
@@ -121,7 +124,7 @@ In Xcode, select the **Teloche** target → **Signing & Capabilities**, choose y
 
 ## First setup
 
-On first launch, choose your country, then open **Settings → Sources → Add a source…** The app follows the language of your device; you can change it in **Settings → Language**.
+On first launch, choose your country, then open **Settings → Sources → Add a source…** Channels from the countries you did not choose are grouped at the bottom, under “Other countries”. The app follows the language of your device; you can change it in **Settings → Language**.
 
 | Type | What to enter |
 |---|---|

@@ -414,7 +414,7 @@ impl Associateur {
     /// Pays de la liste (« BE| FRANCE 2 » → BE) quand la fiche est celle d'un autre pays ; `None` sinon.
     fn pays_de_diffusion(&self, chaine: &str, nom: &str, groupe: Option<&str>) -> Option<String> {
         let maison = chaine.split('@').next()?.rsplit('.').next()?;
-        crate::rubrique::pays(nom, groupe, &self.regles)
+        crate::rubrique::pays(nom, groupe.map(crate::rubrique::sans_etiquette), &self.regles)
             .filter(|p| !p.eq_ignore_ascii_case(maison) && (p == crate::rubrique::PAYS_DU_DICTIONNAIRE || self.autres.contains_key(p)))
     }
 
@@ -423,6 +423,7 @@ impl Associateur {
         // « beIN SP⚽RTS 1 » : le ballon remplace la lettre O.
         let ballon = (nom.contains("P⚽R") || nom.contains("p⚽r")).then(|| nom.replace('⚽', "o"));
         let nom = ballon.as_deref().unwrap_or(nom);
+        let groupe = groupe.map(crate::rubrique::sans_etiquette);
         etiquettes::edition_indienne(nom, groupe, self.decider_sans_langue(nom, tvg_id, groupe), self)
     }
 
@@ -1279,6 +1280,7 @@ pub fn associer_source(base: &mut Base, source: i64) -> Result<Rapport, Erreur> 
         if reconstruire {
             tx.execute_batch("DROP INDEX IF EXISTS variante_chaine; DROP INDEX IF EXISTS variante_rubrique;")?;
         }
+        let mut favori_suit = tx.prepare("INSERT OR IGNORE INTO favori (chaine) SELECT ?2 WHERE EXISTS (SELECT 1 FROM favori WHERE chaine = ?1)")?;
         let mut rubriques_vues = std::collections::HashSet::new();
         for (l, (d, rubrique, pays)) in variantes.iter().zip(decisions) {
             if let Some(r) = &rubrique
@@ -1289,6 +1291,12 @@ pub fn associer_source(base: &mut Base, source: i64) -> Result<Rapport, Erreur> 
             let apres = (d.chaine, Some(d.statut.as_str().to_owned()), Some(d.score), rubrique.map(|r| r.id), pays);
             // Une actualisation garde la plupart des décisions : on n'écrit que ce qui change.
             if apres != l.avant {
+                // Reconnu depuis, ou rangé ailleurs : l'étoile de l'ancienne ligne passe à la nouvelle.
+                if let (Some(ancienne), Some(nouvelle)) = (&l.avant.3, apres.0.as_ref().or(apres.3.as_ref()))
+                    && ancienne != nouvelle
+                {
+                    favori_suit.execute([ancienne, nouvelle])?;
+                }
                 ecrire.execute(params![l.id, apres.0, apres.1, apres.2, apres.3, l.avant.0, l.avant.1, apres.4])?;
             }
         }
@@ -2543,6 +2551,59 @@ mod tests {
         crate::dictionnaire::installer_dictionnaire(&mut b).unwrap();
         assert_eq!(reclasser(&mut b).unwrap(), 1);
         assert_eq!(etat(&b, "1"), (Some("TF1.fr".into()), "auto".into()));
+        assert_eq!(reclasser(&mut b).unwrap(), 0, "une seule fois");
+    }
+
+    /// Certaines listes mettent une étiquette devant chaque groupe (« Étiquette ║ PT| PORTUGAL ») : seul ce qui suit compte.
+    #[test]
+    fn etiquette_devant_le_groupe_ignoree() {
+        let mut b = Base::en_memoire().unwrap();
+        b.cnx.execute("INSERT INTO source (id, nom, type, adresse) VALUES (1, 'Ma source', 'm3u', 'x')", []).unwrap();
+        let noms = [("PT: NICKELODEON HD", "PT| PORTUGAL"), ("NBC (WLBZ) BANGOR, ME (D)", "US| NBC HD"), ("Chaîne inconnue", "PT| PORTUGAL"), ("FRANCE 2 HD", "BE| BELGIQUE")];
+        let lignes = noms.iter().enumerate().flat_map(|(i, (n, g))| {
+            [v(&format!("n{i}"), n, Some(g)), v(&format!("e{i}"), n, Some(&format!("Mon Étiquette 4k ║ {g}")))]
+        });
+        importer(&mut b, 1, lignes.collect()).unwrap();
+        associer_source(&mut b, 1).unwrap();
+        let lire = |cle: String| -> [Option<String>; 4] {
+            b.cnx.query_row("SELECT chaine, statut, rubrique, pays FROM variante WHERE cle_stable = ?1", [cle], |r| Ok([r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?])).unwrap()
+        };
+        for (i, (nom, _)) in noms.iter().enumerate() {
+            assert_eq!(lire(format!("e{i}")), lire(format!("n{i}")), "{nom}");
+        }
+        assert_eq!(lire("e1".into())[0].as_deref(), Some("WLBZ.us"));
+        assert_eq!(lire("e3".into())[3].as_deref(), Some("BE"));
+        // Le groupe enregistré reste celui de la liste : les corrections par groupe s'y réfèrent.
+        assert_eq!(b.cnx.query_row("SELECT groupe_brut FROM variante WHERE cle_stable = 'e0'", [], |r| r.get::<_, String>(0)).unwrap(), "Mon Étiquette 4k ║ PT| PORTUGAL");
+    }
+
+    /// Un flux qui change de ligne (règle ou dictionnaire mis à jour) emmène son étoile.
+    #[test]
+    fn le_favori_suit_le_flux_qui_change_de_ligne() {
+        let mut b = base_et_source();
+        b.cnx.execute_batch(
+            "INSERT INTO chaine (id, nom, categorie, origine) VALUES ('~Radio~KRAL', 'KRAL', 'Radio', 'rubrique');
+             INSERT INTO variante (source, cle_stable, nom_brut, groupe_brut, format, statut, rubrique)
+               VALUES (1, 'kral', 'TR: KRAL FM', 'TR| RADIO', 'ts', 'non_associee', '~Radio~KRAL');
+             INSERT INTO favori VALUES ('~Radio~KRAL');",
+        ).unwrap();
+        associer_source(&mut b, 1).unwrap();
+        let (rubrique, favoris): (String, String) = b.cnx.query_row(
+            "SELECT (SELECT rubrique FROM variante WHERE cle_stable = 'kral'), (SELECT group_concat(chaine) FROM favori)", [], |r| Ok((r.get(0)?, r.get(1)?)),
+        ).unwrap();
+        assert!(rubrique.starts_with("~Radio TR~"), "{rubrique}");
+        assert!(favoris.split(',').any(|f| f == rubrique), "{favoris}");
+    }
+
+    /// Une règle corrigée dans le code reclasse aussi les listes, même si aucun dictionnaire n'a changé.
+    #[test]
+    fn nouvelles_regles_reclassent_les_listes_deja_la() {
+        let mut b = base_et_source();
+        associer_source(&mut b, 1).unwrap();
+        b.definir_reglage("dictionnaire_empreinte", &crate::dictionnaire::empreinte(crate::dictionnaire::VERSION_DES_REGLES - 1)).unwrap();
+        crate::dictionnaire::installer_dictionnaire(&mut b).unwrap();
+        assert_eq!(reclasser(&mut b).unwrap(), 1);
+        crate::dictionnaire::installer_dictionnaire(&mut b).unwrap();
         assert_eq!(reclasser(&mut b).unwrap(), 0, "une seule fois");
     }
 

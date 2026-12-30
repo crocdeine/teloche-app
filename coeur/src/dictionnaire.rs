@@ -191,6 +191,8 @@ pub struct Dictionnaire {
     pub pays: Option<String>,
     /// Bloc `regles` tel quel (validé), conservé pour être fusionné avec les autres.
     pub regles: Value,
+    /// Bouquets (identifiant, nom) dans l'ordre d'affichage, « Général » en premier ; vide dans une préconfiguration.
+    pub bouquets: Vec<(String, String)>,
     pub entrees: Vec<Entree>,
 }
 
@@ -214,6 +216,9 @@ pub fn lire(json: &str) -> Result<Dictionnaire, Erreur> {
     }
     let regles = racine.get("regles").cloned().unwrap_or(Value::Object(Map::new()));
     objet(&regles, "regles", CHAMPS_REGLES)?;
+    let bouquets = racine.get("bouquets").and_then(Value::as_array).into_iter().flatten()
+        .filter_map(|b| Some((b["id"].as_str()?.to_owned(), b["nom"].as_str()?.to_owned())))
+        .collect();
     let mut entrees = Vec::new();
     for cle in ["chaines", "editions"] {
         let liste = match racine.get(cle) {
@@ -231,7 +236,7 @@ pub fn lire(json: &str) -> Result<Dictionnaire, Erreur> {
         toutes.push(serde_json::from_str::<Value>(TNT).map_err(|e| erreur(e.to_string()))?["regles"].clone());
     }
     verifier_cles(&entrees, &Regles::depuis_json(&fusionner(&toutes)))?;
-    Ok(Dictionnaire { version, pays, regles, entrees })
+    Ok(Dictionnaire { version, pays, regles, bouquets, entrees })
 }
 
 fn objet<'a>(v: &'a Value, ou: &str, permis: &[&str]) -> Result<&'a Map<String, Value>, Erreur> {
@@ -387,6 +392,10 @@ pub fn verifier_avec_base(base: &Base, d: &Dictionnaire, origine: &str) -> Resul
 pub fn charger(base: &mut Base, d: &Dictionnaire, origine: &str) -> Result<(), Erreur> {
     let tx = base.cnx.transaction()?;
     tx.execute("DELETE FROM alias WHERE origine = ?1", [origine])?;
+    tx.execute("DELETE FROM bouquet WHERE origine = ?1", [origine])?;
+    for (rang, (id, nom)) in d.bouquets.iter().enumerate() {
+        tx.execute("INSERT OR REPLACE INTO bouquet (origine, id, nom, rang) VALUES (?1, ?2, ?3, ?4)", params![origine, id, nom, rang as i64])?;
+    }
     for e in &d.entrees {
         match &e.nom {
             Some(nom) => {
@@ -473,14 +482,22 @@ fn retirer_fiches_disparues(base: &mut Base, origines: &HashMap<String, String>)
     Ok(())
 }
 
-/// Installe ou met à jour les dictionnaires embarqués (France, puis les autres pays) s'ils ont changé
-/// depuis la dernière ouverture.
-pub fn installer_dictionnaire(base: &mut Base) -> Result<(), Erreur> {
+/// À augmenter quand une règle d'association écrite dans le code change : les listes déjà là sont alors reclassées.
+pub(crate) const VERSION_DES_REGLES: u32 = 2;
+
+pub(crate) fn empreinte(regles: u32) -> String {
     use std::hash::{DefaultHasher, Hash, Hasher};
     let mut h = DefaultHasher::new();
     FRANCE.hash(&mut h);
     AUTRES_PAYS.hash(&mut h);
-    let empreinte = h.finish().to_string();
+    regles.hash(&mut h);
+    h.finish().to_string()
+}
+
+/// Installe ou met à jour les dictionnaires embarqués (France, puis les autres pays) s'ils ont changé
+/// depuis la dernière ouverture.
+pub fn installer_dictionnaire(base: &mut Base) -> Result<(), Erreur> {
+    let empreinte = empreinte(VERSION_DES_REGLES);
     if base.reglage("dictionnaire_empreinte")?.as_deref() == Some(empreinte.as_str()) {
         return Ok(());
     }
@@ -530,6 +547,30 @@ mod tests {
                 assert!(bouquets.contains(&b), "{} : bouquet inconnu {b}", e["id"]);
             }
         }
+    }
+
+    /// Chaque chaîne trouve le nom de son bouquet en base, et un bouquet retiré d'un dictionnaire en part.
+    #[test]
+    fn les_bouquets_arrivent_en_base() {
+        let mut base = Base::en_memoire().unwrap();
+        let sans_nom = "SELECT COUNT(*) FROM chaine c LEFT JOIN bouquet b ON b.origine = c.origine AND b.id = c.bouquet WHERE b.id IS NULL";
+        assert_eq!(compter(&base, sans_nom), 0);
+        assert_eq!(compter(&base, "SELECT COUNT(*) FROM bouquet WHERE rang = 0 AND id <> 'general'"), 0);
+        base.cnx
+            .execute_batch(
+                "INSERT INTO bouquet (origine, id, nom, rang) VALUES ('dictionnaire', 'ancien', 'Ancien', 99);
+                 DELETE FROM reglage WHERE cle = 'dictionnaire_empreinte';",
+            )
+            .unwrap();
+        installer_dictionnaire(&mut base).unwrap();
+        assert_eq!(compter(&base, "SELECT COUNT(*) FROM bouquet WHERE id = 'ancien'"), 0);
+    }
+
+    /// « Sport › Sport » venait d'un import : les catégories françaises n'ont pas de sous-niveau.
+    #[test]
+    fn categories_francaises_sans_sous_niveau() {
+        let l: Vec<String> = lire(FRANCE).unwrap().entrees.into_iter().filter(|e| e.categorie.as_ref().is_some_and(|c| c.contains('›'))).map(|e| e.id).collect();
+        assert!(l.is_empty(), "{l:?}");
     }
 
     #[test]

@@ -298,7 +298,7 @@
 				"CODE_SIGN_STYLE[sdk=iphoneos*]" = Automatic;
 				"CODE_SIGN_STYLE[sdk=macosx*]" = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEAD_CODE_STRIPPING = YES;
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = "";
 				"DEVELOPMENT_TEAM[sdk=macosx*]" = "";
@@ -332,7 +332,7 @@
 				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/../coeur/target/aarch64-apple-darwin/release";
 				"LIBRARY_SEARCH_PATHS[sdk=iphoneos*]" = "$(SRCROOT)/../coeur/target/aarch64-apple-ios/release";
 				"LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(SRCROOT)/../coeur/target/aarch64-apple-ios-sim/release";
-				MARKETING_VERSION = 0.1;
+				MARKETING_VERSION = 0.2;
 				OTHER_LDFLAGS = (
 					"-lteloche_coeur",
 					"-framework",
@@ -364,7 +364,7 @@
 				"CODE_SIGN_STYLE[sdk=iphoneos*]" = Automatic;
 				"CODE_SIGN_STYLE[sdk=macosx*]" = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEAD_CODE_STRIPPING = YES;
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = "";
 				"DEVELOPMENT_TEAM[sdk=macosx*]" = "";
@@ -398,7 +398,7 @@
 				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/../coeur/target/aarch64-apple-darwin/release";
 				"LIBRARY_SEARCH_PATHS[sdk=iphoneos*]" = "$(SRCROOT)/../coeur/target/aarch64-apple-ios/release";
 				"LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(SRCROOT)/../coeur/target/aarch64-apple-ios-sim/release";
-				MARKETING_VERSION = 0.1;
+				MARKETING_VERSION = 0.2;
 				OTHER_LDFLAGS = (
 					"-lteloche_coeur",
 					"-framework",

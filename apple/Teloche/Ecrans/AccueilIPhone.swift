@@ -9,18 +9,22 @@ import SwiftUI
 struct AccueilIPhone: View {
     private enum Onglet: Hashable { case salon, chaines, films, guide, reglages }
 
+    @Environment(Modele.self) private var modele
     @Environment(SeanceLecture.self) private var seance
     @Environment(\.scenePhase) private var phase
     @State private var verrouillage: CommandesVerrouillage?
     @State private var onglet: Onglet = .salon
     @State private var carteOuverte: RetourCarteIPhone?
     @State private var retour: RetourCarteIPhone?
-    @State private var rechercheEnCours: String?
-    // Le mini-lecteur peut recréer les onglets. Garder les clés de Chaînes au niveau de l'accueil.
-    @SceneStorage("chaines.recherche") private var rechercheSauvegardee = ""
-    @SceneStorage("chaines.categorie") private var categorie: String?
-    @SceneStorage("chaines.favoris") private var favoris = false
-    @SceneStorage("chaines.presentation") private var presentation: ParcoursChaines.Presentation = .liste
+    /// Rayons de Chaînes, calculés à chaque changement de la liste ou du rangement.
+    @State private var rayons: [RayonChaines] = []
+    @AppStorage(RangementChaines.cle) private var rangement = RangementChaines.categories
+    // Le mini-lecteur peut recréer les onglets : ce qui est ouvert dans Chaînes est gardé au niveau de l'accueil.
+    @State private var cheminChaines: [String] = []
+    @State private var rechercheChaines = ""
+
+    /// Rayon à l'écran dans l'onglet Chaînes : le zapping et la liste sur l'image s'y limitent.
+    private var rayonOuvert: RayonChaines? { onglet == .chaines ? rayons.first { $0.id == cheminChaines.last } : nil }
 
     var body: some View {
         @Bindable var seance = seance
@@ -35,11 +39,8 @@ struct AccueilIPhone: View {
             .safeAreaInset(edge: .bottom, spacing: 0) { piedOnglet(actualisation: true) }
             .tabItem { Label("Salon", systemImage: "house") }
             .tag(Onglet.salon)
-            NavigationStack {
-                ChainesIPhone(recherche: rechercheChaines, categorie: $categorie, favoris: $favoris,
-                              presentation: $presentation, actif: onglet == .chaines,
-                              retour: onglet == .chaines ? retour : nil, lire: lire, ouvrir: seance.ouvrirLecteurIPhone)
-            }
+            ChainesIPhone(rayons: rayons, chemin: $cheminChaines, recherche: $rechercheChaines, actif: onglet == .chaines,
+                          retour: onglet == .chaines ? retour : nil, lire: lire)
             .safeAreaInset(edge: .bottom, spacing: 0) { piedOnglet(actualisation: true) }
             .tabItem { Label("Chaînes", systemImage: "tv") }
             .tag(Onglet.chaines)
@@ -57,14 +58,19 @@ struct AccueilIPhone: View {
                 .tag(Onglet.reglages)
         }
         .miniLecteurNatif(actif: seance.variante != nil) { MiniLecteur(natif: true, ouvrir: seance.ouvrirLecteurIPhone) }
-        .fullScreenCover(isPresented: $seance.lecteurPleinEcran, onDismiss: retourDuLecteur) { LecteurIPhone() }
+        .fullScreenCover(isPresented: $seance.lecteurPleinEcran, onDismiss: retourDuLecteur) { LecteurIPhone(rayon: rayonOuvert) }
         .onChange(of: onglet) { _, _ in
             retour = nil
-            if onglet == .guide || onglet == .reglages { seance.ordreZapping = nil }
+            // Le Salon pose son propre ordre ; Films et séries gardent le dernier.
+            if onglet != .salon, onglet != .films { seance.ordreZapping = rayonOuvert?.chaines }
         }
-        .onChange(of: presentation) { _, _ in retour = nil }
-        .onChange(of: rechercheEnCours) { _, texte in
-            if let texte { rechercheSauvegardee = texte }
+        .onChange(of: rayonOuvert) { _, rayon in
+            if onglet == .chaines { seance.ordreZapping = rayon?.chaines }
+        }
+        .onChange(of: cheminChaines) { retour = nil }
+        .task(id: RayonChaines.Demande(chaines: modele.chaines, rangement: rangement, choisis: modele.paysAffiches)) {
+            let nouveaux = await RayonChaines.horsEcran(modele, par: rangement)
+            if !Task.isCancelled { rayons = nouveaux }
         }
         .onAppear { verrouillage = verrouillage ?? CommandesVerrouillage(seance: seance) }
         .onChange(of: phase) { _, p in
@@ -72,21 +78,9 @@ struct AccueilIPhone: View {
         }
     }
 
-    // Le champ natif relit immédiatement le texte courant, sans attendre sa persistance.
-    private var rechercheChaines: Binding<String> {
-        Binding(get: { rechercheEnCours ?? rechercheSauvegardee },
-                set: { rechercheEnCours = $0 })
-    }
-
     private func ouvrirTousLesFavoris() {
-        var parcours = ParcoursChaines(presentation: presentation,
-                                        filtres: FiltresChaines(recherche: rechercheChaines.wrappedValue,
-                                                              favoris: favoris, categorie: categorie))
-        parcours.ouvrirTousLesFavoris()
-        rechercheChaines.wrappedValue = parcours.filtres.recherche
-        categorie = parcours.filtres.categorie
-        favoris = parcours.filtres.favoris
-        presentation = parcours.presentation
+        rechercheChaines = ""
+        cheminChaines = [RayonChaines.favoris]
         onglet = .chaines
     }
 
@@ -154,206 +148,6 @@ private extension View {
         } else {
             self
         }
-    }
-}
-
-private struct ChainesIPhone: View {
-    @Binding var recherche: String
-    @Binding var categorie: String?
-    @Binding var favoris: Bool
-    @Binding var presentation: ParcoursChaines.Presentation
-    let actif: Bool
-    let retour: RetourCarteIPhone?
-    let lire: (ChaineListe, RetourCarteIPhone) -> Void
-    let ouvrir: () -> Void
-
-    @Environment(Modele.self) private var modele
-    @Environment(SeanceLecture.self) private var seance
-    @Environment(\.verticalSizeClass) private var hauteur
-    @AppStorage("recentes") private var recentesActives = false
-    @AccessibilityFocusState(for: .voiceOver) private var carteVoiceOver: String?
-    @State private var grille: ChaineListe?
-    @State private var ajout = false
-
-    private var categories: [String] {
-        var vues = Set<String>()
-        return modele.chaines.compactMap(\.categorie).filter { vues.insert($0).inserted }
-    }
-
-    private var filtresDefilants: Bool {
-        hauteur == .compact && presentation == .mosaique && !modele.sources.isEmpty
-    }
-
-    var body: some View {
-        let recentes = categorie == Pastilles.recentes
-        let filtres = FiltresChaines(recherche: recherche, favoris: favoris, categorie: recentes ? nil : categorie)
-        let resultats = filtres.appliquer(a: modele.chaines, editions: modele.editions)
-        let parentes = recentes ? resultats.recentes() : resultats.parentes
-        let ordre = presentation == .liste ? parentes : parentes.map { resultats.chaineALire(pour: $0) ?? $0 }
-        VStack(spacing: 0) {
-            if !filtresDefilants { selecteurPresentation }
-            if modele.sources.isEmpty {
-                BienvenueIPhone(ajouter: { ajout = true })
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
-            } else {
-                if !filtresDefilants { pastilles }
-                catalogue(resultats: resultats, parentes: parentes)
-                    .environment(\.pagesLogos, PagesLogos(ordre, actif: actif && !seance.lecteurPleinEcran,
-                                                         parCategorie: categorie == nil && !favoris && recherche.isEmpty))
-            }
-        }
-        .navigationTitle("Chaînes")
-        .searchable(text: $recherche, placement: .navigationBarDrawer(displayMode: filtresDefilants ? .automatic : .always),
-                    prompt: "Rechercher une chaîne")
-        .sheet(isPresented: $ajout) { AjoutSource() }
-        .sheet(item: $grille) { GrilleChaine(chaine: $0) }
-        .onChange(of: recentesActives) { _, actives in
-            if !actives, categorie == Pastilles.recentes { categorie = nil }
-        }
-        .onChange(of: actif ? ordre.map(\.id) : nil, initial: true) {
-            if actif { seance.ordreZapping = ordre }
-        }
-    }
-
-    private var pastilles: some View {
-        Pastilles(categories: (recentesActives ? [Pastilles.recentes] : []) + categories,
-                  choix: $categorie, favoris: $favoris)
-    }
-
-    private var selecteurPresentation: some View {
-        HStack(spacing: Jetons.Espace.s) {
-            boutonPresentation("Liste", mode: .liste)
-            boutonPresentation("Mosaïque", mode: .mosaique)
-        }
-        .padding(.horizontal, Jetons.Espace.m)
-        .padding(.vertical, Jetons.Espace.xs)
-    }
-
-    private func boutonPresentation(_ titre: LocalizedStringKey, mode: ParcoursChaines.Presentation) -> some View {
-        Button { presentation = mode } label: {
-            Text(titre).font(.subheadline.weight(.semibold))
-                .frame(maxWidth: .infinity, minHeight: 44)
-                .background(presentation == mode ? Jetons.Couleur.separateur : Jetons.Couleur.surface,
-                            in: .rect(cornerRadius: Jetons.Rayon.petit))
-                .contentShape(.rect)
-        }
-        .buttonStyle(.plain)
-        .accessibilityAddTraits(presentation == mode ? .isSelected : [])
-    }
-
-    @ViewBuilder private func catalogue(resultats: ResultatsChaines, parentes: [ChaineListe]) -> some View {
-        if presentation == .mosaique {
-            MosaiqueIPhone(parentes: parentes, resultats: resultats, retour: retour, lire: lire,
-                           filtresDefilants: filtresDefilants) {
-                if filtresDefilants {
-                    selecteurPresentation
-                    pastilles
-                }
-                if parentes.isEmpty { etatVide }
-            }
-        } else {
-            let noeuds = parentes.map { Noeud(chaine: $0, editions: resultats.editions(de: $0)) }
-            ScrollViewReader { defilement in
-                List {
-                    if recherche.count >= 3 { ProgrammesTrouves(recherche: recherche, grille: { grille = $0 }, lancer: ouvrir) }
-                    OutlineGroup(noeuds, children: \.enfants, content: ligne)
-                }
-                .listStyle(.plain)
-                .overlay { if parentes.isEmpty { etatVide } }
-                .task(id: retour?.id) {
-                    guard let retour, parentes.contains(where: { $0.id == (retour.parente ?? retour.carte) }) else { return }
-                    await Task.yield()
-                    guard !Task.isCancelled else { return }
-                    if let parente = retour.parente { defilement.scrollTo(parente) }
-                    defilement.scrollTo(retour.carte)
-                    carteVoiceOver = retour.carte
-                }
-            }
-        }
-    }
-
-    private func ligne(_ n: Noeud) -> some View {
-        Button {
-            lire(n.chaine, RetourCarteIPhone(carte: n.chaine.id, parente: n.chaine.parent))
-        } label: {
-            LigneChaine(chaine: n.chaine, sousTitre: n.enfants.map { LigneChaine.editions($0.count) }) { grille = $0 }
-        }
-        .tint(.primary)
-        .swipeActions {
-            Button(n.chaine.favori ? "Retirer" : "Favori", systemImage: n.chaine.favori ? "star.slash" : "star") {
-                modele.basculerFavori(n.chaine.id)
-            }
-            .tint(.yellow)
-        }
-        .id(n.chaine.id)
-        .listRowBackground(n.chaine.id == seance.chaine?.id ? Jetons.Couleur.separateur : nil)
-        .accessibilityFocused($carteVoiceOver, equals: n.chaine.id)
-    }
-
-    @ViewBuilder private var etatVide: some View {
-        if modele.chaines.isEmpty {
-            ContentUnavailableView("Aucune chaîne", systemImage: "tv",
-                                   description: Text("Ajoutez ou actualisez une source dans Réglages > Sources."))
-        } else if categorie == Pastilles.recentes, recherche.isEmpty, !favoris {
-            ContentUnavailableView("Aucune chaîne récente", systemImage: "clock",
-                                   description: Text("Les chaînes que vous regardez apparaîtront ici."))
-        } else if favoris, recherche.isEmpty {
-            ContentUnavailableView("Aucun favori", systemImage: "star",
-                                   description: Text("Dans Liste, glissez une chaîne vers la gauche pour l’ajouter."))
-        } else if presentation == .mosaique {
-            ContentUnavailableView("Aucune chaîne correspondante", systemImage: "magnifyingglass")
-        }
-    }
-}
-
-/// Pastilles de catégories défilant à l'horizontale ; la choisie en clair.
-private struct Pastilles: View {
-    let categories: [String]
-    @Binding var choix: String?
-    @Binding var favoris: Bool
-    /// Pastille « Récentes » (option de Réglages), placée en premier.
-    static let recentes = "Récentes"
-    /// Suit la taille du texte choisie sur l'iPhone.
-    @ScaledMetric(relativeTo: .subheadline) private var rond = 36.0
-
-    var body: some View {
-        ScrollView(.horizontal, showsIndicators: false) {
-            HStack(spacing: Jetons.Espace.s) {
-                // Rond étoile : n'afficher que les favoris (se combine avec la catégorie).
-                Button { favoris.toggle() } label: {
-                    Image(systemName: favoris ? "star.fill" : "star")
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundStyle(favoris ? Jetons.Couleur.fond : Jetons.Couleur.texte)
-                        .frame(width: rond, height: rond)
-                        .background(favoris ? Jetons.Couleur.texte : Jetons.Couleur.surface, in: .circle)
-                        .frame(minWidth: 44, minHeight: 44)
-                        .contentShape(.rect)
-                }
-                .buttonStyle(.plain)
-                .accessibilityLabel("Favoris")
-                .accessibilityAddTraits(favoris ? .isSelected : [])
-                pastille(String(localized: "Toutes"), nil)
-                ForEach(categories, id: \.self) { pastille(traduitCategorie($0), $0) }
-            }
-            .padding(.horizontal, Jetons.Espace.m)
-            .padding(.vertical, Jetons.Espace.xs)
-        }
-    }
-
-    private func pastille(_ titre: String, _ valeur: String?) -> some View {
-        let choisie = choix == valeur
-        return Button { choix = valeur } label: {
-            Text(titre)
-                .font(.subheadline.weight(choisie ? .semibold : .regular))
-                .foregroundStyle(choisie ? Jetons.Couleur.fond : Jetons.Couleur.texte)
-                .padding(.horizontal, Jetons.Espace.m)
-                .frame(minHeight: 36)
-                .background(choisie ? Jetons.Couleur.texte : Jetons.Couleur.surface, in: .capsule)
-                .frame(minHeight: 44) // zone de toucher
-                .contentShape(.rect)
-        }
-        .buttonStyle(.plain)
-        .accessibilityAddTraits(choisie ? .isSelected : [])
     }
 }
 
@@ -426,6 +220,7 @@ private struct MiniLecteur: View {
 
 /// Lecteur plein écran : l'image, la carte du direct, et les menus Qualité, Fournisseur, Pistes, Infos.
 private struct LecteurIPhone: View {
+    let rayon: RayonChaines?
     @Environment(\.dismiss) private var fermer
     @Environment(Modele.self) private var modele
     @Environment(SeanceLecture.self) private var seance
@@ -471,7 +266,7 @@ private struct LecteurIPhone: View {
                 .alerteTeloche(modele)
                 // Liste en surimpression : l'image reste visible au-dessus du panneau.
                 .sheet(isPresented: $chaines) {
-                    ListeSurimpression(visible: $chaines)
+                    ListeSurimpression(visible: $chaines, rayon: rayon)
                         .presentationDetents([.medium, .large])
                         .presentationBackgroundInteraction(.enabled(upThrough: .medium))
                 }

@@ -13,7 +13,7 @@ struct PremierChoixPays: View {
     /// Pays des sources s'il y en a, plus quelques pays courants et celui de l'appareil.
     private var proposes: [String] {
         let dispo = (try? modele.coeur.paysDisponibles().map(\.code)) ?? []
-        let courants = ["FR", "BE", "CH", "CA", "QC", "UK", "US", "DE", "ES", "IT", "PT", "NL", "TR", "AR", "MA", "DZ", "TN"]
+        let courants = ["FR", "BE", "CH", "CA", "UK", "US", "DE", "ES", "IT", "PT", "NL", "TR", "AR", "MA"]
         var vus = Set<String>()
         return ([Modele.paysAppareil] + dispo + courants).filter { $0 != "?" && $0 != "ADULTES" && vus.insert($0).inserted }
             .sorted { Modele.nomPays($0).localizedCompare(Modele.nomPays($1)) == .orderedAscending }

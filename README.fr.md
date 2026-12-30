@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.1-FF9F0A" alt="version 0.1"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.2-FF9F0A" alt="version 0.2"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche ne fournit aucune chaîne, aucun film et aucune liste.** Vous ajoutez vos propres sources, que vous devez avoir le droit d'utiliser.
 
-> **Version 0.1, première version publique.** Certaines fonctions ont été essayées sur peu d'appareils, voir [État du projet](#état-du-projet). L'app existe en français, anglais, allemand, espagnol et chinois simplifié.
+> **Version 0.2.** Téloche est encore jeune : certaines fonctions ont été essayées sur peu d'appareils, voir [État du projet](#état-du-projet). L'app existe en français, anglais, allemand, espagnol et chinois simplifié.
 
 ## Comment ça marche
 
@@ -59,6 +59,7 @@
 - Guide TV (XMLTV) : programme en cours, grille par chaîne, « Ce soir », rappels
 - « Revoir » un programme passé, si votre source Xtream l'archive
 - Enregistrement de la chaîne regardée, sans réencodage
+- Chaînes rangées par catégorie ou par bouquet, en cartes ou en lignes
 - Favoris, chaînes récentes, chaînes à renommer, masquer ou réordonner
 - Événements en direct regroupés par thème
 
@@ -99,6 +100,8 @@ Il faut un Mac à puce Apple (les Mac Intel ne sont pas pris en charge) et macOS
 2. Ouvrez Téloche. macOS indique qu'il n'a pas pu vérifier l'app : cliquez sur **Terminé**.
 3. Allez dans **Réglages Système → Confidentialité et sécurité**, descendez, puis cliquez sur **Ouvrir quand même** à côté de Téloche. C'est à faire une seule fois par version.
 
+Après une mise à jour, macOS peut demander le mot de passe de votre Mac pour que Téloche relise vos comptes enregistrés : tapez-le, puis cliquez sur **Toujours autoriser**.
+
 ### iPhone (.ipa)
 
 Il faut iOS 17 ou plus récent. Un iPhone n'accepte que les apps signées : le fichier `.ipa` doit donc être signé avec votre propre compte Apple par un outil comme [AltStore](https://altstore.io), [SideStore](https://sidestore.io) ou [Sideloadly](https://sideloadly.io). Avec un compte Apple gratuit, l'app est à renouveler tous les 7 jours ; ces outils peuvent s'en charger.
@@ -121,7 +124,7 @@ Dans Xcode, cible **Teloche** → **Signing & Capabilities**, choisissez votre �
 
 ## Premiers réglages
 
-Au premier lancement, choisissez votre pays, puis ouvrez **Réglages → Sources → Ajouter une source…** L'app suit la langue de votre appareil ; vous pouvez la changer dans **Réglages → Langue**.
+Au premier lancement, choisissez votre pays, puis ouvrez **Réglages → Sources → Ajouter une source…** Les chaînes des pays que vous n'avez pas choisis sont réunies tout en bas, dans « Autres pays ». L'app suit la langue de votre appareil ; vous pouvez la changer dans **Réglages → Langue**.
 
 | Type | À renseigner |
 |---|---|
