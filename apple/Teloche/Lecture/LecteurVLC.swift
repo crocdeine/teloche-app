@@ -24,7 +24,9 @@ final class LecteurVLC: NSObject, VLCMediaPlayerDelegate {
     private(set) var audioCourant = -1
     private(set) var sousTitreCourant = -1
     /// Volume (0 à 1) et son coupé : gardés d'une chaîne à l'autre et d'un lancement à l'autre.
-    var volume = UserDefaults.standard.object(forKey: "volume") as? Double ?? 1 {
+    /// Muet pendant les tests automatiques (1er janv. 2027).
+    var volume = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil ? 0
+        : UserDefaults.standard.object(forKey: "volume") as? Double ?? 1 {
         didSet { UserDefaults.standard.set(volume, forKey: "volume"); appliquerSon() }
     }
     var muet = false { didSet { appliquerSon() } }
@@ -61,7 +63,10 @@ final class LecteurVLC: NSObject, VLCMediaPlayerDelegate {
     @ObservationIgnored let vue = UIView()
     #endif
 
-    @ObservationIgnored private let bibliotheque = VLCLibrary(options: ["--quiet", "--no-osd", "--no-snapshot-preview"]) // captures (écran noir) invisibles
+    /// `--no-snapshot-preview` : captures (écran noir) invisibles. `--no-volume-save` : sinon VLC enregistre le
+    /// volume dans ses propres réglages à chaque lecture, sur le fil de l'écran, derrière un verrou qui a bloqué
+    /// l'app pour de bon (pris sur le fait le 1er janv. 2027). Le volume est déjà gardé par l'app.
+    @ObservationIgnored private let bibliotheque = VLCLibrary(options: ["--quiet", "--no-osd", "--no-snapshot-preview", "--no-volume-save"])
     @ObservationIgnored private var lecteur: VLCMediaPlayer?
     /// Avertissements de VLC sur le son (son haché ou désynchronisé alors qu'il arrive).
     @ObservationIgnored private let journalSon = JournalSon()
@@ -149,7 +154,7 @@ final class LecteurVLC: NSObject, VLCMediaPlayerDelegate {
 
     func mediaPlayerStateChanged(_ notification: Notification) {
         guard let l = notification.object as? VLCMediaPlayer, l === lecteur else { return }
-        if l.state == .playing { appliquerSon() } // la sortie son n'existe qu'une fois la lecture lancée
+        if l.state == .playing { appliquerSon() } // le décalage du son demande une lecture lancée
         switch l.state {
         case .error: erreurVue = true; etat = .erreur
         case .paused: etat = .pause
@@ -188,6 +193,7 @@ final class LecteurVLC: NSObject, VLCMediaPlayerDelegate {
         recadre = false
         decalageSousTitresMs = 0
         etat = .chargement
+        appliquerSon() // dès maintenant : VLC ne retient plus le volume, il démarrerait à 100 %
         l.play()
         suivi = Task { [weak self] in await self?.suivre(l, media, film: debutFilm != nil) }
     }
@@ -203,9 +209,11 @@ final class LecteurVLC: NSObject, VLCMediaPlayerDelegate {
                 return signaler(Releve(reussite: false, raisonEchec: "aucune image dans le délai"))
             }
             let p = Pistes(media.tracksInformation)
-            if p.hauteur > 0, l.videoSize.height > 0 {
+            // Radio : souvent sans image, le son décodé suffit.
+            let sonSeul = surveillance.imageFixe && p.hauteur == 0 && p.nombreAudio > 0 && media.statistics.decodedAudio > 0
+            if sonSeul || (p.hauteur > 0 && l.videoSize.height > 0) {
                 if etat != .pause { etat = .lecture }
-                signaler(Releve(reussite: true, largeur: p.largeur, hauteur: p.hauteur,
+                signaler(Releve(reussite: true, largeur: sonSeul ? nil : p.largeur, hauteur: sonSeul ? nil : p.hauteur,
                                 imagesParSeconde: p.imagesParSeconde, codecVideo: p.codecVideo,
                                 codecAudio: p.codecAudio, pistesAudio: p.nombreAudio,
                                 demarrageMs: Int((ContinuousClock.now - debut) / .milliseconds(1)),
@@ -341,6 +349,16 @@ final class LecteurVLC: NSObject, VLCMediaPlayerDelegate {
     private func panne(_ raison: String) {
         etat = .erreur
         surPanne?(raison)
+    }
+
+    /// Écran noir sans autre flux à proposer : la lecture continue, l'image n'est plus jugée
+    /// (coupure et absence de données le restent).
+    func garder() {
+        guard let l = lecteur, let media = l.media else { return }
+        regles.reprendre() // sinon le noir déjà compté la relancerait au relevé suivant
+        regles.imageFixe = true
+        etat = .lecture
+        suivi = Task { [weak self] in await self?.surveiller(l, media) }
     }
 
     private func signaler(_ r: Releve) {

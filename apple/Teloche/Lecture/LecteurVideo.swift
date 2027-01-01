@@ -11,5 +11,6 @@ protocol LecteurVideo {
     /// Ouvre le flux sans image ni son, relève ses propriétés, puis le ferme.
     /// Jamais plus long que `delai` pour obtenir les propriétés.
     /// `agent` : identifiant de lecteur imposé par la source (user-agent), sinon celui de VLC.
-    func mesurer(_ adresse: URL, delai: Duration, agent: String?) async -> Releve
+    /// `radio` : le son suffit, l'absence d'image n'est pas un échec.
+    func mesurer(_ adresse: URL, delai: Duration, agent: String?, radio: Bool) async -> Releve
 }

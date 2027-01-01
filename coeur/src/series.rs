@@ -263,7 +263,7 @@ impl Coeur {
     }
 
     pub fn chercher_series(&self, texte: String, limite: u32) -> Result<Vec<Serie>, Erreur> {
-        chercher_series(&self.base.lock().unwrap(), &texte, limite)
+        chercher_series(&Base::ouvrir(&self.chemin)?, &texte, limite)
     }
 }
 

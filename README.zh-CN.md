@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/版本-0.2-FF9F0A" alt="版本 0.2"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/版本-0.3-FF9F0A" alt="版本 0.3"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche 不提供任何频道、电影或播放列表。** 你需要添加自己有权使用的来源。
 
-> **0.2 版。** Téloche 仍处于早期阶段：部分功能只在少数设备上试用过，请参阅[项目状态](#项目状态)。App 支持简体中文、英语、法语、德语和西班牙语。
+> **0.3 版。** Téloche 仍处于早期阶段：部分功能只在少数设备上试用过，请参阅[项目状态](#项目状态)。App 支持简体中文、英语、法语、德语和西班牙语。
 
 ## 工作原理
 
@@ -44,7 +44,7 @@
 1. **添加**：输入 Xtream 账户或 M3U 播放列表（地址或文件），可以添加多个。
 2. **识别**：Téloche 会整理名称，并与按国家和地区划分的词典进行比对。“FR | 示例 1 FHD”和“示例 1 HD”会合并为一个频道“示例 1”。无法确定时，它会询问你，而不是猜测。
 3. **测量**：逐个打开流（不显示画面、不播放声音），读取真实分辨率。名为“4K”但实测为 1080 的流会显示为 FHD。
-4. **观看**：播放最佳的流。如果出现黑屏、画面冻结或中断，会切换到同一频道的其他流。
+4. **观看**：播放最佳的流。如果出现黑屏或中断，会切换到同一频道的其他流。如果画面冻结，“换一个流”按钮会亮起，由你决定。
 
 ## 功能
 

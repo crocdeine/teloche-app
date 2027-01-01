@@ -60,7 +60,6 @@ pub fn choisir(reponse: &str, groupe: &str) -> Result<Option<(i64, String)>, Err
 /// n'en font qu'un (français d'abord, puis le plus récent, comme `regrouper`).
 /// Rend `false` si aucun film n'est reconnu (rien n'est recalculé).
 pub(crate) fn rassembler(cnx: &rusqlite::Connection) -> Result<bool, Erreur> {
-    // Limite : recalcule toute la base (~1 s pour 380 000 films) ; seulement les groupes touchés si ça gêne.
     if !cnx.query_row("SELECT EXISTS (SELECT 1 FROM film_reconnu WHERE tmdb IS NOT NULL)", [], |r| r.get::<_, bool>(0))? {
         return Ok(false); // rien de reconnu : `regrouper` a déjà tout fait
     }
@@ -74,6 +73,25 @@ pub(crate) fn rassembler(cnx: &rusqlite::Connection) -> Result<bool, Erreur> {
          WHERE film.source = k.source AND film.vod_id = k.vod_id AND (film.principal != (k.n = 1) OR film.versions != k.c)",
     )?;
     Ok(true)
+}
+
+/// Comme `rassembler`, pour les seuls films des groupes et numéros TMDB donnés (en JSON) : l'analyse
+/// passe après chaque lot, et toute la base demanderait chaque fois une seconde base bloquée.
+/// `tmdb` : numéros avant et après le lot, pour recompter aussi les ensembles quittés.
+fn rassembler_groupes(cnx: &rusqlite::Connection, groupes: &[String], tmdb: &[i64]) -> Result<(), Erreur> {
+    cnx.execute(
+        "WITH g AS MATERIALIZED (SELECT value AS groupe FROM json_each(?1)
+                   UNION SELECT groupe FROM film_reconnu WHERE tmdb IN (SELECT value FROM json_each(?2))),
+              k AS (SELECT f.source, f.vod_id,
+                ROW_NUMBER() OVER w AS n, COUNT(*) OVER (PARTITION BY f.source, coalesce('t' || r.tmdb, f.groupe)) AS c
+            FROM g CROSS JOIN film f ON f.groupe = g.groupe LEFT JOIN film_reconnu r ON r.groupe = f.groupe
+            WINDOW w AS (PARTITION BY f.source, coalesce('t' || r.tmdb, f.groupe)
+                         ORDER BY f.langue IS NOT 'FR', f.ajoute_le IS NULL, f.ajoute_le DESC, f.vod_id))
+         UPDATE film SET principal = (k.n = 1), versions = k.c FROM k
+         WHERE film.source = k.source AND film.vod_id = k.vod_id AND (film.principal != (k.n = 1) OR film.versions != k.c)",
+        params![serde_json::json!(groupes).to_string(), serde_json::json!(tmdb).to_string()],
+    )?;
+    Ok(())
 }
 
 /// Films à reconnaître (un par titre et année), déjà cherchés, et reconnus sur TMDB.
@@ -158,6 +176,8 @@ impl Coeur {
         };
         let court = langue.split('-').next().unwrap_or("").to_ascii_lowercase();
         let mut trouves = 0;
+        let mut groupes: Vec<String> = Vec::new();
+        let mut numeros: Vec<i64> = Vec::new();
         for (groupe, titre, fourni, langue_nom) in a_chercher {
             // Numéro du fournisseur inconnu de TMDB (404) : on cherche par le titre au lieu de tout arrêter.
             let fiche = match fourni {
@@ -194,17 +214,24 @@ impl Coeur {
                 }
             };
             trouves += u32::from(trouve.is_some());
-            enregistrer(&self.base.lock().unwrap(), &groupe, trouve)?;
+            let base = self.base.lock().unwrap();
+            let avant: Option<i64> = base.cnx.query_row("SELECT max(tmdb) FROM film_reconnu WHERE groupe = ?1", [&groupe], |r| r.get(0))?;
+            numeros.extend(avant.into_iter().chain(trouve.as_ref().map(|t| t.0)));
+            enregistrer(&base, &groupe, trouve)?;
+            drop(base);
+            groupes.push(groupe);
         }
-        if trouves > 0 {
-            rassembler(&self.base.lock().unwrap().cnx)?;
+        if !numeros.is_empty() {
+            rassembler_groupes(&self.base.lock().unwrap().cnx, &groupes, &numeros)?;
         }
         Ok(trouves)
     }
 
     /// Avancement de la reconnaissance (Réglages › Films et séries, analyse complète).
+    /// Connexion à part, comme le choix du lot : sinon l'écran attend la fin du comptage
+    /// (11 secondes constatées le 1er janv. 2027, base de 380 000 films et disque occupé).
     pub fn etat_reconnaissance(&self) -> Result<EtatReconnaissance, Erreur> {
-        let base = self.base.lock().unwrap();
+        let base = Base::ouvrir(&self.chemin)?;
         Ok(base.cnx.query_row(
             "SELECT count(DISTINCT f.groupe), count(DISTINCT CASE WHEN r.groupe IS NOT NULL THEN f.groupe END),
                     count(DISTINCT CASE WHEN r.tmdb IS NOT NULL THEN f.groupe END)
@@ -228,7 +255,7 @@ impl Coeur {
     /// Rattrapage en arrière-plan : les `limite` films les plus récents pas encore cherchés.
     pub async fn reconnaitre_suite(&self, limite: u32, cle_tmdb: String, langue: String) -> Result<u32, Erreur> {
         let films = {
-            let base = self.base.lock().unwrap();
+            let base = Base::ouvrir(&self.chemin)?;
             let mut req = base.cnx.prepare(
                 "SELECT f.source, f.vod_id FROM film f JOIN source s ON s.id = f.source LEFT JOIN film_reconnu r ON r.groupe = f.groupe
                  WHERE s.active = 1 AND f.principal = 1 AND f.groupe != '' AND coalesce(r.essai, 0) <= strftime('%s','now') - ?2
@@ -306,6 +333,24 @@ mod tests {
         assert_eq!(c.etat_reconnaissance().unwrap().reconnus, 1);
     }
 
+    /// L'écran attend la base partagée pour chaque geste : les comptages de l'analyse (plusieurs
+    /// secondes sur 380 000 films) ne doivent pas la tenir.
+    #[test]
+    fn comptages_sans_tenir_la_base() {
+        let d = std::env::temp_dir().join(format!("teloche-comptages-{}", std::process::id()));
+        std::fs::create_dir_all(&d).unwrap();
+        let c = Coeur::new(d.join("b.sqlite").to_string_lossy().into()).unwrap();
+        let _tenue = c.base.lock().unwrap();
+        let (fini, attente) = std::sync::mpsc::channel();
+        let autre = c.clone();
+        std::thread::spawn(move || {
+            autre.etat_reconnaissance().unwrap();
+            autre.etat_reconnaissance_series().unwrap();
+            fini.send(()).unwrap();
+        });
+        assert!(attente.recv_timeout(std::time::Duration::from_secs(10)).is_ok(), "l'analyse attend la base de l'écran");
+    }
+
     #[tokio::test]
     async fn liste_des_plateformes_sans_requete() {
         let d = std::env::temp_dir().join(format!("teloche-catalogue-{}", std::process::id()));
@@ -341,5 +386,41 @@ mod tests {
         let l = crate::films::films(&b, &crate::films::FiltreFilms::Nouveautes, 10).unwrap();
         assert_eq!(l.iter().map(|f| (f.vod_id, f.versions, f.tmdb)).collect::<Vec<_>>(), [(5, 2, Some(624860))]);
         assert_eq!(crate::films::chercher(&b, "resurrections", 10).unwrap().len(), 1);
+    }
+
+    /// Le regroupement d'un lot donne exactement celui de toute la base, même quand un film change de numéro.
+    #[test]
+    fn regroupement_cible_egal_au_complet() {
+        let mut b = Base::en_memoire().unwrap();
+        b.cnx.execute_batch("INSERT INTO source (id, nom, type, adresse) VALUES (1, 'A', 'xtream', 'http://a'), (2, 'B', 'xtream', 'http://b')").unwrap();
+        for s in [1, 2] {
+            let film = |vod_id, titre: &str| Film { source: s, vod_id, titre: titre.into(), ajoute_le: Some(vod_id), ..Film::default() };
+            crate::films::enregistrer_films(&mut b, s, &[film(1, "PL - Aaa (2021)"), film(2, "FR - Bbb (2021)"), film(3, "EN - Ccc (2021)"), film(4, "FR - Ddd (2020)")]).unwrap();
+        }
+        let etat = |b: &Base| -> Vec<(i64, i64, bool, i64)> {
+            let mut r = b.cnx.prepare("SELECT source, vod_id, principal, versions FROM film ORDER BY 1, 2").unwrap();
+            r.query_map([], |r| Ok((r.get(0)?, r.get(1)?, r.get(2)?, r.get(3)?))).unwrap().map(Result::unwrap).collect()
+        };
+        let lots: [&[(&str, Option<i64>)]; 3] = [
+            &[("AAA|2021", Some(7)), ("BBB|2021", Some(7))],
+            &[("CCC|2021", Some(7)), ("DDD|2020", Some(9))],
+            &[("BBB|2021", Some(9)), ("CCC|2021", None)],
+        ];
+        let mut versions = Vec::new();
+        for lot in lots {
+            let (mut groupes, mut numeros) = (Vec::new(), Vec::new());
+            for (g, t) in lot {
+                let avant: Option<i64> = b.cnx.query_row("SELECT max(tmdb) FROM film_reconnu WHERE groupe = ?1", [g], |r| r.get(0)).unwrap();
+                numeros.extend(avant.into_iter().chain(*t));
+                enregistrer(&b, g, t.map(|t| (t, g.to_string(), None, None))).unwrap();
+                groupes.push(g.to_string());
+            }
+            rassembler_groupes(&b.cnx, &groupes, &numeros).unwrap();
+            let cible = etat(&b);
+            rassembler(&b.cnx).unwrap();
+            assert_eq!(cible, etat(&b), "après {lot:?}");
+            versions.push(cible.iter().filter(|f| f.0 == 1).map(|f| f.3).collect::<Vec<_>>());
+        }
+        assert_eq!(versions, [vec![2, 2, 1, 1], vec![3, 3, 3, 1], vec![1, 2, 1, 2]]);
     }
 }

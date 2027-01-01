@@ -9,6 +9,12 @@ enum TempsFilm {
     }
 }
 
+/// Appelée depuis le fil de l'écran, une fonction `async` du cœur y fait aussi ses calculs et ses
+/// requêtes (83 % de ce fil mesurés pendant l'analyse des films) : ici, elle tourne à part.
+@concurrent nonisolated func horsEcran<T: Sendable>(_ travail: @Sendable () async throws -> T) async rethrows -> T {
+    try await travail()
+}
+
 extension Modele {
     /// Langue des titres demandés à TMDB : celle de l'appareil (« fr-FR »).
     static var langueTmdb: String {
@@ -21,7 +27,8 @@ extension Modele {
     func reconnaitre(_ films: [Film]) {
         guard let cle = Trousseau.cleTmdb, !films.isEmpty else { return }
         Task { [coeur] in
-            if let n = try? await coeur.reconnaitreFilms(films: films, cleTmdb: cle, langue: Self.langueTmdb), n > 0 {
+            let langue = Self.langueTmdb
+            if let n = try? await horsEcran({ try await coeur.reconnaitreFilms(films: films, cleTmdb: cle, langue: langue) }), n > 0 {
                 revisionFilms += 1
             }
         }
@@ -32,6 +39,7 @@ extension Modele {
     func reconnaitreEnFond() async {
         plateformesDuPays = (try? coeur.plateformesDuPays()) ?? []
         logosPlateformes = (try? coeur.logosPlateformes()) ?? [:]
+        let langue = Self.langueTmdb
         // La liste des plateformes (des milliers de pages TMDB) tourne à part : avant, l'analyse
         // attendait qu'elle finisse et restait à 0.
         async let plateformes: Void = actualiserPlateformesEnFond()
@@ -45,11 +53,11 @@ extension Modele {
                 var erreur: String?
                 // Un lot de chaque à tour de rôle : une réponse illisible d'un côté n'arrête pas l'autre.
                 do {
-                    if try await coeur.reconnaitreSuite(limite: 100, cleTmdb: cle, langue: Self.langueTmdb) > 0 { revisionFilms += 1 }
+                    if try await horsEcran({ try await coeur.reconnaitreSuite(limite: 100, cleTmdb: cle, langue: langue) }) > 0 { revisionFilms += 1 }
                 } catch { erreur = Self.panneAnalyse(error) }
                 await lireEtatsAnalyse()
                 do {
-                    if try await coeur.reconnaitreSuiteSeries(limite: 100, cleTmdb: cle, langue: Self.langueTmdb) > 0 { revisionSeries += 1 }
+                    if try await horsEcran({ try await coeur.reconnaitreSuiteSeries(limite: 100, cleTmdb: cle, langue: langue) }) > 0 { revisionSeries += 1 }
                 } catch { erreur = erreur ?? Self.panneAnalyse(error) }
                 await lireEtatsAnalyse()
                 erreurAnalyse = erreur
@@ -99,18 +107,17 @@ extension Modele {
     /// Films et séries de chaque plateforme dans le pays de l'app (TMDB/JustWatch), une fois par semaine :
     /// vérifié toutes les heures, ou dès qu'une clé TMDB est enregistrée.
     private func actualiserPlateformesEnFond() async {
+        let region = Locale.current.region?.identifier ?? "FR", langue = Self.langueTmdb
         while !Task.isCancelled {
             if let cle = Trousseau.cleTmdb,
-               let n = try? await coeur.actualiserPlateformes(cleTmdb: cle, region: Locale.current.region?.identifier ?? "FR",
-                                                               langue: Self.langueTmdb, forcer: false),
+               let n = try? await horsEcran({ try await coeur.actualiserPlateformes(cleTmdb: cle, region: region, langue: langue, forcer: false) }),
                n > 0 {
                 plateformesDuPays = (try? coeur.plateformesDuPays()) ?? []
                 logosPlateformes = (try? coeur.logosPlateformes()) ?? [:]
                 revisionFilms += 1
             }
             if let cle = Trousseau.cleTmdb,
-               let n = try? await coeur.actualiserPlateformesSeries(cleTmdb: cle, region: Locale.current.region?.identifier ?? "FR",
-                                                                     langue: Self.langueTmdb, forcer: false),
+               let n = try? await horsEcran({ try await coeur.actualiserPlateformesSeries(cleTmdb: cle, region: region, langue: langue, forcer: false) }),
                n > 0 { revisionSeries += 1 }
             let debut = ContinuousClock.now
             let avaitCle = Trousseau.cleTmdb != nil

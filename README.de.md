@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/Version-0.2-FF9F0A" alt="Version 0.2"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/Version-0.3-FF9F0A" alt="Version 0.3"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche stellt keine Sender, Filme oder Playlists bereit.** Du fügst deine eigenen Quellen hinzu, zu deren Nutzung du berechtigt sein musst.
 
-> **Version 0.2.** Téloche ist noch jung: Einige Funktionen wurden bisher nur auf wenigen Geräten ausprobiert, siehe [Projektstand](#projektstand). Die App gibt es auf Deutsch, Englisch, Französisch, Spanisch und vereinfachtem Chinesisch.
+> **Version 0.3.** Téloche ist noch jung: Einige Funktionen wurden bisher nur auf wenigen Geräten ausprobiert, siehe [Projektstand](#projektstand). Die App gibt es auf Deutsch, Englisch, Französisch, Spanisch und vereinfachtem Chinesisch.
 
 ## So funktioniert es
 
@@ -44,7 +44,7 @@
 1. **Hinzufügen**: Du gibst ein Xtream-Konto oder eine M3U-Playlist (Adresse oder Datei) ein. Mehrere sind möglich.
 2. **Erkennen**: Téloche bereinigt die Namen und vergleicht sie mit seinen Wörterbüchern, eines pro Land. „FR | Beispiel 1 FHD“ und „Beispiel 1 HD“ werden zu einem einzigen Sender, „Beispiel 1“. Im Zweifel fragt es dich, statt zu raten.
 3. **Messen**: Es öffnet die Streams nacheinander, ohne Bild und Ton, um ihre tatsächliche Auflösung zu lesen. Ein Stream namens „4K“, der mit 1080 gemessen wird, erscheint als FHD.
-4. **Ansehen**: Es spielt den besten Stream. Wird das Bild schwarz, friert es ein oder bricht es ab, wechselt es zu einem anderen Stream desselben Senders.
+4. **Ansehen**: Es spielt den besten Stream. Wird das Bild schwarz oder bricht es ab, wechselt es zu einem anderen Stream desselben Senders. Friert es ein, leuchtet die Taste „Anderer Stream“ auf und du entscheidest.
 
 ## Funktionen
 

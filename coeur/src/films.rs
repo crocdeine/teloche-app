@@ -411,7 +411,7 @@ impl Coeur {
 
     /// Recherche commune (TV, films, séries) : la partie films.
     pub fn chercher_films(&self, texte: String, limite: u32) -> Result<Vec<Film>, Erreur> {
-        chercher(&self.base.lock().unwrap(), &texte, limite)
+        chercher(&Base::ouvrir(&self.chemin)?, &texte, limite)
     }
 
     pub fn films_a_reprendre(&self, limite: u32) -> Result<Vec<Film>, Erreur> {

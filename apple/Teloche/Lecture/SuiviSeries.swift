@@ -61,7 +61,8 @@ extension Modele {
     func reconnaitre(_ series: [Serie]) {
         guard let cle = Trousseau.cleTmdb, !series.isEmpty else { return }
         Task { [coeur] in
-            if let n = try? await coeur.reconnaitreSeries(series: series, cleTmdb: cle, langue: Self.langueTmdb), n > 0 {
+            let langue = Self.langueTmdb
+            if let n = try? await horsEcran({ try await coeur.reconnaitreSeries(series: series, cleTmdb: cle, langue: langue) }), n > 0 {
                 revisionSeries += 1
             }
         }

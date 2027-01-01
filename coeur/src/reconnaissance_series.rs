@@ -266,7 +266,7 @@ impl Coeur {
     /// Rattrapage en arrière-plan : les `limite` séries les plus récentes pas encore cherchées.
     pub async fn reconnaitre_suite_series(&self, limite: u32, cle_tmdb: String, langue: String) -> Result<u32, Erreur> {
         let series = {
-            let base = self.base.lock().unwrap();
+            let base = Base::ouvrir(&self.chemin)?;
             let mut req = base.cnx.prepare(
                 "SELECT e.source, e.series_id FROM serie e JOIN source s ON s.id = e.source AND s.active = 1 LEFT JOIN serie_reconnue r ON r.groupe = e.groupe
                  WHERE e.principal = 1 AND e.groupe != '' AND coalesce(r.essai, 0) <= strftime('%s','now') - ?2
@@ -279,7 +279,7 @@ impl Coeur {
 
     /// Avancement (le champ `films` compte ici les séries).
     pub fn etat_reconnaissance_series(&self) -> Result<EtatReconnaissance, Erreur> {
-        Ok(self.base.lock().unwrap().cnx.query_row(
+        Ok(Base::ouvrir(&self.chemin)?.cnx.query_row(
             "SELECT count(DISTINCT e.groupe), count(DISTINCT CASE WHEN r.groupe IS NOT NULL THEN e.groupe END), count(DISTINCT CASE WHEN r.tmdb IS NOT NULL THEN e.groupe END)
              FROM serie e JOIN source s ON s.id = e.source AND s.active = 1
              LEFT JOIN serie_reconnue r ON r.groupe = e.groupe AND r.essai > strftime('%s','now') - ?1 WHERE e.principal = 1 AND e.groupe != ''",

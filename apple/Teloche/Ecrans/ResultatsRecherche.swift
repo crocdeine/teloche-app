@@ -60,15 +60,10 @@ nonisolated struct ResultatsRecherche: Sendable {
     /// Le filtre choisi, ou `nil` (« Tout ») s'il n'a plus aucun résultat.
     func filtre(_ choix: Categorie?) -> Categorie? { choix.flatMap { nombre($0) > 0 ? $0 : nil } }
 
-    /// Lit la base : à appeler hors du fil de l'écran.
-    static func chercher(_ texte: String, chaines: [ChaineListe], coeur: Coeur, maintenant: Int64) -> ResultatsRecherche {
+    /// Chaînes, séries et films. Lit la base : à appeler hors du fil de l'écran.
+    static func chercher(_ texte: String, chaines: [ChaineListe], coeur: Coeur) -> ResultatsRecherche {
         var r = ResultatsRecherche(texte: texte)
         r.chaines = RechercheChaines.trouverAvecEditions(texte, dans: chaines)
-        do {
-            let trouves = try coeur.chercherProgrammes(texte: texte, maintenant: maintenant, limite: plafondProgrammes)
-            r.programmes = programmes(trouves, dans: chaines)
-            if trouves.count >= plafondProgrammes { r.suite.insert(.programmes) }
-        } catch { r.incomplet = true }
         do {
             let series = try coeur.chercherSeries(texte: texte, limite: plafondTitres + 1)
             r.series = Array(series.prefix(Int(plafondTitres)))
@@ -78,6 +73,17 @@ nonisolated struct ResultatsRecherche: Sendable {
             let films = try coeur.chercherFilms(texte: texte, limite: plafondTitres + 1)
             r.films = Array(films.prefix(Int(plafondTitres)))
             if films.count > plafondTitres { r.suite.insert(.films) }
+        } catch { r.incomplet = true }
+        return r
+    }
+
+    /// Ajoute les programmes du guide : à part, car un gros guide prend plusieurs secondes à lire.
+    func avecProgrammes(dans chaines: [ChaineListe], coeur: Coeur, maintenant: Int64) -> ResultatsRecherche {
+        var r = self
+        do {
+            let trouves = try coeur.chercherProgrammes(texte: texte, maintenant: maintenant, limite: Self.plafondProgrammes)
+            r.programmes = Self.programmes(trouves, dans: chaines)
+            if trouves.count >= Self.plafondProgrammes { r.suite.insert(.programmes) }
         } catch { r.incomplet = true }
         return r
     }

@@ -39,11 +39,11 @@ final class MesureurVLC: NSObject, LecteurVideo, VLCMediaPlayerDelegate {
         etatsVus.insert(lecteur.state)
     }
 
-    func mesurer(_ adresse: URL, delai: Duration = .seconds(10), agent: String? = nil) async -> Releve {
+    func mesurer(_ adresse: URL, delai: Duration = .seconds(10), agent: String? = nil, radio: Bool = false) async -> Releve {
         let precedente = derniere
         let tache = Task { [self] in
             _ = await precedente?.value // une mesure à la fois
-            return await mesurerSeul(adresse, delai: delai, agent: agent)
+            return await mesurerSeul(adresse, delai: delai, agent: agent, radio: radio)
         }
         derniere = tache
         return await withTaskCancellationHandler { await tache.value } onCancel: { tache.cancel() }
@@ -54,7 +54,7 @@ final class MesureurVLC: NSObject, LecteurVideo, VLCMediaPlayerDelegate {
         lecteurCourant?.stop()
     }
 
-    private func mesurerSeul(_ adresse: URL, delai: Duration, agent: String?) async -> Releve {
+    private func mesurerSeul(_ adresse: URL, delai: Duration, agent: String?, radio: Bool) async -> Releve {
         let horloge = ContinuousClock()
         let debut = horloge.now
         let lecteur = VLCMediaPlayer(library: bibliotheque)
@@ -84,6 +84,8 @@ final class MesureurVLC: NSObject, LecteurVideo, VLCMediaPlayerDelegate {
             // `state` de VLCKit 3 reste parfois sur « buffering » : on attend
             // plutôt une piste vidéo décrite et une première image décodée.
             if pistes.hauteur > 0, lecteur.videoSize.height > 0 { break }
+            // Radio sans image : le son décodé suffit.
+            if radio, pistes.hauteur == 0, pistes.nombreAudio > 0, media.statistics.decodedAudio > 0 { break }
             try? await Task.sleep(for: .milliseconds(100))
         }
         let demarrage = horloge.now - debut
@@ -103,10 +105,11 @@ final class MesureurVLC: NSObject, LecteurVideo, VLCMediaPlayerDelegate {
         pistes = Pistes(media.tracksInformation) // plus complet après quelques secondes
 
         let taille = lecteur.videoSize
+        let sansImage = pistes.hauteur == 0 && taille.height == 0
         return Releve(
             reussite: true,
-            largeur: pistes.largeur > 0 ? pistes.largeur : Int(taille.width),
-            hauteur: pistes.hauteur > 0 ? pistes.hauteur : Int(taille.height),
+            largeur: sansImage ? nil : pistes.largeur > 0 ? pistes.largeur : Int(taille.width),
+            hauteur: sansImage ? nil : pistes.hauteur > 0 ? pistes.hauteur : Int(taille.height),
             imagesParSeconde: pistes.imagesParSeconde,
             codecVideo: pistes.codecVideo,
             codecAudio: pistes.codecAudio,

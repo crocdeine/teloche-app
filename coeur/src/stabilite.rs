@@ -29,7 +29,7 @@ pub struct BilanLecture {
     pub pauses: u32,
     pub images_perdues: u32,
     pub images_affichees: u32,
-    /// Secondes d'écran noir ou d'image figée, comptées dès 4 s d'affilée, même sans bascule.
+    /// Secondes d'écran noir, comptées dès 4 s d'affilée, même sans bascule.
     pub noir_s: u32,
     /// Secondes sans aucune donnée reçue (coupures courtes, même sans bascule).
     pub sans_donnees_s: u32,
@@ -50,7 +50,7 @@ const CUMUL_MIN_S: u32 = 300;
 /// Part du temps regardé passée à attendre la vidéo (buffering) : 6 s sur 5 minutes.
 const PART_ATTENTE_MAX: f64 = 0.02;
 const PART_PERDUE_MAX: f64 = 0.02;
-/// Part du temps regardé en écran noir ou figé (hors bascule) : 6 s sur 5 minutes.
+/// Part du temps regardé en écran noir (hors bascule) : 6 s sur 5 minutes.
 const PART_NOIR_MAX: f64 = 0.02;
 /// Part du temps regardé sans données (coupures courtes) : 3 s sur 5 minutes.
 const PART_SANS_DONNEES_MAX: f64 = 0.01;

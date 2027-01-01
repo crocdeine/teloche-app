@@ -7,6 +7,7 @@
 
 use crate::Erreur;
 use crate::api::Coeur;
+use crate::base::Base;
 use crate::guide::ProgrammeTv;
 use crate::nettoyage::simplifier;
 
@@ -27,7 +28,8 @@ impl Coeur {
             return Ok(Vec::new());
         }
         let motif = simplifier(texte);
-        let base = self.base.lock().unwrap();
+        // Connexion à part : sur un gros guide, cette lecture prend plusieurs secondes et l'écran attendrait.
+        let base = Base::ouvrir(&self.chemin)?;
         // Titres d'abord, sans tri ni descriptions : bien plus court quand le guide est gros.
         let mut trouves: Vec<(i64, String, i64)> = Vec::new();
         {
@@ -91,5 +93,26 @@ mod tests {
         assert!(titres("100%").is_empty(), "% pris à la lettre");
         assert_eq!(coeur.chercher_programmes("journal".into(), 150, 10).unwrap()[0].chaine, "TF1.fr");
         std::fs::remove_dir_all(d).unwrap();
+    }
+
+    /// L'écran attend la base partagée pour chaque geste : une recherche (guide de 3 millions de
+    /// programmes) et la file de mesures ne doivent pas la tenir.
+    #[test]
+    fn recherche_et_mesures_sans_tenir_la_base() {
+        let d = std::env::temp_dir().join(format!("teloche-recherche-verrou-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&d);
+        std::fs::create_dir_all(&d).unwrap();
+        let coeur = Coeur::new(d.join("b.sqlite").to_string_lossy().into()).unwrap();
+        let _tenue = coeur.base.lock().unwrap();
+        let (fini, attente) = std::sync::mpsc::channel();
+        let autre = coeur.clone();
+        std::thread::spawn(move || {
+            autre.chercher_programmes("koh".into(), 0, 10).unwrap();
+            autre.chercher_series("koh".into(), 10).unwrap();
+            autre.chercher_films("koh".into(), 10).unwrap();
+            autre.file_mesures(None, true).unwrap();
+            fini.send(()).unwrap();
+        });
+        assert!(attente.recv_timeout(std::time::Duration::from_secs(10)).is_ok(), "la recherche attend la base de l'écran");
     }
 }

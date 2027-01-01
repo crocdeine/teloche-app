@@ -12,6 +12,7 @@ use crate::catalogue::{Qualite, VarianteLecture, variantes};
 /// Qualité visée : celle choisie dans le menu, sinon celle mesurée de la variante en échec.
 /// D'abord la même qualité chez une autre source, puis la même qualité chez la même source,
 /// puis la meilleure autre qualité. `None` : plus rien à essayer.
+/// Les flux hors ligne ou signalés (écran noir, instable) ne viennent qu'en dernier recours.
 pub fn secours(base: &Base, chaine: &str, en_echec: i64, deja_essayees: &[i64], qualite: Option<Qualite>) -> Result<Option<i64>, Erreur> {
     secours_hors(base, chaine, en_echec, deja_essayees, qualite, &[])
 }
@@ -24,8 +25,7 @@ pub fn secours_hors(base: &Base, chaine: &str, en_echec: i64, deja_essayees: &[i
     let visee = qualite.or(echec.and_then(|v| v.qualite));
     let source = echec.map(|v| v.source);
     let restantes: Vec<&VarianteLecture> = toutes.iter().filter(|v| v.id != en_echec && !deja_essayees.contains(&v.id) && !pleines.contains(&v.source)).collect();
-    // Flux signalés (écran noir, instable) : seulement en dernier recours.
-    let saines: Vec<&VarianteLecture> = restantes.iter().copied().filter(|v| v.alerte.is_none()).collect();
+    let saines: Vec<&VarianteLecture> = restantes.iter().copied().filter(|v| v.alerte.is_none() && !v.hors_ligne).collect();
     let meme_qualite = |v: &&&VarianteLecture| v.qualite == visee;
     Ok(saines
         .iter()
@@ -148,5 +148,17 @@ mod tests {
         let base = base_essai();
         assert_eq!(secours(&base, "TF1.fr", 12, &[10, 11], None).unwrap(), None);
         assert_eq!(secours(&base, "Inconnue", 1, &[], None).unwrap(), None);
+    }
+
+    /// L'autre source hors ligne passait devant un flux qui marche.
+    #[test]
+    fn hors_ligne_seulement_en_dernier() {
+        let base = base_essai();
+        for v in [10, 11, 12] {
+            mesurer(&base, v, 1080, 50.0);
+        }
+        echouer(&base, 10);
+        assert_eq!(secours(&base, "TF1.fr", 11, &[], None).unwrap(), Some(12), "même source, mais il marche");
+        assert_eq!(secours(&base, "TF1.fr", 11, &[12], None).unwrap(), Some(10), "plus rien d'autre : on tente le flux hors ligne");
     }
 }

@@ -485,9 +485,9 @@ struct MenuMesures: View {
                 Text(file.restantes == 0 ? "Mesures à jour" : "\(file.restantes) variantes à mesurer")
             }
             Divider()
-            Button("Analyser cette chaîne maintenant") { file.analyser(chaine: seance.chaine?.id) }
+            Button("Analyser cette chaîne maintenant") { Task { await file.analyser(chaine: seance.chaine?.id) } }
                 .disabled(seance.chaine == nil)
-            Button("Analyser toute la liste maintenant") { file.analyser(chaine: nil) }
+            Button("Analyser toute la liste maintenant") { Task { await file.analyser(chaine: nil) } }
             Toggle("Mesurer aussi les chaînes jamais regardées", isOn: $file.tout)
         }
     }

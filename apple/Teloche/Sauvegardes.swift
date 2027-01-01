@@ -42,7 +42,10 @@ final class Sauvegardes {
 
     private let coeur: Coeur
     private let parDefaut: URL
-    private(set) var dossierChoisi: URL? = Signet.lire(Sauvegardes.cle)
+    /// Jamais pendant les tests : ils écrivaient leurs sauvegardes d'essai dans le vrai dossier de
+    /// l'utilisateur, où elles prenaient la place des siennes (constaté le 1er janv. 2027).
+    private(set) var dossierChoisi: URL? = ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] == nil
+        ? Signet.lire(Sauvegardes.cle) : nil
     /// Date de la dernière sauvegarde présente dans le dossier.
     private(set) var derniere: Date?
     /// Erreur de la dernière tentative (dossier inaccessible…), sinon rien.

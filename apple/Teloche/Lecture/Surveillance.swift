@@ -8,9 +8,9 @@ import ImageIO
 
 /// Décide si le flux en cours est en panne, à partir de relevés réguliers.
 /// Jamais sur une coupure brève : chaque règle demande une durée continue.
-/// Bascule automatique seulement pour une panne avérée de l'image ou du flux ;
-/// son coupé, son haché ou décalé et buffering sont une simple `gene` : le lecteur met en avant le
-/// bouton « Autre flux », sans jamais changer de flux tout seul (aucun faux positif toléré).
+/// Bascule automatique seulement pour un écran noir immobile ou un flux coupé ; image figée (un panneau fixe peut être normal), son coupé, son haché ou décalé et
+/// buffering sont une simple `gene` : le lecteur met en avant le bouton « Autre flux », sans jamais
+/// changer de flux tout seul (aucun faux positif toléré).
 nonisolated struct Surveillance: Sendable {
     /// Réglages (écran noir : 15 s).
     var sansDonnees: Duration = .seconds(10)
@@ -25,7 +25,7 @@ nonisolated struct Surveillance: Sendable {
     var captureFigee: Duration = .seconds(30)
     /// Le son arrivait puis plus rien, alors que l'image continue.
     var sansSon: Duration = .seconds(10)
-    /// Noir ou figé plus court que la bascule : compté dans le bilan à partir de cette durée.
+    /// Noir plus court que la bascule : compté dans le bilan à partir de cette durée.
     var incidentImage: Duration = .seconds(4)
     /// Son haché ou désynchronisé : plus de `incidentsSonMax` incidents signalés par VLC dans la fenêtre.
     var incidentsSonMax = 10
@@ -33,7 +33,7 @@ nonisolated struct Surveillance: Sendable {
     /// Radio : l'image est fixe ou noire par nature, on ne la juge pas.
     var imageFixe = false
 
-    /// Pour le bilan : secondes d'écran noir ou figé (séquences de plus de `incidentImage`)
+    /// Pour le bilan : secondes d'écran noir (séquences de plus de `incidentImage`)
     /// et secondes sans aucune donnée reçue, même quand elles ne font pas basculer.
     private(set) var noirCumule: Duration = .zero
     private(set) var sansDonneesCumule: Duration = .zero
@@ -57,7 +57,7 @@ nonisolated struct Surveillance: Sendable {
     private var lu: Duration?
     /// Retards signés : l'écart entre deux relevés varie un peu (± 0,2 s), il se compense.
     private var attenteSignee: Duration = .zero
-    /// Gêne en cours (« son coupé », « buffering », « son haché ») ; `nil` dès qu'elle cesse.
+    /// Gêne en cours (« image figée », « son coupé », « buffering », « son haché ») ; `nil` dès qu'elle cesse.
     private(set) var gene: String?
     /// Pour le bilan : temps total passé à attendre (buffering), même sans bascule.
     var attenteCumulee: Duration { max(.zero, attenteSignee) }
@@ -76,7 +76,7 @@ nonisolated struct Surveillance: Sendable {
         gene = nil
     }
 
-    /// Secondes d'écran noir ou figé, séquence en cours comprise.
+    /// Secondes d'écran noir, séquence en cours comprise.
     func noirTotal(a t: Duration) -> Duration {
         guard let d = incidentDepuis, t - d >= incidentImage else { return noirCumule }
         return noirCumule + (t - d)
@@ -117,7 +117,8 @@ nonisolated struct Surveillance: Sendable {
             imagesDepuis = t
         } else {
             switch noire {
-            case true: noirDepuis = noirDepuis ?? t
+            // Sombre mais en mouvement : générique, scène de nuit. Ce n'est pas un écran noir.
+            case true: noirDepuis = identique == false ? nil : noirDepuis ?? t
             case false: noirDepuis = nil
             case nil: break
             }
@@ -126,20 +127,15 @@ nonisolated struct Surveillance: Sendable {
             case false: identiqueDepuis = nil
             case nil: break
             }
-            if noirDepuis != nil || identiqueDepuis != nil {
-                incidentDepuis = incidentDepuis ?? min(noirDepuis ?? t, identiqueDepuis ?? t)
-            } else if noire != nil || identique != nil {
-                finirIncident(a: t)
-            }
+            if let noirDepuis { incidentDepuis = incidentDepuis ?? noirDepuis } else if noire != nil { finirIncident(a: t) }
         }
         attentes.removeAll { t - $0.0 > fenetreAttente }
         incidentsSon.removeAll { t - $0 > fenetreSon }
 
         if t - octetsDepuis >= sansDonnees { return "plus de données" }
-        if t - imagesDepuis >= figee { return "image figée" }
         if let debut = noirDepuis, t - debut >= noir { return "écran noir" }
-        if let debut = identiqueDepuis, t - debut >= captureFigee { return "image figée" }
-        gene = if sonEntendu, t - audioDepuis >= sansSon { "son coupé" }
+        gene = if t - imagesDepuis >= figee || identiqueDepuis.map({ t - $0 >= captureFigee }) == true { "image figée" }
+            else if sonEntendu, t - audioDepuis >= sansSon { "son coupé" }
             else if attentes.reduce(Duration.zero, { $0 + $1.1 }) > attenteMax { "buffering" }
             else if incidentsSon.count > incidentsSonMax { "son haché" }
             else { nil }
@@ -147,7 +143,7 @@ nonisolated struct Surveillance: Sendable {
     }
 }
 
-/// Une image est « noire » si elle est sombre **et** uniforme (pas une scène de nuit).
+/// Une image est « noire » si elle est sombre **et** uniforme ; `Surveillance` exige en plus qu'elle ne bouge pas.
 nonisolated enum ImageNoire {
     /// Niveaux de gris 0-255 d'une petite capture (32 × 18).
     /// Noire si au moins 96 % des pixels sont sombres (principe du filtre `blackdetect` de FFmpeg,
@@ -158,12 +154,11 @@ nonisolated enum ImageNoire {
         return Double(sombres) >= 0.96 * Double(gris.count)
     }
 
-    /// Deux captures quasi identiques (écart moyen sous un demi-niveau de gris) : image figée.
-    /// Une vraie image, même calme, bouge toujours un peu (bruit, compression, incrustations).
+    /// Deux captures identiques : aucun point ne change de plus de 2 niveaux (bruit de compression).
+    /// Une moyenne sur toute l'image ne voyait ni une horloge, ni un générique qui défile.
     static func identiques(_ a: [UInt8], _ b: [UInt8]) -> Bool {
         guard a.count == b.count, !a.isEmpty else { return false }
-        let ecart = zip(a, b).reduce(0.0) { $0 + abs(Double($1.0) - Double($1.1)) }
-        return ecart / Double(a.count) < 0.5
+        return zip(a, b).allSatisfy { abs(Int($0) - Int($1)) <= 2 }
     }
 
     /// Lit une capture PNG en niveaux de gris 32 × 18 ; `nil` si le fichier manque ou est illisible.

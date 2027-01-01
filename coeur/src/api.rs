@@ -272,7 +272,8 @@ impl Coeur {
     /// les connexions sont prises sont écartées. Mesurer : `ouvrir_lecture`, puis `observer`, puis `fermer`.
     pub fn file_mesures(&self, chaine_en_cours: Option<String>, tout: bool) -> Result<Vec<crate::mesures::AMesurer>, Erreur> {
         let pleines: Vec<i64> = self.connexions.lock().unwrap().iter().filter(|(_, c)| c.pleine()).map(|(s, _)| *s).collect();
-        crate::mesures::file(&self.base.lock().unwrap(), chaine_en_cours.as_deref(), tout, &pleines)
+        // Connexion à part : ce calcul a pris 4 secondes dans l'app ouverte (1er janv. 2027).
+        crate::mesures::file(&Base::ouvrir(&self.chemin)?, chaine_en_cours.as_deref(), tout, &pleines)
     }
 
     /// Variante de secours quand `en_echec` tombe ; `None` : plus rien à essayer.

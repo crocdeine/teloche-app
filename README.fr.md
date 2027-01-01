@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.2-FF9F0A" alt="version 0.2"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.3-FF9F0A" alt="version 0.3"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche ne fournit aucune chaîne, aucun film et aucune liste.** Vous ajoutez vos propres sources, que vous devez avoir le droit d'utiliser.
 
-> **Version 0.2.** Téloche est encore jeune : certaines fonctions ont été essayées sur peu d'appareils, voir [État du projet](#état-du-projet). L'app existe en français, anglais, allemand, espagnol et chinois simplifié.
+> **Version 0.3.** Téloche est encore jeune : certaines fonctions ont été essayées sur peu d'appareils, voir [État du projet](#état-du-projet). L'app existe en français, anglais, allemand, espagnol et chinois simplifié.
 
 ## Comment ça marche
 
@@ -44,7 +44,7 @@
 1. **Ajouter** : vous entrez un compte Xtream ou une liste M3U (adresse ou fichier). Vous pouvez en ajouter plusieurs.
 2. **Reconnaître** : Téloche nettoie les noms et les compare à ses dictionnaires, un par pays. « FR | Exemple 1 FHD » et « Exemple 1 HD » deviennent une seule chaîne, « Exemple 1 ». En cas de doute, il vous demande au lieu de deviner.
 3. **Mesurer** : il ouvre les flux un par un, sans image ni son, pour relever leur vraie définition. Un flux nommé « 4K » mais mesuré en 1080 est affiché FHD.
-4. **Regarder** : il lance le meilleur flux. Si l'image devient noire, se fige ou se coupe, il passe à un autre flux de la même chaîne.
+4. **Regarder** : il lance le meilleur flux. Si l'image devient noire ou se coupe, il passe à un autre flux de la même chaîne. Si elle se fige, le bouton « Autre flux » s'allume et vous décidez.
 
 ## Fonctions
 

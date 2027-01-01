@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/versión-0.2-FF9F0A" alt="versión 0.2"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/versión-0.3-FF9F0A" alt="versión 0.3"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche no proporciona canales, películas ni listas.** Tú añades tus propias fuentes, que debes tener derecho a usar.
 
-> **Versión 0.2.** Téloche aún es joven: algunas funciones se han probado en pocos dispositivos, consulta [Estado del proyecto](#estado-del-proyecto). La app está disponible en español, inglés, francés, alemán y chino simplificado.
+> **Versión 0.3.** Téloche aún es joven: algunas funciones se han probado en pocos dispositivos, consulta [Estado del proyecto](#estado-del-proyecto). La app está disponible en español, inglés, francés, alemán y chino simplificado.
 
 ## Cómo funciona
 
@@ -44,7 +44,7 @@
 1. **Añadir**: introduces una cuenta Xtream o una lista M3U (dirección o archivo). Puedes añadir varias.
 2. **Reconocer**: Téloche limpia los nombres y los compara con sus diccionarios, uno por país. «FR | Ejemplo 1 FHD» y «Ejemplo 1 HD» se convierten en un solo canal, «Ejemplo 1». En caso de duda, te pregunta en lugar de adivinar.
 3. **Medir**: abre los flujos de uno en uno, sin imagen ni sonido, para leer su resolución real. Un flujo llamado «4K» pero medido en 1080 aparece como FHD.
-4. **Ver**: reproduce el mejor flujo. Si la imagen se pone negra, se congela o se corta, pasa a otro flujo del mismo canal.
+4. **Ver**: reproduce el mejor flujo. Si la imagen se pone negra o se corta, pasa a otro flujo del mismo canal. Si se congela, el botón «Otro flujo» se ilumina y tú decides.
 
 ## Funciones
 

@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.2-FF9F0A" alt="version 0.2"></a>
+  <a href="https://github.com/crocdeine/teloche-app/releases/latest"><img src="https://img.shields.io/badge/version-0.3-FF9F0A" alt="version 0.3"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-0A84FF?logo=apple" alt="macOS 14+">
   <img src="https://img.shields.io/badge/iOS-17%2B-0A84FF?logo=apple" alt="iOS 17+">
   <img src="https://img.shields.io/badge/SwiftUI-F05138?logo=swift&amp;logoColor=white" alt="SwiftUI">
@@ -35,7 +35,7 @@
 
 > **Téloche does not provide any channels, movies or playlists.** You add your own sources, which you must be entitled to use.
 
-> **Version 0.2.** Téloche is still young: some features have been tried on few devices so far, see [Project status](#project-status). The app is available in English, French, German, Spanish and Simplified Chinese.
+> **Version 0.3.** Téloche is still young: some features have been tried on few devices so far, see [Project status](#project-status). The app is available in English, French, German, Spanish and Simplified Chinese.
 
 ## How it works
 
@@ -44,7 +44,7 @@
 1. **Add**: enter an Xtream account or an M3U playlist (address or file). You can add several.
 2. **Recognize**: Téloche cleans up the names and compares them with its dictionaries, one per country. "FR | Example 1 FHD" and "Example 1 HD" become a single channel, "Example 1". When in doubt, it asks you instead of guessing.
 3. **Measure**: it opens streams one at a time, without picture or sound, to read their real resolution. A stream named "4K" but measured at 1080 is shown as FHD.
-4. **Watch**: it plays the best stream. If the picture goes black, freezes or cuts out, it switches to another stream of the same channel.
+4. **Watch**: it plays the best stream. If the picture goes black or cuts out, it switches to another stream of the same channel. If it freezes, the “Another stream” button lights up and you decide.
 
 ## Features
 

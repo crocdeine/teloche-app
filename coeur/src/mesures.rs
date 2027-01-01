@@ -13,6 +13,8 @@ use crate::base::Base;
 pub struct AMesurer {
     pub variante: i64,
     pub source: i64,
+    /// Radio : le son suffit, l'absence d'image n'est pas un échec.
+    pub radio: bool,
 }
 
 /// Une variante est à mesurer si elle n'a jamais été mesurée, si sa dernière mesure
@@ -30,14 +32,14 @@ pub fn file(base: &Base, chaine_en_cours: Option<&str>, tout: bool, pleines: &[i
     let pleines = pleines.iter().map(|s| s.to_string()).collect::<Vec<_>>().join(",");
     let mut req = base.cnx.prepare(&format!(
         "WITH derniere AS (
-             SELECT v.id, v.chaine, c.vue_le, v.source, s.priorite,
+             SELECT v.id, v.chaine, c.vue_le, v.source, s.priorite, COALESCE(c.categorie_perso, c.categorie, '') AS cat,
                     (SELECT date FROM mesure m WHERE m.variante = v.id ORDER BY date DESC, id DESC LIMIT 1) AS date,
                     (SELECT reussite FROM mesure m WHERE m.variante = v.id ORDER BY date DESC, id DESC LIMIT 1) AS reussite
              FROM variante v JOIN chaine c ON c.id = v.chaine JOIN source s ON s.id = v.source
              WHERE v.statut IN ('auto', 'manuel') AND v.absences = 0 AND v.source NOT IN ({pleines})
                AND v.source IN (SELECT id FROM source WHERE active = 1)
          ), classee AS (
-             SELECT id, source, priorite, date,
+             SELECT id, source, priorite, date, cat = 'Radio' OR cat LIKE 'Radio %' AS radio,
                     ((?4 IS NOT NULL AND date < ?4 AND (?5 IS NULL OR chaine = ?5))
                      OR (reussite = 0 AND date < ?6)) AS demandee,
                     CASE WHEN chaine = ?1 THEN 1
@@ -51,12 +53,12 @@ pub fn file(base: &Base, chaine_en_cours: Option<&str>, tout: bool, pleines: &[i
                 OR (reussite = 0 AND date < ?6)
                 OR (?4 IS NOT NULL AND date < ?4 AND (?5 IS NULL OR chaine = ?5))
          )
-         SELECT id, source FROM classee WHERE rang < 4 OR ?3 OR demandee
+         SELECT id, source, radio FROM classee WHERE rang < 4 OR ?3 OR demandee
          ORDER BY rang, date IS NOT NULL, date, priorite, source, id"
     ))?;
     let ids = req
         .query_map(rusqlite::params![chaine_en_cours, validite, tout, analyse_avant, analyse_chaine, demarrage], |r| {
-            Ok(AMesurer { variante: r.get(0)?, source: r.get(1)? })
+            Ok(AMesurer { variante: r.get(0)?, source: r.get(1)?, radio: r.get(2)? })
         })?
         .collect::<Result<_, _>>()?;
     Ok(ids)
@@ -163,6 +165,15 @@ mod tests {
         let b = base();
         assert_eq!(file(&b, None, false, &[]).unwrap(), Vec::<i64>::new());
         assert_eq!(file(&b, None, true, &[]).unwrap(), [10, 20, 11, 12], "priorité de la source, puis source et id");
+    }
+
+    #[test]
+    fn radio_signalee_au_mesureur() {
+        let b = base();
+        let radios = |b: &Base| super::file(b, None, true, &[]).unwrap().iter().filter(|a| a.radio).map(|a| a.variante).collect::<Vec<_>>();
+        assert!(radios(&b).is_empty());
+        b.cnx.execute("UPDATE chaine SET categorie_perso = 'Radio BE' WHERE id = 'France2.fr'", []).unwrap();
+        assert_eq!(radios(&b), [20]);
     }
 
     #[test]

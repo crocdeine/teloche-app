@@ -64,6 +64,10 @@ final class SeanceLecture {
     @ObservationIgnored private var chaineHandoffEnAttente: String?
     /// Variantes déjà tombées pour cette chaîne : une seule tentative chacune.
     @ObservationIgnored private var essayees: [Int64] = []
+    /// Dernier flux rouvert après une coupure, et quand : un seul nouvel essai toutes les 5 minutes.
+    @ObservationIgnored private var reprise: (variante: Int64, le: ContinuousClock.Instant)?
+    /// Flux quitté pour un écran noir : il avait encore une image, on y revient si aucun autre ne marche.
+    @ObservationIgnored private var quitteNoir: Int64?
     /// Flux quittés avec le bouton « Autre flux » (à part : ce ne sont pas des pannes).
     @ObservationIgnored private var quittes: [Int64] = []
 
@@ -91,6 +95,8 @@ final class SeanceLecture {
         source = nil
         essayees = []
         quittes = []
+        reprise = nil
+        quitteNoir = nil
         rafraichir()
     }
 
@@ -402,10 +408,31 @@ final class SeanceLecture {
         }
         siEnLigne(id) { [weak self] in
             guard let self else { return }
+            // Une coupure du serveur n'est pas une panne du flux : on le rouvre une fois avant de l'accuser.
+            if raison != "écran noir", reprise.map({ $0.variante != id || .now - $0.le > .seconds(300) }) ?? true {
+                reprise = (id, .now)
+                noter("nouvel essai", ["raison": raison])
+                return rouvrir(id)
+            }
             let o = Releve(reussite: false, raisonEchec: raison).observation
             modele.faire(discret: true) { try self.modele.coeur.observer(variante: id, observation: o) }
             noter("panne", ["raison": raison])
-            basculer()
+            basculer(imagePresente: raison == "écran noir")
+        }
+    }
+
+    /// Ferme le flux chez le fournisseur et le rouvre deux secondes après : il met un instant à compter la
+    /// place rendue et refuserait sinon le nouvel essai. Ici, la place reste réservée (aucune mesure ne la prend).
+    private func rouvrir(_ id: Int64) {
+        let annonce = String(localized: "Le flux s’est coupé, nouvel essai…")
+        enregistrement.arreter(video)
+        noterBilan()
+        video.arreter()
+        montrer(annonce)
+        verification = Task { [weak self] in
+            try? await Task.sleep(for: .seconds(2))
+            guard !Task.isCancelled, let self, variante == id else { return }
+            lire(id, annonce: annonce)
         }
     }
 
@@ -459,7 +486,8 @@ final class SeanceLecture {
     }
 
     /// Secours automatique : même qualité, autre source d'abord ; jamais deux fois la même variante.
-    private func basculer() {
+    /// `imagePresente` : le flux en cause tourne encore (écran noir). Faute d'autre flux, il est gardé.
+    private func basculer(imagePresente: Bool = false) {
         guard let chaine, let id = variante else { return }
         essayees.append(id)
         lecture?.fermer() // rendre la place d'abord : sinon sa source paraît pleine au secours
@@ -467,6 +495,21 @@ final class SeanceLecture {
         let suivante = modele.faire {
             try modele.coeur.secours(chaine: chaine.id, enEchec: id, dejaEssayees: essayees, qualite: qualite)
         } ?? nil
+        if suivante == nil {
+            let resteSur = String(localized: "Pas d’autre flux équivalent, on reste sur")
+            if imagePresente, let v = varianteCourante, let s = modele.source(v.source),
+               let place = try? modele.coeur.ouvrirLecture(variante: id, identifiants: modele.identifiants(de: s)) {
+                lecture = place // la place rendue plus haut est reprise, sans rouvrir le flux
+                noter("flux gardé")
+                montrer([resteSur, [s.nom, v.qualite?.libelle].compactMap { $0 }.joined(separator: ", ")].joined(separator: " "))
+                return video.garder()
+            }
+            if let noir = quitteNoir {
+                quitteNoir = nil
+                return lire(noir, annonce: resteSur)
+            }
+        }
+        if imagePresente { quitteNoir = id }
         guard let suivante else {
             #if os(macOS)
             let aLEcran = lecteurMacOuvert
@@ -513,17 +556,20 @@ final class SeanceLecture {
         if let m = enregistrement.demarrer(video, chaine: nom) { modele.message = m }
     }
 
+    /// Bilan du direct pour repérer les flux instables (pas pour un rattrapage).
+    // Limite : la lecture en cours quand on quitte l'application n'est pas notée.
+    private func noterBilan() {
+        guard rattrapage == nil, let id = variante, let b = video.bilan() else { return }
+        modele.faire(discret: true) { try modele.coeur.noterLecture(variante: id, bilan: b) }
+    }
+
     private func fermer() {
         verification?.cancel()
         verification = nil
         attendReseau = false
         echec = false
         enregistrement.arreter(video) // changement de chaîne ou bascule : l'enregistrement s'arrête
-        // Bilan du direct pour repérer les flux instables (pas pour un rattrapage).
-        // Limite : la lecture en cours quand on quitte l'application n'est pas notée.
-        if rattrapage == nil, let id = variante, let b = video.bilan() {
-            modele.faire(discret: true) { try modele.coeur.noterLecture(variante: id, bilan: b) }
-        }
+        noterBilan()
         rattrapage = nil
         video.arreter()
         lecture?.fermer()

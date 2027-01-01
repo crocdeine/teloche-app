@@ -19,7 +19,7 @@ struct PanneauInfos: View {
                     ForEach(seance.variantes, id: \.id) { v in
                         CarteVariante(variante: v, enLecture: v.id == seance.variante) { seance.lireVariante(v.id) }
                     }
-                    Button("Analyser maintenant") { seance.mesures.analyser(chaine: c.id) }
+                    Button("Analyser maintenant") { Task { await seance.mesures.analyser(chaine: c.id) } }
                     // Sur iPhone, ce panneau recouvre l'écran : l'avancement s'affiche ici, pas en alerte.
                     if let a = seance.mesures.analyse, a.chaine == c.id, let texte = seance.mesures.texteAnalyse {
                         Text(texte)

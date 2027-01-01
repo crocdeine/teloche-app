@@ -64,11 +64,14 @@ struct PageRechercheMac: View {
     private func chercher() async {
         try? await Task.sleep(for: .milliseconds(250))
         guard !Task.isCancelled else { return }
-        let trouves = await Task.detached { [texte, chaines = modele.chaines, coeur = modele.coeur, maintenant = GuideTV.maintenant()] in
-            ResultatsRecherche.chercher(texte, chaines: chaines, coeur: coeur, maintenant: maintenant)
-        }.value
+        let (texte, chaines, coeur, maintenant) = (texte, modele.chaines, modele.coeur, GuideTV.maintenant())
+        let trouves = await Task.detached { ResultatsRecherche.chercher(texte, chaines: chaines, coeur: coeur) }.value
         guard !Task.isCancelled else { return }
-        resultats = trouves
+        // Sans attendre le guide ; les programmes s'ajoutent ensuite. Même texte : rien ne disparaît en attendant.
+        if !trouves.vide, resultats?.texte != texte { resultats = trouves }
+        let complets = await Task.detached { trouves.avecProgrammes(dans: chaines, coeur: coeur, maintenant: maintenant) }.value
+        guard !Task.isCancelled else { return }
+        resultats = complets
     }
 
     @ViewBuilder private func page(_ r: ResultatsRecherche, filtre: ResultatsRecherche.Categorie?) -> some View {

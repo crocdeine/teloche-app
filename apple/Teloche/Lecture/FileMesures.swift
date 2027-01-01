@@ -40,6 +40,8 @@ final class FileMesures {
     @ObservationIgnored private var boucle: Task<Void, Never>?
     @ObservationIgnored private var mesure: Task<Void, Never>?
     @ObservationIgnored private var lecture: Lecture?
+    /// Change à chaque `suspendre()` et à chaque analyse demandée : une file calculée avant ne sert plus.
+    @ObservationIgnored private var version = 0
 
     init(modele: Modele) {
         self.modele = modele
@@ -63,6 +65,7 @@ final class FileMesures {
 
     /// Arrête la mesure en cours et rend sa connexion, tout de suite. La file reprend ensuite.
     func suspendre() {
+        version += 1
         mesure?.cancel()
         mesureur.arreter()
         lecture?.fermer()
@@ -70,10 +73,23 @@ final class FileMesures {
         enMesure = nil
     }
 
-    func analyser(chaine: String?) {
+    func analyser(chaine: String?) async {
         modele.faire { try modele.coeur.analyser(chaine: chaine) }
-        let total = (modele.faire { try modele.coeur.fileMesures(chaineEnCours: chaineEnCours, tout: tout) } ?? []).count
+        version += 1
+        let total = await lireFile().count
         analyse = (chaine, total)
+    }
+
+    /// Variantes à mesurer, lues hors du fil de l'écran (plusieurs secondes sur une grosse liste).
+    private func lireFile() async -> [AMesurer] {
+        do {
+            return try await horsEcran { [coeur = modele.coeur, chaineEnCours, tout] in
+                try coeur.fileMesures(chaineEnCours: chaineEnCours, tout: tout)
+            }
+        } catch {
+            modele.message = Modele.texte(error)
+            return []
+        }
     }
 
     func arreterAnalyse() {
@@ -84,7 +100,10 @@ final class FileMesures {
     /// Mesure la première variante possible ; `false` s'il n'y avait rien à mesurer.
     private func mesurerSuivante() async -> Bool {
         guard !suspenduesPourHandoff else { return false }
-        let file = modele.faire { try modele.coeur.fileMesures(chaineEnCours: chaineEnCours, tout: tout) } ?? []
+        let (avant, chaine) = (version, chaineEnCours)
+        let file = await lireFile()
+        // Une lecture a pu s'ouvrir pendant le calcul : elle garde sa connexion, on recalcule après la pause.
+        guard avant == version, chaine == chaineEnCours, !Task.isCancelled else { return true }
         restantes = file.count
         // Analyse lancée pendant une lecture (total 0) : la file se remplit une fois la connexion rendue.
         if let a = analyse, file.count > a.total { analyse = (a.chaine, file.count) }
@@ -97,7 +116,7 @@ final class FileMesures {
             lecture = ouverte
             enMesure = a.variante
             let tache = Task { [mesureur] in
-                let r = await mesureur.mesurer(adresse, agent: s.agent)
+                let r = await mesureur.mesurer(adresse, agent: s.agent, radio: a.radio)
                 guard !Task.isCancelled else { return } // suspendue pour la lecture : rien à noter
                 self.noter(a.variante, r)
             }
